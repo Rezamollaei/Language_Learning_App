@@ -1,63 +1,93 @@
-# Spanish Flashcards — Language Learning App
+# Lingora — Language Learning App
 
-A friendly flashcard quiz for learning Spanish vocabulary. It started as a Python
-command-line quiz and now also runs as a website.
+A friendly website for learning a new language a few minutes a day.
+Learners choose the language they speak and the one they want to learn. A short
+placement test finds their level, and then they follow a path of bite-sized lessons.
 
-## The website (`docs/`)
+**Languages to learn:** Spanish, Italian, French and German. Instructions are in English for now.
 
-Open it in any browser, on a computer or phone. It has:
+## How it works
 
-- **6 topics, 68 words:** Basics, People & Feelings, Food & Drink, Places & Things, Numbers and Colors. Pick one or several.
-- **Two directions:** Spanish → English or English → Spanish.
-- **Two answer styles:** type the answer, or pick from 4 choices. You can press keys 1–4 to choose.
-- **Lenient checking:** case, punctuation, missing accents and small typos still count. You're shown the exact spelling.
-- **More than one accepted answer:** "thanks" or "thank you" both work for *gracias*.
-- **Hints** that reveal the answer one letter at a time, plus buttons for typing á é í ó ú ñ ü.
-- **Pronunciation:** 🔊 reads the Spanish word aloud using your browser's built-in speech.
-- **Results screen:** score, a list of right and wrong answers, and a **Practise my mistakes** button.
-- **Progress saved in your browser:** words learned, best score, quizzes done and a daily streak.
-- **Dark and light mode,** keyboard support, and a layout that fits phones.
+1. **Get to know you:** name, native language, language to learn, why you're learning, how much you know, daily goal and preferred practice time.
+2. **Placement test:** 9 questions that get harder. Your level (A0 Starter → A2 Pre-intermediate) decides which unit you start at.
+3. **Learning path:** 6 units (Greetings, Food & drink, Family & friends, Around town, Daily life, Travel). Each has 3 lessons: *New words*, *Sentences* and *Conversation*.
+4. **Exercise types:**
+   - 🖼️ **Pictures:** pick the picture that matches the word
+   - 🔤 **Pick the word:** choose the right translation
+   - 🔊 **Listening:** hear a word (normal or slow) and pick it
+   - 🧩 **Build the sentence:** tap word tiles in the right order, in both directions
+   - ✏️ **Complete the sentence:** fill in the missing word
+   - 💬 **Conversation:** choose the best reply in a short chat
+   - ⌨️ **Type it:** write the word yourself, with accent buttons, and small typos forgiven
+   - 🔗 **Match pairs:** tap words and their meanings
+5. **Motivation:** XP, a day streak, a daily goal, and mistakes repeated at the end of each lesson. A *Practice* tab reviews the words you miss most.
+6. **Accounts:** sign up or log in with email and password, so progress follows you to any device. You can also continue as a guest.
 
-### Run it on your computer
+## Project layout
+
+```
+docs/                 ← the website (this folder is what Vercel serves)
+  index.html
+  css/app.css         ← all styling (warm colour palette at the top)
+  js/app.js           ← screens: welcome, onboarding, placement, path, lessons, profile
+  js/exercises.js     ← lesson builder and all exercise types
+  js/content.js       ← ALL course content and onboarding questions
+  js/store.js         ← saving data (Supabase account or browser storage)
+  js/config.js        ← your Supabase keys go here
+supabase/schema.sql   ← database table + security rules (run once in Supabase)
+Language_Learning_App.py  ← the original command-line quiz
+```
+
+No build step and no packages to install: just HTML, CSS and JavaScript.
+
+## Run it on your computer
 
 ```
 python -m http.server 8000 --directory docs
 ```
 
-Then open http://localhost:8000. You can also just double-click `docs/index.html`.
+Then open http://localhost:8000. You need a local server like this because the app uses
+JavaScript modules, which don't work if you double-click `index.html`.
 
-### Put it online for free (GitHub Pages)
+## Deploy (Vercel)
 
-1. Push this branch to GitHub and merge it into `main`.
-2. On GitHub, open the repo's **Settings → Pages**.
-3. Under **Build and deployment**, choose **Deploy from a branch**. Pick branch `main` and folder `/docs`, then save.
-4. After a minute or two, the site is live at
-   `https://rezamollaei.github.io/Language_Learning_App/`.
+In your Vercel project, open **Settings → Build & Deployment** and set **Root Directory** to `docs`.
+Use **Framework Preset: Other** and leave the build command empty. Every push to `main` redeploys the site.
 
-### Add or change words
+## Turn on user accounts (Supabase, free)
 
-Edit `docs/words.js`. Each word looks like this:
+Until you do this, the app still works: progress is saved in each visitor's browser.
+
+1. Create a free project at [supabase.com](https://supabase.com).
+2. In the project, open **SQL Editor → New query**. Paste everything from `supabase/schema.sql` and click **Run**.
+   This creates one private row per user. Row Level Security makes sure each user can only read and change their own row.
+3. Open **Project Settings → API** and copy the **Project URL** and the **anon public** key.
+   Paste them into `docs/js/config.js`. These two values are meant to be public; never put the `service_role` key in the website.
+4. Open **Authentication → URL Configuration**. Set **Site URL** to your website address (your domain).
+   The links in sign-up and password-reset emails use this address.
+5. Optional: under **Authentication → Providers → Email**, you can turn off "Confirm email" so new users can start right away.
+6. Commit and push. Vercel redeploys, and the welcome screen shows "I already have an account".
+
+You can see every user and their saved data in Supabase under **Authentication → Users** and **Table Editor → profiles**.
+
+## Add content
+
+Everything learners see is in `docs/js/content.js`. Each text has one translation per course language:
 
 ```js
-{ es: "gracias", en: ["thank you", "thanks"] }
+t("I drink water", "Bebo {agua}", "Bevo {acqua}", "Je bois de l'{eau}", "Ich trinke {Wasser}")
+//  English          Spanish        Italian         French                German
 ```
 
-The first English answer is the one shown on screen, and the others are also accepted.
-To add a topic, add a new block with its own `id`, `name`, `icon` and `words`.
+- **Words** have an emoji picture (`img`) and include the article, for example `"la mela"`. Learners may leave the article out when typing.
+- **Sentences:** the `{word}` in curly braces is the gap in "complete the sentence".
+- **Dialogs:** each has a line, the correct reply, and two wrong replies.
+- **New unit:** copy one block in `UNITS` and change the texts.
+- **New language:** add it to `LANGUAGES`, then add one more translation to every `t(...)`.
 
-### Open-source pieces used
+## Open-source pieces
 
-- [canvas-confetti](https://github.com/catdad/canvas-confetti) (MIT): the celebration when you score 80% or more.
-- [Nunito](https://fonts.google.com/specimen/Nunito) font (SIL Open Font License).
-- The browser's built-in Web Speech API for pronunciation.
-
-There's no build step and nothing to install. It's just HTML, CSS and JavaScript.
-
-## The original Python version
-
-```
-python Language_Learning_App.py
-```
-
-It shuffles the word list and asks you to translate each Spanish word into English.
-It checks your answer (ignoring case), keeps score and shows the total at the end.
+- [canvas-confetti](https://github.com/catdad/canvas-confetti) (MIT): celebrations
+- [Supabase JS](https://github.com/supabase/supabase-js) (MIT): accounts and database
+- [Nunito](https://fonts.google.com/specimen/Nunito) (SIL Open Font License): font
+- The browser's built-in Web Speech API: pronunciation
