@@ -8,7 +8,6 @@ export function h(tag, attrs = {}, ...children) {
     if (k.startsWith("on")) el.addEventListener(k.slice(2), v);
     else if (k === "class") el.className = v;
     else if (k === "style" && typeof v === "object") Object.assign(el.style, v);
-    else if (k === "html") el.innerHTML = v; // only ever used with our own static markup
     else el.setAttribute(k, v === true ? "" : v);
   }
   for (const c of children.flat()) {
@@ -17,6 +16,9 @@ export function h(tag, attrs = {}, ...children) {
   }
   return el;
 }
+
+// Attributes for an element holding text in a given language (handles right-to-left Persian).
+export const langAttrs = (code) => ({ lang: code, dir: LANGUAGES[code]?.dir || "ltr" });
 
 export function shuffle(list) {
   const a = list.slice();
@@ -34,26 +36,36 @@ export const today = () => new Date().toLocaleDateString("en-CA"); // YYYY-MM-DD
 export const plainSentence = (s) => s.replace(/[{}]/g, "");
 export const blankWord = (s) => (s.match(/\{([^}]+)\}/) || [])[1] || "";
 
+const PUNCT_EDGE = /^[¡¿"«»“”„(]+|[.,!?;:"«»“”)؟،؛]+$/g;
 export function tokens(sentence) {
   return plainSentence(sentence)
     .split(/\s+/)
-    .map((w) => w.replace(/^[¡¿"«»(]+|[.,!?;:"«»)]+$/g, ""))
-    .filter((w) => w && !/^[!?.,;:]+$/.test(w));
+    .map((w) => w.replace(PUNCT_EDGE, ""))
+    .filter((w) => w && !/^[!?.,;:؟،؛–—-]+$/.test(w));
 }
 
-const stripAccents = (s) => s.normalize("NFD").replace(/[̀-ͯ]/g, "");
+function lower(s, lang) {
+  return lang === "tr" ? s.toLocaleLowerCase("tr") : s.toLowerCase();
+}
+
+function fold(s) {
+  return s.normalize("NFD").replace(/[̀-ͯ]/g, "")
+    .replace(/œ/g, "oe").replace(/ß/g, "ss").replace(/ı/g, "i")
+    // Persian: unify Arabic letter variants, drop short-vowel marks and tatweel
+    .replace(/[يى]/g, "ی").replace(/ك/g, "ک").replace(/[ً-ْـ]/g, "");
+}
 
 export function normalize(text, lang, { keepAccents = false, keepArticles = false } = {}) {
-  let s = text.toLowerCase().replace(/[’`]/g, "'").trim();
-  if (!keepAccents) s = stripAccents(s).replace(/œ/g, "oe").replace(/ß/g, "ss");
-  s = s.replace(/[¡!¿?.,;:"«»()]/g, " ").replace(/\s+/g, " ").trim();
+  let s = lower(text, lang).replace(/[’`]/g, "'").replace(/‌/g, " ").trim();
+  if (!keepAccents) s = fold(s);
+  s = s.replace(/[¡!¿?.,;:"«»“”„()؟،؛]/g, " ").replace(/\s+/g, " ").trim();
   if (!keepArticles) {
     for (const art of ARTICLES[lang] || []) {
       if (art.endsWith("'") && s.startsWith(art)) { s = s.slice(art.length); break; }
       if (s.startsWith(art + " ")) { s = s.slice(art.length + 1); break; }
     }
   }
-  return s.trim();
+  return s.replace(/\s+/g, " ").trim();
 }
 
 function levenshtein(a, b) {
@@ -85,42 +97,49 @@ export function grade(answer, expected, lang) {
   return "wrong";
 }
 
-// ---- Speech (browser built-in) ----
+// ---- Speech (browser built-in). Not every computer has a voice for every language. ----
 const voices = {};
+let voicesLoaded = false;
 function loadVoices() {
   if (!("speechSynthesis" in window)) return;
-  for (const v of speechSynthesis.getVoices()) {
-    const code = v.lang.slice(0, 2);
-    if (!voices[code] || v.lang.endsWith(code.toUpperCase())) voices[code] = v;
+  const list = speechSynthesis.getVoices();
+  if (list.length) voicesLoaded = true;
+  for (const v of list) {
+    const code = v.lang.slice(0, 2).toLowerCase();
+    if (!voices[code] || v.lang.toLowerCase() === LANGUAGES[code]?.speech.toLowerCase()) voices[code] = v;
   }
 }
 if ("speechSynthesis" in window) {
   loadVoices();
   speechSynthesis.addEventListener?.("voiceschanged", loadVoices);
 }
-export const canSpeak = () => "speechSynthesis" in window;
+export function canSpeak(lang) {
+  if (!("speechSynthesis" in window)) return false;
+  if (!voicesLoaded) return ["en", "es", "it", "fr", "de"].includes(lang);
+  return Boolean(voices[lang]);
+}
 export function speak(text, lang, slow = false) {
-  if (!canSpeak()) return;
+  if (!canSpeak(lang)) return;
   speechSynthesis.cancel();
   const u = new SpeechSynthesisUtterance(plainSentence(text));
-  u.lang = LANGUAGES[lang]?.speech || "en-US";
+  u.lang = LANGUAGES[lang]?.speech || "en-GB";
   if (voices[lang]) u.voice = voices[lang];
   u.rate = slow ? 0.6 : 0.9;
   speechSynthesis.speak(u);
 }
 
-// ---- Flags (drawn as SVG so they also show on Windows, which has no flag emoji) ----
+// ---- Flags (SVG, because Windows has no flag emoji) ----
 const FLAGS = {
   it: '<rect width="20" height="30" fill="#009246"/><rect x="20" width="20" height="30" fill="#fff"/><rect x="40" width="20" height="30" fill="#CE2B37"/>',
   fr: '<rect width="20" height="30" fill="#0055A4"/><rect x="20" width="20" height="30" fill="#fff"/><rect x="40" width="20" height="30" fill="#EF4135"/>',
   de: '<rect width="60" height="10" fill="#000"/><rect y="10" width="60" height="10" fill="#DD0000"/><rect y="20" width="60" height="10" fill="#FFCE00"/>',
   es: '<rect width="60" height="30" fill="#AA151B"/><rect y="7.5" width="60" height="15" fill="#F1BF00"/>',
-  en: '<rect width="60" height="30" fill="#012169"/><path d="M0,0 60,30 M60,0 0,30" stroke="#fff" stroke-width="6"/><path d="M0,0 60,30 M60,0 0,30" stroke="#C8102E" stroke-width="2"/><path d="M30,0 v30 M0,15 h60" stroke="#fff" stroke-width="10"/><path d="M30,0 v30 M0,15 h60" stroke="#C8102E" stroke-width="6"/>'
+  en: '<rect width="60" height="30" fill="#012169"/><path d="M0,0 60,30 M60,0 0,30" stroke="#fff" stroke-width="6"/><path d="M0,0 60,30 M60,0 0,30" stroke="#C8102E" stroke-width="2"/><path d="M30,0 v30 M0,15 h60" stroke="#fff" stroke-width="10"/><path d="M30,0 v30 M0,15 h60" stroke="#C8102E" stroke-width="6"/>',
+  tr: '<rect width="60" height="30" fill="#E30A17"/><circle cx="22" cy="15" r="7.5" fill="#fff"/><circle cx="24" cy="15" r="6" fill="#E30A17"/><polygon fill="#fff" points="30.5,15 34.6,13.7 34.6,9.4 37.1,12.9 41.2,11.6 38.7,15 41.2,18.4 37.1,17.1 34.6,20.6 34.6,16.3"/>',
+  fa: '<rect width="60" height="10" fill="#239F40"/><rect y="10" width="60" height="10" fill="#fff"/><rect y="20" width="60" height="10" fill="#DA0000"/>'
 };
 export function flag(code, size = 32) {
   const span = h("span", { class: "flag", style: { width: size + "px", height: size * 0.7 + "px" } });
-  span.innerHTML = FLAGS[code]
-    ? `<svg viewBox="0 0 60 30" preserveAspectRatio="none" aria-hidden="true">${FLAGS[code]}</svg>`
-    : `<svg viewBox="0 0 60 30" aria-hidden="true"><rect width="60" height="30" fill="#E9D8C4"/><text x="30" y="21" font-size="16" text-anchor="middle" fill="#7A5C45">🌐</text></svg>`;
+  span.innerHTML = `<svg viewBox="0 0 60 30" preserveAspectRatio="none" aria-hidden="true">${FLAGS[code] || '<rect width="60" height="30" fill="#E9D8C4"/>'}</svg>`;
   return span;
 }
