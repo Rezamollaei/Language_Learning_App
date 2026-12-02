@@ -3,118 +3,20 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>¡Hola! Spanish Flashcards</title>
-  <meta name="description" content="Learn Spanish vocabulary with quick, friendly flashcard quizzes.">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🇪🇸</text></svg>">
+  <title>Lingora — learn a language a few minutes a day</title>
+  <meta name="description" content="Fun, short lessons in Spanish, Italian, French and German — with pictures, conversations and a placement test that starts you at your level.">
+  <meta name="theme-color" content="#E2603B">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💬</text></svg>">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/app.css">
 </head>
 <body>
-  <header class="topbar">
-    <button class="brand" id="brand" type="button" aria-label="Go to home screen">
-      <span class="brand-mark">¡H!</span> Spanish Flashcards
-    </button>
-    <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch dark or light mode" title="Dark / light mode">🌙</button>
-  </header>
-
-  <main>
-    <!-- HOME -->
-    <section id="screen-home" class="screen">
-      <div class="hero">
-        <h1>Learn Spanish, one card at a time</h1>
-        <p class="muted">Pick a topic, choose how you want to practise, and go.</p>
-        <div class="stats" id="stats"></div>
-      </div>
-
-      <h2 class="section-title">1. Choose topics</h2>
-      <div class="categories" id="categories"></div>
-
-      <h2 class="section-title">2. Choose how to practise</h2>
-      <div class="options">
-        <fieldset class="segmented">
-          <legend>Direction</legend>
-          <label><input type="radio" name="direction" value="es-en" checked><span>Spanish → English</span></label>
-          <label><input type="radio" name="direction" value="en-es"><span>English → Spanish</span></label>
-        </fieldset>
-        <fieldset class="segmented">
-          <legend>Answer style</legend>
-          <label><input type="radio" name="mode" value="type" checked><span>✍️ Type it</span></label>
-          <label><input type="radio" name="mode" value="choice"><span>🔘 Multiple choice</span></label>
-        </fieldset>
-        <fieldset class="segmented">
-          <legend>Questions</legend>
-          <label><input type="radio" name="count" value="10" checked><span>10</span></label>
-          <label><input type="radio" name="count" value="20"><span>20</span></label>
-          <label><input type="radio" name="count" value="all"><span>All</span></label>
-        </fieldset>
-      </div>
-
-      <button class="btn btn-primary btn-big" id="start-btn" type="button">Start quiz</button>
-      <p class="hint muted" id="start-hint"></p>
-    </section>
-
-    <!-- QUIZ -->
-    <section id="screen-quiz" class="screen" hidden>
-      <div class="quiz-head">
-        <button class="btn btn-ghost" id="quit-btn" type="button">✕ Quit</button>
-        <div class="progress" role="progressbar" aria-label="Quiz progress" aria-valuemin="0" id="progress">
-          <div class="progress-fill" id="progress-fill"></div>
-        </div>
-        <span class="score-pill" id="score-pill">0 ✓</span>
-      </div>
-
-      <div class="card" id="card">
-        <p class="card-label" id="card-label">Translate to English</p>
-        <div class="card-word-row">
-          <p class="card-word" id="card-word" lang="es"></p>
-          <button class="icon-btn speak-btn" id="speak-btn" type="button" aria-label="Hear the Spanish word" title="Hear it">🔊</button>
-        </div>
-        <p class="card-count muted" id="card-count"></p>
-
-        <form id="answer-form" class="answer-form" autocomplete="off">
-          <input id="answer-input" type="text" placeholder="Type your answer…" aria-label="Your answer" autocapitalize="off" spellcheck="false">
-          <div class="answer-actions">
-            <button class="btn btn-ghost" id="hint-btn" type="button">💡 Hint</button>
-            <button class="btn btn-primary" id="check-btn" type="submit">Check</button>
-          </div>
-          <div class="accent-keys" id="accent-keys" aria-label="Spanish letters">
-            <button type="button">á</button><button type="button">é</button><button type="button">í</button><button type="button">ó</button><button type="button">ú</button><button type="button">ñ</button><button type="button">ü</button>
-          </div>
-        </form>
-
-        <div id="choices" class="choices" hidden></div>
-
-        <div id="feedback" class="feedback" role="status" aria-live="polite" hidden></div>
-        <button class="btn btn-primary btn-big" id="next-btn" type="button" hidden>Next →</button>
-      </div>
-      <p class="muted kbd-hint">Tip: press <kbd>Enter</kbd> to check and continue<span id="kbd-choice-hint" hidden>, or <kbd>1</kbd>–<kbd>4</kbd> to pick an answer</span>.</p>
-    </section>
-
-    <!-- RESULTS -->
-    <section id="screen-results" class="screen" hidden>
-      <div class="card results-card">
-        <p class="results-emoji" id="results-emoji">🎉</p>
-        <h1 id="results-title">Quiz complete!</h1>
-        <p class="results-score"><span id="results-score">0</span> / <span id="results-total">0</span></p>
-        <p class="muted" id="results-message"></p>
-        <div class="results-actions">
-          <button class="btn btn-primary" id="retry-mistakes-btn" type="button">Practise my mistakes</button>
-          <button class="btn btn-secondary" id="again-btn" type="button">New quiz</button>
-        </div>
-      </div>
-      <div id="review" class="review"></div>
-    </section>
-  </main>
-
-  <footer class="footer muted">
-    Made with ❤️ · Open source on <a href="https://github.com/Rezamollaei/Language_Learning_App" target="_blank" rel="noopener">GitHub</a>
-  </footer>
-
-  <!-- canvas-confetti (MIT licence) for celebrations; the app works fine without it -->
+  <div id="app"></div>
+  <noscript>Please turn on JavaScript to use Lingora.</noscript>
+  <!-- canvas-confetti (MIT licence) for celebrations; optional -->
   <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js" defer></script>
-  <script src="words.js"></script>
-  <script src="app.js"></script>
+  <script type="module" src="js/app.js"></script>
 </body>
 </html>
