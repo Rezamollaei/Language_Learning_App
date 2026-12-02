@@ -262,7 +262,16 @@ button.stat-chip:hover { background: var(--surface-2); }
 }
 .stop.reached::before { background: var(--amber); }
 .stop:last-child::before { display: none; }
-.stop-head { display: flex; align-items: center; gap: 14px; margin-inline-start: -64px; margin-bottom: 14px; }
+.stop-head {
+  display: flex; align-items: center; gap: 14px; margin-inline-start: -64px; width: calc(100% + 64px);
+  font: inherit; color: inherit; text-align: start; background: none; border: 0; padding: 0; cursor: pointer; border-radius: 30px;
+}
+.stop-head:focus-visible { outline: 3px solid var(--primary-soft); outline-offset: 4px; }
+.stop.open .stop-head { margin-bottom: 14px; }
+.stop-count { font-weight: 800; font-size: 0.85rem; color: var(--muted); background: var(--surface); border: 2px solid var(--border); border-radius: 999px; padding: 4px 10px; white-space: nowrap; }
+.stop.reached .stop-count { color: var(--amber-dark); border-color: var(--amber); }
+.stop-caret { font-size: 1.1rem; color: var(--muted); transition: transform 0.2s; }
+.stop.open .stop-caret { transform: rotate(180deg); }
 .stop-pin {
   width: 54px; height: 54px; border-radius: 50%; display: grid; place-items: center; flex-shrink: 0; position: relative; z-index: 1;
   font-weight: 900; font-size: 1.05rem; background: var(--surface); color: var(--muted); border: 3px solid var(--border-strong);
@@ -326,7 +335,7 @@ button.stat-chip:hover { background: var(--surface-2); }
 @media (max-width: 560px) {
   .stop { padding-inline-start: 0; }
   .stop::before { display: none; }
-  .stop-head { margin-inline-start: 0; }
+  .stop-head { margin-inline-start: 0; width: 100%; }
   .tickets { grid-template-columns: 1fr; }
   .unit-status { display: none; }
 }

@@ -2,6 +2,14 @@
 //   t(english, spanish, italian, french, german, turkish, persian)
 // In sentences, {curly braces} mark the word that is blanked out in "complete the sentence".
 // To add a language: add it to LANGUAGE_CODES / LANGUAGES and one more argument to every t(...).
+// The first 14 units are below; the other 46 are in js/units/ (one file per level).
+
+import { A1 } from "./units/a1.js";
+import { A2 } from "./units/a2.js";
+import { B1 } from "./units/b1.js";
+import { B2 } from "./units/b2.js";
+import { C1 } from "./units/c1.js";
+import { C2 } from "./units/c2.js";
 
 const t = (en, es, it, fr, de, tr, fa) => ({ en, es, it, fr, de, tr, fa });
 
@@ -71,7 +79,7 @@ const P = {
   superficially: t("Only superficially; the discrepancy stems from a different sample.", "Solo en apariencia; la discrepancia se debe a una muestra distinta.", "Solo in apparenza; la discrepanza deriva da un campione diverso.", "En apparence seulement ; l'écart s'explique par un échantillon différent.", "Nur oberflächlich; die Diskrepanz rührt von einer anderen Stichprobe her.", "Sadece görünüşte; tutarsızlık farklı bir örneklemden kaynaklanıyor.", "فقط در ظاهر؛ این مغایرت از نمونه متفاوتی ناشی می‌شود.")
 };
 
-export const UNITS = [
+const CORE_UNITS = [
   // ===================== A1 =====================
   {
     id: "greetings", level: "A1", color: "#E2603B",
@@ -541,6 +549,22 @@ export const UNITS = [
     ]
   }
 ];
+
+// The course: 10 units per level, in this order (topics loosely follow a classic textbook progression).
+const UNIT_ORDER = {
+  A1: ["greetings", "numbers", "food", "people", "colours", "home", "clothes", "week", "weather", "freetime"],
+  A2: ["daily", "town", "shopping", "restaurant", "transport", "travel", "body", "chores", "memories", "celebrations"],
+  B1: ["feelings", "work", "cooking", "health", "technology", "studies", "cinema", "nature", "services", "dreams"],
+  B2: ["media", "society", "cities", "consumers", "science", "education", "migration", "tourism", "art", "justice"],
+  C1: ["debate", "psychology", "politics", "economy", "globalisation", "leadership", "language", "history", "bioethics", "misinformation"],
+  C2: ["precise", "academia", "rhetoric", "literature", "criticism", "philosophy", "diplomacy", "legal", "nuance", "futures"]
+};
+const ALL_UNITS = [...CORE_UNITS, ...A1, ...A2, ...B1, ...B2, ...C1, ...C2];
+export const UNITS = LEVEL_IDS.flatMap((lv) => UNIT_ORDER[lv].map((id) => {
+  const unit = ALL_UNITS.find((u) => u.id === id);
+  if (!unit || unit.level !== lv) throw new Error(`Unit ${id} is missing or not at level ${lv}`);
+  return unit;
+}));
 
 export const LESSONS_PER_UNIT = 3;
 
