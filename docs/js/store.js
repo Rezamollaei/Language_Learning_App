@@ -4,7 +4,7 @@
 
 import { SUPABASE_URL, SUPABASE_ANON_KEY } from "./config.js";
 
-const LOCAL_KEY = "lingora-data-v1";
+const LOCAL_KEY = "lingora-data-v2";
 let supabase = null;
 let user = null;
 let saveTimer = null;
@@ -14,7 +14,7 @@ export const currentUser = () => user;
 
 export function emptyData() {
   return {
-    profile: { name: "", native: "en", target: null, answers: {}, createdAt: new Date().toISOString() },
+    profile: { name: "", native: null, target: null, answers: {}, createdAt: new Date().toISOString() },
     courses: {}, // per language: { level, startUnit, placementDone, completed: {lessonId: true}, mistakes: {wordKey: n} }
     xp: 0,
     streak: 0,
