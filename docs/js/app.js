@@ -14,7 +14,10 @@ const UNIT_ICONS = {
   greetings: "👋", food: "🍝", people: "👪", town: "🏙️", daily: "⏰", travel: "🧳", work: "💼",
   health: "🩺", society: "🗳️", science: "🔬", debate: "🎤", economy: "📊", precise: "🖋️", literature: "📜"
 };
+const unitIcon = (u) => u.icon || UNIT_ICONS[u.id] || "📘";
 const LESSON_ICONS = ["🔤", "🧩", "💬"];
+// Before the course grew to 60 units, the starting point was saved as a unit number in this order.
+const OLD_START_LEVELS = ["A1", "A1", "A1", "A2", "A2", "A2", "B1", "B1", "B2", "B2", "C1", "C1", "C2", "C2"];
 
 document.addEventListener("keydown", (e) => keyHandler?.(e));
 document.addEventListener("click", (e) => {
@@ -29,7 +32,15 @@ function mount(...children) {
   window.scrollTo({ top: 0 });
 }
 const save = () => store.saveData(data);
-const course = () => data.courses[data.profile.target];
+const course = () => syncCourse(data.courses[data.profile.target]);
+
+// The saved starting point is a level; the unit number is worked out from it, so adding units never breaks progress.
+function syncCourse(c) {
+  if (!c) return c;
+  if (!c.startLevel) c.startLevel = OLD_START_LEVELS[c.startUnit || 0] || "A1";
+  c.startUnit = Math.max(0, UNITS.findIndex((u) => u.level === c.startLevel));
+  return c;
+}
 const lang = () => data.profile.target;
 const native = () => data.profile.native || "en";
 const goal = () => Number(data.profile.answers.goal || 20);
@@ -182,7 +193,7 @@ function showStep(step) {
 }
 
 function ensureCourse(code) {
-  if (!data.courses[code]) data.courses[code] = { level: null, startUnit: 0, placementDone: false, completed: {}, mistakes: {}, xp: 0 };
+  if (!data.courses[code]) data.courses[code] = { level: null, startLevel: "A1", startUnit: 0, placementDone: false, completed: {}, mistakes: {}, xp: 0 };
   return data.courses[code];
 }
 
@@ -204,7 +215,8 @@ function finishPlacement(passed) {
   const levelId = passed < 0 ? "Pre-A1" : LEVEL_IDS[passed];
   const startLevel = LEVEL_IDS[Math.min(passed + 1, LEVEL_IDS.length - 1)];
   c.level = levelId;
-  c.startUnit = UNITS.findIndex((u) => u.level === startLevel);
+  c.startLevel = startLevel;
+  syncCourse(c);
   c.placementDone = true;
   save();
   const startUnit = UNITS[c.startUnit];
@@ -214,7 +226,7 @@ function finishPlacement(passed) {
       h("div", { class: "level-badge" }, h("span", { class: "level-id" }, levelId), h("span", {}, levelName(levelId))),
       h("h1", {}, T("yourLevel", { name: data.profile.name, lang: langName(lang(), { inText: true }), level: levelId })),
       h("p", { class: "muted" }, T("lvt_" + levelId)),
-      h("div", { class: "start-at" }, h("span", { class: "unit-icon", style: { background: startUnit.color } }, UNIT_ICONS[startUnit.id]),
+      h("div", { class: "start-at" }, h("span", { class: "unit-icon", style: { background: startUnit.color } }, unitIcon(startUnit)),
         h("div", {}, h("strong", {}, T("startAt", { n: c.startUnit + 1, title: unitTitle(startUnit) })), h("span", { class: "muted" }, startUnit.desc[native()]))),
       btn(T("letsStart"), () => afterPlacement(), "btn primary big"))));
   if (passed >= 0 && window.confetti) window.confetti({ particleCount: 120, spread: 80, origin: { y: 0.35 } });
@@ -333,6 +345,8 @@ function currentLesson() {
   return null;
 }
 
+const openStops = { level: null, set: new Set() };
+
 // The journey: a route with one stop per CEFR level; each unit is a card with three lesson tickets.
 function journeyView() {
   const cur = currentLesson();
@@ -341,7 +355,7 @@ function journeyView() {
   const doneCount = (ui) => [0, 1, 2].filter((li) => lessonState(ui, li).done).length;
 
   const hero = cur ? h("section", { class: "next-card", style: { "--accent": UNITS[cur.ui].color } },
-    h("div", { class: "next-icon" }, UNIT_ICONS[UNITS[cur.ui].id]),
+    h("div", { class: "next-icon" }, unitIcon(UNITS[cur.ui])),
     h("div", { class: "next-text" },
       h("span", { class: "kicker" }, `${T("nextUp")} · ${T("unit", { n: cur.ui + 1 })} · ${UNITS[cur.ui].level}`),
       h("h2", {}, unitTitle(UNITS[cur.ui])),
@@ -349,14 +363,31 @@ function journeyView() {
     btn(T("continueJourney") + (document.documentElement.dir === "rtl" ? " ←" : " →"), () => startLesson(cur.ui, cur.li), "btn light big"))
     : h("section", { class: "next-card done" }, h("div", { class: "next-icon" }, "🏁"), h("div", { class: "next-text" }, h("h2", {}, T("journeyDone"))));
 
+  // Each level is a stop that folds open; only the current level is open at first.
+  if (openStops.level !== curLevel) { openStops.level = curLevel; openStops.set = new Set([curLevel]); }
   const route = h("div", { class: "route" }, LEVEL_IDS.map((lv, li) => {
     const units = UNITS.map((u, i) => ({ u, i })).filter(({ u }) => u.level === lv);
     const state = li < curLevelIdx ? "reached" : li === curLevelIdx ? "now" : "ahead";
-    return h("section", { class: `stop ${state}` },
-      h("div", { class: "stop-head" },
+    const finished = units.filter(({ i }) => doneCount(i) === 3).length;
+    const open = openStops.set.has(lv);
+    const body = h("div", { class: "stop-units", hidden: !open }, units.map(({ u, i }) => unitCard(u, i, cur, doneCount(i))));
+    const stop = h("section", { class: `stop ${state}` + (open ? " open" : "") },
+      h("button", {
+        class: "stop-head", type: "button", "aria-expanded": String(open),
+        onclick: (e) => {
+          const nowOpen = body.hidden;
+          body.hidden = !nowOpen;
+          stop.classList.toggle("open", nowOpen);
+          e.currentTarget.setAttribute("aria-expanded", String(nowOpen));
+          if (nowOpen) openStops.set.add(lv); else openStops.set.delete(lv);
+        }
+      },
         h("span", { class: "stop-pin" }, lv),
-        h("div", {}, h("strong", {}, levelName(lv)), h("span", { class: "stop-state" }, T(state === "reached" ? "stopReached" : state === "now" ? "stopNow" : "stopAhead")))),
-      h("div", { class: "stop-units" }, units.map(({ u, i }) => unitCard(u, i, cur, doneCount(i)))));
+        h("div", { class: "grow" }, h("strong", {}, levelName(lv)), h("span", { class: "stop-state" }, T(state === "reached" ? "stopReached" : state === "now" ? "stopNow" : "stopAhead"))),
+        h("span", { class: "stop-count" }, `✓ ${finished}/${units.length}`),
+        h("span", { class: "stop-caret", "aria-hidden": "true" }, "▾")),
+      body);
+    return stop;
   }));
 
   return h("div", { class: "journey" }, hero, h("h2", { class: "journey-title" }, T("yourJourney")), route);
@@ -379,7 +410,7 @@ function unitCard(u, ui, cur, done) {
   });
   return h("article", { class: "unit-card" + (done === 3 ? " complete" : "") + (cur && cur.ui === ui ? " active" : ""), style: { "--accent": u.color } },
     h("div", { class: "unit-top" },
-      h("span", { class: "unit-icon" }, UNIT_ICONS[u.id]),
+      h("span", { class: "unit-icon" }, unitIcon(u)),
       h("div", { class: "grow" },
         h("span", { class: "unit-kicker" }, T("unit", { n: ui + 1 })),
         h("h3", {}, unitTitle(u)),

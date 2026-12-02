@@ -11,7 +11,7 @@ The whole interface, including instructions and translations, appears in the lea
 
 1. **Get to know you:** native language, name, language to learn, why you're learning, how much you know, daily goal and preferred practice time.
 2. **Adaptive placement test (A1 → C2):** it starts at the level the learner says they have. Two right answers at a level move them up, and two wrong answers stop the test (it steps down one level first if that level wasn't checked yet). The result runs from Pre-A1 to C2, and the learner starts at the next level's units.
-3. **The journey:** a route with one stop per CEFR level. Each stop has unit cards (14 units: 3 for A1, 3 for A2 and 2 each for B1–C2), and each unit has three lesson tickets: *New words*, *Sentences* and *Conversation*. A "Next up" card at the top continues from where you are.
+3. **The journey:** a route with one stop per CEFR level. Each stop folds open to show its unit cards (60 units: 10 per level, from A1 to C2), and each unit has three lesson tickets: *New words*, *Sentences* and *Conversation*. A "Next up" card at the top continues from where you are.
 4. **Exercise types:**
    - 🖼️ **Pictures:** pick the picture that matches the word
    - 🔤 **Pick the word:** choose the right translation
@@ -32,7 +32,8 @@ docs/                 ← the website (this folder is what Vercel serves)
   css/app.css         ← all styling (warm colour palette at the top)
   js/app.js           ← screens: welcome, onboarding, placement, path, lessons, profile
   js/exercises.js     ← lesson builder and all exercise types
-  js/content.js       ← ALL course content (7 languages) and onboarding questions
+  js/content.js       ← languages, onboarding questions, the first 14 units and the unit order
+  js/units/           ← the other 46 units, one file per level (a1.js … c2.js)
   js/i18n.js          ← interface text in all 7 languages
   js/store.js         ← saving data (Supabase account or browser storage)
   js/config.js        ← your Supabase keys go here
@@ -74,8 +75,14 @@ You can see every user and their saved data in Supabase under **Authentication �
 
 ## Add content
 
-All course content is in `docs/js/content.js`, and all interface text is in `docs/js/i18n.js`.
-Each content text has one translation per language, in this order:
+Course content is in `docs/js/content.js` and `docs/js/units/`, and all interface text is in `docs/js/i18n.js`.
+
+**How much content:** 60 units (10 per level), with 8 words, 4 sentences and 2 conversations each.
+That is 80 words, 40 sentences and 20 conversations per level, or 480 words in total. Every text is in all 7 languages.
+The order of topics loosely follows a classic course-book progression (such as the *Espresso* series): it starts with greetings, numbers and food, and ends with academic, legal and literary language.
+All texts were written for this app; nothing is copied from those books.
+
+In `content.js` each content text has one translation per language, in this order:
 
 ```js
 t("I drink {water}", "Bebo {agua}", "Bevo {acqua}", "Je bois de l'{eau}", "Ich trinke {Wasser}", "{Su} içiyorum", "من {آب} می‌نوشم")
@@ -88,7 +95,13 @@ It's worth having a native speaker of each language review them before a big lau
 - **Words** have an emoji picture (`img`) and include the article, for example `"la mela"`. Learners may leave the article out when typing.
 - **Sentences:** the `{word}` in curly braces is the gap in "complete the sentence".
 - **Dialogs:** each has a line, the correct reply, and two wrong replies.
-- **New unit:** copy one block in `UNITS` and change the texts.
+- **Unit files** in `docs/js/units/` use a shorter format, with the 7 translations in one string separated by `|`,
+  in the order English | Spanish | Italian | French | German | Turkish | Persian:
+  ```js
+  W("bread", "🍞", "bread|el pan|il pane|le pain|das Brot|ekmek|نان")
+  ```
+  Conversations there only need the line and the right reply. The wrong replies are taken from other units of the same level.
+- **New unit:** copy one block in a file in `docs/js/units/`, change the texts, and add its `id` to `UNIT_ORDER` in `content.js`.
 - **Levels:** every unit has a `level` (A1–C2). The placement test draws its questions from the units of the level it is testing.
 - **New language:** add it to `LANGUAGE_CODES` and `LANGUAGES`, add one more translation to every `t(...)`, and add its interface text to `i18n.js`.
 

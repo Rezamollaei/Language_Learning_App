@@ -32,6 +32,19 @@ function distractors(word, count, lang, needImg = false) {
   return out;
 }
 
+// Wrong replies for a conversation that doesn't list its own: replies from other units of the same level.
+function otherReplies(dialog, lang) {
+  const unit = UNITS.find((u) => u.dialogs.includes(dialog));
+  const seen = new Set([normalize(dialog.reply[lang], lang)]);
+  const pool = UNITS.filter((u) => u !== unit && u.level === unit?.level).flatMap((u) => u.dialogs.map((d) => d.reply));
+  return shuffle(pool).filter((r) => {
+    const k = normalize(r[lang], lang);
+    if (seen.has(k)) return false;
+    seen.add(k);
+    return true;
+  }).slice(0, 2);
+}
+
 // ---------- Exercise makers ----------
 const mk = {
   picture: (word, lang) => word.img
@@ -68,7 +81,7 @@ const mk = {
       .slice(0, answer.length > 9 ? 3 : Math.max(2, 7 - answer.length));
     return { type: "build", sentence, toTarget, tiles: shuffle([...answer, ...extra]) };
   },
-  dialog: (dialog) => ({ type: "dialog", dialog, options: shuffle([dialog.reply, ...dialog.wrong]) })
+  dialog: (dialog, lang) => ({ type: "dialog", dialog, options: shuffle([dialog.reply, ...(dialog.wrong || otherReplies(dialog, lang))]) })
 };
 
 export function buildLesson(unitIndex, lessonIndex, lang, native) {
@@ -86,7 +99,7 @@ export function buildLesson(unitIndex, lessonIndex, lang, native) {
     return [mk.picture(b[0], lang), mk.choose(b[1], lang), mk.listen(b[2], lang), mk.match(b),
       mk.fill(s[1], lang), toT(s[2]), mk.type(b[3], lang), toN(s[1]), mk.fill(s[3], lang)];
   }
-  return [mk.dialog(d[0]), toT(s[3]), mk.fill(s[2], lang), mk.dialog(d[1]),
+  return [mk.dialog(d[0], lang), toT(s[3]), mk.fill(s[2], lang), mk.dialog(d[1], lang),
     mk.type(pick(u.words), lang), mk.match(shuffle(u.words)), toN(s[0]), mk.listen(pick(u.words), lang), toT(pick(s))];
 }
 
@@ -121,7 +134,7 @@ export function createPlacement(lang, startLevel = 0) {
     const item = shuffle(pool).find((x) => !used.has(x)) || pick(pool);
     used.add(item);
     asked++;
-    const ex = kind === "choose" ? mk.choose(item, lang) : kind === "fill" ? mk.fill(item, lang) : mk.dialog(item);
+    const ex = kind === "choose" ? mk.choose(item, lang) : kind === "fill" ? mk.fill(item, lang) : mk.dialog(item, lang);
     return { ...ex, level: LEVEL_IDS[lv] };
   }
 
