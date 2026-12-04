@@ -190,9 +190,16 @@ export async function resetPassword(email) {
   if (error) throw error;
 }
 
+// True when the saved login is expired or invalid (logging in again fixes it; retrying doesn't).
+export const isAuthError = (err) =>
+  err?.status === 401 || err?.code === "PGRST301" || err?.code === "PGRST303" || /jwt|token/i.test(err?.message || "");
+
 export async function signOut() {
-  if (pending) await saveNow(pending);
-  if (supabase) await supabase.auth.signOut();
+  if (pending && remoteReady) await saveNow(pending);
+  pending = null;
+  if (supabase) await supabase.auth.signOut({ scope: "local" }).catch(() => {});
+  // Also drop a broken saved login that signOut() may leave behind.
+  for (const k of Object.keys(localStorage)) if (/^sb-.*-auth-token/.test(k)) localStorage.removeItem(k);
   user = null;
   remoteReady = false;
   localStorage.removeItem(LOCAL_KEY);
