@@ -1,0 +1,96 @@
+{
+  "signs": [
+    {
+      "id": "fig-strada", "img": "img/patente/fig-strada.svg", "category": "figura", "season": 1,
+      "name": { "it": "Le parti della strada", "fa": "بخش‌های جاده" },
+      "meaning": { "it": "Una strada vista dall'alto, con le sue parti numerate.", "fa": "یک جاده از نمای بالا، با بخش‌های شماره‌گذاری‌شده." },
+      "applies": { "it": "Ogni strada aperta al traffico.", "fa": "هر جاده‌ای که برای تردد باز است." },
+      "alt": { "it": "Strada vista dall'alto: pista ciclabile, marciapiede, carreggiata con due corsie e strisce pedonali, banchina.", "fa": "جاده از نمای بالا: مسیر دوچرخه، پیاده‌رو، سواره‌رو با دو خط و خط‌کشی عابر، شانه راه." },
+      "legend": [
+        { "it": "pista ciclabile", "fa": "مسیر دوچرخه" },
+        { "it": "marciapiede", "fa": "پیاده‌رو" },
+        { "it": "carreggiata", "fa": "سواره‌رو" },
+        { "it": "corsia", "fa": "خط عبور" },
+        { "it": "attraversamento pedonale (parte della carreggiata)", "fa": "گذرگاه عابر پیاده (جزء سواره‌رو)" },
+        { "it": "banchina (oltre la striscia bianca di margine)", "fa": "شانه راه (آن سوی خط سفید کناری)" }
+      ]
+    },
+    {
+      "id": "fig-incrocio-raso", "img": "img/patente/fig-incrocio-raso.svg", "category": "figura", "season": 1,
+      "name": { "it": "Intersezione a raso", "fa": "تقاطع هم‌سطح" },
+      "meaning": { "it": "Due strade si incrociano allo stesso livello; l'incrocio può avere un semaforo.", "fa": "دو جاده در یک سطح به هم می‌رسند؛ تقاطع ممکن است چراغ راهنمایی داشته باشد." },
+      "applies": { "it": "Strade urbane ed extraurbane, non autostrade né extraurbane principali.", "fa": "جاده‌های شهری و برون‌شهری؛ نه آزادراه و نه جاده اصلی برون‌شهری." },
+      "alt": { "it": "Incrocio tra due strade allo stesso livello, con un semaforo e due auto.", "fa": "تقاطع دو جاده در یک سطح، با یک چراغ راهنمایی و دو خودرو." }
+    },
+    {
+      "id": "fig-incrocio-livelli", "img": "img/patente/fig-incrocio-livelli.svg", "category": "figura", "season": 1,
+      "name": { "it": "Intersezione a livelli sfalsati", "fa": "تقاطع غیرهم‌سطح" },
+      "meaning": { "it": "Una strada passa sopra l'altra; rampe collegano le due strade.", "fa": "یک جاده از روی جاده دیگر می‌گذرد؛ رمپ‌ها دو جاده را به هم وصل می‌کنند." },
+      "applies": { "it": "Autostrade e strade extraurbane principali (gli unici incroci ammessi).", "fa": "آزادراه‌ها و جاده‌های اصلی برون‌شهری (تنها نوع تقاطع مجاز در آن‌ها)." },
+      "alt": { "it": "Una strada su un ponte passa sopra un'altra strada; due rampe curve le collegano.", "fa": "جاده‌ای روی پل از روی جاده دیگر می‌گذرد؛ دو رمپ خمیده آن‌ها را به هم وصل می‌کنند." }
+    },
+    {
+      "id": "fig-4-corsie", "img": "img/patente/fig-4-corsie.svg", "category": "figura", "season": 1,
+      "name": { "it": "Strada a 4 corsie, doppio senso", "fa": "جاده ۴ خطه دوطرفه" },
+      "meaning": { "it": "Frecce blu: corsie di marcia normale. Frecce arancioni: corsie per il sorpasso.", "fa": "فلش‌های آبی: خط‌های حرکت عادی. فلش‌های نارنجی: خط‌های سبقت." },
+      "applies": { "it": "Una carreggiata a doppio senso con due corsie per senso.", "fa": "یک سواره‌روی دوطرفه با دو خط در هر جهت." },
+      "alt": { "it": "Quattro corsie: le due esterne con frecce blu, le due centrali con frecce arancioni, sensi opposti.", "fa": "چهار خط: دو خط بیرونی با فلش آبی، دو خط وسط با فلش نارنجی، در دو جهت مخالف." }
+    },
+    {
+      "id": "fig-6-corsie", "img": "img/patente/fig-6-corsie.svg", "category": "figura", "season": 1,
+      "name": { "it": "Strada a 6 corsie, doppio senso", "fa": "جاده ۶ خطه دوطرفه" },
+      "meaning": { "it": "Per ogni senso: la corsia di destra (blu) per la marcia normale, le altre due (arancioni) per il sorpasso.", "fa": "در هر جهت: خط راست (آبی) برای حرکت عادی، دو خط دیگر (نارنجی) برای سبقت." },
+      "applies": { "it": "Una carreggiata a doppio senso con tre corsie per senso.", "fa": "یک سواره‌روی دوطرفه با سه خط در هر جهت." },
+      "alt": { "it": "Sei corsie, tre per senso: frecce blu sulle corsie esterne, arancioni sulle altre.", "fa": "شش خط، سه خط در هر جهت: فلش آبی روی خط‌های بیرونی، نارنجی روی بقیه." }
+    },
+    {
+      "id": "fig-3-carreggiate", "img": "img/patente/fig-3-carreggiate.svg", "category": "figura", "season": 1,
+      "name": { "it": "Strada a 3 carreggiate e 8 corsie", "fa": "جاده با ۳ سواره‌رو و ۸ خط" },
+      "meaning": { "it": "Due carreggiate laterali a senso unico e una centrale a doppio senso con 4 corsie, separate da spartitraffico.", "fa": "دو سواره‌روی کناری یک‌طرفه و یک سواره‌روی میانی دوطرفه با ۴ خط، جدا شده با جداکننده." },
+      "applies": { "it": "Grandi strade urbane a più carreggiate.", "fa": "خیابان‌های بزرگ شهری با چند سواره‌رو." },
+      "alt": { "it": "Tre carreggiate separate da strisce verdi: in alto e in basso due corsie a senso unico, al centro quattro corsie in due sensi.", "fa": "سه سواره‌رو که با نوارهای سبز جدا شده‌اند: بالا و پایین دو خط یک‌طرفه، وسط چهار خط در دو جهت." }
+    },
+    {
+      "id": "pan-carichi-sporgenti", "img": "img/patente/pan-carichi-sporgenti.svg", "category": "segnale sui veicoli", "season": 1,
+      "name": { "it": "Pannello per carichi sporgenti", "fa": "پلاک بار بیرون‌زده" },
+      "meaning": { "it": "Il carico sporge dal retro del veicolo: chi segue deve essere prudente.", "fa": "بار از عقب وسیله بیرون زده است: رانندگان پشت سر باید محتاط باشند." },
+      "applies": { "it": "Sul retro del carico che sporge; due pannelli se sporge per tutta la larghezza. Anche su veicoli guasti trainati senza luci di emergenza.", "fa": "پشت باری که بیرون زده؛ دو پلاک اگر در تمام عرض بیرون زده باشد. همچنین روی خودروی خراب یدک‌شده بدون فلاشر." },
+      "alt": { "it": "Pannello quadrato a strisce oblique bianche e rosse.", "fa": "پلاک مربعی با نوارهای مورب سفید و قرمز." }
+    },
+    {
+      "id": "pan-merci-pericolose", "img": "img/patente/pan-merci-pericolose.svg", "category": "segnale sui veicoli", "season": 1,
+      "name": { "it": "Pannello per merci pericolose", "fa": "پلاک کالای خطرناک" },
+      "meaning": { "it": "Il veicolo trasporta merci pericolose. Numero in alto: tipo di pericolo. Numero in basso: materia trasportata.", "fa": "وسیله کالای خطرناک حمل می‌کند. عدد بالا: نوع خطر. عدد پایین: ماده حمل‌شده." },
+      "applies": { "it": "Davanti e dietro i veicoli che trasportano merci pericolose.", "fa": "جلو و عقب وسایلی که کالای خطرناک حمل می‌کنند." },
+      "alt": { "it": "Pannello arancione con bordo nero e due numeri: 33 in alto e 1203 in basso.", "fa": "پلاک نارنجی با حاشیه سیاه و دو عدد: ۳۳ بالا و ۱۲۰۳ پایین." }
+    },
+    {
+      "id": "pan-autoveicoli-35t", "img": "img/patente/pan-autoveicoli-35t.svg", "category": "segnale sui veicoli", "season": 1,
+      "name": { "it": "Pannello per autoveicoli per merci oltre 3,5 t", "fa": "پلاک خودروهای باری بالای ۳٫۵ تن" },
+      "meaning": { "it": "Autoveicolo per trasporto di cose con massa a pieno carico oltre 3,5 t.", "fa": "خودروی باری با وزن کل (با بار کامل) بیش از ۳٫۵ تن." },
+      "applies": { "it": "Sul retro di tutti gli autoveicoli per merci oltre 3,5 t.", "fa": "پشت همه خودروهای باری بالای ۳٫۵ تن." },
+      "alt": { "it": "Pannello rettangolare a strisce oblique gialle e rosse.", "fa": "پلاک مستطیلی با نوارهای مورب زرد و قرمز." }
+    },
+    {
+      "id": "pan-rimorchi-35t", "img": "img/patente/pan-rimorchi-35t.svg", "category": "segnale sui veicoli", "season": 1,
+      "name": { "it": "Pannello per rimorchi per merci oltre 3,5 t", "fa": "پلاک تریلرهای باری بالای ۳٫۵ تن" },
+      "meaning": { "it": "Rimorchio o semirimorchio per merci oltre 3,5 t: quindi un autotreno o un autoarticolato.", "fa": "تریلر یا نیمه‌تریلر باری بالای ۳٫۵ تن: یعنی کامیون با تریلر یا تریلی." },
+      "applies": { "it": "Sul retro di rimorchi e semirimorchi per merci oltre 3,5 t.", "fa": "پشت تریلرها و نیمه‌تریلرهای باری بالای ۳٫۵ تن." },
+      "alt": { "it": "Pannello rettangolare giallo con bordo rosso.", "fa": "پلاک مستطیلی زرد با حاشیه قرمز." }
+    },
+    {
+      "id": "strisce-retroriflettenti", "img": "img/patente/strisce-retroriflettenti.svg", "category": "segnale sui veicoli", "season": 1,
+      "name": { "it": "Strisce retroriflettenti sui veicoli pesanti", "fa": "نوارهای بازتابنده روی وسایل سنگین" },
+      "meaning": { "it": "Rendono visibili sagoma e lunghezza di autocarri e rimorchi oltre 3,5 t.", "fa": "شکل و طول کامیون‌ها و تریلرهای بالای ۳٫۵ تن را قابل دیدن می‌کنند." },
+      "applies": { "it": "Sui lati (bianche o gialle) e sul retro (rosse o gialle) dei veicoli oltre 3,5 t.", "fa": "در کناره‌ها (سفید یا زرد) و عقب (قرمز یا زرد) وسایل بالای ۳٫۵ تن." },
+      "alt": { "it": "Camion visto di lato con il contorno segnato da una striscia gialla e una striscia rossa sul retro.", "fa": "کامیون از نمای کنار که دور آن نوار زرد و در عقب آن نوار قرمز کشیده شده است." }
+    },
+    {
+      "id": "dischi-velocita", "img": "img/patente/dischi-velocita.svg", "category": "segnale sui veicoli", "season": 1,
+      "name": { "it": "Dischi di velocità massima", "fa": "دیسک‌های حداکثر سرعت" },
+      "meaning": { "it": "Le velocità massime che quel veicolo può tenere (in autostrada e sulle extraurbane principali). Esempio.", "fa": "حداکثر سرعت‌هایی که آن وسیله مجاز است (در آزادراه و جاده اصلی برون‌شهری). نمونه." },
+      "applies": { "it": "Sul retro dei veicoli oltre 3,5 t e dei quadricicli; al massimo due dischi.", "fa": "پشت وسایل بالای ۳٫۵ تن و چهارچرخه‌ها؛ حداکثر دو دیسک." },
+      "alt": { "it": "Due dischi bianchi con bordo nero e i numeri 80 e 100.", "fa": "دو دیسک سفید با حاشیه سیاه و عددهای ۸۰ و ۱۰۰." }
+    }
+  ]
+}

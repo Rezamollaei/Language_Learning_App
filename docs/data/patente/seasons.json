@@ -1,0 +1,441 @@
+{
+ "version": 1,
+ "seasons": [
+  {
+   "id": "s01",
+   "n": 1,
+   "topic": 1,
+   "icon": "🛣️",
+   "color": "#3b82c4",
+   "title": {
+    "it": "Definizioni generali e doveri nell'uso della strada",
+    "fa": "تعاریف کلی و وظایف در استفاده از جاده"
+   },
+   "lessons": [
+    "s01-l01",
+    "s01-l02",
+    "s01-l03",
+    "s01-l04",
+    "s01-l05",
+    "s01-l06",
+    "s01-l07",
+    "s01-l08",
+    "s01-l09",
+    "s01-l10"
+   ],
+   "test": {
+    "questions": 20,
+    "seconds": 900,
+    "maxErrors": 2
+   }
+  },
+  {
+   "id": "s02",
+   "n": 2,
+   "topic": 2,
+   "icon": "⚠️",
+   "color": "#e0a21b",
+   "title": {
+    "it": "Segnali di pericolo",
+    "fa": "تابلوهای خطر"
+   },
+   "lessons": [],
+   "test": {
+    "questions": 20,
+    "seconds": 900,
+    "maxErrors": 2
+   }
+  },
+  {
+   "id": "s03",
+   "n": 3,
+   "topic": 3,
+   "icon": "⛔",
+   "color": "#d64545",
+   "title": {
+    "it": "Segnali di divieto",
+    "fa": "تابلوهای ممنوعیت"
+   },
+   "lessons": [],
+   "test": {
+    "questions": 20,
+    "seconds": 900,
+    "maxErrors": 2
+   }
+  },
+  {
+   "id": "s04",
+   "n": 4,
+   "topic": 4,
+   "icon": "🔵",
+   "color": "#2f6fd6",
+   "title": {
+    "it": "Segnali di obbligo",
+    "fa": "تابلوهای الزامی"
+   },
+   "lessons": [],
+   "test": {
+    "questions": 20,
+    "seconds": 900,
+    "maxErrors": 2
+   }
+  },
+  {
+   "id": "s05",
+   "n": 5,
+   "topic": 5,
+   "icon": "🔻",
+   "color": "#c0392b",
+   "title": {
+    "it": "Segnali di precedenza",
+    "fa": "تابلوهای حق تقدم"
+   },
+   "lessons": [],
+   "test": {
+    "questions": 20,
+    "seconds": 900,
+    "maxErrors": 2
+   }
+  },
+  {
+   "id": "s06",
+   "n": 6,
+   "topic": 6,
+   "icon": "〰️",
+   "color": "#6c7a89",
+   "title": {
+    "it": "Segnaletica orizzontale e segni sugli ostacoli",
+    "fa": "خط‌کشی سطح جاده و علائم روی موانع"
+   },
+   "lessons": [],
+   "test": {
+    "questions": 20,
+    "seconds": 900,
+    "maxErrors": 2
+   }
+  },
+  {
+   "id": "s07",
+   "n": 7,
+   "topic": 7,
+   "icon": "🚦",
+   "color": "#27ae60",
+   "title": {
+    "it": "Semafori e segnalazioni degli agenti del traffico",
+    "fa": "چراغ راهنمایی و علائم مأموران راهنمایی"
+   },
+   "lessons": [],
+   "test": {
+    "questions": 20,
+    "seconds": 900,
+    "maxErrors": 2
+   }
+  },
+  {
+   "id": "s08",
+   "n": 8,
+   "topic": 8,
+   "icon": "🪧",
+   "color": "#1f8a70",
+   "title": {
+    "it": "Segnali di indicazione",
+    "fa": "تابلوهای راهنما و اطلاعاتی"
+   },
+   "lessons": [],
+   "test": {
+    "questions": 20,
+    "seconds": 900,
+    "maxErrors": 2
+   }
+  },
+  {
+   "id": "s09",
+   "n": 9,
+   "topic": 10,
+   "icon": "➕",
+   "color": "#8e6bbf",
+   "title": {
+    "it": "Pannelli integrativi dei segnali",
+    "fa": "پلاک‌های تکمیلی تابلوها"
+   },
+   "lessons": [],
+   "test": {
+    "questions": 20,
+    "seconds": 900,
+    "maxErrors": 2
+   }
+  },
+  {
+   "id": "s10",
+   "n": 10,
+   "topic": 9,
+   "icon": "🚧",
+   "color": "#e67e22",
+   "title": {
+    "it": "Segnali complementari, temporanei e di cantiere",
+    "fa": "علائم تکمیلی، موقت و کارگاهی"
+   },
+   "lessons": [],
+   "test": {
+    "questions": 20,
+    "seconds": 900,
+    "maxErrors": 2
+   }
+  },
+  {
+   "id": "s11",
+   "n": 11,
+   "topic": 11,
+   "icon": "⏱️",
+   "color": "#c0392b",
+   "title": {
+    "it": "Limiti di velocità, pericolo e intralcio alla circolazione",
+    "fa": "محدودیت سرعت، خطر و ایجاد مانع در تردد"
+   },
+   "lessons": [],
+   "test": {
+    "questions": 20,
+    "seconds": 900,
+    "maxErrors": 2
+   }
+  },
+  {
+   "id": "s12",
+   "n": 12,
+   "topic": 12,
+   "icon": "↔️",
+   "color": "#16a085",
+   "title": {
+    "it": "Distanza di sicurezza",
+    "fa": "فاصله ایمنی"
+   },
+   "lessons": [],
+   "test": {
+    "questions": 20,
+    "seconds": 900,
+    "maxErrors": 2
+   }
+  },
+  {
+   "id": "s13",
+   "n": 13,
+   "topic": 13,
+   "icon": "🚗",
+   "color": "#2980b9",
+   "title": {
+    "it": "Norme sulla circolazione dei veicoli",
+    "fa": "قوانین تردد وسایل نقلیه"
+   },
+   "lessons": [],
+   "test": {
+    "questions": 20,
+    "seconds": 900,
+    "maxErrors": 2
+   }
+  },
+  {
+   "id": "s14",
+   "n": 14,
+   "topic": 14,
+   "icon": "🔀",
+   "color": "#8e44ad",
+   "title": {
+    "it": "Esempi di precedenza agli incroci",
+    "fa": "نمونه‌های حق تقدم در تقاطع‌ها"
+   },
+   "lessons": [],
+   "test": {
+    "questions": 20,
+    "seconds": 900,
+    "maxErrors": 2
+   }
+  },
+  {
+   "id": "s15",
+   "n": 15,
+   "topic": 15,
+   "icon": "⏩",
+   "color": "#d35400",
+   "title": {
+    "it": "Norme sul sorpasso",
+    "fa": "قوانین سبقت"
+   },
+   "lessons": [],
+   "test": {
+    "questions": 20,
+    "seconds": 900,
+    "maxErrors": 2
+   }
+  },
+  {
+   "id": "s16",
+   "n": 16,
+   "topic": 16,
+   "icon": "🅿️",
+   "color": "#2c3e94",
+   "title": {
+    "it": "Fermata, sosta, arresto e partenza",
+    "fa": "توقف کوتاه، پارک، ایست و حرکت"
+   },
+   "lessons": [],
+   "test": {
+    "questions": 20,
+    "seconds": 900,
+    "maxErrors": 2
+   }
+  },
+  {
+   "id": "s17",
+   "n": 17,
+   "topic": 17,
+   "icon": "📋",
+   "color": "#7f8c8d",
+   "title": {
+    "it": "Norme varie: autostrade, carichi, traino",
+    "fa": "قوانین متفرقه: آزادراه، بار، یدک‌کشی"
+   },
+   "lessons": [],
+   "test": {
+    "questions": 20,
+    "seconds": 900,
+    "maxErrors": 2
+   }
+  },
+  {
+   "id": "s18",
+   "n": 18,
+   "topic": 18,
+   "icon": "💡",
+   "color": "#f1c40f",
+   "title": {
+    "it": "Luci, dispositivi acustici, spie e simboli",
+    "fa": "چراغ‌ها، بوق، چراغ‌های هشدار و نمادها"
+   },
+   "lessons": [],
+   "test": {
+    "questions": 20,
+    "seconds": 900,
+    "maxErrors": 2
+   }
+  },
+  {
+   "id": "s19",
+   "n": 19,
+   "topic": 19,
+   "icon": "🦺",
+   "color": "#e67e22",
+   "title": {
+    "it": "Cinture, sistemi di ritenuta per bambini e casco",
+    "fa": "کمربند، صندلی کودک و کلاه ایمنی"
+   },
+   "lessons": [],
+   "test": {
+    "questions": 20,
+    "seconds": 900,
+    "maxErrors": 2
+   }
+  },
+  {
+   "id": "s20",
+   "n": 20,
+   "topic": 20,
+   "icon": "🪪",
+   "color": "#34495e",
+   "title": {
+    "it": "Patenti, punti, sanzioni e documenti",
+    "fa": "گواهینامه، امتیاز منفی، جریمه‌ها و مدارک"
+   },
+   "lessons": [],
+   "test": {
+    "questions": 20,
+    "seconds": 900,
+    "maxErrors": 2
+   }
+  },
+  {
+   "id": "s21",
+   "n": 21,
+   "topic": 21,
+   "icon": "🚑",
+   "color": "#c0392b",
+   "title": {
+    "it": "Incidenti stradali e cosa fare",
+    "fa": "تصادفات و کارهایی که باید کرد"
+   },
+   "lessons": [],
+   "test": {
+    "questions": 20,
+    "seconds": 900,
+    "maxErrors": 2
+   }
+  },
+  {
+   "id": "s22",
+   "n": 22,
+   "topic": 22,
+   "icon": "🩺",
+   "color": "#16a085",
+   "title": {
+    "it": "Condizioni fisiche, alcol, droga e primo soccorso",
+    "fa": "شرایط جسمی، الکل، مواد مخدر و کمک‌های اولیه"
+   },
+   "lessons": [],
+   "test": {
+    "questions": 20,
+    "seconds": 900,
+    "maxErrors": 2
+   }
+  },
+  {
+   "id": "s23",
+   "n": 23,
+   "topic": 23,
+   "icon": "⚖️",
+   "color": "#2c3e50",
+   "title": {
+    "it": "Responsabilità e assicurazione",
+    "fa": "مسئولیت قانونی و بیمه"
+   },
+   "lessons": [],
+   "test": {
+    "questions": 20,
+    "seconds": 900,
+    "maxErrors": 2
+   }
+  },
+  {
+   "id": "s24",
+   "n": 24,
+   "topic": 24,
+   "icon": "🌱",
+   "color": "#27ae60",
+   "title": {
+    "it": "Consumi, ambiente e inquinamento",
+    "fa": "مصرف سوخت، محیط زیست و آلودگی"
+   },
+   "lessons": [],
+   "test": {
+    "questions": 20,
+    "seconds": 900,
+    "maxErrors": 2
+   }
+  },
+  {
+   "id": "s25",
+   "n": 25,
+   "topic": 25,
+   "icon": "🔧",
+   "color": "#5d6d7e",
+   "title": {
+    "it": "Il veicolo: manutenzione, stabilità e tenuta di strada",
+    "fa": "خودرو: نگهداری، پایداری و چسبندگی به جاده"
+   },
+   "lessons": [],
+   "test": {
+    "questions": 20,
+    "seconds": 900,
+    "maxErrors": 2
+   }
+  }
+ ]
+}
