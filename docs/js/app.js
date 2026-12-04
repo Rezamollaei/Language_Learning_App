@@ -42,6 +42,29 @@ function toast(text) {
   document.body.append(el);
   setTimeout(() => el.remove(), 6000);
 }
+// The learner's photo, or the first letter of their name.
+function avatarEl(cls) {
+  const p = data.profile;
+  return p.avatar ? h("img", { class: cls + " photo", src: p.avatar, alt: "" }) : h("div", { class: cls }, (p.name || "?").slice(0, 1).toUpperCase());
+}
+// Crop a picture to a square and shrink it to 256×256 (about 20 KB), so it fits in the saved progress.
+async function photoToDataUrl(file) {
+  const url = URL.createObjectURL(file);
+  try {
+    const img = await new Promise((ok, bad) => { const i = new Image(); i.onload = () => ok(i); i.onerror = bad; i.src = url; });
+    const side = Math.min(img.naturalWidth, img.naturalHeight);
+    if (!side) throw new Error("empty image");
+    const size = 256;
+    const canvas = Object.assign(document.createElement("canvas"), { width: size, height: size });
+    const ctx = canvas.getContext("2d");
+    ctx.fillStyle = "#fff";
+    ctx.fillRect(0, 0, size, size);
+    ctx.drawImage(img, (img.naturalWidth - side) / 2, (img.naturalHeight - side) / 2, side, side, 0, 0, size, size);
+    return canvas.toDataURL("image/jpeg", 0.85);
+  } finally {
+    URL.revokeObjectURL(url);
+  }
+}
 const course = () => syncCourse(data.courses[data.profile.target]);
 
 // The saved starting point is a level; the unit number is worked out from it, so adding units never breaks progress.
@@ -333,7 +356,8 @@ function topStats() {
       h("button", { class: "stat-chip", type: "button", "aria-label": T("changeLang"), onclick: () => (menu.hidden = !menu.hidden) }, flag(lang(), 30), h("span", { class: "hide-sm" }, langName(lang())), h("span", { class: "caret" }, "▾")),
       menu),
     h("span", { class: "stat-chip streak" + (data.streak ? "" : " off"), title: T("dayStreak") }, "🔥 ", data.streak),
-    h("span", { class: "stat-chip xp", title: T("totalXp") }, "⭐ ", data.xp));
+    h("span", { class: "stat-chip xp", title: T("totalXp") }, "⭐ ", data.xp),
+    h("button", { class: "avatar-chip", type: "button", "aria-label": T("nav_profile"), onclick: () => showHome("profile") }, avatarEl("avatar-sm")));
 }
 
 function lessonState(ui, li) {
@@ -460,13 +484,57 @@ function practiceView() {
 function profileView() {
   const p = data.profile;
   const u = store.currentUser();
-  const answerLabel = (id) => {
+  // A drop-down for one of the onboarding answers (why, when, daily goal).
+  const answerSelect = (id) => {
     const q = ONBOARDING.find((x) => x.id === id);
-    return p.answers[id] ? T(q.prefix + p.answers[id]) : "—";
+    return h("select", { class: "select", onchange: (e) => { p.answers[id] = e.target.value; save(); showHome(); } },
+      p.answers[id] ? null : h("option", { value: "", selected: true, disabled: true }, "—"),
+      q.options.map((o) => h("option", { value: o.value, selected: o.value === p.answers[id] }, `${o.icon} ${T(q.prefix + o.value)}${o.hint ? ` (${o.hint})` : ""}`)));
   };
-  const goalQ = ONBOARDING.find((q) => q.id === "goal");
-  const goalSelect = h("select", { class: "select", onchange: (e) => { p.answers.goal = e.target.value; save(); showHome(); } },
-    goalQ.options.map((o) => h("option", { value: o.value, selected: o.value === p.answers.goal }, `${T("g_" + o.value)} (${o.hint})`)));
+  const setPhoto = (avatar) => { p.avatar = avatar; p.avatarAt = Date.now(); save(); showHome(); };
+  const fileInput = h("input", { type: "file", accept: "image/*", hidden: true, onchange: async (e) => {
+    const file = e.target.files[0];
+    if (!file) return;
+    try { setPhoto(await photoToDataUrl(file)); } catch { alert(T("photoFailed")); }
+  } });
+  const pickPhoto = () => fileInput.click();
+
+  // Personal info: name for everyone; email and password for account holders.
+  const formMsg = () => {
+    const el = h("p", { class: "form-msg", role: "status" });
+    el.set = (text, cls = "") => { el.className = "form-msg " + cls; el.textContent = text; };
+    return el;
+  };
+  const nameInput = h("input", { class: "select", type: "text", maxlength: "40", autocomplete: "given-name", value: p.name || "", placeholder: T("namePh") });
+  const nameMsg = formMsg();
+  const saveName = () => {
+    const v = nameInput.value.trim();
+    if (!v) return nameMsg.set(T("namePh"), "bad");
+    p.name = v; save(); showHome();
+  };
+  const emailInput = h("input", { class: "select", type: "email", autocomplete: "email", dir: "ltr", value: u?.email || "" });
+  const passInput = h("input", { class: "select", type: "password", minlength: "6", autocomplete: "new-password", dir: "ltr", placeholder: T("newPassword") });
+  const accountMsg = formMsg();
+  const accountAction = (fn) => async (e) => {
+    const b = e.currentTarget;
+    b.disabled = true;
+    accountMsg.set(T("oneMoment"));
+    try { accountMsg.set(await fn(), "good"); }
+    catch (err) { console.error(err); accountMsg.set(/already|exists|registered/i.test(err?.message || "") ? T("err_exists") : /password/i.test(err?.message || "") ? T("err_password") : T("err_generic"), "bad"); }
+    b.disabled = false;
+  };
+  const changeEmail = accountAction(async () => {
+    const v = emailInput.value.trim();
+    if (!emailInput.checkValidity() || !v || v === u.email) throw new Error("invalid email");
+    await store.changeEmail(v);
+    return T("emailChangeSent");
+  });
+  const changePassword = accountAction(async () => {
+    if (passInput.value.length < 6) throw new Error("password too short");
+    await store.changePassword(passInput.value);
+    passInput.value = "";
+    return T("passwordChanged");
+  });
   const nativeSelect = h("select", { class: "select", onchange: (e) => {
     p.native = e.target.value;
     if (!placedCourses().includes(p.target)) { save(); return startOnboarding(2); }
@@ -475,8 +543,13 @@ function profileView() {
   const totalLessons = UNITS.length * LESSONS_PER_UNIT;
   return h("div", { class: "panel-page" },
     h("div", { class: "profile-head" },
-      h("div", { class: "avatar-big" }, (p.name || "?").slice(0, 1).toUpperCase()),
-      h("div", {}, h("h1", {}, p.name || "—"), h("p", { class: "muted" }, u ? u.email : store.accountsEnabled() ? T("guestNote") : T("deviceNote")))),
+      h("button", { class: "avatar-btn", type: "button", "aria-label": T(p.avatar ? "changePhoto" : "addPhoto"), onclick: pickPhoto },
+        avatarEl("avatar-big"), h("span", { class: "avatar-edit", "aria-hidden": "true" }, "📷")),
+      fileInput,
+      h("div", {}, h("h1", {}, p.name || "—"), h("p", { class: "muted" }, u ? u.email : store.accountsEnabled() ? T("guestNote") : T("deviceNote")),
+        h("div", { class: "photo-actions" },
+          btn(T(p.avatar ? "changePhoto" : "addPhoto"), pickPhoto, "btn secondary small"),
+          p.avatar ? btn(T("removePhoto"), () => setPhoto(""), "btn ghost small") : null))),
     h("div", { class: "stat-grid" },
       statBox("🔥", data.streak, T("dayStreak")), statBox("⭐", data.xp, T("totalXp")),
       statBox("🏅", course().level, T("levelLbl")), statBox("📚", `${Object.keys(course().completed).length}/${totalLessons}`, T("lessonsLbl"))),
@@ -490,11 +563,23 @@ function profileView() {
       }),
       btn("+ " + T("addLanguage"), () => startOnboarding(2), "btn secondary")),
     h("div", { class: "card-list" },
+      h("h2", {}, T("personalInfo")),
+      h("label", { class: "field" }, h("span", {}, T("name")),
+        h("div", { class: "field-row" }, nameInput, btn(T("saveChanges"), saveName, "btn secondary small"))),
+      nameMsg),
+    u ? h("div", { class: "card-list" },
+      h("h2", {}, T("account")),
+      h("label", { class: "field" }, h("span", {}, T("email")),
+        h("div", { class: "field-row" }, emailInput, btn(T("changeEmail"), changeEmail, "btn secondary small"))),
+      h("label", { class: "field" }, h("span", {}, T("changePassword")),
+        h("div", { class: "field-row" }, passInput, btn(T("saveChanges"), changePassword, "btn secondary small"))),
+      accountMsg) : null,
+    h("div", { class: "card-list" },
       h("h2", {}, T("aboutMe")),
       h("label", { class: "kv" }, h("span", {}, T("iSpeak")), nativeSelect),
-      h("div", { class: "kv" }, h("span", {}, T("learningFor")), h("strong", {}, answerLabel("reason"))),
-      h("div", { class: "kv" }, h("span", {}, T("practiceTime")), h("strong", {}, answerLabel("time"))),
-      h("label", { class: "kv" }, h("span", {}, T("dailyGoal")), goalSelect)),
+      h("label", { class: "kv" }, h("span", {}, T("learningFor")), answerSelect("reason")),
+      h("label", { class: "kv" }, h("span", {}, T("practiceTime")), answerSelect("time")),
+      h("label", { class: "kv" }, h("span", {}, T("dailyGoal")), answerSelect("goal"))),
     h("div", { class: "stack" },
       u ? btn(T("logout"), async () => { await store.signOut(); data = null; showWelcome(); }, "btn secondary")
         : store.accountsEnabled() ? btn(T("createProfileSave"), () => showAuth("signup"), "btn primary") : null,

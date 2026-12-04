@@ -59,6 +59,10 @@ export function mergeData(main, other) {
   const profile = { ...other.profile };
   for (const [k, v] of Object.entries(main.profile || {})) profile[k] = pick(v, profile[k]);
   profile.answers = { ...(other.profile?.answers || {}), ...(main.profile?.answers || {}) };
+  // The most recently changed photo wins (an empty photo means it was removed).
+  const newerPhoto = (main.profile?.avatarAt || 0) >= (other.profile?.avatarAt || 0) ? main.profile : other.profile;
+  profile.avatar = newerPhoto?.avatar || "";
+  profile.avatarAt = newerPhoto?.avatarAt || 0;
 
   const courses = {};
   for (const code of new Set([...Object.keys(other.courses || {}), ...Object.keys(main.courses || {})])) {
@@ -188,6 +192,18 @@ export async function signIn(email, password) {
 export async function resetPassword(email) {
   const { error } = await supabase.auth.resetPasswordForEmail(email, { redirectTo: location.origin + location.pathname });
   if (error) throw error;
+}
+
+// Supabase sends a confirmation link; the email changes once it is clicked.
+export async function changeEmail(email) {
+  const { error } = await supabase.auth.updateUser({ email }, { emailRedirectTo: location.origin + location.pathname });
+  if (error) throw error;
+}
+
+export async function changePassword(password) {
+  const { data, error } = await supabase.auth.updateUser({ password });
+  if (error) throw error;
+  user = data.user ?? user;
 }
 
 // True when the saved login is expired or invalid (logging in again fixes it; retrying doesn't).
