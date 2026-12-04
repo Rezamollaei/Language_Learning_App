@@ -4,6 +4,7 @@
 const UI = {
   en: {
     loading: "Loading…",
+    loadFailed: "We couldn't load your account. Check your connection and try again.", retry: "Try again", saveFailed: "Your progress couldn't be saved to your account. We'll try again.",
     tagline: "Learn a new language, a few minutes a day.",
     taglineSub: "Short lessons with pictures, conversations and sentence puzzles — from A1 to C2, starting at exactly your level.",
     getStarted: "Get started", haveAccount: "I already have an account", back: "Back", continue: "Continue",
@@ -72,6 +73,7 @@ const UI = {
 
   es: {
     loading: "Cargando…",
+    loadFailed: "No pudimos cargar tu cuenta. Comprueba tu conexión e inténtalo de nuevo.", retry: "Reintentar", saveFailed: "No se pudo guardar tu progreso en tu cuenta. Lo intentaremos de nuevo.",
     tagline: "Aprende un idioma nuevo, unos minutos al día.",
     taglineSub: "Lecciones cortas con imágenes, conversaciones y frases para armar — del A1 al C2, empezando justo en tu nivel.",
     getStarted: "Empezar", haveAccount: "Ya tengo una cuenta", back: "Atrás", continue: "Continuar",
@@ -140,6 +142,7 @@ const UI = {
 
   it: {
     loading: "Caricamento…",
+    loadFailed: "Non siamo riusciti a caricare il tuo account. Controlla la connessione e riprova.", retry: "Riprova", saveFailed: "Non è stato possibile salvare i tuoi progressi nell'account. Riproveremo.",
     tagline: "Impara una nuova lingua, pochi minuti al giorno.",
     taglineSub: "Lezioni brevi con immagini, conversazioni e frasi da comporre — dall'A1 al C2, partendo proprio dal tuo livello.",
     getStarted: "Inizia", haveAccount: "Ho già un account", back: "Indietro", continue: "Continua",
@@ -208,6 +211,7 @@ const UI = {
 
   fr: {
     loading: "Chargement…",
+    loadFailed: "Impossible de charger ton compte. Vérifie ta connexion et réessaie.", retry: "Réessayer", saveFailed: "Ta progression n'a pas pu être enregistrée sur ton compte. Nous allons réessayer.",
     tagline: "Apprends une nouvelle langue, quelques minutes par jour.",
     taglineSub: "Des leçons courtes avec images, conversations et phrases à reconstituer — du A1 au C2, à partir de ton niveau.",
     getStarted: "Commencer", haveAccount: "J'ai déjà un compte", back: "Retour", continue: "Continuer",
@@ -276,6 +280,7 @@ const UI = {
 
   de: {
     loading: "Wird geladen…",
+    loadFailed: "Dein Konto konnte nicht geladen werden. Prüfe deine Verbindung und versuche es erneut.", retry: "Erneut versuchen", saveFailed: "Dein Fortschritt konnte nicht im Konto gespeichert werden. Wir versuchen es erneut.",
     tagline: "Lerne eine neue Sprache – ein paar Minuten am Tag.",
     taglineSub: "Kurze Lektionen mit Bildern, Gesprächen und Satzpuzzles – von A1 bis C2, genau auf deinem Niveau.",
     getStarted: "Los geht's", haveAccount: "Ich habe schon ein Konto", back: "Zurück", continue: "Weiter",
@@ -344,6 +349,7 @@ const UI = {
 
   tr: {
     loading: "Yükleniyor…",
+    loadFailed: "Hesabın yüklenemedi. Bağlantını kontrol edip tekrar dene.", retry: "Tekrar dene", saveFailed: "İlerlemen hesabına kaydedilemedi. Tekrar deneyeceğiz.",
     tagline: "Günde birkaç dakikayla yeni bir dil öğren.",
     taglineSub: "Resimler, diyaloglar ve cümle bulmacalarıyla kısa dersler — A1'den C2'ye, tam senin seviyenden başlayarak.",
     getStarted: "Başla", haveAccount: "Zaten hesabım var", back: "Geri", continue: "Devam",
@@ -412,6 +418,7 @@ const UI = {
 
   fa: {
     loading: "در حال بارگذاری…",
+    loadFailed: "حسابت بارگذاری نشد. اتصال اینترنت را بررسی کن و دوباره امتحان کن.", retry: "دوباره امتحان کن", saveFailed: "پیشرفتت در حسابت ذخیره نشد. دوباره تلاش می‌کنیم.",
     tagline: "هر روز چند دقیقه، یک زبان تازه یاد بگیر.",
     taglineSub: "درس‌های کوتاه با تصویر، گفت‌وگو و پازل جمله — از A1 تا C2، درست از سطح خودت.",
     getStarted: "شروع کن", haveAccount: "حساب کاربری دارم", back: "بازگشت", continue: "ادامه",

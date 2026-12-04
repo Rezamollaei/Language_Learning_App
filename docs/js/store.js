@@ -1,6 +1,11 @@
 // Accounts and saved data.
 // With Supabase configured: real sign-up / log-in, one private "profiles" row per user.
 // Without it (or as a guest): everything is kept in this browser's localStorage.
+//
+// Safety rules, so an account is never wiped by mistake:
+// - Nothing is written to the account until it has been read successfully on this device.
+// - Before each save the account is read again; progress saved from another device is merged, not overwritten.
+// - On log-in, guest progress from this browser is merged into the account (never another account's progress).
 
 import { SUPABASE_URL, SUPABASE_ANON_KEY } from "./config.js";
 
@@ -8,14 +13,20 @@ const LOCAL_KEY = "lingora-data-v2";
 let supabase = null;
 let user = null;
 let saveTimer = null;
+let pending = null;
+let remoteReady = false; // true once this account's data was read successfully
+let syncedAt = 0; // time of the account version we last read or wrote
+let problemHandler = null;
 
 export const accountsEnabled = () => Boolean(SUPABASE_URL && SUPABASE_ANON_KEY);
 export const currentUser = () => user;
+// The app can show a message when saving to the account fails.
+export const onSaveProblem = (fn) => (problemHandler = fn);
 
 export function emptyData() {
   return {
     profile: { name: "", native: null, target: null, answers: {}, createdAt: new Date().toISOString() },
-    courses: {}, // per language: { level, startUnit, placementDone, completed: {lessonId: true}, mistakes: {wordKey: n} }
+    courses: {}, // per language: { level, startLevel, startUnit, placementDone, completed: {lessonId: true}, mistakes: {wordKey: n}, xp }
     xp: 0,
     streak: 0,
     lastDay: null,
@@ -35,6 +46,46 @@ function readLocal() {
 function writeLocal(data) {
   try { localStorage.setItem(LOCAL_KEY, JSON.stringify(data)); } catch { /* storage full or blocked */ }
 }
+export const localData = readLocal;
+
+const time = (s) => (s ? Date.parse(s) || 0 : 0);
+const hasProgress = (d) => Boolean(d && (d.profile?.target || Object.keys(d.courses || {}).length));
+
+// Combine two copies of a learner's data. Settings come from `main`; progress from both is kept.
+export function mergeData(main, other) {
+  if (!other) return main;
+  if (!main) return other;
+  const pick = (x, y) => (x === null || x === undefined || x === "" ? y : x);
+  const profile = { ...other.profile };
+  for (const [k, v] of Object.entries(main.profile || {})) profile[k] = pick(v, profile[k]);
+  profile.answers = { ...(other.profile?.answers || {}), ...(main.profile?.answers || {}) };
+
+  const courses = {};
+  for (const code of new Set([...Object.keys(other.courses || {}), ...Object.keys(main.courses || {})])) {
+    const a = main.courses?.[code], b = other.courses?.[code];
+    if (!a || !b) { courses[code] = a || b; continue; }
+    const base = a.placementDone || !b.placementDone ? a : b; // keep the level that came from a finished placement test
+    courses[code] = {
+      ...b, ...a,
+      level: base.level, startLevel: base.startLevel, startUnit: base.startUnit,
+      placementDone: Boolean(a.placementDone || b.placementDone),
+      completed: { ...(b.completed || {}), ...(a.completed || {}) },
+      mistakes: { ...(b.mistakes || {}), ...(a.mistakes || {}) },
+      xp: Math.max(a.xp || 0, b.xp || 0)
+    };
+  }
+
+  const newerDay = (main.lastDay || "") >= (other.lastDay || "") ? main : other;
+  const sameDay = main.todayDate && main.todayDate === other.todayDate;
+  const newerToday = (main.todayDate || "") >= (other.todayDate || "") ? main : other;
+  return {
+    ...other, ...main, profile, courses,
+    xp: Math.max(main.xp || 0, other.xp || 0),
+    streak: newerDay.streak || 0, lastDay: newerDay.lastDay || null,
+    todayDate: newerToday.todayDate || null,
+    todayXp: sameDay ? Math.max(main.todayXp || 0, other.todayXp || 0) : newerToday.todayXp || 0
+  };
+}
 
 export async function initStore() {
   if (!accountsEnabled()) return;
@@ -47,45 +98,83 @@ export async function initStore() {
     console.error("Could not connect to Supabase", err);
     supabase = null;
   }
+  // Try to send the last changes before the page closes.
+  const flush = () => { if (pending) { clearTimeout(saveTimer); saveNow(pending); } };
+  addEventListener("pagehide", flush);
+  document.addEventListener("visibilitychange", () => document.visibilityState === "hidden" && flush());
 }
 
-// Load this user's data: from the database when logged in, otherwise from the browser.
+async function readRemote() {
+  const { data: row, error } = await supabase.from("profiles").select("data, updated_at").eq("id", user.id).maybeSingle();
+  if (error) throw error;
+  const data = row?.data && Object.keys(row.data).length ? { ...emptyData(), ...row.data } : null;
+  return { data, at: time(row?.updated_at) };
+}
+
+// Load this user's data: from the account when logged in, otherwise from the browser.
+// Throws if the account can't be read, so the caller never starts over by mistake.
 export async function loadData() {
   const local = readLocal();
+  remoteReady = false;
   if (!supabase || !user) return local;
-  const { data, error } = await supabase.from("profiles").select("data").eq("id", user.id).maybeSingle();
-  if (error) {
-    console.error(error);
-    return local;
-  }
-  if (data?.data && Object.keys(data.data).length) return { ...emptyData(), ...data.data };
-  // First login: move the guest progress from this browser into the account.
-  if (local) await saveNow(local);
-  return local;
+  const remote = await readRemote();
+  remoteReady = true;
+  syncedAt = remote.at;
+  // Progress in this browser that belongs to this account or to a guest is merged in; another account's is dropped.
+  const mine = local && (!local.owner || local.owner === user.id) ? local : null;
+  const result = remote.data ? mergeData(remote.data, mine) : mine;
+  if (!result) { localStorage.removeItem(LOCAL_KEY); return null; }
+  result.owner = user.id;
+  writeLocal(result);
+  if (!remote.data || (hasProgress(mine) && mine !== result)) await saveNow(result);
+  return result;
 }
 
 export function saveData(data) {
+  if (user) data.owner = user.id;
   writeLocal(data);
-  if (!supabase || !user) return;
+  if (!supabase || !user || !remoteReady) return;
+  pending = data;
   clearTimeout(saveTimer);
   saveTimer = setTimeout(() => saveNow(data), 600);
 }
 
 async function saveNow(data) {
-  if (!supabase || !user) return;
-  const { error } = await supabase.from("profiles").upsert({
-    id: user.id,
-    display_name: data.profile?.name || null,
-    data,
-    updated_at: new Date().toISOString()
-  });
-  if (error) console.error("Saving failed", error);
+  if (!supabase || !user || !remoteReady) return;
+  pending = null;
+  try {
+    // Another device may have saved since we last read: keep its progress too.
+    const remote = await readRemote();
+    let toSave = data;
+    if (remote.data && remote.at > syncedAt) {
+      toSave = mergeData(data, remote.data);
+      Object.assign(data, toSave);
+      writeLocal(data);
+    }
+    const stamp = new Date().toISOString();
+    const { error } = await supabase.from("profiles").upsert({
+      id: user.id,
+      display_name: toSave.profile?.name || null,
+      data: toSave,
+      updated_at: stamp
+    });
+    if (error) throw error;
+    syncedAt = time(stamp);
+  } catch (err) {
+    console.error("Saving failed", err);
+    pending = data;
+    problemHandler?.(err);
+    clearTimeout(saveTimer);
+    saveTimer = setTimeout(() => pending && saveNow(pending), 15000); // try again later
+  }
 }
 
 export async function signUp(email, password, name) {
   const { data, error } = await supabase.auth.signUp({ email, password, options: { data: { name } } });
   if (error) throw error;
   user = data.session?.user ?? null;
+  // A brand-new account is empty, so it is safe to save to it straight away.
+  if (user) { remoteReady = true; syncedAt = 0; }
   return { needsConfirmation: !data.session };
 }
 
@@ -93,6 +182,7 @@ export async function signIn(email, password) {
   const { data, error } = await supabase.auth.signInWithPassword({ email, password });
   if (error) throw error;
   user = data.user;
+  remoteReady = false; // loadData() must read the account first
 }
 
 export async function resetPassword(email) {
@@ -101,8 +191,10 @@ export async function resetPassword(email) {
 }
 
 export async function signOut() {
+  if (pending) await saveNow(pending);
   if (supabase) await supabase.auth.signOut();
   user = null;
+  remoteReady = false;
   localStorage.removeItem(LOCAL_KEY);
 }
 
