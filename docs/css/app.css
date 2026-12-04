@@ -684,6 +684,7 @@ span.bi { display: inline-grid; }
 .pt-review .pt-st-text { font-size: 1.05rem; }
 .pt-review .pt-why { background: var(--bg); }
 
+.pt-card-note { font-size: 0.8rem; font-weight: 700; color: var(--amber-dark); margin-top: 4px; }
 .practice-card:disabled { cursor: default; opacity: 0.6; box-shadow: none; }
 .practice-card:disabled:hover { background: var(--surface); }
 
