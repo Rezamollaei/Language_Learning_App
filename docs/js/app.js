@@ -270,7 +270,7 @@ function showAuth(mode = "login", fromOnboarding = false) {
       } else {
         await store.signIn(email.value.trim(), pass.value);
         try { data = await store.loadData(); }
-        catch (loadErr) { console.error(loadErr); setMsg(T("loadFailed"), "bad"); submit.disabled = false; return; }
+        catch (loadErr) { console.error(loadErr); setMsg(T("loadFailed") + (loadErr?.message ? ` (${loadErr.message})` : ""), "bad"); submit.disabled = false; return; }
         if (!data?.profile?.target || !data.courses?.[data.profile.target]?.placementDone) { data = data || store.emptyData(); startOnboarding(data.profile?.name ? 2 : 0); }
         else showHome();
       }
@@ -694,7 +694,13 @@ function runSession({ mode, title, exercises, adaptive, onFinish, onExit }) {
   catch (err) {
     // Never start over when the account can't be read: show the problem and let the learner retry.
     console.error(err);
-    return mount(h("div", { class: "loading" }, logo(), h("p", { class: "muted" }, T("loadFailed")), btn(T("retry"), () => location.reload(), "btn primary")));
+    // An expired or broken login can't be fixed by retrying: log out so the learner can log in again.
+    if (store.isAuthError(err)) { await store.signOut().catch(() => {}); data = null; return showWelcome(); }
+    const detail = [err?.code, err?.message].filter(Boolean).join(": ");
+    return mount(h("div", { class: "loading" }, logo(), h("p", { class: "muted" }, T("loadFailed")),
+      detail ? h("p", { class: "muted small" }, detail) : null,
+      btn(T("retry"), () => location.reload(), "btn primary"),
+      btn(T("logout"), async () => { await store.signOut().catch(() => {}); location.reload(); }, "btn secondary")));
   }
   if (data?.profile?.native) setUiLang(data.profile.native);
   if (data?.profile?.target && data.courses?.[data.profile.target]?.placementDone) showHome();
