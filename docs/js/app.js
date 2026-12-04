@@ -32,6 +32,16 @@ function mount(...children) {
   window.scrollTo({ top: 0 });
 }
 const save = () => store.saveData(data);
+
+// A short message at the bottom of the screen (shown at most once a minute).
+let lastToast = 0;
+function toast(text) {
+  if (Date.now() - lastToast < 60000) return;
+  lastToast = Date.now();
+  const el = h("div", { class: "toast", role: "status" }, text);
+  document.body.append(el);
+  setTimeout(() => el.remove(), 6000);
+}
 const course = () => syncCourse(data.courses[data.profile.target]);
 
 // The saved starting point is a level; the unit number is worked out from it, so adding units never breaks progress.
@@ -259,7 +269,8 @@ function showAuth(mode = "login", fromOnboarding = false) {
         showHome();
       } else {
         await store.signIn(email.value.trim(), pass.value);
-        data = await store.loadData();
+        try { data = await store.loadData(); }
+        catch (loadErr) { console.error(loadErr); setMsg(T("loadFailed"), "bad"); submit.disabled = false; return; }
         if (!data?.profile?.target || !data.courses?.[data.profile.target]?.placementDone) { data = data || store.emptyData(); startOnboarding(data.profile?.name ? 2 : 0); }
         else showHome();
       }
@@ -678,7 +689,13 @@ function runSession({ mode, title, exercises, adaptive, onFinish, onExit }) {
   setUiLang(guessUiLang());
   mount(h("div", { class: "loading" }, logo(), h("p", { class: "muted" }, T("loading"))));
   await store.initStore();
-  data = await store.loadData();
+  store.onSaveProblem(() => toast(T("saveFailed")));
+  try { data = await store.loadData(); }
+  catch (err) {
+    // Never start over when the account can't be read: show the problem and let the learner retry.
+    console.error(err);
+    return mount(h("div", { class: "loading" }, logo(), h("p", { class: "muted" }, T("loadFailed")), btn(T("retry"), () => location.reload(), "btn primary")));
+  }
   if (data?.profile?.native) setUiLang(data.profile.native);
   if (data?.profile?.target && data.courses?.[data.profile.target]?.placementDone) showHome();
   else if (data?.profile?.name) startOnboarding(2);
