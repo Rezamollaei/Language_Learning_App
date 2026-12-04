@@ -8,6 +8,11 @@ create table if not exists public.profiles (
   updated_at timestamptz not null default now()
 );
 
+-- Logged-in users may use the table (newer Supabase projects don't grant this automatically).
+-- Visitors who are not logged in get no access at all.
+grant select, insert, update, delete on public.profiles to authenticated;
+revoke all on public.profiles from anon;
+
 -- Row Level Security: every user can only see and change their own row.
 alter table public.profiles enable row level security;
 
