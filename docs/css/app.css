@@ -189,8 +189,13 @@ p { margin: 0; }
 .auth-switch { color: var(--muted); }
 
 /* ---------- Home layout ---------- */
-.home { display: grid; grid-template-columns: 230px minmax(0, 1fr) 320px; min-height: 100vh; max-width: 1280px; margin: 0 auto; }
-.sidenav { border-right: 2px solid var(--border); padding: 24px 16px; position: sticky; top: 0; height: 100vh; display: grid; align-content: start; gap: 28px; }
+/* Wide screens: side cards on the left, menu on the right, in every language (as in the Persian layout). */
+.home { direction: ltr; display: grid; grid-template-columns: 320px minmax(0, 1fr) 230px; min-height: 100vh; max-width: 1280px; margin: 0 auto; }
+[dir="rtl"] .home > :not(.bottomnav) { direction: rtl; }
+.home-side { grid-column: 1; grid-row: 1; }
+.home-main { grid-column: 2; grid-row: 1; }
+.sidenav { grid-column: 3; grid-row: 1; }
+.sidenav { border-left: 2px solid var(--border); padding: 24px 16px; position: sticky; top: 0; height: 100vh; display: grid; align-content: start; gap: 28px; }
 .sidenav nav { display: grid; gap: 6px; }
 .nav-item {
   font: inherit; font-weight: 800; font-size: 0.95rem; letter-spacing: 0.04em; text-transform: uppercase; color: var(--muted);
@@ -203,7 +208,7 @@ p { margin: 0; }
 .bottomnav { display: none; direction: ltr; }
 [dir="rtl"] .bottomnav > * { direction: rtl; }
 .home-main { padding: 20px clamp(16px, 3vw, 40px) 100px; }
-.home-side { padding: 20px 24px 40px 0; display: grid; gap: 16px; align-content: start; position: sticky; top: 0; height: 100vh; overflow: auto; }
+.home-side { padding: 20px 0 40px 24px; display: grid; gap: 16px; align-content: start; position: sticky; top: 0; height: 100vh; overflow: auto; }
 .side-card { background: var(--surface); border: 2px solid var(--border); border-radius: var(--radius); padding: 18px; display: grid; gap: 12px; }
 .side-card h3 { font-size: 1.05rem; }
 .side-card.accent { background: var(--amber-soft); border-color: #F6D49A; }
@@ -232,6 +237,9 @@ button.stat-chip:hover { background: var(--surface-2); }
 .course-item { font: inherit; font-weight: 800; display: flex; align-items: center; gap: 12px; padding: 10px; border-radius: 12px; background: none; border: 0; cursor: pointer; color: var(--text); text-align: start; }
 .course-item:hover, .course-item.active { background: var(--surface-2); }
 .course-item .small { margin-inline-start: auto; }
+/* Same look in every language: icon on the right, text aligned right, level on the left. */
+[dir="ltr"] .course-item { flex-direction: row-reverse; text-align: right; }
+[dir="ltr"] .course-item .small { margin-left: 0; margin-right: auto; }
 .plus { width: 28px; height: 20px; display: grid; place-items: center; border: 2px dashed var(--border-strong); border-radius: 6px; color: var(--muted); }
 
 /* ---------- Journey (learning path) ---------- */
@@ -502,13 +510,14 @@ button.stat-chip:hover { background: var(--surface-2); }
 
 /* ---------- Responsive ---------- */
 @media (max-width: 1100px) {
-  .home { grid-template-columns: 90px minmax(0, 1fr) 280px; }
+  .home { grid-template-columns: 280px minmax(0, 1fr) 90px; }
   .sidenav .logo span:last-child, .sidenav .nav-item span:last-child { display: none; }
   .nav-item { justify-content: center; }
-  .home-side { padding-right: 16px; }
+  .home-side { padding-left: 16px; }
 }
 @media (max-width: 860px) {
   .home { grid-template-columns: 1fr; }
+  .home-main { grid-column: 1; }
   .sidenav, .home-side { display: none; }
   .bottomnav {
     display: flex; position: fixed; bottom: 0; left: 0; right: 0; z-index: 30; justify-content: space-around;
