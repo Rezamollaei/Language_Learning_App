@@ -91,6 +91,293 @@
       "meaning": { "it": "Le velocità massime che quel veicolo può tenere (in autostrada e sulle extraurbane principali). Esempio.", "fa": "حداکثر سرعت‌هایی که آن وسیله مجاز است (در آزادراه و جاده اصلی برون‌شهری). نمونه." },
       "applies": { "it": "Sul retro dei veicoli oltre 3,5 t e dei quadricicli; al massimo due dischi.", "fa": "پشت وسایل بالای ۳٫۵ تن و چهارچرخه‌ها؛ حداکثر دو دیسک." },
       "alt": { "it": "Due dischi bianchi con bordo nero e i numeri 80 e 100.", "fa": "دو دیسک سفید با حاشیه سیاه و عددهای ۸۰ و ۱۰۰." }
+    },
+    {
+      "id": "per-strada-deformata", "img": "img/patente/per-strada-deformata.svg", "category": "segnale di pericolo", "season": 2,
+      "name": { "it": "Strada deformata", "fa": "جاده ناهموار" },
+      "meaning": { "it": "Più avanti la strada è in cattivo stato: buche, avvallamenti o pavimentazione irregolare.", "fa": "جلوتر جاده خراب است: چاله، فرورفتگی یا روکش ناصاف." },
+      "applies": { "it": "Di norma 150 m prima del tratto dissestato; sotto può avere il pannello ESTESA, DISTANZA o un limite di velocità.", "fa": "معمولاً ۱۵۰ متر پیش از بخش خراب؛ زیر آن ممکن است تابلوی طول مسیر، فاصله یا محدودیت سرعت باشد." },
+      "alt": { "it": "Triangolo bianco con bordo rosso; dentro, il profilo nero di una strada con due gobbe.", "fa": "مثلث سفید با حاشیه قرمز؛ داخل آن نیم‌رخ سیاه جاده‌ای با دو برآمدگی." }
+    },
+    {
+      "id": "per-dosso", "img": "img/patente/per-dosso.svg", "category": "segnale di pericolo", "season": 2,
+      "name": { "it": "Dosso", "fa": "برآمدگی جاده" },
+      "meaning": { "it": "Più avanti la strada sale e poi scende: in cima si vede poco. Può annunciare anche dossi artificiali.", "fa": "جلوتر جاده بالا می‌رود و بعد پایین می‌آید: بالای آن دید کم است. ممکن است سرعت‌گیر مصنوعی را هم خبر دهد." },
+      "applies": { "it": "Sul dosso sono vietate fermata, sosta e inversione di marcia.", "fa": "روی برآمدگی توقف کوتاه، پارک و دور زدن ممنوع است." },
+      "alt": { "it": "Triangolo bianco con bordo rosso; dentro, il profilo nero di una strada con una sola gobba.", "fa": "مثلث سفید با حاشیه قرمز؛ داخل آن نیم‌رخ سیاه جاده‌ای با یک برآمدگی." }
+    },
+    {
+      "id": "per-cunetta", "img": "img/patente/per-cunetta.svg", "category": "segnale di pericolo", "season": 2,
+      "name": { "it": "Cunetta", "fa": "فرورفتگی جاده" },
+      "meaning": { "it": "Più avanti la strada scende e poi risale: con forti piogge può riempirsi di acqua, fango e detriti.", "fa": "جلوتر جاده پایین می‌رود و دوباره بالا می‌آید: در باران شدید ممکن است پر از آب، گل و خرده‌سنگ شود." },
+      "applies": { "it": "Rallentare e tenere saldo il volante; il sorpasso non è vietato.", "fa": "سرعت را کم کنید و فرمان را محکم نگه دارید؛ سبقت ممنوع نیست." },
+      "alt": { "it": "Triangolo bianco con bordo rosso; dentro, il profilo nero di una strada con un avvallamento al centro.", "fa": "مثلث سفید با حاشیه قرمز؛ داخل آن نیم‌رخ سیاه جاده‌ای با یک فرورفتگی در وسط." }
+    },
+    {
+      "id": "per-curva-destra", "img": "img/patente/per-curva-destra.svg", "category": "segnale di pericolo", "season": 2,
+      "name": { "it": "Curva pericolosa a destra", "fa": "پیچ خطرناک به راست" },
+      "meaning": { "it": "Più avanti c'è una curva a destra, pericolosa perché si vede poco.", "fa": "جلوتر پیچی به راست هست که به خاطر دید کم خطرناک است." },
+      "applies": { "it": "In curva sono vietate fermata, sosta, retromarcia e inversione di marcia.", "fa": "در پیچ توقف کوتاه، پارک، دنده‌عقب و دور زدن ممنوع است." },
+      "alt": { "it": "Triangolo bianco con bordo rosso; dentro, una linea nera spessa che sale e piega a destra.", "fa": "مثلث سفید با حاشیه قرمز؛ داخل آن خط ضخیم سیاهی که بالا می‌رود و به راست می‌پیچد." }
+    },
+    {
+      "id": "per-curva-sinistra", "img": "img/patente/per-curva-sinistra.svg", "category": "segnale di pericolo", "season": 2,
+      "name": { "it": "Curva pericolosa a sinistra", "fa": "پیچ خطرناک به چپ" },
+      "meaning": { "it": "Più avanti c'è una curva a sinistra, pericolosa perché si vede poco.", "fa": "جلوتر پیچی به چپ هست که به خاطر دید کم خطرناک است." },
+      "applies": { "it": "In curva sono vietate fermata, sosta, retromarcia e inversione di marcia.", "fa": "در پیچ توقف کوتاه، پارک، دنده‌عقب و دور زدن ممنوع است." },
+      "alt": { "it": "Triangolo bianco con bordo rosso; dentro, una linea nera spessa che sale e piega a sinistra.", "fa": "مثلث سفید با حاشیه قرمز؛ داخل آن خط ضخیم سیاهی که بالا می‌رود و به چپ می‌پیچد." }
+    },
+    {
+      "id": "per-doppia-curva-destra", "img": "img/patente/per-doppia-curva-destra.svg", "category": "segnale di pericolo", "season": 2,
+      "name": { "it": "Doppia curva, la prima a destra", "fa": "پیچ دوگانه، اولی به راست" },
+      "meaning": { "it": "Più avanti ci sono due curve una dopo l'altra: la prima a destra, la seconda a sinistra.", "fa": "جلوتر دو پیچ پشت سر هم هست: اولی به راست و دومی به چپ." },
+      "applies": { "it": "Sotto può avere il pannello TORNANTI, ESTESA o DISTANZA.", "fa": "زیر آن ممکن است تابلوی «پیچ‌های تند»، طول مسیر یا فاصله باشد." },
+      "alt": { "it": "Triangolo bianco con bordo rosso; dentro, una linea nera a forma di S che piega prima a destra.", "fa": "مثلث سفید با حاشیه قرمز؛ داخل آن خط سیاه S شکلی که اول به راست می‌پیچد." }
+    },
+    {
+      "id": "per-doppia-curva-sinistra", "img": "img/patente/per-doppia-curva-sinistra.svg", "category": "segnale di pericolo", "season": 2,
+      "name": { "it": "Doppia curva, la prima a sinistra", "fa": "پیچ دوگانه، اولی به چپ" },
+      "meaning": { "it": "Più avanti ci sono due curve una dopo l'altra: la prima a sinistra, la seconda a destra.", "fa": "جلوتر دو پیچ پشت سر هم هست: اولی به چپ و دومی به راست." },
+      "applies": { "it": "Sotto può avere il pannello TORNANTI, ESTESA o DISTANZA.", "fa": "زیر آن ممکن است تابلوی «پیچ‌های تند»، طول مسیر یا فاصله باشد." },
+      "alt": { "it": "Triangolo bianco con bordo rosso; dentro, una linea nera a forma di S che piega prima a sinistra.", "fa": "مثلث سفید با حاشیه قرمز؛ داخل آن خط سیاه S شکلی که اول به چپ می‌پیچد." }
+    },
+    {
+      "id": "per-pl-barriere", "img": "img/patente/per-pl-barriere.svg", "category": "segnale di pericolo", "season": 2,
+      "name": { "it": "Passaggio a livello con barriere o semibarriere", "fa": "تقاطع ریلی با راه‌بند یا نیم‌راه‌بند" },
+      "meaning": { "it": "Più avanti la strada attraversa una ferrovia che si chiude con barriere o semibarriere, qualunque sia il numero dei binari.", "fa": "جلوتر جاده از روی راه‌آهنی می‌گذرد که با راه‌بند یا نیم‌راه‌بند بسته می‌شود، هر تعداد ریل که داشته باشد." },
+      "applies": { "it": "Fermarsi se le luci rosse sono accese, se suona la campana o se le barriere si muovono.", "fa": "اگر چراغ‌های قرمز روشن‌اند، زنگ به صدا درآمده یا راه‌بندها در حرکت‌اند، بایستید." },
+      "alt": { "it": "Triangolo bianco con bordo rosso; dentro, un cancello nero a sbarre verticali.", "fa": "مثلث سفید با حاشیه قرمز؛ داخل آن دروازه‌ای سیاه با میله‌های عمودی." }
+    },
+    {
+      "id": "per-pl-senza-barriere", "img": "img/patente/per-pl-senza-barriere.svg", "category": "segnale di pericolo", "season": 2,
+      "name": { "it": "Passaggio a livello senza barriere", "fa": "تقاطع ریلی بدون راه‌بند" },
+      "meaning": { "it": "Più avanti la strada attraversa una ferrovia senza barriere: il treno può arrivare senza che nulla si chiuda.", "fa": "جلوتر جاده از روی راه‌آهنی بدون راه‌بند می‌گذرد: قطار ممکن است برسد بی‌آنکه چیزی بسته شود." },
+      "applies": { "it": "Sotto c'è il pannello a tre barre rosse; vicino ai binari, la croce di Sant'Andrea.", "fa": "زیر آن تابلوی سه‌خط قرمز است؛ نزدیک ریل‌ها صلیب سنت آندره." },
+      "alt": { "it": "Triangolo bianco con bordo rosso; dentro, una locomotiva a vapore nera.", "fa": "مثلث سفید با حاشیه قرمز؛ داخل آن یک لوکوموتیو بخار سیاه." }
+    },
+    {
+      "id": "per-croce-s-andrea", "img": "img/patente/per-croce-s-andrea.svg", "category": "segnale di pericolo", "season": 2,
+      "name": { "it": "Croce di Sant'Andrea", "fa": "صلیب سنت آندره" },
+      "meaning": { "it": "Sta proprio al passaggio a livello, di solito senza barriere: la ferrovia ha un solo binario.", "fa": "درست کنار تقاطع ریلی است، معمولاً بدون راه‌بند: راه‌آهن فقط یک ریل دارد." },
+      "applies": { "it": "Se arriva il treno, fermarsi prima della striscia di arresto. Può essere messa in orizzontale o in verticale.", "fa": "اگر قطار می‌آید، پیش از خط ایست بایستید. می‌تواند افقی یا عمودی نصب شود." },
+      "alt": { "it": "Due bande bianche con bordo rosso incrociate a X.", "fa": "دو نوار سفید با حاشیه قرمز که به شکل X روی هم افتاده‌اند." }
+    },
+    {
+      "id": "per-doppia-croce-s-andrea", "img": "img/patente/per-doppia-croce-s-andrea.svg", "category": "segnale di pericolo", "season": 2,
+      "name": { "it": "Doppia croce di Sant'Andrea", "fa": "صلیب دوگانه سنت آندره" },
+      "meaning": { "it": "Sta proprio al passaggio a livello, di solito senza barriere: i binari sono più di uno, quindi può passare più di un treno.", "fa": "درست کنار تقاطع ریلی است، معمولاً بدون راه‌بند: بیش از یک ریل هست، پس ممکن است بیش از یک قطار بگذرد." },
+      "applies": { "it": "Se arriva un treno, fermarsi prima della striscia di arresto. Non esiste a fondo giallo.", "fa": "اگر قطاری می‌آید، پیش از خط ایست بایستید. نسخه با زمینه زرد ندارد." },
+      "alt": { "it": "Una X di bande bianche con bordo rosso e, sotto, una V rovesciata uguale.", "fa": "یک X از نوارهای سفید با حاشیه قرمز و زیر آن یک V وارونه مشابه." }
+    },
+    {
+      "id": "per-pannelli-distanziometrici", "img": "img/patente/per-pannelli-distanziometrici.svg", "category": "segnale di pericolo", "season": 2,
+      "name": { "it": "Pannelli distanziometrici", "fa": "تابلوهای نشانگر فاصله" },
+      "meaning": { "it": "Annunciano il passaggio a livello: 3 barre rosse a circa 150 m, 2 barre a 100 m, 1 barra a 50 m.", "fa": "تقاطع ریلی را خبر می‌دهند: ۳ خط قرمز حدود ۱۵۰ متر، ۲ خط ۱۰۰ متر و ۱ خط ۵۰ متر مانده." },
+      "applies": { "it": "Prima di tutti i passaggi a livello: con barriere, con semibarriere e senza barriere.", "fa": "پیش از همه تقاطع‌های ریلی: با راه‌بند، با نیم‌راه‌بند و بدون راه‌بند." },
+      "alt": { "it": "Tre pannelli bianchi verticali con 3, 2 e 1 barra rossa obliqua; sotto: 150 m, 100 m, 50 m.", "fa": "سه تابلوی سفید عمودی با ۳، ۲ و ۱ خط مورب قرمز؛ زیرشان: ۱۵۰ متر، ۱۰۰ متر، ۵۰ متر." }
+    },
+    {
+      "id": "per-tram", "img": "img/patente/per-tram.svg", "category": "segnale di pericolo", "season": 2,
+      "name": { "it": "Attraversamento tranviario", "fa": "تقاطع با خط تراموا" },
+      "meaning": { "it": "Più avanti si incrocia una linea del tram non regolata da semafori, in città o fuori città.", "fa": "جلوتر جاده با خط ترامواییِ بدون چراغ راهنمایی تقاطع دارد، در شهر یا بیرون شهر." },
+      "applies": { "it": "Non riguarda i filobus. Il tram ha bisogno di più spazio per fermarsi di un'auto.", "fa": "به اتوبوس برقی (filobus) مربوط نیست. تراموا برای ایستادن به مسافتی بیشتر از خودرو نیاز دارد." },
+      "alt": { "it": "Triangolo bianco con bordo rosso; dentro, un tram nero con il pantografo sul tetto.", "fa": "مثلث سفید با حاشیه قرمز؛ داخل آن تراموایی سیاه با پانتوگراف (بازوی برق) روی سقف." }
+    },
+    {
+      "id": "per-attraversamento-pedonale", "img": "img/patente/per-attraversamento-pedonale.svg", "category": "segnale di pericolo", "season": 2,
+      "name": { "it": "Attraversamento pedonale", "fa": "گذرگاه عابر پیاده" },
+      "meaning": { "it": "Più avanti (di norma a 150 m, non sulle strisce stesse) c'è un attraversamento pedonale.", "fa": "جلوتر (معمولاً ۱۵۰ متر بعد، نه روی خود خط‌کشی) گذرگاه عابر پیاده هست." },
+      "applies": { "it": "Dare la precedenza ai pedoni che attraversano; non sorpassare chi si ferma per farli passare.", "fa": "به عابرانی که عبور می‌کنند حق تقدم بدهید؛ از وسیله‌ای که برای عبورشان ایستاده سبقت نگیرید." },
+      "alt": { "it": "Triangolo bianco con bordo rosso; dentro, una persona che cammina sulle strisce.", "fa": "مثلث سفید با حاشیه قرمز؛ داخل آن آدمی که روی خط‌کشی راه می‌رود." }
+    },
+    {
+      "id": "per-attraversamento-ciclabile", "img": "img/patente/per-attraversamento-ciclabile.svg", "category": "segnale di pericolo", "season": 2,
+      "name": { "it": "Attraversamento ciclabile", "fa": "گذرگاه دوچرخه" },
+      "meaning": { "it": "Più avanti c'è un punto, segnato sulla carreggiata, dove attraversano i ciclisti.", "fa": "جلوتر جایی روی سواره‌رو علامت‌گذاری شده که دوچرخه‌سواران از آن عبور می‌کنند." },
+      "applies": { "it": "Rallentare e, se serve, fermarsi per dare la precedenza ai ciclisti.", "fa": "سرعت را کم کنید و در صورت لزوم بایستید تا به دوچرخه‌سواران حق تقدم بدهید." },
+      "alt": { "it": "Triangolo bianco con bordo rosso; dentro, una bicicletta nera.", "fa": "مثلث سفید با حاشیه قرمز؛ داخل آن یک دوچرخه سیاه." }
+    },
+    {
+      "id": "per-bambini", "img": "img/patente/per-bambini.svg", "category": "segnale di pericolo", "season": 2,
+      "name": { "it": "Attenzione ai bambini", "fa": "مراقب کودکان باشید" },
+      "meaning": { "it": "Più avanti ci sono luoghi frequentati da bambini: scuole, giardini, campi da gioco.", "fa": "جلوتر جاهایی هست که کودکان زیاد رفت‌وآمد می‌کنند: مدرسه، پارک، زمین بازی." },
+      "applies": { "it": "Non indica la fermata dello scuolabus e non impone il limite di 30 km/h.", "fa": "ایستگاه سرویس مدرسه را نشان نمی‌دهد و محدودیت ۳۰ کیلومتر بر ساعت نمی‌گذارد." },
+      "alt": { "it": "Triangolo bianco con bordo rosso; dentro, due bambini che camminano.", "fa": "مثلث سفید با حاشیه قرمز؛ داخل آن دو کودک که راه می‌روند." }
+    },
+    {
+      "id": "per-discesa-pericolosa", "img": "img/patente/per-discesa-pericolosa.svg", "category": "segnale di pericolo", "season": 2,
+      "name": { "it": "Discesa pericolosa", "fa": "سرازیری خطرناک" },
+      "meaning": { "it": "Più avanti la strada scende ripida; il numero è la pendenza (10% = 10 m di dislivello ogni 100 m).", "fa": "جلوتر جاده با شیب تند پایین می‌رود؛ عدد، میزان شیب است (۱۰٪ یعنی ۱۰ متر اختلاف ارتفاع در هر ۱۰۰ متر)." },
+      "applies": { "it": "Usare una marcia bassa e non tenere i freni premuti a lungo.", "fa": "از دنده سنگین استفاده کنید و ترمز را مدت طولانی نگه ندارید." },
+      "alt": { "it": "Triangolo bianco con bordo rosso; dentro, un pendio nero che scende verso destra, con la scritta 10%.", "fa": "مثلث سفید با حاشیه قرمز؛ داخل آن شیب سیاهی که به سمت راست پایین می‌رود، با نوشته ۱۰٪." }
+    },
+    {
+      "id": "per-salita-ripida", "img": "img/patente/per-salita-ripida.svg", "category": "segnale di pericolo", "season": 2,
+      "name": { "it": "Salita ripida", "fa": "سربالایی تند" },
+      "meaning": { "it": "Più avanti la strada sale ripida; il numero indica la pendenza.", "fa": "جلوتر جاده با شیب تند بالا می‌رود؛ عدد، میزان شیب را نشان می‌دهد." },
+      "applies": { "it": "Salire con prudenza e con una marcia abbastanza bassa.", "fa": "با احتیاط و با دنده‌ای به اندازه کافی سنگین بالا بروید." },
+      "alt": { "it": "Triangolo bianco con bordo rosso; dentro, un pendio nero che sale verso destra, con la scritta 10%.", "fa": "مثلث سفید با حاشیه قرمز؛ داخل آن شیب سیاهی که به سمت راست بالا می‌رود، با نوشته ۱۰٪." }
+    },
+    {
+      "id": "per-strettoia-simmetrica", "img": "img/patente/per-strettoia-simmetrica.svg", "category": "segnale di pericolo", "season": 2,
+      "name": { "it": "Strettoia simmetrica", "fa": "باریک‌شدگی از دو طرف" },
+      "meaning": { "it": "Più avanti la carreggiata si restringe su entrambi i lati: incrociare chi arriva di fronte può essere difficile.", "fa": "جلوتر سواره‌رو از هر دو طرف باریک می‌شود: رد شدن از کنار خودروی روبه‌رو ممکن است سخت باشد." },
+      "applies": { "it": "Vietati sorpasso, sosta, inversione di marcia e retromarcia. Su fondo giallo: cantiere.", "fa": "سبقت، پارک، دور زدن و دنده‌عقب ممنوع است. با زمینه زرد: کارگاه جاده‌ای." },
+      "alt": { "it": "Triangolo bianco con bordo rosso; dentro, due linee nere che si avvicinano da entrambi i lati.", "fa": "مثلث سفید با حاشیه قرمز؛ داخل آن دو خط سیاه که از هر دو طرف به هم نزدیک می‌شوند." }
+    },
+    {
+      "id": "per-strettoia-sinistra", "img": "img/patente/per-strettoia-sinistra.svg", "category": "segnale di pericolo", "season": 2,
+      "name": { "it": "Strettoia asimmetrica a sinistra", "fa": "باریک‌شدگی از سمت چپ" },
+      "meaning": { "it": "Più avanti la carreggiata si restringe sul lato sinistro.", "fa": "جلوتر سواره‌رو از سمت چپ باریک می‌شود." },
+      "applies": { "it": "Vietati sorpasso, sosta, inversione di marcia e retromarcia. Su fondo giallo: cantiere.", "fa": "سبقت، پارک، دور زدن و دنده‌عقب ممنوع است. با زمینه زرد: کارگاه جاده‌ای." },
+      "alt": { "it": "Triangolo bianco con bordo rosso; dentro, la linea di sinistra piega verso l'interno, quella di destra resta dritta.", "fa": "مثلث سفید با حاشیه قرمز؛ داخل آن خط سمت چپ به داخل خم می‌شود و خط سمت راست صاف می‌ماند." }
+    },
+    {
+      "id": "per-strettoia-destra", "img": "img/patente/per-strettoia-destra.svg", "category": "segnale di pericolo", "season": 2,
+      "name": { "it": "Strettoia asimmetrica a destra", "fa": "باریک‌شدگی از سمت راست" },
+      "meaning": { "it": "Più avanti la carreggiata si restringe sul lato destro.", "fa": "جلوتر سواره‌رو از سمت راست باریک می‌شود." },
+      "applies": { "it": "Vietati sorpasso, sosta, inversione di marcia e retromarcia. Su fondo giallo: cantiere.", "fa": "سبقت، پارک، دور زدن و دنده‌عقب ممنوع است. با زمینه زرد: کارگاه جاده‌ای." },
+      "alt": { "it": "Triangolo bianco con bordo rosso; dentro, la linea di destra piega verso l'interno, quella di sinistra resta dritta.", "fa": "مثلث سفید با حاشیه قرمز؛ داخل آن خط سمت راست به داخل خم می‌شود و خط سمت چپ صاف می‌ماند." }
+    },
+    {
+      "id": "per-ponte-mobile", "img": "img/patente/per-ponte-mobile.svg", "category": "segnale di pericolo", "season": 2,
+      "name": { "it": "Ponte mobile", "fa": "پل متحرک" },
+      "meaning": { "it": "Più avanti c'è un ponte che si alza o si apre per far passare le barche.", "fa": "جلوتر پلی هست که برای عبور قایق‌ها بالا می‌رود یا باز می‌شود." },
+      "applies": { "it": "Dopo il segnale ci sono luci rosse lampeggianti: se sono accese, fermarsi. Può avere il pannello con gli orari del ponte.", "fa": "بعد از تابلو چراغ‌های قرمز چشمک‌زن هست: اگر روشن‌اند، بایستید. ممکن است تابلوی ساعت کار پل داشته باشد." },
+      "alt": { "it": "Triangolo bianco con bordo rosso; dentro, un ponte nero con le due metà alzate sopra l'acqua.", "fa": "مثلث سفید با حاشیه قرمز؛ داخل آن پلی سیاه که دو نیمه‌اش بالای آب بالا رفته است." }
+    },
+    {
+      "id": "per-banchina-pericolosa", "img": "img/patente/per-banchina-pericolosa.svg", "category": "segnale di pericolo", "season": 2,
+      "name": { "it": "Banchina pericolosa", "fa": "شانه خطرناک جاده" },
+      "meaning": { "it": "Più avanti la banchina è cedevole o non praticabile: si rischia di finire nel fosso a lato della strada.", "fa": "جلوتر شانه جاده سست یا غیرقابل عبور است: خطر افتادن در جوی کنار جاده هست." },
+      "applies": { "it": "Meglio non avvicinarsi troppo al margine destro.", "fa": "بهتر است زیاد به لبه راست جاده نزدیک نشوید." },
+      "alt": { "it": "Triangolo bianco con bordo rosso; dentro, un'auto vista da dietro, inclinata, con le ruote di destra oltre il bordo della strada.", "fa": "مثلث سفید با حاشیه قرمز؛ داخل آن خودرویی از پشت، کج‌شده، که چرخ‌های راستش از لبه جاده بیرون رفته است." }
+    },
+    {
+      "id": "per-sbocco-molo", "img": "img/patente/per-sbocco-molo.svg", "category": "segnale di pericolo", "season": 2,
+      "name": { "it": "Sbocco su molo o su argine", "fa": "انتهای جاده به اسکله یا خاکریز رود" },
+      "meaning": { "it": "Più avanti la strada finisce su un molo, una banchina portuale o l'argine di un fiume o di un canale: si rischia di cadere in acqua.", "fa": "جلوتر جاده به اسکله، لنگرگاه بندر یا خاکریز رودخانه یا کانال می‌رسد: خطر سقوط در آب هست." },
+      "applies": { "it": "Molta prudenza, soprattutto di notte. Vale per tutti i veicoli, non solo per le auto.", "fa": "احتیاط زیاد، به‌ویژه در شب. برای همه وسایل نقلیه است، نه فقط خودروها." },
+      "alt": { "it": "Triangolo bianco con bordo rosso; dentro, un'auto che cade in acqua dal bordo di un molo.", "fa": "مثلث سفید با حاشیه قرمز؛ داخل آن خودرویی که از لبه اسکله به داخل آب می‌افتد." }
+    },
+    {
+      "id": "per-strada-sdrucciolevole", "img": "img/patente/per-strada-sdrucciolevole.svg", "category": "segnale di pericolo", "season": 2,
+      "name": { "it": "Strada sdrucciolevole", "fa": "جاده لغزنده" },
+      "meaning": { "it": "Più avanti la strada può diventare scivolosa, per esempio con pioggia o ghiaccio: le gomme fanno meno presa.", "fa": "جلوتر جاده ممکن است لغزنده شود، مثلاً با باران یا یخ: لاستیک‌ها چسبندگی کمتری دارند." },
+      "applies": { "it": "Un pannello sotto il segnale può indicare la causa (ghiaccio, pioggia).", "fa": "تابلوی تکمیلی زیر آن ممکن است علت را بگوید (یخ، باران)." },
+      "alt": { "it": "Triangolo bianco con bordo rosso; dentro, un'auto vista da dietro con due tracce di pneumatici a zigzag.", "fa": "مثلث سفید با حاشیه قرمز؛ داخل آن خودرویی از پشت با دو رد لاستیک زیگزاگ." }
+    },
+    {
+      "id": "per-materiale-instabile", "img": "img/patente/per-materiale-instabile.svg", "category": "segnale di pericolo", "season": 2,
+      "name": { "it": "Materiale instabile sulla strada", "fa": "مصالح ناپایدار روی جاده" },
+      "meaning": { "it": "Più avanti sulla strada può esserci pietrisco: riduce l'aderenza e le ruote possono lanciarlo lontano.", "fa": "جلوتر ممکن است روی جاده سنگ‌ریزه باشد: چسبندگی را کم می‌کند و چرخ‌ها ممکن است آن را به دور پرتاب کنند." },
+      "applies": { "it": "Aumentare la distanza da chi precede e fare attenzione ai pedoni, anche fuori dalla carreggiata.", "fa": "فاصله با خودروی جلویی را بیشتر کنید و مراقب عابران باشید، حتی بیرون از سواره‌رو." },
+      "alt": { "it": "Triangolo bianco con bordo rosso; dentro, un'auto vista da dietro con sassolini che volano ai lati.", "fa": "مثلث سفید با حاشیه قرمز؛ داخل آن خودرویی از پشت با سنگ‌ریزه‌هایی که به اطراف پرت می‌شوند." }
+    },
+    {
+      "id": "per-caduta-massi-sinistra", "img": "img/patente/per-caduta-massi-sinistra.svg", "category": "segnale di pericolo", "season": 2,
+      "name": { "it": "Caduta massi da sinistra", "fa": "ریزش سنگ از سمت چپ" },
+      "meaning": { "it": "Più avanti possono cadere pietre dal lato sinistro e trovarsi sulla carreggiata.", "fa": "جلوتر ممکن است از سمت چپ سنگ بریزد و روی سواره‌رو بماند." },
+      "applies": { "it": "Rallentare ed evitare soste lunghe; il sorpasso non è vietato.", "fa": "سرعت را کم کنید و توقف طولانی نکنید؛ سبقت ممنوع نیست." },
+      "alt": { "it": "Triangolo bianco con bordo rosso; dentro, una parete rocciosa a sinistra da cui cadono sassi verso destra.", "fa": "مثلث سفید با حاشیه قرمز؛ داخل آن دیواره‌ای سنگی در سمت چپ که از آن سنگ‌ها به سمت راست می‌افتند." }
+    },
+    {
+      "id": "per-caduta-massi-destra", "img": "img/patente/per-caduta-massi-destra.svg", "category": "segnale di pericolo", "season": 2,
+      "name": { "it": "Caduta massi da destra", "fa": "ریزش سنگ از سمت راست" },
+      "meaning": { "it": "Più avanti possono cadere pietre dal lato destro e trovarsi sulla carreggiata.", "fa": "جلوتر ممکن است از سمت راست سنگ بریزد و روی سواره‌رو بماند." },
+      "applies": { "it": "Rallentare ed evitare soste lunghe; il sorpasso non è vietato.", "fa": "سرعت را کم کنید و توقف طولانی نکنید؛ سبقت ممنوع نیست." },
+      "alt": { "it": "Triangolo bianco con bordo rosso; dentro, una parete rocciosa a destra da cui cadono sassi verso sinistra.", "fa": "مثلث سفید با حاشیه قرمز؛ داخل آن دیواره‌ای سنگی در سمت راست که از آن سنگ‌ها به سمت چپ می‌افتند." }
+    },
+    {
+      "id": "per-animali-domestici", "img": "img/patente/per-animali-domestici.svg", "category": "segnale di pericolo", "season": 2,
+      "name": { "it": "Animali domestici vaganti", "fa": "حیوانات اهلی آزاد" },
+      "meaning": { "it": "Più avanti animali domestici, per esempio mucche o pecore, possono attraversare la strada.", "fa": "جلوتر حیوانات اهلی، مثلاً گاو یا گوسفند، ممکن است از جاده عبور کنند." },
+      "applies": { "it": "Rallentare o fermarsi se attraversano, si spaventano o non si spostano; non suonare il clacson.", "fa": "اگر عبور می‌کنند، می‌ترسند یا کنار نمی‌روند، آهسته کنید یا بایستید؛ بوق نزنید." },
+      "alt": { "it": "Triangolo bianco con bordo rosso; dentro, una mucca nera vista di lato.", "fa": "مثلث سفید با حاشیه قرمز؛ داخل آن گاوی سیاه از نمای کنار." }
+    },
+    {
+      "id": "per-animali-selvatici", "img": "img/patente/per-animali-selvatici.svg", "category": "segnale di pericolo", "season": 2,
+      "name": { "it": "Animali selvatici vaganti", "fa": "حیوانات وحشی آزاد" },
+      "meaning": { "it": "Più avanti animali selvatici, per esempio cervi o cinghiali, possono attraversare all'improvviso.", "fa": "جلوتر حیوانات وحشی، مثلاً گوزن یا گراز، ممکن است ناگهان از جاده بگذرند." },
+      "applies": { "it": "Rallentare o fermarsi se attraversano, si spaventano o non si spostano; non suonare il clacson.", "fa": "اگر عبور می‌کنند، می‌ترسند یا کنار نمی‌روند، آهسته کنید یا بایستید؛ بوق نزنید." },
+      "alt": { "it": "Triangolo bianco con bordo rosso; dentro, un cervo nero che salta.", "fa": "مثلث سفید با حاشیه قرمز؛ داخل آن گوزنی سیاه در حال پریدن." }
+    },
+    {
+      "id": "per-doppio-senso", "img": "img/patente/per-doppio-senso.svg", "category": "segnale di pericolo", "season": 2,
+      "name": { "it": "Doppio senso di circolazione", "fa": "جاده دوطرفه" },
+      "meaning": { "it": "Più avanti finisce il senso unico: si possono incontrare veicoli che arrivano di fronte.", "fa": "جلوتر یک‌طرفه تمام می‌شود: ممکن است با وسایلی روبه‌رو شوید که از جهت مقابل می‌آیند." },
+      "applies": { "it": "Non è un senso unico alternato e non obbliga a dare la precedenza. Su fondo giallo: lavori in corso.", "fa": "یک‌طرفه نوبتی نیست و حق تقدم دادن را اجباری نمی‌کند. با زمینه زرد: کار در حال انجام." },
+      "alt": { "it": "Triangolo bianco con bordo rosso; dentro, due frecce nere verticali: a sinistra verso il basso, a destra verso l'alto.", "fa": "مثلث سفید با حاشیه قرمز؛ داخل آن دو پیکان سیاه عمودی: چپی رو به پایین، راستی رو به بالا." }
+    },
+    {
+      "id": "per-rotatoria", "img": "img/patente/per-rotatoria.svg", "category": "segnale di pericolo", "season": 2,
+      "name": { "it": "Preavviso di circolazione rotatoria", "fa": "پیش‌اخطار میدان" },
+      "meaning": { "it": "Più avanti c'è un incrocio di due o più strade regolato con una rotatoria.", "fa": "جلوتر تقاطع دو یا چند جاده هست که با میدان (حرکت دورانی) اداره می‌شود." },
+      "applies": { "it": "In città e fuori città.", "fa": "در شهر و بیرون شهر." },
+      "alt": { "it": "Triangolo bianco con bordo rosso; dentro, tre frecce nere che girano in cerchio in senso antiorario.", "fa": "مثلث سفید با حاشیه قرمز؛ داخل آن سه پیکان سیاه که در جهت خلاف عقربه‌های ساعت دور یک دایره می‌چرخند." }
+    },
+    {
+      "id": "per-semaforo-verticale", "img": "img/patente/per-semaforo-verticale.svg", "category": "segnale di pericolo", "season": 2,
+      "name": { "it": "Preavviso di semaforo verticale", "fa": "پیش‌اخطار چراغ راهنمایی عمودی" },
+      "meaning": { "it": "Più avanti c'è un semaforo con le luci una sopra l'altra.", "fa": "جلوتر چراغ راهنمایی‌ای هست که چراغ‌هایش زیر هم قرار دارند." },
+      "applies": { "it": "Obbligatorio sulle strade extraurbane prima di un semaforo. Il disco giallo può essere una luce gialla lampeggiante.", "fa": "در جاده‌های برون‌شهری پیش از چراغ راهنمایی اجباری است. دایره زرد می‌تواند چراغ زرد چشمک‌زن باشد." },
+      "alt": { "it": "Triangolo bianco con bordo rosso; dentro, un semaforo nero verticale con luce rossa, gialla e verde.", "fa": "مثلث سفید با حاشیه قرمز؛ داخل آن چراغ راهنمایی سیاه عمودی با چراغ قرمز، زرد و سبز." }
+    },
+    {
+      "id": "per-semaforo-orizzontale", "img": "img/patente/per-semaforo-orizzontale.svg", "category": "segnale di pericolo", "season": 2,
+      "name": { "it": "Preavviso di semaforo orizzontale", "fa": "پیش‌اخطار چراغ راهنمایی افقی" },
+      "meaning": { "it": "Più avanti c'è un semaforo con le luci una accanto all'altra.", "fa": "جلوتر چراغ راهنمایی‌ای هست که چراغ‌هایش کنار هم قرار دارند." },
+      "applies": { "it": "Obbligatorio sulle strade extraurbane prima di un semaforo. Il disco giallo può essere una luce gialla lampeggiante.", "fa": "در جاده‌های برون‌شهری پیش از چراغ راهنمایی اجباری است. دایره زرد می‌تواند چراغ زرد چشمک‌زن باشد." },
+      "alt": { "it": "Triangolo bianco con bordo rosso; dentro, un semaforo nero orizzontale con luce rossa, gialla e verde.", "fa": "مثلث سفید با حاشیه قرمز؛ داخل آن چراغ راهنمایی سیاه افقی با چراغ قرمز، زرد و سبز." }
+    },
+    {
+      "id": "per-aeromobili", "img": "img/patente/per-aeromobili.svg", "category": "segnale di pericolo", "season": 2,
+      "name": { "it": "Aeromobili a bassa quota", "fa": "هواپیما در ارتفاع پایین" },
+      "meaning": { "it": "Vicino ad aeroporti e piste di volo: aerei che volano bassi possono abbagliare all'improvviso o fare un forte rumore.", "fa": "نزدیک فرودگاه و باند پرواز: هواپیماهایی که پایین پرواز می‌کنند ممکن است ناگهان چشم را خیره کنند یا صدای بلندی ایجاد کنند." },
+      "applies": { "it": "Restare concentrati sulla guida.", "fa": "حواستان به رانندگی باشد." },
+      "alt": { "it": "Triangolo bianco con bordo rosso; dentro, un aereo nero visto dall'alto che sale verso destra.", "fa": "مثلث سفید با حاشیه قرمز؛ داخل آن هواپیمایی سیاه از نمای بالا که به سمت راست اوج می‌گیرد." }
+    },
+    {
+      "id": "per-vento-laterale", "img": "img/patente/per-vento-laterale.svg", "category": "segnale di pericolo", "season": 2,
+      "name": { "it": "Forte vento laterale", "fa": "باد شدید از پهلو" },
+      "meaning": { "it": "Più avanti possono arrivare forti raffiche di vento dal lato, per esempio all'uscita di una galleria, su un viadotto o su un ponte.", "fa": "جلوتر ممکن است تندبادهای شدید از پهلو بوزد، مثلاً در خروجی تونل، روی پل دره‌ای یا روی پل." },
+      "applies": { "it": "Tenere saldo il volante. La manica a vento non indica da dove soffia il vento.", "fa": "فرمان را محکم نگه دارید. بادنما نشان نمی‌دهد باد از کدام سمت می‌وزد." },
+      "alt": { "it": "Triangolo bianco con bordo rosso; dentro, una manica a vento nera su un palo.", "fa": "مثلث سفید با حاشیه قرمز؛ داخل آن بادنمای کیسه‌ای سیاه روی یک میله." }
+    },
+    {
+      "id": "per-pericolo-incendio", "img": "img/patente/per-pericolo-incendio.svg", "category": "segnale di pericolo", "season": 2,
+      "name": { "it": "Pericolo di incendio", "fa": "خطر آتش‌سوزی" },
+      "meaning": { "it": "Accanto alla strada ci sono zone ad alto rischio di incendio, per esempio un bosco che brucia facilmente.", "fa": "کنار جاده مناطقی با خطر بالای آتش‌سوزی هست، مثلاً جنگلی که آسان آتش می‌گیرد." },
+      "applies": { "it": "Ha sempre sotto il pannello ESTESA. Mai gettare sigarette accese.", "fa": "همیشه زیر آن تابلوی طول مسیر هست. هرگز سیگار روشن بیرون نیندازید." },
+      "alt": { "it": "Triangolo bianco con bordo rosso; dentro, una fiamma nera.", "fa": "مثلث سفید با حاشیه قرمز؛ داخل آن شعله‌ای سیاه." }
+    },
+    {
+      "id": "per-altri-pericoli", "img": "img/patente/per-altri-pericoli.svg", "category": "segnale di pericolo", "season": 2,
+      "name": { "it": "Altri pericoli", "fa": "خطرهای دیگر" },
+      "meaning": { "it": "Un pericolo diverso da quelli degli altri segnali; di norma un pannello sotto dice quale (per esempio ghiaccio o mezzi di lavoro in azione).", "fa": "خطری غیر از آن‌هایی که تابلوهای دیگر نشان می‌دهند؛ معمولاً تابلویی زیر آن می‌گوید چه خطری (مثلاً یخ یا ماشین‌آلات در حال کار)." },
+      "applies": { "it": "Senza pannello si usa solo nelle emergenze.", "fa": "بدون تابلوی تکمیلی فقط در موقعیت‌های اضطراری به کار می‌رود." },
+      "alt": { "it": "Triangolo bianco con bordo rosso; dentro, un punto esclamativo nero.", "fa": "مثلث سفید با حاشیه قرمز؛ داخل آن علامت تعجب سیاه." }
+    },
+    {
+      "id": "fig-pericolo-pannelli", "img": "img/patente/fig-pericolo-pannelli.svg", "category": "figura", "season": 2,
+      "name": { "it": "Pannelli DISTANZA ed ESTESA", "fa": "تابلوهای تکمیلی فاصله و طول مسیر" },
+      "meaning": { "it": "A sinistra: il pericolo comincia tra 150 m. A destra: il tratto pericoloso è lungo 2 km.", "fa": "چپ: خطر ۱۵۰ متر جلوتر شروع می‌شود. راست: بخش خطرناک ۲ کیلومتر طول دارد." },
+      "applies": { "it": "Sotto i segnali di pericolo.", "fa": "زیر تابلوهای خطر." },
+      "alt": { "it": "Due segnali di strada deformata: sotto il primo un pannello con 150 m, sotto il secondo un pannello con una freccia verticale a due punte e 2 km.", "fa": "دو تابلوی جاده ناهموار: زیر اولی تابلویی با ۱۵۰ متر و زیر دومی تابلویی با پیکان عمودی دوسر و ۲ کیلومتر." }
+    },
+    {
+      "id": "fig-pericolo-giallo", "img": "img/patente/fig-pericolo-giallo.svg", "category": "figura", "season": 2,
+      "name": { "it": "Fondo bianco e fondo giallo", "fa": "زمینه سفید و زمینه زرد" },
+      "meaning": { "it": "Lo stesso segnale: a sinistra permanente (fondo bianco), a destra temporaneo per un cantiere stradale (fondo giallo).", "fa": "همان تابلو: چپ دائمی (زمینه سفید)، راست موقت برای کارگاه جاده‌ای (زمینه زرد)." },
+      "applies": { "it": "I segnali a fondo giallo sono temporanei e si usano per i lavori stradali.", "fa": "تابلوهای با زمینه زرد موقت‌اند و برای کارهای جاده‌ای به کار می‌روند." },
+      "alt": { "it": "Due segnali di strada deformata uguali: il primo a fondo bianco, il secondo a fondo giallo.", "fa": "دو تابلوی جاده ناهموار یکسان: اولی با زمینه سفید و دومی با زمینه زرد." }
+    },
+    {
+      "id": "fig-curva-tornante", "img": "img/patente/fig-curva-tornante.svg", "category": "figura", "season": 2,
+      "name": { "it": "Curva con pannello TORNANTE", "fa": "پیچ با تابلوی TORNANTE" },
+      "meaning": { "it": "Il pannello TORNANTE dice che la curva è un tornante: una curva molto stretta che quasi inverte la direzione.", "fa": "تابلوی TORNANTE می‌گوید پیچ از نوع سنجاقی است: پیچی بسیار تند که تقریباً جهت را برمی‌گرداند." },
+      "applies": { "it": "Sotto i segnali di curva pericolosa; TORNANTI, al plurale, sotto la doppia curva.", "fa": "زیر تابلوهای پیچ خطرناک؛ TORNANTI (جمع) زیر تابلوی پیچ دوگانه." },
+      "alt": { "it": "Segnale di curva pericolosa a destra con sotto un pannello bianco con la scritta TORNANTE.", "fa": "تابلوی پیچ خطرناک به راست با تابلوی سفیدی زیر آن که رویش نوشته TORNANTE." }
     }
   ]
 }
