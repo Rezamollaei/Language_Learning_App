@@ -255,7 +255,8 @@ export async function showPatente(newTab) {
     h("aside", { class: "sidenav" }, ctx.logo(), h("nav", {}, nav())),
     h("div", { class: "home-main" }, topStats(), main),
     h("aside", { class: "home-side" }, sideCards()),
-    h("nav", { class: "bottomnav" }, nav())));
+    // Phone tab bar, from the left: profile, practice, main tab (same in both courses and in every language).
+    h("nav", { class: "bottomnav" }, nav().reverse())));
 }
 
 function topStats() {
@@ -263,14 +264,15 @@ function topStats() {
   const menu = h("div", { class: "course-menu", hidden: true },
     h("button", { type: "button", class: "course-item active" }, h("span", { class: "pt-course-icon" }, "🚗"), h("span", {}, "Patente B")),
     h("button", { type: "button", class: "course-item", onclick: () => ctx.openLanguage() }, h("span", { class: "pt-course-icon" }, "🌍"), h("span", {}, T("pt_switchToLang"))));
+  // Same order as the language course, from the left: photo, XP, streak, course.
   return h("div", { class: "top-stats" },
+    h("button", { class: "avatar-chip", type: "button", "aria-label": T("nav_profile"), onclick: () => showPatente("profile") }, ctx.avatarEl("avatar-sm")),
+    h("span", { class: "stat-chip xp", title: T("totalXp") }, "⭐ ", p.xp),
+    h("span", { class: "stat-chip streak" + (p.streak ? "" : " off"), title: T("dayStreak") }, "🔥 ", p.streak),
     h("div", { class: "course-switch" },
       h("button", { class: "stat-chip", type: "button", "aria-label": T("pt_otherCourse"), onclick: () => (menu.hidden = !menu.hidden) },
-        h("span", { "aria-hidden": "true" }, "🚗"), h("span", { class: "hide-sm" }, "Patente B"), h("span", { class: "caret" }, "▾")),
-      menu),
-    h("span", { class: "stat-chip streak" + (p.streak ? "" : " off"), title: T("dayStreak") }, "🔥 ", p.streak),
-    h("span", { class: "stat-chip xp", title: T("totalXp") }, "⭐ ", p.xp),
-    h("button", { class: "avatar-chip", type: "button", "aria-label": T("nav_profile"), onclick: () => showPatente("profile") }, ctx.avatarEl("avatar-sm")));
+        h("span", { "aria-hidden": "true" }, "🚗"), h("span", { class: "pt-course-name" }, "Patente B"), h("span", { class: "caret" }, "▾")),
+      menu));
 }
 
 function examDateText() {

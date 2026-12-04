@@ -200,7 +200,8 @@ p { margin: 0; }
 .nav-item:hover { background: var(--surface-2); }
 .nav-item.active { color: var(--primary); background: var(--primary-soft); border-color: #F7C4AE; }
 .nav-icon { font-size: 1.5rem; }
-.bottomnav { display: none; }
+.bottomnav { display: none; direction: ltr; }
+[dir="rtl"] .bottomnav > * { direction: rtl; }
 .home-main { padding: 20px clamp(16px, 3vw, 40px) 100px; }
 .home-side { padding: 20px 24px 40px 0; display: grid; gap: 16px; align-content: start; position: sticky; top: 0; height: 100vh; overflow: auto; }
 .side-card { background: var(--surface); border: 2px solid var(--border); border-radius: var(--radius); padding: 18px; display: grid; gap: 12px; }
@@ -210,8 +211,10 @@ p { margin: 0; }
 .goal-icon { font-size: 2rem; }
 .level-mini { font-weight: 900; color: #fff; background: var(--primary); border-radius: 12px; padding: 6px 10px; }
 
-.top-stats { display: flex; align-items: center; gap: 10px; justify-content: flex-end; margin-bottom: 18px; position: sticky; top: 0; z-index: 5; background: var(--bg); padding: 8px 0; }
-.course-switch { position: relative; margin-right: auto; }
+/* Top bar: always laid out from the left (photo, XP, streak, course), also in Persian. */
+.top-stats { direction: ltr; display: flex; align-items: center; gap: 10px; justify-content: flex-start; margin-bottom: 18px; position: sticky; top: 0; z-index: 5; background: var(--bg); padding: 8px 0; }
+[dir="rtl"] .top-stats > * { direction: rtl; }
+.course-switch { position: static; } /* the menu opens from the left edge of the bar */
 .stat-chip {
   font: inherit; font-weight: 900; font-size: 1rem; color: var(--text); display: inline-flex; align-items: center; gap: 8px;
   padding: 8px 12px; border-radius: 14px; background: transparent; border: 2px solid transparent;
@@ -223,7 +226,7 @@ button.stat-chip:hover { background: var(--surface-2); }
 .stat-chip.xp { color: var(--amber-dark); }
 .caret { color: var(--muted); font-size: 0.8rem; }
 .course-menu {
-  position: absolute; top: calc(100% + 6px); inset-inline-start: 0; min-width: 240px; z-index: 20;
+  position: absolute; top: calc(100% + 2px); left: 0; min-width: 240px; max-width: calc(100vw - 32px); z-index: 20;
   background: var(--surface); border: 2px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow); padding: 8px; display: grid; gap: 4px;
 }
 .course-item { font: inherit; font-weight: 800; display: flex; align-items: center; gap: 12px; padding: 10px; border-radius: 12px; background: none; border: 0; cursor: pointer; color: var(--text); text-align: start; }
@@ -547,6 +550,11 @@ button.stat-chip:hover { background: var(--surface-2); }
 
 /* ---------- Patente (Italian driving licence) ---------- */
 .pt-course-icon { width: 28px; text-align: center; font-size: 1.2rem; }
+.pt-course-name { white-space: nowrap; }
+@media (max-width: 400px) {
+  .top-stats { gap: 4px; }
+  .top-stats .stat-chip { padding: 6px 7px; gap: 5px; }
+}
 .pt-flags { display: inline-flex; gap: 4px; }
 .pt-exam-note { font-weight: 800; color: var(--primary-dark); background: var(--primary-soft); border-radius: 14px; padding: 10px 14px; }
 .pt-seasons { display: grid; gap: 14px; }
