@@ -1,0 +1,1948 @@
+{
+ "topic": 1,
+ "questions": [
+  {
+   "id": "s01-001",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l01",
+   "answer": true,
+   "it": "La carreggiata è la parte della strada destinata alla circolazione dei veicoli.",
+   "fa": "سواره‌رو بخشی از جاده است که برای حرکت وسایل نقلیه در نظر گرفته شده است.",
+   "why": {
+    "it": "È proprio la definizione di carreggiata.",
+    "fa": "این دقیقاً تعریف سواره‌رو است."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-002",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l01",
+   "answer": false,
+   "it": "La corsia di emergenza fa parte della carreggiata.",
+   "fa": "خط اضطراری جزء سواره‌رو است.",
+   "why": {
+    "it": "Tutte le corsie fanno parte della carreggiata, tranne quella di emergenza.",
+    "fa": "همه خط‌ها جزء سواره‌رو هستند، به جز خط اضطراری."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-003",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l01",
+   "answer": true,
+   "it": "Gli attraversamenti pedonali fanno parte della carreggiata.",
+   "fa": "گذرگاه‌های عابر پیاده جزء سواره‌رو هستند.",
+   "why": {
+    "it": "Le strisce pedonali sono disegnate sulla carreggiata e ne fanno parte.",
+    "fa": "خط‌کشی عابر روی سواره‌رو کشیده شده و جزء آن است."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-004",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l01",
+   "answer": false,
+   "it": "Le piste ciclabili fanno parte della carreggiata.",
+   "fa": "مسیرهای دوچرخه جزء سواره‌رو هستند.",
+   "why": {
+    "it": "Le piste ciclabili possono stare accanto alla carreggiata, ma non ne fanno parte. Gli attraversamenti ciclabili invece sì.",
+    "fa": "مسیر دوچرخه ممکن است کنار سواره‌رو باشد ولی جزء آن نیست؛ اما گذرگاه دوچرخه جزء آن است."
+   },
+   "fig": "fig-strada",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-005",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l01",
+   "answer": false,
+   "it": "Una corsia può essere a doppio senso di circolazione.",
+   "fa": "یک خط عبور می‌تواند دوطرفه باشد.",
+   "why": {
+    "it": "La corsia ha sempre un solo senso di marcia; è la carreggiata che può essere a doppio senso.",
+    "fa": "خط عبور همیشه یک‌طرفه است؛ این سواره‌رو است که می‌تواند دوطرفه باشد."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-006",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l01",
+   "answer": false,
+   "it": "Una corsia può essere larga 5 metri.",
+   "fa": "یک خط عبور می‌تواند ۵ متر عرض داشته باشد.",
+   "why": {
+    "it": "La larghezza di una corsia va da un minimo di 2,80 a un massimo di 4 metri.",
+    "fa": "عرض خط عبور دست‌کم ۲٫۸۰ و حداکثر ۴ متر است."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-007",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l01",
+   "answer": false,
+   "it": "Su una stessa corsia possono circolare affiancati due ciclomotori.",
+   "fa": "دو موتور سبک می‌توانند در یک خط عبور کنار هم حرکت کنند.",
+   "why": {
+    "it": "Una corsia è per una sola fila di veicoli: due ciclomotori o due motocicli non possono viaggiare affiancati.",
+    "fa": "هر خط عبور فقط برای یک ردیف وسیله است: دو موتور سبک یا دو موتورسیکلت نمی‌توانند کنار هم حرکت کنند."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-008",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l01",
+   "answer": false,
+   "it": "Nella corsia di accelerazione è permesso sorpassare.",
+   "fa": "در خط شتاب سبقت مجاز است.",
+   "why": {
+    "it": "Sulle corsie di accelerazione e di decelerazione sono vietati sia il sorpasso sia la sosta.",
+    "fa": "در خط شتاب و خط کاهش سرعت هم سبقت و هم توقف ممنوع است."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-009",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l01",
+   "answer": true,
+   "it": "La corsia di decelerazione serve a rallentare quando si esce dalla carreggiata.",
+   "fa": "خط کاهش سرعت برای آهسته کردن هنگام خروج از سواره‌رو است.",
+   "why": {
+    "it": "Permette di ridurre la velocità senza disturbare chi resta sulla carreggiata.",
+    "fa": "اجازه می‌دهد سرعت را کم کنید بدون این‌که مزاحم کسانی شوید که در سواره‌رو می‌مانند."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-010",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l01",
+   "answer": false,
+   "it": "Una corsia riservata può essere usata da tutti i veicoli.",
+   "fa": "همه وسایل نقلیه می‌توانند از خط ویژه استفاده کنند.",
+   "why": {
+    "it": "La corsia riservata è solo per una categoria di veicoli, per esempio autobus e taxi.",
+    "fa": "خط ویژه فقط برای یک دسته از وسایل است، مثلاً اتوبوس و تاکسی."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-011",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l01",
+   "answer": true,
+   "it": "Il proprietario della strada può imporre su una corsia una velocità minima obbligatoria.",
+   "fa": "مالک جاده می‌تواند برای یک خط، حداقل سرعت اجباری تعیین کند.",
+   "why": {
+    "it": "L'ente proprietario può fissare una velocità minima su una corsia e vietarla ad alcuni veicoli.",
+    "fa": "نهاد مالک جاده می‌تواند حداقل سرعت برای یک خط تعیین کند و ورود برخی وسایل به آن را ممنوع کند."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-012",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l01",
+   "answer": true,
+   "it": "Una corsia può essere attraversata dai pedoni.",
+   "fa": "عابران پیاده می‌توانند از عرض یک خط عبور کنند.",
+   "why": {
+    "it": "I pedoni attraversano le corsie, per esempio sulle strisce pedonali.",
+    "fa": "عابران از عرض خط‌ها عبور می‌کنند، مثلاً روی خط‌کشی عابر."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-013",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l02",
+   "answer": true,
+   "it": "La banchina si trova fuori dalla carreggiata.",
+   "fa": "شانه راه بیرون از سواره‌رو قرار دارد.",
+   "why": {
+    "it": "La banchina è oltre la striscia bianca continua che segna il margine della carreggiata.",
+    "fa": "شانه راه آن سوی خط سفید ممتدی است که لبه سواره‌رو را مشخص می‌کند."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-014",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l02",
+   "answer": false,
+   "it": "Sulla banchina i veicoli possono normalmente sostare.",
+   "fa": "وسایل نقلیه معمولاً می‌توانند روی شانه راه پارک کنند.",
+   "why": {
+    "it": "La banchina è per i pedoni: di norma i veicoli non possono circolarci e quindi neanche sostarci.",
+    "fa": "شانه راه برای عابران است: معمولاً وسایل نقلیه حق حرکت در آن را ندارند و بنابراین حق توقف هم ندارند."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-015",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l02",
+   "answer": true,
+   "it": "Sul marciapiede i veicoli possono sostare solo dove ci sono apposite strisce di parcheggio.",
+   "fa": "وسایل نقلیه فقط جایی می‌توانند در پیاده‌رو پارک کنند که خط‌کشی مخصوص پارک باشد.",
+   "why": {
+    "it": "Senza strisce di parcheggio il marciapiede è solo per i pedoni.",
+    "fa": "بدون خط‌کشی پارک، پیاده‌رو فقط برای عابران است."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-016",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l02",
+   "answer": false,
+   "it": "Il marciapiede non rialzato è riservato ai pedoni e ai veicoli in sosta.",
+   "fa": "پیاده‌رویی که بلندتر از سطح جاده نیست، مخصوص عابران و خودروهای پارک‌شده است.",
+   "why": {
+    "it": "Rialzato o no, il marciapiede è riservato ai pedoni.",
+    "fa": "پیاده‌رو، چه بلندتر باشد چه نه، مخصوص عابران است."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-017",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l02",
+   "answer": true,
+   "it": "Sulle strisce pedonali è vietata la fermata dei veicoli.",
+   "fa": "توقف کوتاه وسایل نقلیه روی خط‌کشی عابر ممنوع است.",
+   "why": {
+    "it": "Sulle strisce è vietata la fermata e quindi, a maggior ragione, anche la sosta.",
+    "fa": "روی خط‌کشی عابر توقف کوتاه ممنوع است و بنابراین پارک کردن هم به طریق اولی ممنوع است."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-018",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l02",
+   "answer": true,
+   "it": "Agli attraversamenti pedonali i veicoli devono dare la precedenza ai pedoni che attraversano.",
+   "fa": "در گذرگاه عابر پیاده، وسایل نقلیه باید به عابرانی که عبور می‌کنند حق تقدم بدهند.",
+   "why": {
+    "it": "È lo scopo stesso delle strisce pedonali.",
+    "fa": "هدف اصلی خط‌کشی عابر همین است."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-019",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l02",
+   "answer": true,
+   "it": "L'isola di traffico serve a incanalare i veicoli nelle varie direzioni.",
+   "fa": "جزیره ترافیکی برای هدایت وسایل نقلیه به جهت‌های مختلف است.",
+   "why": {
+    "it": "Con zebrature e strisce continue guida i veicoli verso le varie direzioni.",
+    "fa": "با خط‌کشی زبرا و خط‌های ممتد، وسایل را به جهت‌های مختلف هدایت می‌کند."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-020",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l02",
+   "answer": false,
+   "it": "Sull'isola di traffico dipinta sull'asfalto è permesso sostare.",
+   "fa": "روی جزیره ترافیکیِ رنگ‌شده روی آسفالت، پارک کردن مجاز است.",
+   "why": {
+    "it": "Su ogni isola di traffico, rialzata o solo dipinta, è vietato circolare e sostare.",
+    "fa": "روی هر جزیره ترافیکی، برجسته یا فقط رنگ‌شده، حرکت و توقف ممنوع است."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-021",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l02",
+   "answer": false,
+   "it": "L'isola di traffico rialzata è preceduta da zebrature gialle.",
+   "fa": "پیش از جزیره ترافیکی برجسته، خط‌کشی زبرای زرد دیده می‌شود.",
+   "why": {
+    "it": "Le zebrature che precedono l'isola rialzata sono bianche.",
+    "fa": "خط‌کشی زبرایی که پیش از جزیره برجسته می‌آید سفید است."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-022",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l02",
+   "answer": true,
+   "it": "Il salvagente è una parte rialzata della strada per il riparo dei pedoni.",
+   "fa": "سکوی ایمنی بخش برجسته‌ای از جاده برای پناه گرفتن عابران است.",
+   "why": {
+    "it": "Serve ai pedoni che attraversano o aspettano tram, filobus e autobus.",
+    "fa": "برای عابرانی است که از خیابان رد می‌شوند یا منتظر تراموا، اتوبوس برقی و اتوبوس‌اند."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-023",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l02",
+   "answer": false,
+   "it": "Il salvagente può essere segnalato da colonnine con luce rossa lampeggiante.",
+   "fa": "سکوی ایمنی ممکن است با ستونک‌هایی با چراغ قرمز چشمک‌زن مشخص شود.",
+   "why": {
+    "it": "Le colonnine del salvagente hanno luce gialla fissa.",
+    "fa": "ستونک‌های سکوی ایمنی چراغ زرد ثابت دارند."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-024",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l02",
+   "answer": true,
+   "it": "In un incrocio a raso le strade si incrociano allo stesso livello.",
+   "fa": "در تقاطع هم‌سطح، جاده‌ها در یک سطح به هم می‌رسند.",
+   "why": {
+    "it": "\"A raso\" significa allo stesso livello; per questo bisogna stare attenti ai veicoli delle altre strade.",
+    "fa": "«هم‌سطح» یعنی در یک سطح؛ به همین دلیل باید مراقب وسایل جاده‌های دیگر بود."
+   },
+   "fig": "fig-incrocio-raso",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-025",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l02",
+   "answer": true,
+   "it": "Un incrocio a livelli sfalsati usa rampe, sovrappassi o sottopassi.",
+   "fa": "تقاطع غیرهم‌سطح از رمپ، روگذر یا زیرگذر استفاده می‌کند.",
+   "why": {
+    "it": "Le strade sono ad altezze diverse e si collegano con queste opere.",
+    "fa": "جاده‌ها در ارتفاع‌های مختلف‌اند و با این سازه‌ها به هم وصل می‌شوند."
+   },
+   "fig": "fig-incrocio-livelli",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-026",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l02",
+   "answer": false,
+   "it": "Negli incroci a livelli sfalsati non valgono i limiti generali di velocità.",
+   "fa": "در تقاطع‌های غیرهم‌سطح محدودیت‌های عمومی سرعت اعمال نمی‌شود.",
+   "why": {
+    "it": "I limiti generali di velocità valgono anche lì.",
+    "fa": "محدودیت‌های عمومی سرعت آن‌جا هم برقرار است."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-027",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l02",
+   "answer": true,
+   "it": "Negli incroci a livelli sfalsati i veicoli non si incrociano direttamente.",
+   "fa": "در تقاطع‌های غیرهم‌سطح، وسایل نقلیه مستقیماً از جلوی هم عبور نمی‌کنند.",
+   "why": {
+    "it": "Per questo la circolazione è più scorrevole.",
+    "fa": "به همین دلیل ترافیک روان‌تر است."
+   },
+   "fig": "fig-incrocio-livelli",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-028",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l03",
+   "answer": true,
+   "it": "In una zona a traffico limitato l'accesso può essere limitato a certi orari o giorni.",
+   "fa": "در منطقه با تردد محدود، ورود می‌تواند به ساعت‌ها یا روزهای خاصی محدود باشد.",
+   "why": {
+    "it": "Nella ZTL i limiti riguardano orari, giorni o categorie di utenti e veicoli.",
+    "fa": "در ZTL محدودیت‌ها مربوط به ساعت‌ها، روزها یا دسته‌های افراد و وسایل است."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-029",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l03",
+   "answer": false,
+   "it": "La zona a traffico limitato è sempre vietata a tutti i veicoli a motore.",
+   "fa": "منطقه با تردد محدود همیشه برای همه وسایل موتوری ممنوع است.",
+   "why": {
+    "it": "Non sempre: dipende dagli orari e dalle categorie indicate dai segnali.",
+    "fa": "نه همیشه: بستگی به ساعت‌ها و دسته‌هایی دارد که تابلوها نشان می‌دهند."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-030",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l03",
+   "answer": true,
+   "it": "Nell'area pedonale possono circolare le biciclette.",
+   "fa": "دوچرخه‌ها می‌توانند در منطقه عابر پیاده تردد کنند.",
+   "why": {
+    "it": "Oltre ai pedoni, nell'area pedonale sono ammesse le biciclette.",
+    "fa": "علاوه بر عابران، دوچرخه‌ها هم در منطقه عابر پیاده مجازند."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-031",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l03",
+   "answer": true,
+   "it": "Nell'area pedonale può entrare un'ambulanza con sirena e luce blu lampeggiante accese.",
+   "fa": "آمبولانس با آژیر و چراغ گردان آبی روشن می‌تواند وارد منطقه عابر پیاده شود.",
+   "why": {
+    "it": "I veicoli di emergenza in servizio, con sirena e luce blu, sono ammessi.",
+    "fa": "وسایل امدادی در حال مأموریت، با آژیر و چراغ آبی، مجازند."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-032",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l03",
+   "answer": false,
+   "it": "Nell'area pedonale possono circolare tutti i veicoli, purché a passo d'uomo.",
+   "fa": "همه وسایل نقلیه می‌توانند در منطقه عابر پیاده تردد کنند، به شرط حرکت با سرعت قدم زدن.",
+   "why": {
+    "it": "Possono entrare solo bici, veicoli per persone con disabilità, emergenza e le categorie autorizzate dai segnali.",
+    "fa": "فقط دوچرخه، خودروی افراد دارای معلولیت، امدادی و دسته‌هایی که تابلوها اجازه داده‌اند می‌توانند وارد شوند."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-033",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l03",
+   "answer": true,
+   "it": "Davanti a un passo carrabile la fermata è consentita.",
+   "fa": "جلوی ورودی خودرو، توقف کوتاه مجاز است.",
+   "why": {
+    "it": "Ci si può fermare brevemente, ma non sostare.",
+    "fa": "می‌توان کوتاه توقف کرد، اما نمی‌توان پارک کرد."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-034",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l03",
+   "answer": false,
+   "it": "Il proprietario di un passo carrabile può sostare davanti al proprio passo carrabile.",
+   "fa": "صاحب یک ورودی خودرو می‌تواند جلوی ورودی خودش پارک کند.",
+   "why": {
+    "it": "La sosta davanti al passo carrabile è vietata a tutti, anche al proprietario.",
+    "fa": "پارک جلوی ورودی خودرو برای همه ممنوع است، حتی برای صاحب آن."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-035",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l03",
+   "answer": true,
+   "it": "Il segnale di passo carrabile deve indicare l'ente e il numero di autorizzazione.",
+   "fa": "تابلوی ورودی خودرو باید نام نهاد صادرکننده و شماره مجوز را نشان دهد.",
+   "why": {
+    "it": "Senza questi dati il segnale non è valido.",
+    "fa": "بدون این اطلاعات تابلو معتبر نیست."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-036",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l03",
+   "answer": true,
+   "it": "Il passaggio a livello è un attraversamento a raso tra una strada e una ferrovia.",
+   "fa": "تقاطع با راه‌آهن محل عبور هم‌سطح جاده از روی خط آهن است.",
+   "why": {
+    "it": "Strada e binari si incrociano allo stesso livello.",
+    "fa": "جاده و ریل در یک سطح به هم می‌رسند."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-037",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l03",
+   "answer": true,
+   "it": "Un passaggio a livello può avere barriere, luci rosse e una campana.",
+   "fa": "تقاطع با راه‌آهن ممکن است راه‌بند، چراغ قرمز و زنگ هشدار داشته باشد.",
+   "why": {
+    "it": "Può avere anche semibarriere, pannelli distanziometrici e la croce di S. Andrea.",
+    "fa": "همچنین ممکن است نیمه‌راه‌بند، تابلوهای فاصله و صلیب سنت اندرو داشته باشد."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-038",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l03",
+   "answer": false,
+   "it": "Sulla strada extraurbana principale il limite generale di velocità è 130 km/h.",
+   "fa": "محدودیت عمومی سرعت در جاده اصلی برون‌شهری ۱۳۰ کیلومتر در ساعت است.",
+   "why": {
+    "it": "Sulle extraurbane principali il limite è 110 km/h; 130 km/h vale in autostrada.",
+    "fa": "در جاده اصلی برون‌شهری محدودیت ۱۱۰ کیلومتر است؛ ۱۳۰ کیلومتر مربوط به آزادراه است."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-039",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l03",
+   "answer": false,
+   "it": "Sulle strade extraurbane principali possono circolare i ciclomotori.",
+   "fa": "موتورهای سبک می‌توانند در جاده‌های اصلی برون‌شهری تردد کنند.",
+   "why": {
+    "it": "Biciclette, ciclomotori e quadricicli leggeri non possono entrarci.",
+    "fa": "دوچرخه، موتور سبک و چهارچرخه سبک نمی‌توانند وارد آن شوند."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-040",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l03",
+   "answer": true,
+   "it": "Sulla strada extraurbana principale ogni carreggiata ha almeno due corsie di marcia.",
+   "fa": "در جاده اصلی برون‌شهری هر سواره‌رو دست‌کم دو خط حرکت دارد.",
+   "why": {
+    "it": "Le carreggiate sono indipendenti o separate da spartitraffico, con almeno due corsie ciascuna.",
+    "fa": "سواره‌روها مستقل یا با جداکننده جدا شده‌اند و هر کدام دست‌کم دو خط دارند."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-041",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l03",
+   "answer": false,
+   "it": "Sulla strada extraurbana principale ci sono incroci a raso.",
+   "fa": "در جاده اصلی برون‌شهری تقاطع هم‌سطح وجود دارد.",
+   "why": {
+    "it": "Ci sono solo incroci a livelli sfalsati.",
+    "fa": "فقط تقاطع‌های غیرهم‌سطح وجود دارد."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-042",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l03",
+   "answer": false,
+   "it": "Sulla strada extraurbana principale non ci sono curve né dossi.",
+   "fa": "در جاده اصلی برون‌شهری هیچ پیچ یا برآمدگی‌ای وجود ندارد.",
+   "why": {
+    "it": "Può avere curve e dossi come le altre strade.",
+    "fa": "مثل جاده‌های دیگر می‌تواند پیچ و برآمدگی داشته باشد."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-043",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l03",
+   "answer": false,
+   "it": "Sulle strade extraurbane principali i cartelli di indicazione sono verdi.",
+   "fa": "تابلوهای راهنما در جاده‌های اصلی برون‌شهری سبزند.",
+   "why": {
+    "it": "Sono blu; i cartelli verdi si trovano in autostrada.",
+    "fa": "آبی‌اند؛ تابلوهای سبز در آزادراه هستند."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-044",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l04",
+   "answer": true,
+   "it": "In autostrada ogni carreggiata ha almeno due corsie di marcia e una corsia di emergenza.",
+   "fa": "در آزادراه هر سواره‌رو دست‌کم دو خط حرکت و یک خط اضطراری دارد.",
+   "why": {
+    "it": "La corsia di emergenza è una delle differenze rispetto all'extraurbana principale.",
+    "fa": "خط اضطراری یکی از تفاوت‌های آزادراه با جاده اصلی برون‌شهری است."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-045",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l04",
+   "answer": true,
+   "it": "In autostrada i cartelli di indicazione sono verdi.",
+   "fa": "در آزادراه تابلوهای راهنما سبزند.",
+   "why": {
+    "it": "Verde in autostrada, blu sulle strade extraurbane.",
+    "fa": "سبز در آزادراه، آبی در جاده‌های برون‌شهری."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-046",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l04",
+   "answer": true,
+   "it": "L'autostrada è recintata ai lati e non ha accessi privati.",
+   "fa": "آزادراه در دو طرف حصار دارد و ورودی خصوصی ندارد.",
+   "why": {
+    "it": "Si entra e si esce solo dagli svincoli, con corsie di accelerazione e decelerazione.",
+    "fa": "ورود و خروج فقط از تقاطع‌های مخصوص و با خط شتاب و کاهش سرعت است."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-047",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l04",
+   "answer": false,
+   "it": "In autostrada possono circolare i ciclomotori.",
+   "fa": "موتورهای سبک می‌توانند در آزادراه تردد کنند.",
+   "why": {
+    "it": "I ciclomotori sono esclusi dall'autostrada.",
+    "fa": "موتورهای سبک از آزادراه منع شده‌اند."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-048",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l04",
+   "answer": false,
+   "it": "In autostrada possono circolare i motocicli di 125 cm³.",
+   "fa": "موتورسیکلت‌های ۱۲۵ سی‌سی می‌توانند در آزادراه تردد کنند.",
+   "why": {
+    "it": "Sono esclusi i motocicli con cilindrata inferiore a 150 cm³.",
+    "fa": "موتورسیکلت‌های با حجم موتور کمتر از ۱۵۰ سی‌سی منع شده‌اند."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-049",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l04",
+   "answer": false,
+   "it": "In autostrada può circolare un'autovettura che raggiunge al massimo 70 km/h.",
+   "fa": "خودروی سواری‌ای که حداکثر به ۷۰ کیلومتر می‌رسد می‌تواند در آزادراه تردد کند.",
+   "why": {
+    "it": "Sono escluse le autovetture che non raggiungono almeno 80 km/h.",
+    "fa": "خودروهای سواری که دست‌کم به ۸۰ کیلومتر نمی‌رسند منع شده‌اند."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-050",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l04",
+   "answer": true,
+   "it": "In autostrada non può circolare un veicolo con pneumatici consumati.",
+   "fa": "وسیله نقلیه با لاستیک‌های فرسوده اجازه تردد در آزادراه را ندارد.",
+   "why": {
+    "it": "Sono esclusi i veicoli in cattive condizioni di gommatura o di equipaggiamento.",
+    "fa": "وسایل با لاستیک یا تجهیزات در وضعیت بد منع شده‌اند."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-051",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l04",
+   "answer": false,
+   "it": "In autostrada, in caso di guasto grave, si può sostare sulla corsia di emergenza senza limiti di tempo.",
+   "fa": "در آزادراه، در صورت خرابی جدی، می‌توان بدون محدودیت زمانی روی خط اضطراری توقف کرد.",
+   "why": {
+    "it": "Si può sostare per necessità sulla corsia di emergenza, ma al massimo per 3 ore.",
+    "fa": "در صورت ضرورت می‌توان روی خط اضطراری توقف کرد، اما حداکثر ۳ ساعت."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-052",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l04",
+   "answer": false,
+   "it": "Nelle aree di servizio dell'autostrada è permesso chiedere passaggi.",
+   "fa": "در مجتمع‌های خدماتی آزادراه درخواست سوار شدن (اتواستاپ) مجاز است.",
+   "why": {
+    "it": "Chiedere o dare passaggi è vietato in autostrada, comprese le aree di servizio.",
+    "fa": "درخواست سوار شدن یا سوار کردن دیگران در آزادراه، از جمله مجتمع‌های خدماتی، ممنوع است."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-053",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l04",
+   "answer": true,
+   "it": "In autostrada è vietato trainare un veicolo in avaria.",
+   "fa": "در آزادراه یدک‌کشی وسیله نقلیه خراب ممنوع است.",
+   "why": {
+    "it": "In autostrada non si possono trainare altri veicoli; sono ammessi solo i rimorchi.",
+    "fa": "در آزادراه نمی‌توان وسایل دیگر را یدک کشید؛ فقط کشیدن تریلر مجاز است."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-054",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l04",
+   "answer": false,
+   "it": "Nelle aree di servizio dell'autostrada è obbligatorio usare gli abbaglianti.",
+   "fa": "در مجتمع‌های خدماتی آزادراه استفاده از نور بالا اجباری است.",
+   "why": {
+    "it": "Al contrario: gli abbaglianti sono vietati nelle aree di servizio e nei tratti illuminati.",
+    "fa": "برعکس: نور بالا در مجتمع‌های خدماتی و بخش‌های روشن ممنوع است."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-055",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l04",
+   "answer": false,
+   "it": "In autostrada si può fare inversione di marcia nei tratti con poco traffico.",
+   "fa": "در آزادراه در بخش‌های کم‌ترافیک می‌توان دور زد.",
+   "why": {
+    "it": "L'inversione di marcia in autostrada è sempre vietata.",
+    "fa": "دور زدن در آزادراه همیشه ممنوع است."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-056",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l04",
+   "answer": true,
+   "it": "Su una strada a 4 corsie a doppio senso le corsie centrali servono di norma per il sorpasso.",
+   "fa": "در جاده ۴ خطه دوطرفه، خط‌های وسط معمولاً برای سبقت‌اند.",
+   "why": {
+    "it": "Le corsie laterali sono per la marcia normale, quelle centrali per sorpassare.",
+    "fa": "خط‌های کناری برای حرکت عادی و خط‌های وسط برای سبقت‌اند."
+   },
+   "fig": "fig-4-corsie",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-057",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l04",
+   "answer": false,
+   "it": "Su una strada a 4 corsie a doppio senso è permessa la svolta a sinistra.",
+   "fa": "در جاده ۴ خطه دوطرفه گردش به چپ مجاز است.",
+   "why": {
+    "it": "Sono vietate la svolta a sinistra, la retromarcia e l'inversione di marcia.",
+    "fa": "گردش به چپ، دنده‌عقب و دور زدن ممنوع است."
+   },
+   "fig": "fig-4-corsie",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-058",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l04",
+   "answer": true,
+   "it": "Su una strada a 6 corsie a doppio senso il sorpasso è permesso anche in curva.",
+   "fa": "در جاده ۶ خطه دوطرفه سبقت حتی در پیچ هم مجاز است.",
+   "why": {
+    "it": "Con almeno due corsie per senso di marcia si può sorpassare anche sui dossi e in curva.",
+    "fa": "با دست‌کم دو خط در هر جهت، سبقت حتی روی برآمدگی و در پیچ مجاز است."
+   },
+   "fig": "fig-6-corsie",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-059",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l04",
+   "answer": false,
+   "it": "Su una strada a 6 corsie si viaggia sempre per file parallele, anche con poco traffico.",
+   "fa": "در جاده ۶ خطه همیشه در ردیف‌های موازی حرکت می‌شود، حتی با ترافیک کم.",
+   "why": {
+    "it": "Le file parallele sono ammesse solo con traffico intenso.",
+    "fa": "حرکت در ردیف‌های موازی فقط در ترافیک سنگین مجاز است."
+   },
+   "fig": "fig-6-corsie",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-060",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l05",
+   "answer": true,
+   "it": "Su una strada a 3 carreggiate le carreggiate laterali sono di norma a senso unico.",
+   "fa": "در جاده‌ای با ۳ سواره‌رو، سواره‌روهای کناری معمولاً یک‌طرفه‌اند.",
+   "why": {
+    "it": "La carreggiata centrale è a doppio senso, quelle laterali a senso unico.",
+    "fa": "سواره‌روی میانی دوطرفه و سواره‌روهای کناری یک‌طرفه‌اند."
+   },
+   "fig": "fig-3-carreggiate",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-061",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l05",
+   "answer": false,
+   "it": "Sulla carreggiata centrale di una strada a 3 carreggiate è permessa l'inversione di marcia.",
+   "fa": "در سواره‌روی میانیِ جاده سه‌سواره‌رو، دور زدن مجاز است.",
+   "why": {
+    "it": "In tutte le carreggiate sono vietate svolta a sinistra, retromarcia e inversione.",
+    "fa": "در همه سواره‌روها گردش به چپ، دنده‌عقب و دور زدن ممنوع است."
+   },
+   "fig": "fig-3-carreggiate",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-062",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l05",
+   "answer": false,
+   "it": "Il passeggino per bambini è un veicolo.",
+   "fa": "کالسکه بچه وسیله نقلیه است.",
+   "why": {
+    "it": "Le macchine per bambini e le sedie a rotelle non sono considerate veicoli.",
+    "fa": "وسایل مخصوص کودکان و ویلچرها وسیله نقلیه به حساب نمی‌آیند."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-063",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l05",
+   "answer": false,
+   "it": "Le biciclette appartengono alla categoria dei ciclomotori.",
+   "fa": "دوچرخه‌ها در دسته موتورهای سبک قرار دارند.",
+   "why": {
+    "it": "Le biciclette sono velocipedi; i ciclomotori hanno un motore.",
+    "fa": "دوچرخه‌ها جزء وسایل پایی‌اند؛ موتورهای سبک موتور دارند."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-064",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l05",
+   "answer": true,
+   "it": "Gli autobus sono autoveicoli.",
+   "fa": "اتوبوس‌ها جزء خودروها (autoveicoli) هستند.",
+   "why": {
+    "it": "Tra gli autoveicoli ci sono autovetture, autobus, autocarri, autotreni e altri.",
+    "fa": "خودروها شامل سواری، اتوبوس، کامیون، کامیون با تریلر و غیره هستند."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-065",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l05",
+   "answer": false,
+   "it": "Il ciclomotore è un tipo di motociclo.",
+   "fa": "موتور سبک نوعی موتورسیکلت است.",
+   "why": {
+    "it": "I ciclomotori sono una categoria a parte: fino a 50 cm³ e 45 km/h.",
+    "fa": "موتورهای سبک دسته جداگانه‌ای‌اند: تا ۵۰ سی‌سی و ۴۵ کیلومتر."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-066",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l05",
+   "answer": false,
+   "it": "Il ciclomotore può raggiungere in piano una velocità massima di 60 km/h.",
+   "fa": "موتور سبک می‌تواند در جاده صاف به حداکثر سرعت ۶۰ کیلومتر برسد.",
+   "why": {
+    "it": "La velocità massima del ciclomotore in piano è 45 km/h.",
+    "fa": "حداکثر سرعت موتور سبک در جاده صاف ۴۵ کیلومتر است."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-067",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l05",
+   "answer": true,
+   "it": "Il ciclomotore può avere il cambio automatico.",
+   "fa": "موتور سبک می‌تواند دنده اتوماتیک داشته باشد.",
+   "why": {
+    "it": "Sia ciclomotori sia motocicli possono averlo.",
+    "fa": "هم موتور سبک و هم موتورسیکلت می‌توانند دنده اتوماتیک داشته باشند."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-068",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l05",
+   "answer": true,
+   "it": "Il motociclo ha due ruote e una cilindrata superiore a 50 cm³.",
+   "fa": "موتورسیکلت دو چرخ و حجم موتوری بیش از ۵۰ سی‌سی دارد.",
+   "why": {
+    "it": "Oltre i 50 cm³ non è più un ciclomotore.",
+    "fa": "بیش از ۵۰ سی‌سی، دیگر موتور سبک نیست."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-069",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l05",
+   "answer": false,
+   "it": "I motocicli devono fare la revisione ogni anno.",
+   "fa": "موتورسیکلت‌ها باید هر سال معاینه فنی شوند.",
+   "why": {
+    "it": "La prima revisione è 4 anni dopo la prima immatricolazione, poi ogni 2 anni.",
+    "fa": "اولین معاینه فنی ۴ سال پس از اولین شماره‌گذاری است و بعد هر ۲ سال."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-070",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l05",
+   "answer": false,
+   "it": "I tricicli a motore si possono guidare senza patente.",
+   "fa": "سه‌چرخه‌های موتوری را می‌توان بدون گواهینامه راند.",
+   "why": {
+    "it": "Per guidare un triciclo a motore serve la patente.",
+    "fa": "برای راندن سه‌چرخه موتوری گواهینامه لازم است."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-071",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l05",
+   "answer": false,
+   "it": "Una moto con sidecar è un triciclo a motore.",
+   "fa": "موتورسیکلت سایدکاردار، سه‌چرخه موتوری است.",
+   "why": {
+    "it": "La moto con sidecar (motocarrozzetta) ha ruote non simmetriche; il triciclo le ha simmetriche.",
+    "fa": "موتور سایدکاردار (motocarrozzetta) چرخ‌های نامتقارن دارد؛ سه‌چرخه چرخ‌های متقارن دارد."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-072",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l06",
+   "answer": false,
+   "it": "Per guidare un quadriciclo non leggero basta la patente AM a 14 anni.",
+   "fa": "برای راندن چهارچرخه غیرسبک، گواهینامه AM در ۱۴ سالگی کافی است.",
+   "why": {
+    "it": "Servono di norma 16 anni e la patente B1; la patente AM a 14 anni vale per i quadricicli leggeri.",
+    "fa": "معمولاً ۱۶ سال سن و گواهینامه B1 لازم است؛ گواهینامه AM در ۱۴ سالگی برای چهارچرخه‌های سبک است."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-073",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l06",
+   "answer": true,
+   "it": "I quadricicli leggeri, per la circolazione, sono considerati come i ciclomotori.",
+   "fa": "چهارچرخه‌های سبک از نظر تردد مثل موتور سبک در نظر گرفته می‌شوند.",
+   "why": {
+    "it": "Per questo si possono guidare a 14 anni con la patente AM.",
+    "fa": "به همین دلیل از ۱۴ سالگی با گواهینامه AM رانده می‌شوند."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-074",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l06",
+   "answer": true,
+   "it": "Su un quadriciclo con carrozzeria aperta (quad) bisogna indossare il casco.",
+   "fa": "روی چهارچرخه با بدنه باز (کواد) باید کلاه ایمنی گذاشت.",
+   "why": {
+    "it": "Senza carrozzeria chiusa il casco è obbligatorio.",
+    "fa": "بدون بدنه بسته، کلاه ایمنی اجباری است."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-075",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l06",
+   "answer": false,
+   "it": "I quadricicli leggeri non devono fare la revisione.",
+   "fa": "چهارچرخه‌های سبک نیازی به معاینه فنی ندارند.",
+   "why": {
+    "it": "Tutti i quadricicli, leggeri o no, sono soggetti a revisione periodica.",
+    "fa": "همه چهارچرخه‌ها، سبک یا غیرسبک، معاینه فنی دوره‌ای دارند."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-076",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l06",
+   "answer": false,
+   "it": "È permesso sostituire il motore di un quadriciclo per renderlo più veloce.",
+   "fa": "تعویض موتور چهارچرخه برای سریع‌تر کردن آن مجاز است.",
+   "why": {
+    "it": "È espressamente vietato modificare o sostituire il motore per aumentare velocità o cilindrata.",
+    "fa": "تغییر یا تعویض موتور برای افزایش سرعت یا حجم موتور صراحتاً ممنوع است."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-077",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l06",
+   "answer": false,
+   "it": "L'autovettura può trasportare fino a dodici persone, compreso il conducente.",
+   "fa": "سواری می‌تواند تا دوازده نفر را با احتساب راننده حمل کند.",
+   "why": {
+    "it": "Al massimo nove persone, compreso il conducente; oltre è un autobus.",
+    "fa": "حداکثر نه نفر با احتساب راننده؛ بیشتر از آن اتوبوس است."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-078",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l06",
+   "answer": false,
+   "it": "Un autocarro è un'autovettura destinata al trasporto di merci.",
+   "fa": "کامیون نوعی سواری است که برای حمل بار در نظر گرفته شده است.",
+   "why": {
+    "it": "L'autocarro è un autoveicolo per le merci, non un'autovettura.",
+    "fa": "کامیون خودروی باری است، نه سواری."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-079",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l06",
+   "answer": true,
+   "it": "Un'autovettura può trainare un rimorchio.",
+   "fa": "سواری می‌تواند تریلر بکشد.",
+   "why": {
+    "it": "Le autovetture possono trainare carrelli appendice e rimorchi.",
+    "fa": "سواری‌ها می‌توانند یدک کوچک و تریلر بکشند."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-080",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l06",
+   "answer": false,
+   "it": "Durante il viaggio in autocaravan i passeggeri possono stare in piedi.",
+   "fa": "در حین حرکت کمپر، مسافران می‌توانند ایستاده باشند.",
+   "why": {
+    "it": "Non si può viaggiare in piedi e bisogna allacciare la cintura.",
+    "fa": "نمی‌توان ایستاده سفر کرد و باید کمربند بست."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-081",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l06",
+   "answer": true,
+   "it": "Il caravan (roulotte) è un rimorchio.",
+   "fa": "کاروان (roulotte) نوعی تریلر است.",
+   "why": {
+    "it": "L'autocaravan invece è un autoveicolo.",
+    "fa": "اما کمپر خودرو است."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-082",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l06",
+   "answer": false,
+   "it": "Il caravan può essere usato come alloggio anche durante la marcia.",
+   "fa": "از کاروان می‌توان حتی در حین حرکت برای اقامت استفاده کرد.",
+   "why": {
+    "it": "Il caravan si usa come alloggio solo quando è fermo.",
+    "fa": "کاروان فقط وقتی متوقف است برای اقامت استفاده می‌شود."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-083",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l07",
+   "answer": false,
+   "it": "I rimorchi leggeri hanno una massa massima a pieno carico fino a 1.500 kg.",
+   "fa": "وزن کل تریلرهای سبک با بار کامل تا ۱۵۰۰ کیلوگرم است.",
+   "why": {
+    "it": "Il limite dei rimorchi leggeri è 750 kg a pieno carico.",
+    "fa": "حد تریلرهای سبک ۷۵۰ کیلوگرم با بار کامل است."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-084",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l07",
+   "answer": false,
+   "it": "I rimorchi sono muniti di silenziatore.",
+   "fa": "تریلرها صداخفه‌کن دارند.",
+   "why": {
+    "it": "I rimorchi non hanno motore, quindi non hanno silenziatore. Hanno però l'impianto frenante.",
+    "fa": "تریلرها موتور ندارند، پس صداخفه‌کن هم ندارند؛ ولی سیستم ترمز دارند."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-085",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l07",
+   "answer": true,
+   "it": "Su una macchina agricola semovente possono viaggiare al massimo tre persone, compreso il conducente.",
+   "fa": "روی ماشین کشاورزی خودران حداکثر سه نفر با احتساب راننده می‌توانند سوار شوند.",
+   "why": {
+    "it": "E nessuno può stare in piedi, nemmeno sul rimorchio.",
+    "fa": "و هیچ‌کس نمی‌تواند ایستاده باشد، حتی روی تریلر."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-086",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l07",
+   "answer": false,
+   "it": "Le macchine agricole possono circolare su strada anche senza essere immatricolate.",
+   "fa": "ماشین‌های کشاورزی حتی بدون شماره‌گذاری می‌توانند در جاده تردد کنند.",
+   "why": {
+    "it": "Possono circolare su strada solo se immatricolate.",
+    "fa": "فقط در صورت شماره‌گذاری می‌توانند در جاده تردد کنند."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-087",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l07",
+   "answer": true,
+   "it": "Le macchine operatrici non eccezionali si possono guidare con la patente B.",
+   "fa": "ماشین‌آلات عملیاتی غیراستثنایی را می‌توان با گواهینامه B راند.",
+   "why": {
+    "it": "Fino a 3,5 t basta la patente B.",
+    "fa": "تا ۳٫۵ تن گواهینامه B کافی است."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-088",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l07",
+   "answer": true,
+   "it": "Il pannello per carichi sporgenti va applicato anche se il carico sporge solo di poco.",
+   "fa": "پلاک بار بیرون‌زده حتی اگر بار فقط کمی بیرون بزند باید نصب شود.",
+   "why": {
+    "it": "Va applicato in ogni caso in cui il carico sporge dietro.",
+    "fa": "در هر حالتی که بار از عقب بیرون بزند باید نصب شود."
+   },
+   "fig": "pan-carichi-sporgenti",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-089",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l07",
+   "answer": false,
+   "it": "Il carico può sporgere dietro fino a metà della lunghezza del veicolo.",
+   "fa": "بار می‌تواند تا نصف طول وسیله از عقب بیرون بزند.",
+   "why": {
+    "it": "Al massimo 3/10 della lunghezza del veicolo.",
+    "fa": "حداکثر ۳/۱۰ طول وسیله."
+   },
+   "fig": "pan-carichi-sporgenti",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-090",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l07",
+   "answer": true,
+   "it": "Se il carico sporge per tutta la larghezza del veicolo, servono due pannelli.",
+   "fa": "اگر بار در تمام عرض وسیله بیرون بزند، دو پلاک لازم است.",
+   "why": {
+    "it": "I due pannelli vanno messi alle due estremità del carico.",
+    "fa": "دو پلاک باید در دو سر بار نصب شوند."
+   },
+   "fig": "pan-carichi-sporgenti",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-091",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l07",
+   "answer": true,
+   "it": "Il pannello per carichi sporgenti si può usare su un veicolo trainato con le luci di emergenza guaste.",
+   "fa": "پلاک بار بیرون‌زده را می‌توان روی وسیله یدک‌شده‌ای که فلاشرهایش خراب است استفاده کرد.",
+   "why": {
+    "it": "In quel caso segnala il veicolo a chi segue.",
+    "fa": "در این حالت، وسیله را به رانندگان پشت سر نشان می‌دهد."
+   },
+   "fig": "pan-carichi-sporgenti",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-092",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l07",
+   "answer": true,
+   "it": "I pannelli per merci pericolose si mettono davanti e dietro il veicolo.",
+   "fa": "پلاک‌های کالای خطرناک جلو و عقب وسیله نصب می‌شوند.",
+   "why": {
+    "it": "Sono arancioni e riportano due numeri.",
+    "fa": "نارنجی‌اند و دو عدد روی آن‌ها نوشته شده است."
+   },
+   "fig": "pan-merci-pericolose",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-093",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l07",
+   "answer": false,
+   "it": "Nel pannello per merci pericolose il numero in alto indica la materia trasportata.",
+   "fa": "در پلاک کالای خطرناک، عدد بالا ماده حمل‌شده را نشان می‌دهد.",
+   "why": {
+    "it": "In alto c'è il tipo di pericolo; in basso la materia trasportata.",
+    "fa": "بالا نوع خطر است؛ پایین ماده حمل‌شده."
+   },
+   "fig": "pan-merci-pericolose",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-094",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l07",
+   "answer": false,
+   "it": "Il pannello a strisce gialle e rosse si applica sul retro delle autovetture.",
+   "fa": "پلاک راه‌راه زرد و قرمز پشت خودروهای سواری نصب می‌شود.",
+   "why": {
+    "it": "Si applica sul retro degli autoveicoli per merci oltre 3,5 t a pieno carico.",
+    "fa": "پشت خودروهای باری بالای ۳٫۵ تن با بار کامل نصب می‌شود."
+   },
+   "fig": "pan-autoveicoli-35t",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-095",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l08",
+   "answer": true,
+   "it": "Il pannello giallo con bordo rosso indica un rimorchio o semirimorchio per merci oltre 3,5 t.",
+   "fa": "پلاک زرد با حاشیه قرمز نشان‌دهنده تریلر یا نیمه‌تریلر باری بالای ۳٫۵ تن است.",
+   "why": {
+    "it": "Quindi indica un autotreno o un autoarticolato.",
+    "fa": "بنابراین کامیون با تریلر یا تریلی را نشان می‌دهد."
+   },
+   "fig": "pan-rimorchi-35t",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-096",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l08",
+   "answer": true,
+   "it": "Gli autocarri oltre 3,5 t devono avere strisce retroriflettenti sui lati e sul retro.",
+   "fa": "کامیون‌های بالای ۳٫۵ تن باید نوار بازتابنده در کناره‌ها و عقب داشته باشند.",
+   "why": {
+    "it": "Le strisce si aggiungono ai pannelli posteriori.",
+    "fa": "این نوارها علاوه بر پلاک‌های عقب‌اند."
+   },
+   "fig": "strisce-retroriflettenti",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-097",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l08",
+   "answer": false,
+   "it": "Le strisce retroriflettenti laterali devono essere rosse.",
+   "fa": "نوارهای بازتابنده کناری باید قرمز باشند.",
+   "why": {
+    "it": "Sui lati sono bianche o gialle; dietro rosse o gialle.",
+    "fa": "در کناره‌ها سفید یا زردند؛ در عقب قرمز یا زرد."
+   },
+   "fig": "strisce-retroriflettenti",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-098",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l08",
+   "answer": false,
+   "it": "Su un veicolo possono esserci fino a quattro dischi di velocità massima.",
+   "fa": "روی یک وسیله می‌تواند تا چهار دیسک حداکثر سرعت باشد.",
+   "why": {
+    "it": "I dischi possono essere al massimo due.",
+    "fa": "حداکثر دو دیسک مجاز است."
+   },
+   "fig": "dischi-velocita",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-099",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l08",
+   "answer": true,
+   "it": "I dischi di velocità massima sono obbligatori sui quadricicli a motore.",
+   "fa": "دیسک‌های حداکثر سرعت روی چهارچرخه‌های موتوری اجباری‌اند.",
+   "why": {
+    "it": "I quadricicli hanno limiti di velocità diversi da quelli generali.",
+    "fa": "چهارچرخه‌ها محدودیت سرعتی متفاوت با محدودیت‌های عمومی دارند."
+   },
+   "fig": "dischi-velocita",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-100",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l08",
+   "answer": false,
+   "it": "Sul retro degli autobus ci deve essere un segnale che indica la velocità minima.",
+   "fa": "پشت اتوبوس‌ها باید علامتی باشد که حداقل سرعت را نشان دهد.",
+   "why": {
+    "it": "I dischi sui veicoli indicano solo le velocità massime.",
+    "fa": "دیسک‌های روی وسایل فقط حداکثر سرعت را نشان می‌دهند."
+   },
+   "fig": "dischi-velocita",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-101",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l08",
+   "answer": true,
+   "it": "È vietato spostare i coni di un cantiere stradale.",
+   "fa": "جابه‌جا کردن مخروط‌های کارگاه جاده‌ای ممنوع است.",
+   "why": {
+    "it": "Togliere o spostare segnali, anche temporanei, crea gravi pericoli.",
+    "fa": "برداشتن یا جابه‌جا کردن علائم، حتی موقت، خطر جدی ایجاد می‌کند."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-102",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l08",
+   "answer": true,
+   "it": "Gettare un mozzicone di sigaretta dal finestrino è pericoloso per chi viaggia su due ruote.",
+   "fa": "انداختن ته‌سیگار از پنجره برای موتورسواران و دوچرخه‌سواران خطرناک است.",
+   "why": {
+    "it": "Inoltre può causare incendi vicino a boschi e aree verdi.",
+    "fa": "همچنین ممکن است نزدیک جنگل و فضای سبز آتش‌سوزی ایجاد کند."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-103",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l08",
+   "answer": true,
+   "it": "Se il veicolo perde carburante, bisogna avvisare subito l'ente proprietario della strada o la polizia.",
+   "fa": "اگر از وسیله سوخت نشت کند، باید فوراً به نهاد مالک جاده یا پلیس خبر داد.",
+   "why": {
+    "it": "E bisogna fare il possibile per evitare pericoli agli altri.",
+    "fa": "و باید هر کاری ممکن است برای جلوگیری از خطر برای دیگران انجام داد."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-104",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l08",
+   "answer": true,
+   "it": "Chi partecipa a gare di velocità non autorizzate su strade pubbliche rischia il carcere.",
+   "fa": "کسی که در مسابقه سرعت بدون مجوز در معابر عمومی شرکت کند، ممکن است به زندان برود.",
+   "why": {
+    "it": "La stessa pena riguarda anche chi scommette su queste gare.",
+    "fa": "همین مجازات شامل کسانی هم می‌شود که روی این مسابقه‌ها شرط می‌بندند."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-105",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l08",
+   "answer": false,
+   "it": "Entrare in strada con le ruote sporche di fango non comporta mai sanzioni.",
+   "fa": "ورود به جاده با چرخ‌های گِلی هرگز جریمه ندارد.",
+   "why": {
+    "it": "Sporcare in modo rilevante la strada può portare a una sanzione amministrativa.",
+    "fa": "کثیف کردن قابل‌توجه جاده می‌تواند جریمه اداری داشته باشد."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-106",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l09",
+   "answer": true,
+   "it": "Procedendo in fila bisogna mantenere la distanza di sicurezza.",
+   "fa": "هنگام حرکت در صف باید فاصله ایمنی را حفظ کرد.",
+   "why": {
+    "it": "Anche in coda non bisogna avvicinarsi troppo al veicolo davanti.",
+    "fa": "حتی در صف نباید بیش از حد به خودروی جلویی نزدیک شد."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-107",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l09",
+   "answer": false,
+   "it": "In coda è opportuno tenere sempre accese le luci di emergenza.",
+   "fa": "در صف ترافیک بهتر است فلاشرها همیشه روشن باشند.",
+   "why": {
+    "it": "Le luci di emergenza non vanno tenute accese per tutta la coda.",
+    "fa": "فلاشرها نباید در تمام مدت صف روشن بمانند."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-108",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l09",
+   "answer": false,
+   "it": "In coda conviene spostarsi tutto a sinistra per lasciare libera una corsia a destra.",
+   "fa": "در صف بهتر است کاملاً به چپ رفت تا یک خط در سمت راست باز شود.",
+   "why": {
+    "it": "Non è una regola: bisogna invece lasciare liberi incroci, passaggi a livello e strisce.",
+    "fa": "چنین قانونی وجود ندارد: در عوض باید تقاطع‌ها، تقاطع‌های راه‌آهن و خط‌کشی‌ها را باز گذاشت."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-109",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l09",
+   "answer": true,
+   "it": "Con traffico intenso bisogna lasciare liberi i binari del tram.",
+   "fa": "در ترافیک سنگین باید ریل‌های تراموا را باز گذاشت.",
+   "why": {
+    "it": "Vanno lasciati liberi anche passaggi a livello, incroci e attraversamenti.",
+    "fa": "تقاطع‌های راه‌آهن، تقاطع‌ها و گذرگاه‌ها هم باید باز بمانند."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-110",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l09",
+   "answer": true,
+   "it": "In coda conviene guardare anche lontano, non solo il veicolo davanti.",
+   "fa": "در صف بهتر است دورتر را هم نگاه کرد، نه فقط خودروی جلویی را.",
+   "why": {
+    "it": "Così si capisce in anticipo come cambia il traffico.",
+    "fa": "این‌طور می‌توان زودتر فهمید ترافیک چگونه تغییر می‌کند."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-111",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l09",
+   "answer": true,
+   "it": "In un centro abitato la precedenza agli incroci può cambiare spesso.",
+   "fa": "در محدوده شهری، حق تقدم در تقاطع‌ها ممکن است مرتب تغییر کند.",
+   "why": {
+    "it": "Per questo serve più attenzione in città.",
+    "fa": "به همین دلیل در شهر دقت بیشتری لازم است."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-112",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l09",
+   "answer": true,
+   "it": "Bisogna essere prudenti anche quando gli altri devono darci la precedenza.",
+   "fa": "حتی وقتی دیگران باید به ما حق تقدم بدهند، باید محتاط بود.",
+   "why": {
+    "it": "Gli altri possono sbagliare: bisogna prevedere i loro errori.",
+    "fa": "دیگران ممکن است اشتباه کنند: باید اشتباهشان را پیش‌بینی کرد."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-113",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l09",
+   "answer": true,
+   "it": "Bisogna rispettare gli agenti del traffico anche se non sono in divisa.",
+   "fa": "باید به مأموران راهنمایی احترام گذاشت، حتی اگر لباس فرم نداشته باشند.",
+   "why": {
+    "it": "E bisogna collaborare con loro.",
+    "fa": "و باید با آن‌ها همکاری کرد."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-114",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l09",
+   "answer": true,
+   "it": "Sul brecciolino conviene andare piano.",
+   "fa": "روی سنگریزه بهتر است آهسته رانندگی کرد.",
+   "why": {
+    "it": "Si evita di sbandare e di lanciare sassolini contro gli altri.",
+    "fa": "این‌طور از لیز خوردن و پرتاب سنگریزه به سمت دیگران جلوگیری می‌شود."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-115",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l10",
+   "answer": true,
+   "it": "Davanti a un pedone con bastone bianco che sta per attraversare bisogna fermarsi, anche fuori dalle strisce.",
+   "fa": "جلوی عابری با عصای سفید که می‌خواهد از خیابان رد شود باید ایستاد، حتی بیرون از خط‌کشی.",
+   "why": {
+    "it": "Il bastone bianco indica una persona non vedente: va sempre data la precedenza.",
+    "fa": "عصای سفید نشانه فرد نابیناست: همیشه باید به او حق تقدم داد."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-116",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l10",
+   "answer": false,
+   "it": "Per avvisare un pedone non vedente conviene suonare il clacson.",
+   "fa": "برای آگاه کردن عابر نابینا بهتر است بوق زد.",
+   "why": {
+    "it": "Il clacson e le frenate brusche possono spaventarlo: bisogna fermarsi con calma.",
+    "fa": "بوق و ترمز ناگهانی ممکن است او را بترساند: باید با آرامش ایستاد."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-117",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l10",
+   "answer": false,
+   "it": "Il bastone bianco e rosso indica una persona anziana.",
+   "fa": "عصای سفید و قرمز نشان‌دهنده فرد سالمند است.",
+   "why": {
+    "it": "Indica una persona sorda e cieca; il bastone solo bianco indica una persona cieca.",
+    "fa": "نشان‌دهنده فرد ناشنوا و نابیناست؛ عصای فقط سفید نشانه فرد نابیناست."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-118",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l10",
+   "answer": true,
+   "it": "Gli anziani possono fermarsi all'improvviso in mezzo alla carreggiata.",
+   "fa": "سالمندان ممکن است ناگهان وسط سواره‌رو بایستند.",
+   "why": {
+    "it": "Vedono e sentono meno bene e reagiscono più lentamente.",
+    "fa": "ضعیف‌تر می‌بینند و می‌شنوند و کندتر واکنش نشان می‌دهند."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-119",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l10",
+   "answer": true,
+   "it": "I bambini possono sbucare all'improvviso tra le auto parcheggiate.",
+   "fa": "کودکان ممکن است ناگهان از بین خودروهای پارک‌شده بیرون بیایند.",
+   "why": {
+    "it": "Le auto in sosta li nascondono: bisogna essere pronti a frenare.",
+    "fa": "خودروهای پارک‌شده آن‌ها را پنهان می‌کنند: باید آماده ترمز بود."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-120",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l10",
+   "answer": false,
+   "it": "I ciclisti si devono sorpassare senza superare i 30 km/h.",
+   "fa": "از دوچرخه‌سواران باید با سرعتی کمتر از ۳۰ کیلومتر سبقت گرفت.",
+   "why": {
+    "it": "Non esiste questa regola: bisogna lasciare un'adeguata distanza laterale (almeno 1,5 m dove possibile).",
+    "fa": "چنین قانونی وجود ندارد: باید فاصله جانبی کافی گذاشت (دست‌کم ۱٫۵ متر هر جا ممکن است)."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-121",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l10",
+   "answer": true,
+   "it": "Fuori dai centri abitati, prima di sorpassare un ciclista, conviene suonare il clacson.",
+   "fa": "بیرون از شهر، پیش از سبقت از دوچرخه‌سوار، بهتر است بوق زد.",
+   "why": {
+    "it": "Lo avvisa del sorpasso.",
+    "fa": "او را از سبقت آگاه می‌کند."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-122",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l10",
+   "answer": true,
+   "it": "I montanti dell'auto possono nascondere un ciclista o un pedone.",
+   "fa": "ستون‌های بدنه خودرو ممکن است دوچرخه‌سوار یا عابر را پنهان کنند.",
+   "why": {
+    "it": "Riducono la visibilità: bisogna muovere lo sguardo e controllare bene.",
+    "fa": "دید را کم می‌کنند: باید سر و نگاه را حرکت داد و خوب نگاه کرد."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-123",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l10",
+   "answer": true,
+   "it": "Prima di aprire la portiera bisogna controllare che non arrivino ciclisti o motociclisti.",
+   "fa": "پیش از باز کردن در خودرو باید مطمئن شد دوچرخه‌سوار یا موتورسواری نمی‌آید.",
+   "why": {
+    "it": "Una portiera aperta all'improvviso è molto pericolosa per chi va su due ruote.",
+    "fa": "دری که ناگهان باز شود برای موتورسواران و دوچرخه‌سواران بسیار خطرناک است."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-124",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l10",
+   "answer": true,
+   "it": "Quando il semaforo diventa verde bisogna aspettare che i pedoni abbiano finito di attraversare.",
+   "fa": "وقتی چراغ سبز می‌شود، باید صبر کرد تا عابران عبورشان را تمام کنند.",
+   "why": {
+    "it": "Solo dopo si può impegnare l'incrocio.",
+    "fa": "فقط بعد از آن می‌توان وارد تقاطع شد."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-125",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l10",
+   "answer": false,
+   "it": "Si può sostare nei posteggi riservati ai taxi per pochi minuti.",
+   "fa": "می‌توان چند دقیقه در جای پارک مخصوص تاکسی پارک کرد.",
+   "why": {
+    "it": "Nei posteggi riservati ai taxi la sosta è vietata.",
+    "fa": "پارک در جای مخصوص تاکسی ممنوع است."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-126",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l10",
+   "answer": false,
+   "it": "Se la carreggiata è bloccata dal traffico, il motociclista può circolare sul marciapiede.",
+   "fa": "اگر سواره‌رو به خاطر ترافیک بسته باشد، موتورسوار می‌تواند در پیاده‌رو حرکت کند.",
+   "why": {
+    "it": "Il marciapiede è vietato ai motocicli, anche con la carreggiata bloccata.",
+    "fa": "حرکت موتورسیکلت در پیاده‌رو ممنوع است، حتی وقتی سواره‌رو بسته است."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-127",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l10",
+   "answer": false,
+   "it": "Il motociclista può fare lo slalom tra le auto ferme al semaforo.",
+   "fa": "موتورسوار می‌تواند بین خودروهای ایستاده پشت چراغ لایی بکشد.",
+   "why": {
+    "it": "Lo slalom tra i veicoli fermi è vietato.",
+    "fa": "لایی کشیدن بین وسایل متوقف ممنوع است."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s01-128",
+   "topic": 1,
+   "season": 1,
+   "lesson": "s01-l10",
+   "answer": false,
+   "it": "In moto si può portare un animale domestico in una gabbia che sporge fino a 1 metro.",
+   "fa": "با موتور می‌توان حیوان خانگی را در قفسی حمل کرد که تا ۱ متر بیرون بزند.",
+   "why": {
+    "it": "La gabbia può sporgere al massimo 50 centimetri.",
+    "fa": "قفس حداکثر ۵۰ سانتی‌متر می‌تواند بیرون بزند."
+   },
+   "source": "original",
+   "status": "active"
+  }
+ ]
+}

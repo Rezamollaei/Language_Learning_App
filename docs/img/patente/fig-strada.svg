@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 210">
+<rect x="0" y="10" width="400" height="24" fill="#b8574a"/>
+<rect x="0" y="34" width="400" height="30" fill="#d4d4d4"/><rect x="0" y="62" width="400" height="3" fill="#8a8a8a"/>
+<rect x="0" y="65" width="400" height="110" fill="#4a4a4a"/>
+<rect x="0" y="70" width="400" height="3" fill="#fff"/><rect x="0" y="167" width="400" height="3" fill="#fff"/>
+<g fill="#fff"><rect x="0" y="118" width="22" height="3"/>
+<rect x="40" y="118" width="22" height="3"/>
+<rect x="80" y="118" width="22" height="3"/>
+<rect x="120" y="118" width="22" height="3"/>
+<rect x="160" y="118" width="22" height="3"/>
+<rect x="200" y="118" width="22" height="3"/>
+<rect x="320" y="118" width="22" height="3"/>
+<rect x="360" y="118" width="22" height="3"/></g>
+<g fill="#fff"><rect x="250" y="76" width="50" height="8"/>
+<rect x="250" y="90" width="50" height="8"/>
+<rect x="250" y="104" width="50" height="8"/>
+<rect x="250" y="118" width="50" height="8"/>
+<rect x="250" y="132" width="50" height="8"/>
+<rect x="250" y="146" width="50" height="8"/>
+<rect x="250" y="158" width="50" height="8"/></g>
+<rect x="0" y="175" width="400" height="25" fill="#c9b48a"/>
+<g><circle cx="25" cy="22" r="11" fill="#fff" stroke="#222" stroke-width="2"/><text x="25" y="27" font-family="Arial,sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#222">1</text></g> <g><circle cx="25" cy="49" r="11" fill="#fff" stroke="#222" stroke-width="2"/><text x="25" y="54" font-family="Arial,sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#222">2</text></g> <g><circle cx="60" cy="96" r="11" fill="#fff" stroke="#222" stroke-width="2"/><text x="60" y="101" font-family="Arial,sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#222">3</text></g> <g><circle cx="150" cy="145" r="11" fill="#fff" stroke="#222" stroke-width="2"/><text x="150" y="150" font-family="Arial,sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#222">4</text></g> <g><circle cx="275" cy="104" r="11" fill="#fff" stroke="#222" stroke-width="2"/><text x="275" y="109" font-family="Arial,sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#222">5</text></g> <g><circle cx="25" cy="188" r="11" fill="#fff" stroke="#222" stroke-width="2"/><text x="25" y="193" font-family="Arial,sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#222">6</text></g>
+</svg>

@@ -4,6 +4,7 @@ import { h, flag, today, speak, langAttrs } from "./util.js";
 import { buildLesson, createPlacement, buildPractice, renderExercise } from "./exercises.js";
 import { T, setUiLang, langName, praise } from "./i18n.js";
 import * as store from "./store.js";
+import { initPatente, showPatente, startPatenteOnboarding } from "./patente/views.js";
 
 const app = document.getElementById("app");
 let data = null;
@@ -122,8 +123,45 @@ function showWelcome() {
         h("p", { class: "muted" }, T("taglineSub")),
         h("div", { class: "level-strip", "aria-hidden": "true" }, LEVEL_IDS.map((id) => h("span", {}, id))),
         h("div", { class: "stack" },
-          btn(T("getStarted"), () => startOnboarding(), "btn primary big"),
+          btn(T("getStarted"), () => showTrackChoice(), "btn primary big"),
           store.accountsEnabled() ? btn(T("haveAccount"), () => showAuth("login"), "btn secondary big") : null)))));
+}
+
+// ---------- Courses: language or Italian driving licence (Patente) ----------
+const langReady = () => Boolean(data?.profile?.target && data.courses?.[data.profile.target]?.placementDone);
+const patenteReady = () => Boolean(data?.patente);
+
+// Open whichever course the learner is following (data.track), or ask them to choose one.
+function enterApp() {
+  if (!data) return showWelcome();
+  if (data.track === "patente") return patenteReady() ? showPatente() : startPatenteOnboarding();
+  if (data.track === "lang") return langReady() ? showHome() : startOnboarding(data.profile.name && data.profile.native ? 2 : 0);
+  // No course chosen yet: new learners, and learners from before the Patente course existed (asked once).
+  if (langReady() || patenteReady() || data.profile.name || store.currentUser()) return showTrackChoice();
+  showWelcome();
+}
+
+function switchTrack(track) {
+  data.track = track;
+  save();
+  enterApp();
+}
+
+function showTrackChoice() {
+  if (!data) data = store.emptyData();
+  setUiLang(data.profile.native || guessUiLang());
+  const prev = langReady() ? "lang" : patenteReady() ? "patente" : null;
+  const back = prev ? () => switchTrack(prev) : !store.currentUser() ? showWelcome : null;
+  const option = (track, icon, label, hint) => h("button", { class: "option tall" + (data.track === track ? " selected" : ""), type: "button", onclick: () => switchTrack(track) },
+    h("span", { class: "option-icon big", "aria-hidden": "true" }, icon), h("span", { class: "option-label" }, label), h("span", { class: "option-hint" }, hint));
+  mount(h("div", { class: "onboard" },
+    h("header", { class: "onboard-top" }, back ? btn("←", back, "icon-btn back-btn", { "aria-label": T("back") }) : null, logo()),
+    h("main", { class: "onboard-body" },
+      h("div", { class: "guide" }, h("span", { class: "guide-face" }, "🦊"),
+        h("div", { class: "guide-bubble" }, h("strong", {}, T("pt_trackTitle")), h("span", {}, T("pt_trackSub")))),
+      h("div", { class: "option-grid two" },
+        option("lang", "🌍", T("pt_trackLang"), T("pt_trackLangSub")),
+        option("patente", "🚗", T("pt_trackPatente"), T("pt_trackPatenteSub"))))));
 }
 
 // ---------- Onboarding ----------
@@ -146,7 +184,7 @@ function placedCourses() {
 function goBack(step) {
   const placed = placedCourses();
   if (step === 0 || (step === 2 && placed.length)) {
-    if (!placed.length) return showWelcome();
+    if (!placed.length) return showTrackChoice();
     if (!placed.includes(data.profile.target)) data.profile.target = placed[0];
     save();
     return showHome();
@@ -251,6 +289,7 @@ function finishPlacement(passed) {
   c.startLevel = startLevel;
   syncCourse(c);
   c.placementDone = true;
+  data.track = "lang";
   save();
   const startUnit = UNITS[c.startUnit];
   mount(h("div", { class: "result-screen" },
@@ -289,13 +328,14 @@ function showAuth(mode = "login", fromOnboarding = false) {
         const { needsConfirmation } = await store.signUp(email.value.trim(), pass.value, name.value.trim());
         if (data) save();
         if (needsConfirmation) { setMsg(T("confirmEmail"), "good"); submit.disabled = false; return; }
-        showHome();
+        enterApp();
       } else {
         await store.signIn(email.value.trim(), pass.value);
         try { data = await store.loadData(); }
         catch (loadErr) { console.error(loadErr); setMsg(T("loadFailed") + (loadErr?.message ? ` (${loadErr.message})` : ""), "bad"); submit.disabled = false; return; }
-        if (!data?.profile?.target || !data.courses?.[data.profile.target]?.placementDone) { data = data || store.emptyData(); startOnboarding(data.profile?.name ? 2 : 0); }
-        else showHome();
+        data = data || store.emptyData();
+        if (data.profile?.native) setUiLang(data.profile.native);
+        enterApp();
       }
     } catch (err) {
       setMsg(friendlyAuthError(err), "bad");
@@ -304,7 +344,7 @@ function showAuth(mode = "login", fromOnboarding = false) {
   } }, isSignup ? name : null, email, pass, msg, submit);
 
   mount(h("div", { class: "auth" },
-    h("header", { class: "welcome-top" }, btn("←", () => (data?.profile?.target && course()?.placementDone ? showHome() : showWelcome()), "icon-btn back-btn", { "aria-label": T("back") }), logo()),
+    h("header", { class: "welcome-top" }, btn("←", () => (langReady() || patenteReady() ? enterApp() : showWelcome()), "icon-btn back-btn", { "aria-label": T("back") }), logo()),
     h("main", { class: "auth-card" },
       h("h1", {}, isSignup ? T("saveProgress") : T("welcomeBack")),
       h("p", { class: "muted" }, isSignup ? T("saveProgressSub") : T("welcomeBackSub")),
@@ -316,8 +356,8 @@ function showAuth(mode = "login", fromOnboarding = false) {
       } }, T("forgot")) : null,
       h("div", { class: "auth-switch" },
         isSignup ? h("span", {}, T("alreadyAccount") + " ", h("button", { class: "link-btn", type: "button", onclick: () => showAuth("login", fromOnboarding) }, T("login")))
-          : h("span", {}, T("newHere") + " ", h("button", { class: "link-btn", type: "button", onclick: () => (data?.profile?.target ? showAuth("signup") : startOnboarding()) }, T("getStarted")))),
-      isSignup && fromOnboarding ? h("button", { class: "btn ghost", type: "button", onclick: () => showHome("learn") }, T("later")) : null)));
+          : h("span", {}, T("newHere") + " ", h("button", { class: "link-btn", type: "button", onclick: () => (langReady() || patenteReady() ? showAuth("signup") : showTrackChoice()) }, T("getStarted")))),
+      isSignup && fromOnboarding ? h("button", { class: "btn ghost", type: "button", onclick: () => enterApp() }, T("later")) : null)));
   (isSignup ? name : email).focus();
 }
 
@@ -334,6 +374,7 @@ function friendlyAuthError(err) {
 function showHome(newTab) {
   if (newTab) tab = newTab;
   if (!data?.profile?.target || !course()?.placementDone) return startOnboarding(data?.profile?.name ? 2 : 0);
+  if (data.track !== "lang") { data.track = "lang"; save(); }
   setUiLang(native());
   refreshDay();
   const main = tab === "learn" ? journeyView() : tab === "practice" ? practiceView() : profileView();
@@ -350,7 +391,8 @@ function topStats() {
   const menu = h("div", { class: "course-menu", hidden: true },
     placedCourses().map((code) => h("button", { type: "button", class: "course-item" + (code === lang() ? " active" : ""), onclick: () => { data.profile.target = code; save(); showHome(); } },
       flag(code, 28), h("span", {}, langName(code)), h("span", { class: "muted small" }, data.courses[code].level || ""))),
-    h("button", { type: "button", class: "course-item add", onclick: () => startOnboarding(2) }, h("span", { class: "plus" }, "+"), h("span", {}, T("addLanguage"))));
+    h("button", { type: "button", class: "course-item add", onclick: () => startOnboarding(2) }, h("span", { class: "plus" }, "+"), h("span", {}, T("addLanguage"))),
+    h("button", { type: "button", class: "course-item", onclick: () => switchTrack("patente") }, h("span", { class: "pt-course-icon", "aria-hidden": "true" }, "🚗"), h("span", {}, T("pt_switchToPatente"))));
   return h("div", { class: "top-stats" },
     h("div", { class: "course-switch" },
       h("button", { class: "stat-chip", type: "button", "aria-label": T("changeLang"), onclick: () => (menu.hidden = !menu.hidden) }, flag(lang(), 30), h("span", { class: "hide-sm" }, langName(lang())), h("span", { class: "caret" }, "▾")),
@@ -481,17 +523,12 @@ function practiceView() {
       })) : null);
 }
 
-function profileView() {
+// Photo, personal info, account settings and log in/out: shared by the language and Patente profiles.
+// `refresh` redraws the profile page that uses them.
+function accountParts(refresh) {
   const p = data.profile;
   const u = store.currentUser();
-  // A drop-down for one of the onboarding answers (why, when, daily goal).
-  const answerSelect = (id) => {
-    const q = ONBOARDING.find((x) => x.id === id);
-    return h("select", { class: "select", onchange: (e) => { p.answers[id] = e.target.value; save(); showHome(); } },
-      p.answers[id] ? null : h("option", { value: "", selected: true, disabled: true }, "—"),
-      q.options.map((o) => h("option", { value: o.value, selected: o.value === p.answers[id] }, `${o.icon} ${T(q.prefix + o.value)}${o.hint ? ` (${o.hint})` : ""}`)));
-  };
-  const setPhoto = (avatar) => { p.avatar = avatar; p.avatarAt = Date.now(); save(); showHome(); };
+  const setPhoto = (avatar) => { p.avatar = avatar; p.avatarAt = Date.now(); save(); refresh(); };
   const fileInput = h("input", { type: "file", accept: "image/*", hidden: true, onchange: async (e) => {
     const file = e.target.files[0];
     if (!file) return;
@@ -510,7 +547,7 @@ function profileView() {
   const saveName = () => {
     const v = nameInput.value.trim();
     if (!v) return nameMsg.set(T("namePh"), "bad");
-    p.name = v; save(); showHome();
+    p.name = v; save(); refresh();
   };
   const emailInput = h("input", { class: "select", type: "email", autocomplete: "email", dir: "ltr", value: u?.email || "" });
   const passInput = h("input", { class: "select", type: "password", minlength: "6", autocomplete: "new-password", dir: "ltr", placeholder: T("newPassword") });
@@ -535,14 +572,9 @@ function profileView() {
     passInput.value = "";
     return T("passwordChanged");
   });
-  const nativeSelect = h("select", { class: "select", onchange: (e) => {
-    p.native = e.target.value;
-    if (!placedCourses().includes(p.target)) { save(); return startOnboarding(2); }
-    save(); showHome();
-  } }, LANGUAGE_CODES.map((c) => h("option", { value: c, selected: c === p.native }, LANGUAGES[c].self)));
-  const totalLessons = UNITS.length * LESSONS_PER_UNIT;
-  return h("div", { class: "panel-page" },
-    h("div", { class: "profile-head" },
+
+  return {
+    head: h("div", { class: "profile-head" },
       h("button", { class: "avatar-btn", type: "button", "aria-label": T(p.avatar ? "changePhoto" : "addPhoto"), onclick: pickPhoto },
         avatarEl("avatar-big"), h("span", { class: "avatar-edit", "aria-hidden": "true" }, "📷")),
       fileInput,
@@ -550,6 +582,46 @@ function profileView() {
         h("div", { class: "photo-actions" },
           btn(T(p.avatar ? "changePhoto" : "addPhoto"), pickPhoto, "btn secondary small"),
           p.avatar ? btn(T("removePhoto"), () => setPhoto(""), "btn ghost small") : null))),
+    personal: [
+      h("div", { class: "card-list" },
+        h("h2", {}, T("personalInfo")),
+        h("label", { class: "field" }, h("span", {}, T("name")),
+          h("div", { class: "field-row" }, nameInput, btn(T("saveChanges"), saveName, "btn secondary small"))),
+        nameMsg),
+      u ? h("div", { class: "card-list" },
+        h("h2", {}, T("account")),
+        h("label", { class: "field" }, h("span", {}, T("email")),
+          h("div", { class: "field-row" }, emailInput, btn(T("changeEmail"), changeEmail, "btn secondary small"))),
+        h("label", { class: "field" }, h("span", {}, T("changePassword")),
+          h("div", { class: "field-row" }, passInput, btn(T("saveChanges"), changePassword, "btn secondary small"))),
+        accountMsg) : null
+    ],
+    buttons: [
+      u ? btn(T("logout"), async () => { await store.signOut(); data = null; showWelcome(); }, "btn secondary")
+        : store.accountsEnabled() ? btn(T("createProfileSave"), () => showAuth("signup"), "btn primary") : null,
+      !u && store.accountsEnabled() ? btn(T("loginExisting"), () => showAuth("login"), "btn ghost") : null
+    ]
+  };
+}
+
+function profileView() {
+  const p = data.profile;
+  const parts = accountParts(() => showHome());
+  // A drop-down for one of the onboarding answers (why, when, daily goal).
+  const answerSelect = (id) => {
+    const q = ONBOARDING.find((x) => x.id === id);
+    return h("select", { class: "select", onchange: (e) => { p.answers[id] = e.target.value; save(); showHome(); } },
+      p.answers[id] ? null : h("option", { value: "", selected: true, disabled: true }, "—"),
+      q.options.map((o) => h("option", { value: o.value, selected: o.value === p.answers[id] }, `${o.icon} ${T(q.prefix + o.value)}${o.hint ? ` (${o.hint})` : ""}`)));
+  };
+  const nativeSelect = h("select", { class: "select", onchange: (e) => {
+    p.native = e.target.value;
+    if (!placedCourses().includes(p.target)) { save(); return startOnboarding(2); }
+    save(); showHome();
+  } }, LANGUAGE_CODES.map((c) => h("option", { value: c, selected: c === p.native }, LANGUAGES[c].self)));
+  const totalLessons = UNITS.length * LESSONS_PER_UNIT;
+  return h("div", { class: "panel-page" },
+    parts.head,
     h("div", { class: "stat-grid" },
       statBox("🔥", data.streak, T("dayStreak")), statBox("⭐", data.xp, T("totalXp")),
       statBox("🏅", course().level, T("levelLbl")), statBox("📚", `${Object.keys(course().completed).length}/${totalLessons}`, T("lessonsLbl"))),
@@ -562,33 +634,26 @@ function profileView() {
           code === lang() ? h("span", { class: "pill" }, T("active")) : btn(T("switch"), () => { p.target = code; save(); showHome("learn"); }, "btn secondary small"));
       }),
       btn("+ " + T("addLanguage"), () => startOnboarding(2), "btn secondary")),
-    h("div", { class: "card-list" },
-      h("h2", {}, T("personalInfo")),
-      h("label", { class: "field" }, h("span", {}, T("name")),
-        h("div", { class: "field-row" }, nameInput, btn(T("saveChanges"), saveName, "btn secondary small"))),
-      nameMsg),
-    u ? h("div", { class: "card-list" },
-      h("h2", {}, T("account")),
-      h("label", { class: "field" }, h("span", {}, T("email")),
-        h("div", { class: "field-row" }, emailInput, btn(T("changeEmail"), changeEmail, "btn secondary small"))),
-      h("label", { class: "field" }, h("span", {}, T("changePassword")),
-        h("div", { class: "field-row" }, passInput, btn(T("saveChanges"), changePassword, "btn secondary small"))),
-      accountMsg) : null,
+    ...parts.personal,
     h("div", { class: "card-list" },
       h("h2", {}, T("aboutMe")),
       h("label", { class: "kv" }, h("span", {}, T("iSpeak")), nativeSelect),
       h("label", { class: "kv" }, h("span", {}, T("learningFor")), answerSelect("reason")),
       h("label", { class: "kv" }, h("span", {}, T("practiceTime")), answerSelect("time")),
       h("label", { class: "kv" }, h("span", {}, T("dailyGoal")), answerSelect("goal"))),
+    h("div", { class: "card-list" },
+      h("h2", {}, T("pt_otherCourse")),
+      btn("🚗 " + T("pt_switchToPatente"), () => switchTrack("patente"), "btn secondary")),
     h("div", { class: "stack" },
-      u ? btn(T("logout"), async () => { await store.signOut(); data = null; showWelcome(); }, "btn secondary")
-        : store.accountsEnabled() ? btn(T("createProfileSave"), () => showAuth("signup"), "btn primary") : null,
-      !u && store.accountsEnabled() ? btn(T("loginExisting"), () => showAuth("login"), "btn ghost") : null,
+      ...parts.buttons,
       btn(T("reset"), () => {
         if (!confirm(T("resetConfirm"))) return;
-        const { name, native: nat } = p;
+        // Resets the language course only; the Patente course keeps its own progress.
+        const { name, native: nat, avatar, avatarAt } = p;
+        const { patente } = data;
         data = store.emptyData();
-        Object.assign(data.profile, { name, native: nat });
+        Object.assign(data.profile, { name, native: nat, avatar, avatarAt });
+        Object.assign(data, { patente, track: "lang" });
         save();
         startOnboarding(2);
       }, "btn danger")));
@@ -770,6 +835,13 @@ function runSession({ mode, title, exercises, adaptive, onFinish, onExit }) {
 }
 
 // ---------- Start ----------
+initPatente({
+  data: () => data,
+  save, mount, logo, avatarEl, accountParts, showAuth, showTrackChoice,
+  setKeys: (fn) => { keyHandler = fn; },
+  openLanguage: () => switchTrack("lang")
+});
+
 (async function boot() {
   setUiLang(guessUiLang());
   mount(h("div", { class: "loading" }, logo(), h("p", { class: "muted" }, T("loading"))));
@@ -788,7 +860,5 @@ function runSession({ mode, title, exercises, adaptive, onFinish, onExit }) {
       btn(T("logout"), async () => { await store.signOut().catch(() => {}); location.reload(); }, "btn secondary")));
   }
   if (data?.profile?.native) setUiLang(data.profile.native);
-  if (data?.profile?.target && data.courses?.[data.profile.target]?.placementDone) showHome();
-  else if (data?.profile?.name) startOnboarding(2);
-  else showWelcome();
+  enterApp();
 })();

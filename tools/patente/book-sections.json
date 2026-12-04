@@ -1,0 +1,2319 @@
+{
+ "source": "Section numbers and headings of the reference book (25 chapters), used only to check that every section is covered by a lesson.",
+ "chapters": {
+  "1": [
+   {
+    "id": "1.1",
+    "title": "Strada"
+   },
+   {
+    "id": "1.2",
+    "title": "Carreggiata"
+   },
+   {
+    "id": "1.3",
+    "title": "Corsia"
+   },
+   {
+    "id": "1.4",
+    "title": "Corsia di accelerazione"
+   },
+   {
+    "id": "1.5",
+    "title": "Corsia di decelerazione"
+   },
+   {
+    "id": "1.6",
+    "title": "Banchina"
+   },
+   {
+    "id": "1.7",
+    "title": "Marciapiede"
+   },
+   {
+    "id": "1.8",
+    "title": "Attraversamento pedonale"
+   },
+   {
+    "id": "1.9",
+    "title": "Isola di traffico"
+   },
+   {
+    "id": "1.10",
+    "title": "Salvagente"
+   },
+   {
+    "id": "1.11",
+    "title": "Intersezione (incrocio) a raso"
+   },
+   {
+    "id": "1.12",
+    "title": "Intersezione (incrocio) a livelli sfalsati"
+   },
+   {
+    "id": "1.13",
+    "title": "Zona a traffico limitato"
+   },
+   {
+    "id": "1.14",
+    "title": "Area pedonale"
+   },
+   {
+    "id": "1.15",
+    "title": "Passo carrabile"
+   },
+   {
+    "id": "1.16",
+    "title": "Passaggio a livello"
+   },
+   {
+    "id": "1.17",
+    "title": "Strada extraurbana principale"
+   },
+   {
+    "id": "1.18",
+    "title": "Autostrada"
+   },
+   {
+    "id": "1.19",
+    "title": "Esempio di uso di corsie e carreggiate"
+   },
+   {
+    "id": "1.20",
+    "title": "Strada con 4 corsie - 4"
+   },
+   {
+    "id": "1.21",
+    "title": "Esempio di uso di corsie e carreggiate"
+   },
+   {
+    "id": "1.22",
+    "title": "Strada con 6 corsie - 6"
+   },
+   {
+    "id": "1.23",
+    "title": "Esempio di uso di corsie e carreggiate"
+   },
+   {
+    "id": "1.24",
+    "title": "Strada a 3 carreggiate e 8 corsie"
+   },
+   {
+    "id": "1.25",
+    "title": "Classificazione dei veicoli"
+   },
+   {
+    "id": "1.26",
+    "title": "Ciclomotori"
+   },
+   {
+    "id": "1.27",
+    "title": "Motocicli"
+   },
+   {
+    "id": "1.28",
+    "title": "Tricicli a motore"
+   },
+   {
+    "id": "1.29",
+    "title": "Quadricicli a motore"
+   },
+   {
+    "id": "1.30",
+    "title": "Autoveicoli"
+   },
+   {
+    "id": "1.31",
+    "title": "Autovetture"
+   },
+   {
+    "id": "1.32",
+    "title": "Autocaravan (camper) - )("
+   },
+   {
+    "id": "1.33",
+    "title": "Caravan (roulottes)"
+   },
+   {
+    "id": "1.34",
+    "title": "Rimorchi e semirimorchi"
+   },
+   {
+    "id": "1.35",
+    "title": "Macchine operatrici e agricole"
+   },
+   {
+    "id": "1.36",
+    "title": "Pannello per carichi sporgenti"
+   },
+   {
+    "id": "1.37",
+    "title": "Pannello per merci pericolose"
+   },
+   {
+    "id": "1.38",
+    "title": "Pannello per veicoli adibiti al trasporto merci con massa a"
+   },
+   {
+    "id": "1.39",
+    "title": "Pannello per rimorchi adibiti al trasporto merci con massa a"
+   },
+   {
+    "id": "1.40",
+    "title": "Strisce retroriflettenti sui veicoli"
+   },
+   {
+    "id": "1.41",
+    "title": "Segnali sui veicoli di velocità massima"
+   },
+   {
+    "id": "1.42",
+    "title": "Doveri del conducente nell'uso della strada"
+   },
+   {
+    "id": "1.43",
+    "title": "Procedendo in fila o in condizioni di traffico intenso"
+   },
+   {
+    "id": "1.44",
+    "title": "Entrando in un centro abitato"
+   },
+   {
+    "id": "1.45",
+    "title": "Comportamento del conducente verso gli altri utenti della st"
+   },
+   {
+    "id": "1.46",
+    "title": "Comportamento del conducente verso gli utenti più deboli del"
+   },
+   {
+    "id": "1.47",
+    "title": "Doveri del conducente di un veicolo a due ruote"
+   },
+   {
+    "id": "1.1",
+    "title": "Strada"
+   }
+  ],
+  "2": [
+   {
+    "id": "2.1",
+    "title": "Strada deformata"
+   },
+   {
+    "id": "2.2",
+    "title": "Dosso"
+   },
+   {
+    "id": "2.3",
+    "title": "Cunetta"
+   },
+   {
+    "id": "2.4",
+    "title": "Curva pericolosa a destra"
+   },
+   {
+    "id": "2.5",
+    "title": "Curva pericolosa a sinistra"
+   },
+   {
+    "id": "2.6",
+    "title": "Doppia curva, la prima a destra"
+   },
+   {
+    "id": "2.7",
+    "title": "Doppia curva, la prima a sinistra"
+   },
+   {
+    "id": "2.8",
+    "title": "Passaggio a livello con barriere o semibarriere"
+   },
+   {
+    "id": "2.9",
+    "title": "Passaggio a livello senza barriere"
+   },
+   {
+    "id": "2.10",
+    "title": "Croce di s.andrea"
+   },
+   {
+    "id": "2.11",
+    "title": "Doppia croce s.andrea"
+   },
+   {
+    "id": "2.12",
+    "title": "Pannelli distanziometrici"
+   },
+   {
+    "id": "2.13",
+    "title": "Attraversamento tranviario"
+   },
+   {
+    "id": "2.14",
+    "title": "Attraversamento pedonale"
+   },
+   {
+    "id": "2.15",
+    "title": "Attraversamento ciclabile"
+   },
+   {
+    "id": "2.16",
+    "title": "Discesa pericoloosa con pendenza del 10% - 10 %"
+   },
+   {
+    "id": "2.17",
+    "title": "Salita ripida con pendenza del 10% - 10 %"
+   },
+   {
+    "id": "2.18",
+    "title": "Strettoia simmetrica"
+   },
+   {
+    "id": "2.19",
+    "title": "Strettoia asimmetrica a sinistra"
+   },
+   {
+    "id": "2.20",
+    "title": "Strettoia asimmetrica a destra"
+   },
+   {
+    "id": "2.21",
+    "title": "Ponte mobile"
+   },
+   {
+    "id": "2.22",
+    "title": "Banchina pericolosa"
+   },
+   {
+    "id": "2.23",
+    "title": "Strada sdrucciolevole"
+   },
+   {
+    "id": "2.24",
+    "title": "Materiale instabile sulla strada"
+   },
+   {
+    "id": "2.25",
+    "title": "Attenzione ai bambini"
+   },
+   {
+    "id": "2.26",
+    "title": "Animali domestici vaganti (liberi) - )("
+   },
+   {
+    "id": "2.27",
+    "title": "Animali selvatici vaganti"
+   },
+   {
+    "id": "2.28",
+    "title": "Oppio senso di circolazione"
+   },
+   {
+    "id": "2.29",
+    "title": "Sbocco su molo o su argine"
+   },
+   {
+    "id": "2.30",
+    "title": "Banchina portuale"
+   },
+   {
+    "id": "2.31",
+    "title": "Caduta massi da destra"
+   },
+   {
+    "id": "2.32",
+    "title": "Preavviso di circolazione rotatoria"
+   },
+   {
+    "id": "2.33",
+    "title": "Preavviso di semaforo verticale"
+   },
+   {
+    "id": "2.34",
+    "title": "Preavviso di semaforo orizzontale"
+   },
+   {
+    "id": "2.35",
+    "title": "Aeromobili a bassa quota"
+   },
+   {
+    "id": "2.36",
+    "title": "Forte vento laterale"
+   },
+   {
+    "id": "2.37",
+    "title": "Pericolo di incendio"
+   },
+   {
+    "id": "2.38",
+    "title": "Altri pericoli"
+   }
+  ],
+  "3": [
+   {
+    "id": "3.1",
+    "title": "Divieto di transito"
+   },
+   {
+    "id": "3.2",
+    "title": "Divieto di transito per autotreni ed autoarticolati"
+   },
+   {
+    "id": "3.3",
+    "title": "Senso vietato"
+   },
+   {
+    "id": "3.4",
+    "title": "Divieto di sorpasso"
+   },
+   {
+    "id": "3.5",
+    "title": "Fine del divieto di sorpasso"
+   },
+   {
+    "id": "3.6",
+    "title": "Divieto di sorpasso per gli autocarri che superano 3,5 t"
+   },
+   {
+    "id": "3.7",
+    "title": "Fine del divieto di sorpasso per gli autocarri che superano"
+   },
+   {
+    "id": "3.8",
+    "title": "Distanziamento minimo obbligatorio di 70 metri - 70"
+   },
+   {
+    "id": "3.9",
+    "title": "Limite massimo di velocità di 80 km/h - 80"
+   },
+   {
+    "id": "3.10",
+    "title": "Fine del limite massimo di velocità"
+   },
+   {
+    "id": "3.11",
+    "title": "Divieto di segnalazioni acustiche"
+   },
+   {
+    "id": "3.12",
+    "title": ""
+   },
+   {
+    "id": "3.13",
+    "title": "Divieto di transito ai pedoni"
+   },
+   {
+    "id": "3.14",
+    "title": "Divieto di transito ai veicoli a braccia"
+   },
+   {
+    "id": "3.15",
+    "title": "Divieto di transito ai veicoli a trazione animale"
+   },
+   {
+    "id": "3.16",
+    "title": "Divieto di transito ai velocipedi"
+   },
+   {
+    "id": "3.17",
+    "title": "Divieto di transito ai motocicli"
+   },
+   {
+    "id": "3.18",
+    "title": "Divieto di transito ai veicoli con 3 o più ruote"
+   },
+   {
+    "id": "3.19",
+    "title": "Divieto di transito agli autobus"
+   },
+   {
+    "id": "3.20",
+    "title": "Divieto di transito agli autocarri che superano 3,5 t"
+   },
+   {
+    "id": "3.21",
+    "title": "Divieto di transito agli autocarri che superano 6,5 t"
+   },
+   {
+    "id": "3.22",
+    "title": "Divieto di transito ai veicoli a motore trainanti un rimorch"
+   },
+   {
+    "id": "3.23",
+    "title": "Divieto di transito alle macchine agricole - ."
+   },
+   {
+    "id": "3.24",
+    "title": "Divieto di transito ai veicoli che trasportano merci pericol"
+   },
+   {
+    "id": "3.25",
+    "title": "Divieto di transito ai veicoli che trasportano materiali inf"
+   },
+   {
+    "id": "3.26",
+    "title": "Divieto di transito ai veicoli che trasportano prodotti che"
+   },
+   {
+    "id": "3.27",
+    "title": "Divieto di transito ai veicoli con larghezza superiore di 2,"
+   },
+   {
+    "id": "3.28",
+    "title": "Divieto di transito ai veicoli con altezza superiore di 3,50"
+   },
+   {
+    "id": "3.29",
+    "title": "Divieto di transito ai veicoli di lunghezza superiore ai"
+   },
+   {
+    "id": "3.30",
+    "title": "E' un segnale di divieto. vieta il transito a tutti i veicol"
+   },
+   {
+    "id": "3.31",
+    "title": "Divieto di transito ai veicoli con massa per asse superiore"
+   },
+   {
+    "id": "3.32",
+    "title": "Via libera"
+   },
+   {
+    "id": "3.33",
+    "title": "Divieto di fermata"
+   },
+   {
+    "id": "3.34",
+    "title": "Divieto di sosta"
+   },
+   {
+    "id": "3.35",
+    "title": "Divieto di sosta temporaneo"
+   },
+   {
+    "id": "3.36",
+    "title": "Regolazione flessibile della sosta in centro abitato"
+   },
+   {
+    "id": "3.37",
+    "title": "Passo carrabile"
+   },
+   {
+    "id": "3.38",
+    "title": "Sosta consentita a particolari categorie"
+   },
+   {
+    "id": "3.39",
+    "title": "Parcheggio"
+   },
+   {
+    "id": "3.40",
+    "title": "Preavviso di parcheggio"
+   }
+  ],
+  "4": [
+   {
+    "id": "4.1",
+    "title": "Direzione obbligatoria diritto"
+   },
+   {
+    "id": "4.2",
+    "title": "Direzione obbligatoria a sinistra"
+   },
+   {
+    "id": "4.3",
+    "title": "Preavviso direzione obbligatoria a sinistra"
+   },
+   {
+    "id": "4.4",
+    "title": "Direzione obbligatoria a destra"
+   },
+   {
+    "id": "4.5",
+    "title": "Preavviso direzione obbligatoria a destra"
+   },
+   {
+    "id": "4.6",
+    "title": "Preavviso di deviazione obbligatoria per autocarri in transi"
+   },
+   {
+    "id": "4.7",
+    "title": "Direzione consentite destra e sinistra"
+   },
+   {
+    "id": "4.8",
+    "title": "Direzioni consentite diritto e destra"
+   },
+   {
+    "id": "4.9",
+    "title": "Irezioni consentite diritto e sinistra"
+   },
+   {
+    "id": "4.10",
+    "title": "Passaggio obbligatorio a sinistra"
+   },
+   {
+    "id": "4.11",
+    "title": "Passaggio obbligatorio a destra"
+   },
+   {
+    "id": "4.12",
+    "title": "Passaggi consentiti"
+   },
+   {
+    "id": "4.13",
+    "title": "Rotatoria"
+   },
+   {
+    "id": "4.14",
+    "title": "Limite minimo di velocità di 30 km/h - 30"
+   },
+   {
+    "id": "4.15",
+    "title": "Fine del limite minimo di velocità"
+   },
+   {
+    "id": "4.16",
+    "title": "Catene obbligatorie"
+   },
+   {
+    "id": "4.17",
+    "title": "Percorso pedonale"
+   },
+   {
+    "id": "4.18",
+    "title": "Fine del percorso pedonale"
+   },
+   {
+    "id": "4.19",
+    "title": "Pista ciclabile"
+   },
+   {
+    "id": "4.20",
+    "title": "Fine pista ciclabile"
+   },
+   {
+    "id": "4.21",
+    "title": "Pista ciclabile accanto al marciapiede"
+   },
+   {
+    "id": "4.22",
+    "title": "Fine della pista ciclabile accanto al marciapiede"
+   },
+   {
+    "id": "4.23",
+    "title": "Percorso unico pedonale e ciclabile"
+   },
+   {
+    "id": "4.24",
+    "title": "Fine del percorso pedonale e ciclabile"
+   },
+   {
+    "id": "4.25",
+    "title": "Percorso riservato ai quadrupedi da soma e da sella"
+   },
+   {
+    "id": "4.26",
+    "title": "Fine del percorso riservato ai quadrupedi da soma e da sella"
+   },
+   {
+    "id": "4.27",
+    "title": "Alt-dogana"
+   },
+   {
+    "id": "4.28",
+    "title": "Alt-polizia"
+   },
+   {
+    "id": "4.29",
+    "title": "Alt-stazione"
+   }
+  ],
+  "5": [
+   {
+    "id": "5.1",
+    "title": "Dare precedenza"
+   },
+   {
+    "id": "5.2",
+    "title": "Preavviso di dare precedenza"
+   },
+   {
+    "id": "5.3",
+    "title": "Fermarsi e dare precedenza (stop) - ) ("
+   },
+   {
+    "id": "5.4",
+    "title": "Preavviso di stop"
+   },
+   {
+    "id": "5.5",
+    "title": "Intersezione con precedenza a destra"
+   },
+   {
+    "id": "5.6",
+    "title": "Inserzione con diritto di precedenza"
+   },
+   {
+    "id": "5.7",
+    "title": "Inserzione a t con diritto di precedenza a destra"
+   },
+   {
+    "id": "5.8",
+    "title": "Inserzione a t con diritto di precedenza a sinistra"
+   },
+   {
+    "id": "5.9",
+    "title": "Confluenza a destra"
+   },
+   {
+    "id": "5.10",
+    "title": "Confluenza a sinistra"
+   },
+   {
+    "id": "5.11",
+    "title": "Diritto di precedenza"
+   },
+   {
+    "id": "5.12",
+    "title": "Fine del diritto di precedenza"
+   },
+   {
+    "id": "5.13",
+    "title": "Dare precedenza nei sensi unici alternati"
+   },
+   {
+    "id": "5.14",
+    "title": "Diritto di precedenza nei sensi unici alternati"
+   },
+   {
+    "id": "5.15",
+    "title": "Il comportamento agli incroci"
+   }
+  ],
+  "6": [
+   {
+    "id": "6.1",
+    "title": "La striscia lungo il centro della carreggiata"
+   },
+   {
+    "id": "6.2",
+    "title": "Striscia bianca discontinua al centro della carreggiata"
+   },
+   {
+    "id": "6.3",
+    "title": "Striscia bianca continua al centro della carreggiata"
+   },
+   {
+    "id": "6.4",
+    "title": "La doppia striscia continua"
+   },
+   {
+    "id": "6.5",
+    "title": "Striscia continua centrale affiancata a sinistra una strisci"
+   },
+   {
+    "id": "6.6",
+    "title": "Striscia discontinua centrale affiancata a sinistra da una s"
+   },
+   {
+    "id": "6.7",
+    "title": "Striscia bianca laterale continua che separa la carreggiata"
+   },
+   {
+    "id": "6.8",
+    "title": "Strisce laterali (di margine)"
+   },
+   {
+    "id": "6.9",
+    "title": "Le strisce laterali continue"
+   },
+   {
+    "id": "6.10",
+    "title": "Le strisce laterali discontinue"
+   },
+   {
+    "id": "6.11",
+    "title": "Strisce di guida sulle intersezioni (1)"
+   },
+   {
+    "id": "6.12",
+    "title": "Strisce di guida sulle intersezioni (2)"
+   },
+   {
+    "id": "6.13",
+    "title": "Isola di traffico"
+   },
+   {
+    "id": "6.14",
+    "title": "Striscia trasversale continua"
+   },
+   {
+    "id": "6.15",
+    "title": "Scritta stop sulla pavimentazione"
+   },
+   {
+    "id": "6.16",
+    "title": "Corsie di preselezione (o canalizzazione)"
+   },
+   {
+    "id": "6.17",
+    "title": "Corsie di preselezione con frecce direzionali (1)"
+   },
+   {
+    "id": "6.18",
+    "title": "Corsie di preselezione con frecce direzionali (2)"
+   },
+   {
+    "id": "6.19",
+    "title": "Zebrature sulla pavimentazione stradale"
+   },
+   {
+    "id": "6.20",
+    "title": "Attraversamento pedonale (1)"
+   },
+   {
+    "id": "6.21",
+    "title": "Attraversamento pedonale (2)"
+   },
+   {
+    "id": "6.22",
+    "title": "Ttraversamento ciclabile"
+   },
+   {
+    "id": "6.23",
+    "title": "Segnaletica nei pressi di un passaggio a livello"
+   },
+   {
+    "id": "6.24",
+    "title": "Segnaletica nei pressi della fermata dell'autobus"
+   },
+   {
+    "id": "6.25",
+    "title": "Frecce di rientro"
+   },
+   {
+    "id": "6.26",
+    "title": "Scrizioni regolamentari sulla pavimentazione"
+   },
+   {
+    "id": "6.27",
+    "title": "Segnali gialli e neri"
+   },
+   {
+    "id": "6.28",
+    "title": "Segni a strisce bianche e nere alternate"
+   },
+   {
+    "id": "6.29",
+    "title": "Area di parcheggio destinata a persone invalide"
+   },
+   {
+    "id": "6.30",
+    "title": "Dosso artificiale rallentatore di velocità"
+   }
+  ],
+  "7": [
+   {
+    "id": "7.1",
+    "title": "Semaforo per veicoli"
+   },
+   {
+    "id": "7.2",
+    "title": "Semafori veicolari di corsia"
+   },
+   {
+    "id": "7.3",
+    "title": "Semaforo pedonale"
+   },
+   {
+    "id": "7.4",
+    "title": "Semaforo per velocipedi"
+   },
+   {
+    "id": "7.5",
+    "title": "Semafori per veicoli di trasporto pubblico"
+   },
+   {
+    "id": "7.6",
+    "title": "Semaforo di corsie reversibili"
+   },
+   {
+    "id": "7.7",
+    "title": "Semaforo di onda verde"
+   },
+   {
+    "id": "7.8",
+    "title": "Luce gialla lampeggiante"
+   },
+   {
+    "id": "7.9",
+    "title": "Luci rosse lampeggianti"
+   },
+   {
+    "id": "7.10",
+    "title": "Gli addetti al servizio stradale si identificano con"
+   },
+   {
+    "id": "7.11",
+    "title": "Vigile in posizione di alt"
+   },
+   {
+    "id": "7.12",
+    "title": "Vigile in posizione di avanti"
+   },
+   {
+    "id": "7.13",
+    "title": "Vigile in posizione di attenzione"
+   },
+   {
+    "id": "7.14",
+    "title": "Vigile con le braccia distese orizzontalmente a 90 gradi"
+   },
+   {
+    "id": "7.15",
+    "title": "Suono prolungato"
+   },
+   {
+    "id": "7.16",
+    "title": "Documenti da mostrare a richiesta degli agenti"
+   }
+  ],
+  "8": [
+   {
+    "id": "8.1",
+    "title": "Segnali di indicazione"
+   },
+   {
+    "id": "8.2",
+    "title": "Senso unico parallelo"
+   },
+   {
+    "id": "8.3",
+    "title": "Senso unico frontale"
+   },
+   {
+    "id": "8.4",
+    "title": "Segnali di preavviso"
+   },
+   {
+    "id": "8.5",
+    "title": "Preavviso incrocio urbano (1)"
+   },
+   {
+    "id": "8.6",
+    "title": "Preavviso incrocio urbano (2)"
+   },
+   {
+    "id": "8.7",
+    "title": "Preavviso incroci urbani ravvicinati"
+   },
+   {
+    "id": "8.8",
+    "title": "Preavviso incrocio urbano con rotatoria"
+   },
+   {
+    "id": "8.9",
+    "title": "Preavviso incrocio urbana, con divieto di transito per una c"
+   },
+   {
+    "id": "8.10",
+    "title": "Preavviso intersezione extraurbana con passaggio a livello s"
+   },
+   {
+    "id": "8.11",
+    "title": "Preavviso diramazione autostradale"
+   },
+   {
+    "id": "8.12",
+    "title": "Preavviso di deviazione temporanea"
+   },
+   {
+    "id": "8.13",
+    "title": "Segnale di preselezione urbano"
+   },
+   {
+    "id": "8.14",
+    "title": "Segnale di preselezione extraurbano"
+   },
+   {
+    "id": "8.15",
+    "title": "Progressiva distanziometrica stradale"
+   },
+   {
+    "id": "8.16",
+    "title": "Segnale di itinerario extraurbano"
+   },
+   {
+    "id": "8.17",
+    "title": "Inizio centro abitato"
+   },
+   {
+    "id": "8.18",
+    "title": "Fine centro abitato"
+   },
+   {
+    "id": "8.19",
+    "title": "Segnale di conferma autostradale"
+   },
+   {
+    "id": "8.20",
+    "title": "Segnale di identificazione strada comunale"
+   },
+   {
+    "id": "8.21",
+    "title": "Segnale di identificazione strada statale"
+   },
+   {
+    "id": "8.22",
+    "title": "Segnale di identificazione autostradale"
+   },
+   {
+    "id": "8.23",
+    "title": "Segnale di identificazione itinerario internazionale"
+   },
+   {
+    "id": "8.24",
+    "title": "Confine di stato tra paesi della comunità europea"
+   },
+   {
+    "id": "8.25",
+    "title": "Preavviso di confine di stato tra paesi della comunità europ"
+   },
+   {
+    "id": "8.26",
+    "title": "Area pedonale"
+   },
+   {
+    "id": "8.27",
+    "title": "Zona a traffico limitato"
+   },
+   {
+    "id": "8.28",
+    "title": "Transitabilità (passo aperto con obbligo di catene)"
+   },
+   {
+    "id": "8.29",
+    "title": "Transitabilità (passo chiuso)"
+   },
+   {
+    "id": "8.30",
+    "title": "Inizio strada extraurbana principale"
+   },
+   {
+    "id": "8.31",
+    "title": "Inversione di marcia"
+   },
+   {
+    "id": "8.32",
+    "title": "Limiti di velocità generali"
+   },
+   {
+    "id": "8.33",
+    "title": "Pronto soccorso"
+   },
+   {
+    "id": "8.34",
+    "title": "Ospedale"
+   },
+   {
+    "id": "8.35",
+    "title": "Segnale di localizzazione territoriale (fiume)"
+   },
+   {
+    "id": "8.36",
+    "title": "Preavviso informazioni turistico-alberghiere"
+   },
+   {
+    "id": "8.37",
+    "title": "Campeggio"
+   },
+   {
+    "id": "8.38",
+    "title": "Area attrezzata con impianti di scarico"
+   },
+   {
+    "id": "8.39",
+    "title": "Attraversamento pedonale"
+   },
+   {
+    "id": "8.40",
+    "title": "Attraversamento ciclabile"
+   },
+   {
+    "id": "8.41",
+    "title": "Scuolabus"
+   },
+   {
+    "id": "8.42",
+    "title": "Fermata autobus"
+   },
+   {
+    "id": "8.43",
+    "title": "Parcheggio di scambio con linee autobus"
+   },
+   {
+    "id": "8.44",
+    "title": "S.o.s."
+   },
+   {
+    "id": "8.45",
+    "title": "Strada senza uscita"
+   },
+   {
+    "id": "8.46",
+    "title": "Preavviso strada senza uscita"
+   },
+   {
+    "id": "8.47",
+    "title": "Velocità consigliata"
+   },
+   {
+    "id": "8.48",
+    "title": "Strada riservata ai veicoli a motore"
+   },
+   {
+    "id": "8.49",
+    "title": "Galleria autostradale"
+   },
+   {
+    "id": "8.50",
+    "title": "Ponte"
+   },
+   {
+    "id": "8.51",
+    "title": "Svolta a sinistra indiretta"
+   },
+   {
+    "id": "8.52",
+    "title": "Piazzola"
+   },
+   {
+    "id": "8.53",
+    "title": "Uso corsie su strada urbana"
+   },
+   {
+    "id": "8.54",
+    "title": "Uso corsie su strada extraurbana"
+   },
+   {
+    "id": "8.55",
+    "title": "Uso corsie su autostrada"
+   },
+   {
+    "id": "8.56",
+    "title": "Variazione corsie disponibili (aumento)"
+   },
+   {
+    "id": "8.57",
+    "title": "Variazione corsie disponibili (diminuzione)"
+   },
+   {
+    "id": "8.58",
+    "title": "Preavviso deviazione consigliata"
+   },
+   {
+    "id": "8.59",
+    "title": "Direzione obbligatoria per autotreni ed autoarticolati"
+   },
+   {
+    "id": "8.60",
+    "title": "Assistenza meccanica"
+   },
+   {
+    "id": "8.61",
+    "title": "Telefono"
+   },
+   {
+    "id": "8.62",
+    "title": "Rifornimento"
+   },
+   {
+    "id": "8.63",
+    "title": "Auto al seguito"
+   },
+   {
+    "id": "8.64",
+    "title": "Posteggio per taxi"
+   },
+   {
+    "id": "8.65",
+    "title": "Polizia stradale"
+   }
+  ],
+  "9": [
+   {
+    "id": "9.1",
+    "title": "Pannelli integrativi"
+   },
+   {
+    "id": "9.2",
+    "title": "Distanza"
+   },
+   {
+    "id": "9.3",
+    "title": "Estesa"
+   },
+   {
+    "id": "9.4",
+    "title": "Fasce orarie di tutti i giorni"
+   },
+   {
+    "id": "9.5",
+    "title": "Fasce orarie dei giorni festivi"
+   },
+   {
+    "id": "9.6",
+    "title": "Fasce orarie dei giorni lavorativi"
+   },
+   {
+    "id": "9.7",
+    "title": "Limitazione"
+   },
+   {
+    "id": "9.8",
+    "title": "Eccezione"
+   },
+   {
+    "id": "9.9",
+    "title": "Inizio"
+   },
+   {
+    "id": "9.10",
+    "title": "Continuazione"
+   },
+   {
+    "id": "9.11",
+    "title": "Fine"
+   },
+   {
+    "id": "9.12",
+    "title": "Corsia"
+   },
+   {
+    "id": "9.13",
+    "title": "Segni orizzontali in rifacimento"
+   },
+   {
+    "id": "9.14",
+    "title": "Incidente"
+   },
+   {
+    "id": "9.15",
+    "title": "Attraversamento binari"
+   },
+   {
+    "id": "9.16",
+    "title": "Sgombraneve in azione"
+   },
+   {
+    "id": "9.17",
+    "title": "Mezzi di lavoro in azione"
+   },
+   {
+    "id": "9.18",
+    "title": "Zona soggetta ad allagamento"
+   },
+   {
+    "id": "9.19",
+    "title": "Coda"
+   },
+   {
+    "id": "9.20",
+    "title": "Strada sdrucciolevole per ghiaccio"
+   },
+   {
+    "id": "9.21",
+    "title": "Strada sdrucciolevole per pioggia"
+   },
+   {
+    "id": "9.22",
+    "title": "Autocarri in rallentamento"
+   },
+   {
+    "id": "9.23",
+    "title": "Zona di rimozione coatta"
+   },
+   {
+    "id": "9.24",
+    "title": "Tornante"
+   },
+   {
+    "id": "9.25",
+    "title": "Pulizia meccanica della strada"
+   },
+   {
+    "id": "9.26",
+    "title": "Andamento della strada principale"
+   }
+  ],
+  "10": [
+   {
+    "id": "10.1",
+    "title": "Segnali complementari"
+   },
+   {
+    "id": "10.2",
+    "title": "Numero del tornante"
+   },
+   {
+    "id": "10.3",
+    "title": "Delineatori normali di margine su strade a doppio senso"
+   },
+   {
+    "id": "10.4",
+    "title": "Delineatori normali di margine su strade a senso unico"
+   },
+   {
+    "id": "10.5",
+    "title": "Delineatori per gallerie a senso unico"
+   },
+   {
+    "id": "10.6",
+    "title": "Delineatore per strade di montagna"
+   },
+   {
+    "id": "10.7",
+    "title": "Delineatore di curva, strettoia o tornante"
+   },
+   {
+    "id": "10.8",
+    "title": "Delineatore modulare di curva"
+   },
+   {
+    "id": "10.9",
+    "title": "Delineatore per intersezione (incrocio a ‘t’)"
+   },
+   {
+    "id": "10.10",
+    "title": "Delineatore di ostacolo"
+   },
+   {
+    "id": "10.11",
+    "title": "Segnaletica temporanea e di cantiere"
+   },
+   {
+    "id": "10.12",
+    "title": "Lavori"
+   },
+   {
+    "id": "10.13",
+    "title": "Preavviso di semaforo temporaneo"
+   },
+   {
+    "id": "10.14",
+    "title": "Barriere normali"
+   },
+   {
+    "id": "10.15",
+    "title": "Cono"
+   },
+   {
+    "id": "10.16",
+    "title": "Direzione consigliata autocarri"
+   },
+   {
+    "id": "10.17",
+    "title": "Direzione obbligatoria per autotreni ed autoarticolati"
+   },
+   {
+    "id": "10.18",
+    "title": "Preavviso di deviazione per veicoli di massa superiore a 7 t"
+   },
+   {
+    "id": "10.19",
+    "title": "Preavviso di deviazione temporanea"
+   },
+   {
+    "id": "10.20",
+    "title": "Segnale di corsia chiusa"
+   },
+   {
+    "id": "10.21",
+    "title": "Uso corsie disponibili"
+   },
+   {
+    "id": "10.22",
+    "title": "Preavviso di cantiere mobile"
+   },
+   {
+    "id": "10.23",
+    "title": "Pannello applicato su veicoli per lavori stradali"
+   }
+  ],
+  "11": [
+   {
+    "id": "11.1",
+    "title": "Comportamenti ai passaggi a livello"
+   },
+   {
+    "id": "11.2",
+    "title": "Discesa con il cambio in folle"
+   },
+   {
+    "id": "11.3",
+    "title": "Pallone sulla carreggiata"
+   },
+   {
+    "id": "11.4",
+    "title": "Passare molto vicino ad un’auto parcheggiata"
+   },
+   {
+    "id": "11.5",
+    "title": "Regolazione della velocità"
+   },
+   {
+    "id": "11.6",
+    "title": "Altro sulla velocità"
+   },
+   {
+    "id": "11.7",
+    "title": "Limiti di velocità"
+   },
+   {
+    "id": "11.8",
+    "title": "Segnali di velocità da applicare ai veicoli"
+   }
+  ],
+  "12": [
+   {
+    "id": "12.1",
+    "title": "Tempo di reazione"
+   },
+   {
+    "id": "12.2",
+    "title": "Spazio di frenata"
+   },
+   {
+    "id": "12.3",
+    "title": "Spazio totale di arresto"
+   },
+   {
+    "id": "12.4",
+    "title": "Distanza di sicurezza"
+   },
+   {
+    "id": "12.5",
+    "title": "Distrazione del conducente"
+   }
+  ],
+  "13": [
+   {
+    "id": "13.1",
+    "title": "Su una strada"
+   },
+   {
+    "id": "13.2",
+    "title": "Uso corretto della strada e comportamenti necessari per non"
+   },
+   {
+    "id": "13.3",
+    "title": "Strada a due corsie"
+   },
+   {
+    "id": "13.4",
+    "title": "Strada a tre corsie"
+   },
+   {
+    "id": "13.5",
+    "title": "Strada a quattro corsie"
+   },
+   {
+    "id": "13.6",
+    "title": "Strada a sei corsie"
+   },
+   {
+    "id": "13.7",
+    "title": "Strada divisa in due carreggiate separate (1)"
+   },
+   {
+    "id": "13.8",
+    "title": "Strada divisa in due carreggiate separate (2)"
+   },
+   {
+    "id": "13.9",
+    "title": "Strada divisa in tre carreggiate separate"
+   },
+   {
+    "id": "13.10",
+    "title": "Strada divisa in quattro carreggiate separate"
+   },
+   {
+    "id": "13.11",
+    "title": "Marcia per file parallele"
+   },
+   {
+    "id": "13.12",
+    "title": "Cambio di corsia"
+   },
+   {
+    "id": "13.13",
+    "title": "Cambio di corsia in prossimità degli incroci"
+   },
+   {
+    "id": "13.14",
+    "title": "Cambio di direzione"
+   },
+   {
+    "id": "13.15",
+    "title": "Svolta a destra"
+   },
+   {
+    "id": "13.16",
+    "title": "Volta a sinistra"
+   },
+   {
+    "id": "13.17",
+    "title": "Svolta a sinistra in un incrocio senza rotatoria"
+   },
+   {
+    "id": "13.18",
+    "title": "Svolta a sinistra in un incrocio con segnale di rotatoria"
+   },
+   {
+    "id": "13.19",
+    "title": "Immissione nel flusso della circolazione"
+   },
+   {
+    "id": "13.20",
+    "title": "Immissione nel flusso della circolazione in retromarcia"
+   },
+   {
+    "id": "13.21",
+    "title": "Fermata sul margine destro della carreggiata"
+   },
+   {
+    "id": "13.22",
+    "title": "In vicinanza o in corrispondenza degli incroci"
+   },
+   {
+    "id": "13.23",
+    "title": "Incrocio regolato con circolazione rotatoria"
+   },
+   {
+    "id": "13.24",
+    "title": "Uscendo da una proprietà privata"
+   },
+   {
+    "id": "13.25",
+    "title": "Precedenza tra veicoli su una strada stretta in forte penden"
+   },
+   {
+    "id": "13.26",
+    "title": "Se di notte si incrocia un veicolo con fari a luce abbaglian"
+   },
+   {
+    "id": "13.27",
+    "title": "In caso di traffico intenso"
+   },
+   {
+    "id": "13.28",
+    "title": "In caso di un corteo"
+   },
+   {
+    "id": "13.29",
+    "title": "Se un pedone, fuori dalle strisce pedonali, non ci dà la pre"
+   },
+   {
+    "id": "13.30",
+    "title": "In presenza dell’auto della polizia"
+   },
+   {
+    "id": "13.31",
+    "title": "Carico dei veicoli"
+   },
+   {
+    "id": "13.32",
+    "title": "Norme sulla precedenza"
+   },
+   {
+    "id": "13.33",
+    "title": "Specchio retrovisore"
+   },
+   {
+    "id": "13.34",
+    "title": "Il veicolo s muovendosi in retromarcia deve"
+   }
+  ],
+  "14": [
+   {
+    "id": "14.1",
+    "title": "Norme di precedenza negli incroci"
+   },
+   {
+    "id": "14.2",
+    "title": "Ordine di precedenza t - (a) - o - m - a completa la svolta"
+   },
+   {
+    "id": "14.3",
+    "title": "Ordine di precedenza b - h - c"
+   },
+   {
+    "id": "14.4",
+    "title": "Ordine di precedenza r - a – c"
+   },
+   {
+    "id": "14.5",
+    "title": "Ordine di precedenza l - c – h"
+   },
+   {
+    "id": "14.6",
+    "title": "Ordine di precedenza a - e - b"
+   },
+   {
+    "id": "14.7",
+    "title": "Ordine di precedenza r - a – c"
+   },
+   {
+    "id": "14.8",
+    "title": "Ordine di precedenza r - d - b"
+   },
+   {
+    "id": "14.9",
+    "title": "Ordine di precedenza d - p - b – n"
+   },
+   {
+    "id": "14.10",
+    "title": "Ordine di precedenza d - c - a - h"
+   },
+   {
+    "id": "14.11",
+    "title": "Ordine di precedenza l - a e c - d"
+   },
+   {
+    "id": "14.12",
+    "title": "Ordine di precedenza h - d - b – l"
+   },
+   {
+    "id": "14.13",
+    "title": "Ordine di precedenza (b) - r - n e d insieme - b termina la"
+   },
+   {
+    "id": "14.14",
+    "title": "Ordine di precedenza c - a - p"
+   },
+   {
+    "id": "14.15",
+    "title": "Ordine di precedenza s - n – c"
+   },
+   {
+    "id": "14.16",
+    "title": "Ordine di precedenza t - l ed a insieme – c"
+   },
+   {
+    "id": "14.17",
+    "title": "Ordine di precedenza c - a - l - r – e"
+   },
+   {
+    "id": "14.18",
+    "title": "Ordine di precedenza a - e - v - h – c"
+   },
+   {
+    "id": "14.19",
+    "title": "Ordine di precedenza h ed l insieme - b – o"
+   },
+   {
+    "id": "14.20",
+    "title": "Ordine di precedenza s - a - e – r"
+   },
+   {
+    "id": "14.21",
+    "title": "Ordine di precedenza c - r - a - h"
+   },
+   {
+    "id": "14.22",
+    "title": "Ordine di precedenza t - o - a"
+   },
+   {
+    "id": "14.23",
+    "title": "Ordine di precedenza t - g - p - b"
+   },
+   {
+    "id": "14.24",
+    "title": "Ordine di precedenza l - e - n - r"
+   },
+   {
+    "id": "14.25",
+    "title": "Ordine di precedenza h - a - f – l"
+   },
+   {
+    "id": "14.26",
+    "title": "Ordine di precedenza (n) - r - a - n termina la svolta"
+   },
+   {
+    "id": "14.27",
+    "title": "Ordine di precedenza r - a – t"
+   },
+   {
+    "id": "14.28",
+    "title": "Ordine di precedenza d - e ed s insieme - a"
+   },
+   {
+    "id": "14.29",
+    "title": "Ordine di precedenza t e b insieme - a – c"
+   },
+   {
+    "id": "14.30",
+    "title": "Ordine di precedenza s - b - l – d"
+   },
+   {
+    "id": "14.31",
+    "title": "Ordine di precedenza r - d – f"
+   },
+   {
+    "id": "14.32",
+    "title": "Ordine di precedenza r - b - d - t"
+   },
+   {
+    "id": "14.33",
+    "title": "Ordine di precedenza n - a – r"
+   },
+   {
+    "id": "14.34",
+    "title": "Ordine di precedenza t - p - m"
+   },
+   {
+    "id": "14.35",
+    "title": "Ordine di precedenza r - d - a"
+   },
+   {
+    "id": "14.36",
+    "title": "Ordine di precedenza t - a - s"
+   },
+   {
+    "id": "14.37",
+    "title": "Ordine di precedenza p - b - c"
+   },
+   {
+    "id": "14.38",
+    "title": "Ordine di precedenza b - t - s"
+   },
+   {
+    "id": "14.39",
+    "title": "Ordine di precedenza r - a – c"
+   },
+   {
+    "id": "14.40",
+    "title": "Ordine di precedenza h - d - b"
+   },
+   {
+    "id": "14.41",
+    "title": "Ordine di precedenza p - d - b – l"
+   },
+   {
+    "id": "14.42",
+    "title": "Ordine di precedenza e - c - m"
+   },
+   {
+    "id": "14.43",
+    "title": "Ordine di precedenza a - c - l"
+   },
+   {
+    "id": "14.44",
+    "title": "Ordine di precedenza e - c - l"
+   }
+  ],
+  "15": [
+   {
+    "id": "15.1",
+    "title": "Il sorpasso"
+   },
+   {
+    "id": "15.2",
+    "title": "Il conducente che intende sorpassare deve"
+   },
+   {
+    "id": "15.3",
+    "title": "Il conducente del veicolo da sorpassare deve"
+   },
+   {
+    "id": "15.4",
+    "title": "Lo spazio necessario alla manovra di sorpasso"
+   },
+   {
+    "id": "15.5",
+    "title": "Quando si può sorpassare"
+   },
+   {
+    "id": "15.6",
+    "title": "Sorpasso in autostrada"
+   },
+   {
+    "id": "15.7",
+    "title": "Sorpasso in autostrada"
+   }
+  ],
+  "16": [
+   {
+    "id": "16.1",
+    "title": "Guida di un veicolo"
+   },
+   {
+    "id": "16.2",
+    "title": "Arresto"
+   },
+   {
+    "id": "16.3",
+    "title": "Fermata"
+   },
+   {
+    "id": "16.4",
+    "title": "Sosta"
+   },
+   {
+    "id": "16.5",
+    "title": "Apertura delle portiere"
+   },
+   {
+    "id": "16.6",
+    "title": "Sosta di emergenza"
+   },
+   {
+    "id": "16.7",
+    "title": "Il divieto di sosta può essere segnalato con"
+   },
+   {
+    "id": "16.8",
+    "title": "Parcheggio autorizzato"
+   },
+   {
+    "id": "16.9",
+    "title": "Per arrestare il veicolo nel minor spazio possibile"
+   },
+   {
+    "id": "16.10",
+    "title": "Lo spazio minimo di arresto di un veicolo"
+   },
+   {
+    "id": "16.11",
+    "title": "Alla partenza dal margine della carreggiata occorre"
+   }
+  ],
+  "17": [
+   {
+    "id": "17.1",
+    "title": "Norme di transito su autostrade e strade extraurbane princip"
+   },
+   {
+    "id": "17.2",
+    "title": "Pannelli arancioni per trasporto merci pericolose"
+   },
+   {
+    "id": "17.3",
+    "title": "Pannelli posteriori per autoveicoli che trasportano cose con"
+   },
+   {
+    "id": "17.4",
+    "title": "Pannelli posteriori per rimorchi o semirimorchi che trasport"
+   },
+   {
+    "id": "17.5",
+    "title": "Trasporto di persone e animali"
+   },
+   {
+    "id": "17.6",
+    "title": "Trasporto di carichi"
+   },
+   {
+    "id": "17.7",
+    "title": "Segnalazione di carichi sporgenti"
+   },
+   {
+    "id": "17.8",
+    "title": "Traino di un rimorchio"
+   },
+   {
+    "id": "17.9",
+    "title": "Caravan (roulotte)"
+   },
+   {
+    "id": "17.10",
+    "title": "Il traino di un veicolo in avaria"
+   },
+   {
+    "id": "17.11",
+    "title": "Segnale mobile triangolare di pericolo, giubbotto e bretelle"
+   },
+   {
+    "id": "17.12",
+    "title": "Ingombro della carreggiata e caduta o spargimento di materie"
+   },
+   {
+    "id": "17.13",
+    "title": "Rischi derivanti dalla presenza di velocipedi, ciclomotorist"
+   },
+   {
+    "id": "17.14",
+    "title": "Rischi derivanti dalla ridotta visibilità"
+   }
+  ],
+  "18": [
+   {
+    "id": "18.1",
+    "title": "Luci di posizione"
+   },
+   {
+    "id": "18.2",
+    "title": "Luci anabbaglianti"
+   },
+   {
+    "id": "18.3",
+    "title": "Luci abbaglianti (proiettori di profondità)"
+   },
+   {
+    "id": "18.4",
+    "title": "Uso degli indicatori di direzione"
+   },
+   {
+    "id": "18.5",
+    "title": "Lampeggio simultaneo degli indicatori di direzione"
+   },
+   {
+    "id": "18.6",
+    "title": "Luce bianca della targa"
+   },
+   {
+    "id": "18.7",
+    "title": "Luci di sosta"
+   },
+   {
+    "id": "18.8",
+    "title": "Catadiottri"
+   },
+   {
+    "id": "18.9",
+    "title": "Fari fendinebbia"
+   },
+   {
+    "id": "18.10",
+    "title": "Lampade per i veicoli a motore"
+   },
+   {
+    "id": "18.11",
+    "title": "Utilizzo delle luci per ciclomotori e motocicli"
+   },
+   {
+    "id": "18.12",
+    "title": "Dispositivi di segnalazione acustica"
+   },
+   {
+    "id": "18.13",
+    "title": "Spie rosse"
+   },
+   {
+    "id": "18.14",
+    "title": "Simbolo proiettori abbaglianti"
+   },
+   {
+    "id": "18.15",
+    "title": "Simbolo proiettori anabbaglianti"
+   },
+   {
+    "id": "18.16",
+    "title": "Simbolo degli indicatori di direzione"
+   },
+   {
+    "id": "18.17",
+    "title": "Simbolo del segnale di emergenza"
+   },
+   {
+    "id": "18.18",
+    "title": "Simbolo del tergicristallo"
+   },
+   {
+    "id": "18.19",
+    "title": "Simbolo del tergi-lavacristallo"
+   },
+   {
+    "id": "18.20",
+    "title": "Simbolo del clacson"
+   },
+   {
+    "id": "18.21",
+    "title": "Simbolo della riserva carburante"
+   },
+   {
+    "id": "18.22",
+    "title": "Simbolo della temperatura eccessiva dell’acqua"
+   },
+   {
+    "id": "18.23",
+    "title": "Simbolo della batteria"
+   },
+   {
+    "id": "18.24",
+    "title": "Simbolo della pressione bassa dell’olio"
+   },
+   {
+    "id": "18.25",
+    "title": "Simbolo del lunotto termico"
+   },
+   {
+    "id": "18.26",
+    "title": "Simbolo di sbrinamento del parabrezza"
+   },
+   {
+    "id": "18.27",
+    "title": "Simbolo dei fendinebbia posteriori"
+   },
+   {
+    "id": "18.28",
+    "title": "Simbolo dei fendinebbia anteriori"
+   },
+   {
+    "id": "18.29",
+    "title": "Simbolo del freno di stazionamento"
+   },
+   {
+    "id": "18.30",
+    "title": "Simbolo funzionamento difettoso del sistema frenante"
+   },
+   {
+    "id": "18.31",
+    "title": "Simbolo cinture di sicurezza"
+   }
+  ],
+  "19": [
+   {
+    "id": "19.1",
+    "title": "Airbag"
+   },
+   {
+    "id": "19.2",
+    "title": "Sistemi di ritenuta per bambini"
+   },
+   {
+    "id": "19.3",
+    "title": "Cinture di sicurezza"
+   },
+   {
+    "id": "19.4",
+    "title": "Il casco"
+   },
+   {
+    "id": "19.5",
+    "title": "Stivali ad uso motociclistico"
+   },
+   {
+    "id": "19.6",
+    "title": "Guanti da motociclisti"
+   },
+   {
+    "id": "19.7",
+    "title": "Giacche a uso motociclistico"
+   },
+   {
+    "id": "19.8",
+    "title": "Oggiatesta"
+   }
+  ],
+  "20": [
+   {
+    "id": "20.1",
+    "title": "Norme varie"
+   },
+   {
+    "id": "20.2",
+    "title": "Documenti da esibire agli agenti"
+   },
+   {
+    "id": "20.3",
+    "title": "Ritiro della carta di circolazione"
+   },
+   {
+    "id": "20.4",
+    "title": "Validità e conferma della patente"
+   },
+   {
+    "id": "20.5",
+    "title": "Il ritiro della patente"
+   },
+   {
+    "id": "20.6",
+    "title": "La sospensione della patente"
+   },
+   {
+    "id": "20.7",
+    "title": "La revisione della patente"
+   },
+   {
+    "id": "20.8",
+    "title": "Revoca della patente"
+   },
+   {
+    "id": "20.9",
+    "title": "Neopatentati"
+   },
+   {
+    "id": "20.10",
+    "title": "Patente a punti"
+   },
+   {
+    "id": "20.11",
+    "title": "Patente di categoria am"
+   },
+   {
+    "id": "20.12",
+    "title": "Patente di categoria a1"
+   },
+   {
+    "id": "20.13",
+    "title": "Patente di categoria a2"
+   },
+   {
+    "id": "20.14",
+    "title": "Patente di categoria a, detta anche a senza limiti o a3"
+   },
+   {
+    "id": "20.15",
+    "title": "Patente di categoria b1"
+   },
+   {
+    "id": "20.16",
+    "title": "Patente di categoria b"
+   },
+   {
+    "id": "20.17",
+    "title": "Patente di categoria b con codice armonizzato 96"
+   },
+   {
+    "id": "20.18",
+    "title": "Patente di categoria be"
+   },
+   {
+    "id": "20.19",
+    "title": "Patente di categoria c"
+   }
+  ],
+  "21": [
+   {
+    "id": "21.1",
+    "title": "Alla struttura della strada"
+   },
+   {
+    "id": "21.2",
+    "title": "In caso di pioggia occorre"
+   },
+   {
+    "id": "21.3",
+    "title": "Su strade coperte di neve occorre"
+   },
+   {
+    "id": "21.4",
+    "title": "In presenza di tratti di strada ghiacciati è opportuno"
+   },
+   {
+    "id": "21.5",
+    "title": "In caso di nebbia fitta è opportuno"
+   },
+   {
+    "id": "21.6",
+    "title": "In caso di infossamento su neve o sabbia"
+   },
+   {
+    "id": "21.7",
+    "title": "Acquaplaning"
+   },
+   {
+    "id": "21.8",
+    "title": "Il conducente coinvolto in un incidente stradale"
+   },
+   {
+    "id": "21.9",
+    "title": "Dopo un incidente stradale"
+   },
+   {
+    "id": "21.10",
+    "title": "Quando bisogna far scendere o salire un passeggero"
+   },
+   {
+    "id": "21.11",
+    "title": "I tamponamenti stradali avvengono principalmente"
+   },
+   {
+    "id": "21.12",
+    "title": "Tunnel, trafori, gallerie"
+   },
+   {
+    "id": "21.13",
+    "title": "Pannello figura 334"
+   },
+   {
+    "id": "21.14",
+    "title": "Pannello figura 335"
+   },
+   {
+    "id": "21.15",
+    "title": "Indicazioni varie per la sicurezza"
+   },
+   {
+    "id": "21.16",
+    "title": "Indicazioni varie per la sicurezza riguardo i veicoli a due"
+   }
+  ],
+  "22": [
+   {
+    "id": "22.1",
+    "title": "Idoneità alla guida"
+   },
+   {
+    "id": "22.2",
+    "title": "Primo soccorso"
+   },
+   {
+    "id": "22.3",
+    "title": "Ferita sanguinante"
+   },
+   {
+    "id": "22.4",
+    "title": "Corpo estraneo in un occhio"
+   },
+   {
+    "id": "22.5",
+    "title": "Stato di shock"
+   },
+   {
+    "id": "22.6",
+    "title": "Stato di incoscienza"
+   },
+   {
+    "id": "22.7",
+    "title": "Trauma alla gabbia toracica"
+   },
+   {
+    "id": "22.8",
+    "title": "Frattura agli arti"
+   },
+   {
+    "id": "22.9",
+    "title": "Ustioni"
+   },
+   {
+    "id": "22.10",
+    "title": "Occhiali da vista o lenti a contatto"
+   }
+  ],
+  "23": [
+   {
+    "id": "23.1",
+    "title": "Responsabilità civile, penale e amministrativa"
+   },
+   {
+    "id": "23.2",
+    "title": "Responsabilità civile"
+   },
+   {
+    "id": "23.3",
+    "title": "Responsabilità penale"
+   },
+   {
+    "id": "23.4",
+    "title": "Responsabilità amministrativa"
+   },
+   {
+    "id": "23.5",
+    "title": "Risarcimento diretto dei danni"
+   },
+   {
+    "id": "23.6",
+    "title": "Assicurazione r.c.a."
+   },
+   {
+    "id": "23.7",
+    "title": "Fondo di garanzia per le vittime della strada"
+   },
+   {
+    "id": "23.8",
+    "title": "Polizze furto, incendio, atti vandalici ed eventi naturali"
+   }
+  ],
+  "24": [
+   {
+    "id": "24.1",
+    "title": "Consumo di carburante"
+   },
+   {
+    "id": "24.2",
+    "title": "Inquinamento acustico (da rumore)"
+   },
+   {
+    "id": "24.3",
+    "title": "Inquinamento dell’aria"
+   },
+   {
+    "id": "24.4",
+    "title": "Inquinamento dell’ambiente"
+   }
+  ],
+  "25": [
+   {
+    "id": "25.1",
+    "title": "La forza aderente (l’aderenza)"
+   },
+   {
+    "id": "25.2",
+    "title": "Il coefficiente di aderenza"
+   },
+   {
+    "id": "25.3",
+    "title": "Quando il veicolo percorre una curva"
+   },
+   {
+    "id": "25.4",
+    "title": "Il ribaltamento in curva"
+   },
+   {
+    "id": "25.5",
+    "title": "Sistema anti bloccaggio ruote a.b.s"
+   },
+   {
+    "id": "25.6",
+    "title": "Pneumatici"
+   },
+   {
+    "id": "25.7",
+    "title": "Sostituzione di una ruota"
+   },
+   {
+    "id": "25.8",
+    "title": "Frenata"
+   },
+   {
+    "id": "25.9",
+    "title": "Le sospensioni di un veicolo a motore"
+   },
+   {
+    "id": "25.10",
+    "title": "Gli ammortizzatori di un veicolo a motore"
+   },
+   {
+    "id": "25.11",
+    "title": "Sterzo"
+   },
+   {
+    "id": "25.12",
+    "title": "Dopo un incidente"
+   },
+   {
+    "id": "25.13",
+    "title": "Alcune indicazioni"
+   },
+   {
+    "id": "25.14",
+    "title": "Impianto di scarico"
+   },
+   {
+    "id": "25.15",
+    "title": "Sui motocicli"
+   },
+   {
+    "id": "25.16",
+    "title": "Nterruttore di emergenza nei veicoli a motore a due ruote"
+   },
+   {
+    "id": "25.17",
+    "title": "Catena di trasmissione nei veicoli a motore a due ruote"
+   }
+  ]
+ }
+}

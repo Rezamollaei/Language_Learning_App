@@ -505,6 +505,11 @@ export const setUiLang = (code) => {
 };
 export const uiLang = () => ui;
 
+// Other parts of the app (e.g. the Patente track) add their own texts: { en: {...}, fa: {...}, ... }
+export function addStrings(table) {
+  for (const [code, strings] of Object.entries(table)) Object.assign(UI[code] || (UI[code] = {}), strings);
+}
+
 export function T(key, params = {}) {
   let s = UI[ui][key] ?? UI.en[key] ?? key;
   for (const [k, v] of Object.entries(params)) s = s.split(`{${k}}`).join(v);

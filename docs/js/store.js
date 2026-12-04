@@ -8,6 +8,7 @@
 // - On log-in, guest progress from this browser is merged into the account (never another account's progress).
 
 import { SUPABASE_URL, SUPABASE_ANON_KEY } from "./config.js";
+import { mergePatente } from "./patente/progress.js";
 
 const LOCAL_KEY = "lingora-data-v2";
 let supabase = null;
@@ -26,7 +27,9 @@ export const onSaveProblem = (fn) => (problemHandler = fn);
 export function emptyData() {
   return {
     profile: { name: "", native: null, target: null, answers: {}, createdAt: new Date().toISOString() },
+    track: null, // "lang" or "patente": which course opens after log-in
     courses: {}, // per language: { level, startLevel, startUnit, placementDone, completed: {lessonId: true}, mistakes: {wordKey: n}, xp }
+    patente: null, // Italian driving licence course (see patente/progress.js)
     xp: 0,
     streak: 0,
     lastDay: null,
@@ -49,7 +52,7 @@ function writeLocal(data) {
 export const localData = readLocal;
 
 const time = (s) => (s ? Date.parse(s) || 0 : 0);
-const hasProgress = (d) => Boolean(d && (d.profile?.target || Object.keys(d.courses || {}).length));
+const hasProgress = (d) => Boolean(d && (d.profile?.target || Object.keys(d.courses || {}).length || d.patente));
 
 // Combine two copies of a learner's data. Settings come from `main`; progress from both is kept.
 export function mergeData(main, other) {
@@ -84,6 +87,8 @@ export function mergeData(main, other) {
   const newerToday = (main.todayDate || "") >= (other.todayDate || "") ? main : other;
   return {
     ...other, ...main, profile, courses,
+    track: main.track || other.track || null,
+    patente: mergePatente(main.patente, other.patente),
     xp: Math.max(main.xp || 0, other.xp || 0),
     streak: newerDay.streak || 0, lastDay: newerDay.lastDay || null,
     todayDate: newerToday.todayDate || null,
