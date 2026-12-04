@@ -384,7 +384,8 @@ function showHome(newTab) {
     h("aside", { class: "sidenav" }, logo(), h("nav", {}, nav())),
     h("div", { class: "home-main" }, topStats(), main),
     h("aside", { class: "home-side" }, sideCards()),
-    h("nav", { class: "bottomnav" }, nav())));
+    // Phone tab bar, from the left: profile, practice, main tab (same in both courses and in every language).
+    h("nav", { class: "bottomnav" }, nav().reverse())));
 }
 
 function topStats() {
@@ -393,13 +394,14 @@ function topStats() {
       flag(code, 28), h("span", {}, langName(code)), h("span", { class: "muted small" }, data.courses[code].level || ""))),
     h("button", { type: "button", class: "course-item add", onclick: () => startOnboarding(2) }, h("span", { class: "plus" }, "+"), h("span", {}, T("addLanguage"))),
     h("button", { type: "button", class: "course-item", onclick: () => switchTrack("patente") }, h("span", { class: "pt-course-icon", "aria-hidden": "true" }, "🚗"), h("span", {}, T("pt_switchToPatente"))));
+  // Same order in both courses, from the left: photo, XP, streak, course.
   return h("div", { class: "top-stats" },
+    h("button", { class: "avatar-chip", type: "button", "aria-label": T("nav_profile"), onclick: () => showHome("profile") }, avatarEl("avatar-sm")),
+    h("span", { class: "stat-chip xp", title: T("totalXp") }, "⭐ ", data.xp),
+    h("span", { class: "stat-chip streak" + (data.streak ? "" : " off"), title: T("dayStreak") }, "🔥 ", data.streak),
     h("div", { class: "course-switch" },
       h("button", { class: "stat-chip", type: "button", "aria-label": T("changeLang"), onclick: () => (menu.hidden = !menu.hidden) }, flag(lang(), 30), h("span", { class: "hide-sm" }, langName(lang())), h("span", { class: "caret" }, "▾")),
-      menu),
-    h("span", { class: "stat-chip streak" + (data.streak ? "" : " off"), title: T("dayStreak") }, "🔥 ", data.streak),
-    h("span", { class: "stat-chip xp", title: T("totalXp") }, "⭐ ", data.xp),
-    h("button", { class: "avatar-chip", type: "button", "aria-label": T("nav_profile"), onclick: () => showHome("profile") }, avatarEl("avatar-sm")));
+      menu));
 }
 
 function lessonState(ui, li) {
