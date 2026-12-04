@@ -10,6 +10,7 @@ import { EXAM, SEASON_TEST } from "./exam-config.js";
 import { generateExam, generateSeasonTest, practiceSet, scoreSheet, createCountdown, formatClock } from "./exam.js";
 import { recordAnswer, reviewItem, mistakeIds, dueItems } from "./srs.js";
 import { loadSeasons, loadSigns, loadGlossary, loadLessons, loadBank } from "./data.js";
+import { ask, notify } from "../dialog.js";
 
 addStrings(PATENTE_STRINGS);
 
@@ -37,7 +38,7 @@ function mount(...children) {
 // A wrapper for screens that need to load files first: shows the problem instead of failing silently.
 const guard = (fn) => async (...args) => {
   try { await fn(...args); }
-  catch (err) { console.error(err); alert(T("pt_loadError")); }
+  catch (err) { console.error(err); notify(T("pt_loadError")); }
 };
 
 async function ensureBase() {
@@ -451,7 +452,7 @@ function shell(title, onExit) {
   const footer = h("footer", { class: "lesson-foot" }, h("div", { class: "foot-inner" }, feedback, actions));
   mount(h("div", { class: "lesson pt-lesson" },
     h("header", { class: "lesson-top" },
-      btn("✕", () => { if (confirm(T("quitConfirm"))) onExit(); }, "icon-btn", { "aria-label": T("back") }),
+      btn("✕", async () => { if (await ask(T("quitConfirm"), { ok: T("dlg_leave") })) onExit(); }, "icon-btn", { "aria-label": T("back") }),
       h("div", { class: "progress" }, fill),
       h("span", { class: "lesson-title hide-sm" }, title)),
     body, footer));
@@ -733,18 +734,20 @@ function runExam({ kind, season, title, questions, seconds, maxErrors, onExit, a
     if (focus) document.querySelector(focus)?.focus();
   }
 
-  function leave() {
-    if (!finished && !confirm(T("pt_leaveConfirm"))) return;
+  async function leave() {
+    if (!finished && !(await ask(T("pt_leaveConfirm"), { ok: T("dlg_leave") }))) return;
+    if (!clock.isConnected) return; // the test was handed in meanwhile
     finished = true;
     timer?.stop();
     onExit();
   }
 
-  function submit(auto) {
+  async function submit(auto) {
     if (finished) return;
     if (!auto) {
       const blank = questions.length - answeredCount();
-      if (!confirm(blank ? T("pt_submitConfirm", { n: blank }) : T("pt_submitConfirmAll"))) return;
+      if (!(await ask(blank ? T("pt_submitConfirm", { n: blank }) : T("pt_submitConfirmAll"), { ok: T("pt_submit") }))) return;
+      if (finished) return; // time ran out while the question was open
     }
     finished = true;
     timer?.stop();

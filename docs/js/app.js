@@ -5,6 +5,7 @@ import { buildLesson, createPlacement, buildPractice, renderExercise } from "./e
 import { T, setUiLang, langName, praise } from "./i18n.js";
 import * as store from "./store.js";
 import { initPatente, showPatente, startPatenteOnboarding } from "./patente/views.js";
+import { ask, notify, dialogOpen, closeDialog } from "./dialog.js";
 
 const app = document.getElementById("app");
 let data = null;
@@ -20,13 +21,14 @@ const LESSON_ICONS = ["🔤", "🧩", "💬"];
 // Before the course grew to 60 units, the starting point was saved as a unit number in this order.
 const OLD_START_LEVELS = ["A1", "A1", "A1", "A2", "A2", "A2", "B1", "B1", "B2", "B2", "C1", "C1", "C2", "C2"];
 
-document.addEventListener("keydown", (e) => keyHandler?.(e));
+document.addEventListener("keydown", (e) => { if (!dialogOpen()) keyHandler?.(e); });
 document.addEventListener("click", (e) => {
   if (!e.target.closest(".course-switch")) document.querySelectorAll(".course-menu").forEach((m) => (m.hidden = true));
 });
 
 // ---------- helpers ----------
 function mount(...children) {
+  closeDialog();
   keyHandler = null;
   if ("speechSynthesis" in window) speechSynthesis.cancel();
   app.replaceChildren(...children);
@@ -510,7 +512,7 @@ function practiceView() {
     h("div", { class: "practice-cards" },
       h("button", { class: "practice-card", type: "button", onclick: () => startPractice() },
         h("span", { class: "pc-icon" }, "🎯"), h("strong", {}, T("weakWords")), h("span", { class: "muted" }, weak.length ? T("toReview", { n: weak.length }) : T("mixedReview"))),
-      h("button", { class: "practice-card", type: "button", onclick: () => { if (confirm(T("retakeConfirm"))) startPlacement(); } },
+      h("button", { class: "practice-card", type: "button", onclick: async () => { if (await ask(T("retakeConfirm"), { ok: T("continue") })) startPlacement(); } },
         h("span", { class: "pc-icon" }, "🧭"), h("strong", {}, T("retakeTest")), h("span", { class: "muted" }, T("currentLevel", { level: c.level })))),
     weak.length ? h("div", { class: "card-list" },
       h("h2", {}, T("wordsToReview")),
@@ -534,7 +536,7 @@ function accountParts(refresh) {
   const fileInput = h("input", { type: "file", accept: "image/*", hidden: true, onchange: async (e) => {
     const file = e.target.files[0];
     if (!file) return;
-    try { setPhoto(await photoToDataUrl(file)); } catch { alert(T("photoFailed")); }
+    try { setPhoto(await photoToDataUrl(file)); } catch { notify(T("photoFailed")); }
   } });
   const pickPhoto = () => fileInput.click();
 
@@ -648,8 +650,8 @@ function profileView() {
       btn("🚗 " + T("pt_switchToPatente"), () => switchTrack("patente"), "btn secondary")),
     h("div", { class: "stack" },
       ...parts.buttons,
-      btn(T("reset"), () => {
-        if (!confirm(T("resetConfirm"))) return;
+      btn(T("reset"), async () => {
+        if (!(await ask(T("resetConfirm"), { ok: T("reset"), danger: true }))) return;
         // Resets the language course only; the Patente course keeps its own progress.
         const { name, native: nat, avatar, avatarAt } = p;
         const { patente } = data;
@@ -751,7 +753,7 @@ function runSession({ mode, title, exercises, adaptive, onFinish, onExit }) {
 
   mount(h("div", { class: "lesson" },
     h("header", { class: "lesson-top" },
-      btn("✕", () => { if (pos === 0 || confirm(T("quitConfirm"))) onExit(); }, "icon-btn", { "aria-label": T("back") }),
+      btn("✕", async () => { if (pos === 0 || await ask(T("quitConfirm"), { ok: T("dlg_leave") })) onExit(); }, "icon-btn", { "aria-label": T("back") }),
       h("div", { class: "progress" }, fill),
       placement ? levelTag : h("span", { class: "lesson-title hide-sm" }, title)),
     body, footer));
