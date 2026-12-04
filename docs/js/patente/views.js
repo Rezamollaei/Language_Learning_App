@@ -103,6 +103,21 @@ function dual(o, cls = "") {
       onclick: (e) => { second.hidden = !second.hidden; e.currentTarget.setAttribute("aria-expanded", String(!second.hidden)); }
     }, T("pt_showTranslation")));
 }
+// Tests: the statement in Italian only, as in the real exam. The translation stays hidden until the learner asks.
+function testStatement(q, shown, onToggle) {
+  const trans = h("p", { class: "pt-trans pt-st-text pt-trans-box", id: "pt-trans-" + q.id, ...FA, hidden: !shown }, q.fa);
+  const label = h("span", {}, T(shown ? "pt_hideTranslation" : "pt_showTranslation"));
+  const toggle = h("button", {
+    class: "pt-trans-btn", type: "button", "aria-expanded": String(shown), "aria-controls": trans.id, "aria-keyshortcuts": "T",
+    onclick: () => {
+      trans.hidden = !trans.hidden;
+      toggle.setAttribute("aria-expanded", String(!trans.hidden));
+      label.textContent = T(trans.hidden ? "pt_showTranslation" : "pt_hideTranslation");
+      onToggle(!trans.hidden);
+    }
+  }, h("span", { "aria-hidden": "true" }, "🌐"), label);
+  return h("div", { class: "pt-dual" }, h("p", { class: "pt-main pt-st-text", ...IT }, q.it), toggle, trans);
+}
 
 // Glossary words inside lesson text become buttons that show the translation (first time each word appears).
 function termLinker(terms) {
@@ -666,6 +681,7 @@ function runExam({ kind, season, title, questions, seconds, maxErrors, onExit, a
   const answers = {};
   const size = EXAM.pageSize;
   const started = Date.now();
+  const translated = new Set(); // questions whose translation the learner opened (it stays open when they come back)
   let pos = 0, view = "q", finished = false, timer = null;
 
   const clock = h("span", { class: "pt-clock", role: "timer", "aria-label": T("pt_timeLeft") }, formatClock(seconds));
@@ -708,12 +724,11 @@ function runExam({ kind, season, title, questions, seconds, maxErrors, onExit, a
     status.textContent = T("pt_answered", { a: answeredCount(), b: questions.length });
 
     if (view === "summary") {
-      const main = mainLang();
       body.replaceChildren(h("div", { class: "exercise pt-page" },
         h("h1", { class: "ex-title" }, T("pt_summary")),
         h("div", { class: "pt-summary" }, questions.map((q, n) => h("button", { type: "button", class: "pt-sum-row" + (q.id in answers ? " answered" : ""), onclick: () => go(n) },
           h("span", { class: "pt-sum-n" }, n + 1),
-          h("span", { class: "pt-sum-text grow", ...langAttrs(main) }, q[main]),
+          h("span", { class: "pt-sum-text grow", ...IT }, q.it),
           h("span", { class: "pt-sum-ans" }, q.id in answers ? (answers[q.id] ? "V" : "F") : "—"))))));
       actions.replaceChildren(btn(T("pt_submit"), () => submit(false), "btn primary big"));
     } else {
@@ -724,7 +739,7 @@ function runExam({ kind, season, title, questions, seconds, maxErrors, onExit, a
       body.replaceChildren(h("div", { class: "exercise pt-page" },
         h("span", { class: "pt-step" }, T("pt_question", { n: pos + 1, t: questions.length })),
         fig ? figureEl(fig, { compact: true }) : null,
-        dual(q, "pt-st-text"),
+        testStatement(q, translated.has(q.id), (open) => { open ? translated.add(q.id) : translated.delete(q.id); }),
         h("div", { class: "pt-tf-row" }, choice(true), choice(false))));
       const last = pos === questions.length - 1;
       actions.replaceChildren(
@@ -776,6 +791,7 @@ function runExam({ kind, season, title, questions, seconds, maxErrors, onExit, a
     if (finished || e.target.closest?.("input, select, textarea")) return;
     if (view === "q" && /^[vV1]$/.test(e.key)) setAnswer(questions[pos], true);
     else if (view === "q" && /^[fF2]$/.test(e.key)) setAnswer(questions[pos], false);
+    else if (view === "q" && /^[tT]$/.test(e.key)) body.querySelector(".pt-trans-btn")?.click();
     else if (e.key === "ArrowRight" || e.key === "ArrowLeft") {
       const forward = (e.key === "ArrowRight") !== (document.documentElement.dir === "rtl");
       go(pos + (forward ? 1 : -1));

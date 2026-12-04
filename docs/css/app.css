@@ -641,6 +641,14 @@ span.bi { display: inline-grid; }
 
 .pt-dual { display: grid; gap: 6px; }
 .pt-dual .link-btn { justify-self: start; }
+.pt-trans-btn {
+  justify-self: start; display: inline-flex; align-items: center; gap: 8px;
+  font: inherit; font-weight: 800; font-size: 0.95rem; color: var(--primary); cursor: pointer;
+  background: var(--surface); border: 2px solid var(--border); border-radius: 999px; padding: 7px 16px;
+}
+.pt-trans-btn:hover { background: var(--surface-2); }
+.pt-trans-btn[aria-expanded="true"] { background: var(--surface-2); border-color: var(--primary); }
+.pt-trans-box { background: var(--surface-2); border-radius: 14px; padding: 12px 14px; }
 .pt-st-text { font-size: 1.25rem; font-weight: 800; line-height: 1.5; }
 .pt-trans.pt-st-text { font-size: 1.05rem; font-weight: 700; }
 .pt-tf-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
