@@ -1,0 +1,2085 @@
+{
+ "topic": 2,
+ "questions": [
+  {
+   "id": "s02-001",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l01",
+   "answer": true,
+   "it": "Il segnale raffigurato preannuncia un tratto di strada in cattivo stato, con pavimentazione irregolare.",
+   "fa": "تابلوی نشان‌داده‌شده بخشی از جاده را خبر می‌دهد که خراب است و روکش ناصاف دارد.",
+   "why": {
+    "it": "È il segnale di strada deformata: annuncia un fondo dissestato o irregolare.",
+    "fa": "این تابلوی جاده ناهموار است: سطح خراب یا ناصاف را خبر می‌دهد."
+   },
+   "fig": "per-strada-deformata",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-002",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l01",
+   "answer": false,
+   "it": "Il segnale raffigurato preannuncia una serie di dossi.",
+   "fa": "تابلوی نشان‌داده‌شده یک ردیف برآمدگی را خبر می‌دهد.",
+   "why": {
+    "it": "Annuncia una strada deformata, non una serie di dossi: il segnale di dosso ha una sola gobba.",
+    "fa": "جاده ناهموار را خبر می‌دهد، نه ردیفی از برآمدگی‌ها: تابلوی dosso فقط یک برآمدگی دارد."
+   },
+   "fig": "per-strada-deformata",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-003",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l01",
+   "answer": true,
+   "it": "In presenza del segnale raffigurato bisogna tenere saldamente il volante, per controllare eventuali sbandamenti.",
+   "fa": "با این تابلو باید فرمان را محکم نگه داشت تا منحرف شدن احتمالی خودرو کنترل شود.",
+   "why": {
+    "it": "Sul fondo irregolare il veicolo può sbandare: il volante va tenuto saldo.",
+    "fa": "روی سطح ناهموار خودرو ممکن است منحرف شود: فرمان را باید محکم گرفت."
+   },
+   "fig": "per-strada-deformata",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-004",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l01",
+   "answer": false,
+   "it": "Il segnale di strada deformata obbliga a circolare al centro della carreggiata.",
+   "fa": "تابلوی جاده ناهموار حرکت در وسط سواره‌رو را اجباری می‌کند.",
+   "why": {
+    "it": "Non c'è nessun obbligo di questo tipo: bisogna adeguare la velocità e tenere saldo il volante.",
+    "fa": "چنین اجباری وجود ندارد: باید سرعت را تنظیم کرد و فرمان را محکم گرفت."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-005",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l01",
+   "answer": true,
+   "it": "Di norma i segnali di pericolo sono posti circa 150 metri prima del punto pericoloso.",
+   "fa": "معمولاً تابلوهای خطر حدود ۱۵۰ متر پیش از نقطه خطرناک نصب می‌شوند.",
+   "why": {
+    "it": "È la distanza normale; se è diversa, la indica il pannello DISTANZA.",
+    "fa": "این فاصله عادی است؛ اگر متفاوت باشد، تابلوی DISTANZA آن را نشان می‌دهد."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-006",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l01",
+   "answer": false,
+   "it": "Il pannello ESTESA sotto un segnale di pericolo indica tra quanti metri comincia il pericolo.",
+   "fa": "تابلوی ESTESA زیر تابلوی خطر نشان می‌دهد خطر چند متر جلوتر شروع می‌شود.",
+   "why": {
+    "it": "Quello è il pannello DISTANZA; ESTESA indica quanto è lungo il tratto pericoloso.",
+    "fa": "آن تابلوی DISTANZA است؛ ESTESA طول بخش خطرناک را نشان می‌دهد."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-007",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l01",
+   "answer": true,
+   "it": "Un segnale di pericolo a fondo giallo annuncia un pericolo dovuto a un cantiere stradale.",
+   "fa": "تابلوی خطر با زمینه زرد خطری ناشی از کارگاه جاده‌ای را خبر می‌دهد.",
+   "why": {
+    "it": "Il fondo giallo si usa per i segnali temporanei dei cantieri.",
+    "fa": "زمینه زرد برای تابلوهای موقت کارگاه‌ها به کار می‌رود."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-008",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l01",
+   "answer": true,
+   "it": "Il segnale raffigurato preannuncia un tratto pericoloso per la limitata visibilità, dovuta a una salita seguita da una discesa.",
+   "fa": "تابلوی نشان‌داده‌شده بخشی را خبر می‌دهد که به خاطر دید محدود خطرناک است: سربالایی‌ای که پس از آن سرازیری می‌آید.",
+   "why": {
+    "it": "È il dosso: in cima alla salita non si vede chi arriva.",
+    "fa": "این برآمدگی است: بالای سربالایی کسی را که می‌آید نمی‌بینید."
+   },
+   "fig": "per-dosso",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-009",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l01",
+   "answer": true,
+   "it": "Il segnale raffigurato può presegnalare anche un dosso artificiale.",
+   "fa": "تابلوی نشان‌داده‌شده ممکن است سرعت‌گیر مصنوعی را هم از قبل خبر دهد.",
+   "why": {
+    "it": "Lo stesso segnale si usa anche per i dossi artificiali (rallentatori).",
+    "fa": "همین تابلو برای سرعت‌گیرهای مصنوعی هم به کار می‌رود."
+   },
+   "fig": "per-dosso",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-010",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l01",
+   "answer": false,
+   "it": "In presenza del segnale raffigurato è consentito sostare nel tratto in discesa del dosso.",
+   "fa": "با این تابلو پارک کردن در بخش سرازیری برآمدگی مجاز است.",
+   "why": {
+    "it": "Sul dosso sosta e fermata sono vietate, sia in salita sia in discesa.",
+    "fa": "روی برآمدگی پارک و توقف کوتاه ممنوع است، هم در سربالایی و هم در سرازیری."
+   },
+   "fig": "per-dosso",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-011",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l01",
+   "answer": true,
+   "it": "In presenza del segnale raffigurato, su una strada a doppio senso con due sole corsie, è vietato sorpassare nel tratto in salita.",
+   "fa": "با این تابلو، در جاده دوطرفه با فقط دو خط، سبقت در بخش سربالایی ممنوع است.",
+   "why": {
+    "it": "In salita non si vede chi arriva dall'altra parte del dosso.",
+    "fa": "در سربالایی کسی را که از آن طرف برآمدگی می‌آید نمی‌بینید."
+   },
+   "fig": "per-dosso",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-012",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l01",
+   "answer": true,
+   "it": "Il segnale raffigurato preannuncia un tratto di strada che, con forti piogge, potrebbe allagarsi.",
+   "fa": "تابلوی نشان‌داده‌شده بخشی از جاده را خبر می‌دهد که ممکن است در باران شدید آب بگیرد.",
+   "why": {
+    "it": "È la cunetta: un avvallamento dove si raccolgono acqua, fango e detriti.",
+    "fa": "این فرورفتگی است: گودی‌ای که آب، گل و خرده‌سنگ در آن جمع می‌شود."
+   },
+   "fig": "per-cunetta",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-013",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l01",
+   "answer": false,
+   "it": "In presenza del segnale raffigurato il sorpasso è sempre vietato.",
+   "fa": "با این تابلو سبقت همیشه ممنوع است.",
+   "why": {
+    "it": "La cunetta non comporta il divieto di sorpasso.",
+    "fa": "فرورفتگی ممنوعیت سبقت به همراه ندارد."
+   },
+   "fig": "per-cunetta",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-014",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l01",
+   "answer": false,
+   "it": "Il segnale raffigurato preannuncia un dosso.",
+   "fa": "تابلوی نشان‌داده‌شده یک برآمدگی را خبر می‌دهد.",
+   "why": {
+    "it": "Il disegno mostra un avvallamento (cunetta), non una gobba (dosso).",
+    "fa": "تصویر یک گودی (فرورفتگی) را نشان می‌دهد، نه برآمدگی."
+   },
+   "fig": "per-cunetta",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-015",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l02",
+   "answer": true,
+   "it": "Il segnale raffigurato preannuncia una curva pericolosa a destra.",
+   "fa": "تابلوی نشان‌داده‌شده یک پیچ خطرناک به راست را خبر می‌دهد.",
+   "why": {
+    "it": "La linea piega a destra: curva pericolosa a destra.",
+    "fa": "خط به راست می‌پیچد: پیچ خطرناک به راست."
+   },
+   "fig": "per-curva-destra",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-016",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l02",
+   "answer": false,
+   "it": "Il segnale raffigurato preannuncia una curva pericolosa a destra.",
+   "fa": "تابلوی نشان‌داده‌شده یک پیچ خطرناک به راست را خبر می‌دهد.",
+   "why": {
+    "it": "Il disegno piega a sinistra: è la curva pericolosa a sinistra.",
+    "fa": "تصویر به چپ می‌پیچد: پیچ خطرناک به چپ است."
+   },
+   "fig": "per-curva-sinistra",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-017",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l02",
+   "answer": true,
+   "it": "In presenza del segnale raffigurato è vietato fermarsi e sostare in curva.",
+   "fa": "با این تابلو توقف کوتاه و پارک در پیچ ممنوع است.",
+   "why": {
+    "it": "In curva fermata e sosta sono vietate.",
+    "fa": "در پیچ توقف کوتاه و پارک ممنوع است."
+   },
+   "fig": "per-curva-sinistra",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-018",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l02",
+   "answer": false,
+   "it": "In presenza del segnale raffigurato è consentito fare inversione di marcia nella curva, se non arrivano veicoli.",
+   "fa": "با این تابلو دور زدن در پیچ مجاز است، اگر وسیله‌ای نمی‌آید.",
+   "why": {
+    "it": "In curva l'inversione di marcia e la retromarcia sono sempre vietate.",
+    "fa": "در پیچ دور زدن و دنده‌عقب همیشه ممنوع است."
+   },
+   "fig": "per-curva-destra",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-019",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l02",
+   "answer": false,
+   "it": "Su una strada a doppio senso con due sole corsie, in presenza del segnale raffigurato si può sorpassare una moto se non si supera la striscia di mezzeria.",
+   "fa": "در جاده دوطرفه با فقط دو خط، با این تابلو می‌توان از موتورسیکلت سبقت گرفت اگر از خط وسط رد نشویم.",
+   "why": {
+    "it": "In curva, su una strada a doppio senso con due corsie, il sorpasso è vietato anche in questo caso.",
+    "fa": "در پیچ، در جاده دوطرفه دوخطه، سبقت حتی در این حالت هم ممنوع است."
+   },
+   "fig": "per-curva-destra",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-020",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l02",
+   "answer": true,
+   "it": "In presenza del segnale raffigurato bisogna regolare la velocità anche in base al carico del veicolo.",
+   "fa": "با این تابلو باید سرعت را بر اساس بار خودرو هم تنظیم کرد.",
+   "why": {
+    "it": "Un veicolo carico è meno stabile in curva.",
+    "fa": "خودروی پربار در پیچ پایداری کمتری دارد."
+   },
+   "fig": "per-curva-sinistra",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-021",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l02",
+   "answer": true,
+   "it": "Se si circola con il ruotino di scorta, le curve vanno affrontate ad andatura particolarmente moderata.",
+   "fa": "اگر با زاپاس کوچک (ruotino) رانندگی می‌کنید، باید با سرعت بسیار کم از پیچ‌ها گذشت.",
+   "why": {
+    "it": "Il ruotino è una ruota provvisoria e tiene meno la strada.",
+    "fa": "ruotino چرخی موقت است و کمتر به جاده می‌چسبد."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-022",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l02",
+   "answer": true,
+   "it": "Su una strada a doppio senso con due sole corsie, in curva bisogna tenersi il più possibile vicino al margine destro.",
+   "fa": "در جاده دوطرفه با فقط دو خط، در پیچ باید تا جای ممکن نزدیک لبه راست ماند.",
+   "why": {
+    "it": "Così si lascia spazio a chi arriva di fronte e non si vede.",
+    "fa": "این‌طور برای خودروی روبه‌رو که دیده نمی‌شود جا می‌ماند."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-023",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l02",
+   "answer": true,
+   "it": "Il segnale raffigurato preannuncia una doppia curva, la prima a destra.",
+   "fa": "تابلوی نشان‌داده‌شده یک پیچ دوگانه را خبر می‌دهد که اولی به راست است.",
+   "why": {
+    "it": "La linea piega prima a destra e poi a sinistra.",
+    "fa": "خط اول به راست و بعد به چپ می‌پیچد."
+   },
+   "fig": "per-doppia-curva-destra",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-024",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l02",
+   "answer": false,
+   "it": "Il segnale raffigurato preannuncia una doppia curva, la prima a destra.",
+   "fa": "تابلوی نشان‌داده‌شده پیچ دوگانه‌ای را خبر می‌دهد که اولی به راست است.",
+   "why": {
+    "it": "Qui la prima curva è a sinistra.",
+    "fa": "اینجا پیچ اول به چپ است."
+   },
+   "fig": "per-doppia-curva-sinistra",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-025",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l02",
+   "answer": true,
+   "it": "Il segnale raffigurato può essere integrato con il pannello TORNANTI.",
+   "fa": "تابلوی نشان‌داده‌شده ممکن است تابلوی تکمیلی TORNANTI داشته باشد.",
+   "why": {
+    "it": "Sotto la doppia curva il pannello TORNANTI segnala curve molto strette.",
+    "fa": "زیر پیچ دوگانه، تابلوی TORNANTI پیچ‌های بسیار تند را خبر می‌دهد."
+   },
+   "fig": "per-doppia-curva-sinistra",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-026",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l02",
+   "answer": true,
+   "it": "Il pannello sotto il segnale raffigurato indica una curva molto stretta, a gomito.",
+   "fa": "تابلوی زیر تابلوی نشان‌داده‌شده یک پیچ بسیار تند و سنجاقی را نشان می‌دهد.",
+   "why": {
+    "it": "TORNANTE vuol dire curva molto stretta, che quasi inverte la direzione.",
+    "fa": "TORNANTE یعنی پیچی بسیار تند که تقریباً جهت را برمی‌گرداند."
+   },
+   "fig": "fig-curva-tornante",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-027",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l02",
+   "answer": false,
+   "it": "Il segnale raffigurato obbliga a suonare il clacson prima di ogni curva.",
+   "fa": "تابلوی نشان‌داده‌شده بوق زدن پیش از هر پیچ را اجباری می‌کند.",
+   "why": {
+    "it": "Non c'è questo obbligo: bisogna regolare la velocità e tenersi a destra.",
+    "fa": "چنین اجباری نیست: باید سرعت را تنظیم کرد و سمت راست ماند."
+   },
+   "fig": "per-doppia-curva-destra",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-028",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l03",
+   "answer": true,
+   "it": "Il segnale raffigurato preannuncia un passaggio a livello con barriere o semibarriere.",
+   "fa": "تابلوی نشان‌داده‌شده تقاطع ریلی با راه‌بند یا نیم‌راه‌بند را خبر می‌دهد.",
+   "why": {
+    "it": "Il cancello indica che il passaggio a livello ha barriere o semibarriere.",
+    "fa": "تصویر دروازه نشان می‌دهد که تقاطع ریلی راه‌بند یا نیم‌راه‌بند دارد."
+   },
+   "fig": "per-pl-barriere",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-029",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l03",
+   "answer": false,
+   "it": "Il segnale raffigurato si usa solo se la ferrovia ha un unico binario.",
+   "fa": "تابلوی نشان‌داده‌شده فقط وقتی به کار می‌رود که راه‌آهن یک ریل داشته باشد.",
+   "why": {
+    "it": "Si usa qualunque sia il numero dei binari.",
+    "fa": "برای هر تعداد ریل به کار می‌رود."
+   },
+   "fig": "per-pl-barriere",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-030",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l03",
+   "answer": true,
+   "it": "In presenza del segnale raffigurato bisogna fermarsi se le semibarriere si stanno abbassando.",
+   "fa": "با این تابلو اگر نیم‌راه‌بندها در حال پایین آمدن هستند باید ایستاد.",
+   "why": {
+    "it": "Con le barriere in movimento ci si deve fermare.",
+    "fa": "وقتی راه‌بندها در حرکت‌اند باید ایستاد."
+   },
+   "fig": "per-pl-barriere",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-031",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l03",
+   "answer": false,
+   "it": "In presenza del segnale raffigurato bisogna fermarsi anche se le luci rosse vicino alle barriere sono spente e le barriere sono alzate.",
+   "fa": "با این تابلو حتی اگر چراغ‌های قرمز کنار راه‌بند خاموش و راه‌بندها بالا باشند باید ایستاد.",
+   "why": {
+    "it": "Con le luci spente e le barriere alzate non c'è obbligo di fermarsi.",
+    "fa": "اگر چراغ‌ها خاموش و راه‌بندها بالا باشند، ایستادن اجباری نیست."
+   },
+   "fig": "per-pl-barriere",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-032",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l03",
+   "answer": true,
+   "it": "In presenza del segnale raffigurato il sorpasso è consentito se non si invade la metà opposta della carreggiata.",
+   "fa": "با این تابلو سبقت مجاز است اگر وارد نیمه مقابل سواره‌رو نشوید.",
+   "why": {
+    "it": "Con le barriere si può sorpassare restando nel proprio senso di marcia.",
+    "fa": "با راه‌بند می‌توان در جهت حرکت خود ماند و سبقت گرفت."
+   },
+   "fig": "per-pl-barriere",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-033",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l03",
+   "answer": false,
+   "it": "Si può entrare in un passaggio a livello anche se il traffico intenso impedisce di uscirne subito.",
+   "fa": "حتی اگر ترافیک سنگین اجازه خروج فوری ندهد، می‌توان وارد تقاطع ریلی شد.",
+   "why": {
+    "it": "Non si deve mai restare fermi sui binari: se non si può uscire, non si entra.",
+    "fa": "هرگز نباید روی ریل متوقف ماند: اگر نمی‌توانید خارج شوید، وارد نشوید."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-034",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l03",
+   "answer": true,
+   "it": "Il segnale raffigurato preannuncia un passaggio a livello senza barriere.",
+   "fa": "تابلوی نشان‌داده‌شده تقاطع ریلی بدون راه‌بند را خبر می‌دهد.",
+   "why": {
+    "it": "La locomotiva indica un passaggio a livello senza barriere.",
+    "fa": "لوکوموتیو یعنی تقاطع ریلی بدون راه‌بند."
+   },
+   "fig": "per-pl-senza-barriere",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-035",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l03",
+   "answer": false,
+   "it": "In presenza del segnale raffigurato il sorpasso è consentito.",
+   "fa": "با این تابلو سبقت مجاز است.",
+   "why": {
+    "it": "Al passaggio a livello senza barriere il sorpasso è vietato.",
+    "fa": "در تقاطع ریلی بدون راه‌بند سبقت ممنوع است."
+   },
+   "fig": "per-pl-senza-barriere",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-036",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l03",
+   "answer": true,
+   "it": "Dopo il segnale raffigurato, prima dei binari, si trova la croce di Sant'Andrea.",
+   "fa": "بعد از تابلوی نشان‌داده‌شده، پیش از ریل‌ها، صلیب سنت آندره هست.",
+   "why": {
+    "it": "Croce semplice con un binario, doppia croce con più binari.",
+    "fa": "صلیب ساده برای یک ریل و صلیب دوگانه برای چند ریل."
+   },
+   "fig": "per-pl-senza-barriere",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-037",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l03",
+   "answer": true,
+   "it": "Il segnale raffigurato indica che la ferrovia ha un solo binario.",
+   "fa": "تابلوی نشان‌داده‌شده نشان می‌دهد که راه‌آهن فقط یک ریل دارد.",
+   "why": {
+    "it": "Croce semplice = un binario; doppia croce = più binari.",
+    "fa": "صلیب ساده = یک ریل؛ صلیب دوگانه = چند ریل."
+   },
+   "fig": "per-croce-s-andrea",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-038",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l03",
+   "answer": false,
+   "it": "Il segnale raffigurato è integrato da una luce verde e da una luce rossa fissa.",
+   "fa": "تابلوی نشان‌داده‌شده یک چراغ سبز و یک چراغ قرمز ثابت دارد.",
+   "why": {
+    "it": "La croce di Sant'Andrea non ha una luce verde.",
+    "fa": "صلیب سنت آندره چراغ سبز ندارد."
+   },
+   "fig": "per-croce-s-andrea",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-039",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l03",
+   "answer": true,
+   "it": "Il segnale raffigurato avverte che, prima di attraversare, potrebbe passare più di un treno.",
+   "fa": "تابلوی نشان‌داده‌شده هشدار می‌دهد که پیش از عبور ممکن است بیش از یک قطار بگذرد.",
+   "why": {
+    "it": "La doppia croce indica più binari.",
+    "fa": "صلیب دوگانه یعنی چند ریل."
+   },
+   "fig": "per-doppia-croce-s-andrea",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-040",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l03",
+   "answer": false,
+   "it": "Il segnale raffigurato può avere il fondo giallo quando ci sono lavori sui binari.",
+   "fa": "تابلوی نشان‌داده‌شده وقتی روی ریل‌ها کار انجام می‌شود ممکن است زمینه زرد داشته باشد.",
+   "why": {
+    "it": "La doppia croce di Sant'Andrea non esiste a fondo giallo.",
+    "fa": "صلیب دوگانه سنت آندره نسخه با زمینه زرد ندارد."
+   },
+   "fig": "per-doppia-croce-s-andrea",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-041",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l03",
+   "answer": true,
+   "it": "Il segnale raffigurato impone di fermarsi prima della striscia di arresto quando arriva il treno.",
+   "fa": "تابلوی نشان‌داده‌شده هنگام رسیدن قطار ایستادن پیش از خط ایست را اجباری می‌کند.",
+   "why": {
+    "it": "Se il treno è in arrivo, ci si ferma entro la striscia di arresto.",
+    "fa": "اگر قطار در حال رسیدن است، پشت خط ایست می‌ایستید."
+   },
+   "fig": "per-croce-s-andrea",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-042",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l03",
+   "answer": false,
+   "it": "Il pannello con tre barre rosse si trova a circa 50 metri dal passaggio a livello.",
+   "fa": "تابلوی با سه خط قرمز حدود ۵۰ متر پیش از تقاطع ریلی است.",
+   "why": {
+    "it": "Tre barre = circa 150 m; una barra = circa 50 m.",
+    "fa": "سه خط = حدود ۱۵۰ متر؛ یک خط = حدود ۵۰ متر."
+   },
+   "fig": "per-pannelli-distanziometrici",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-043",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l03",
+   "answer": false,
+   "it": "I pannelli raffigurati si trovano solo prima dei passaggi a livello senza barriere.",
+   "fa": "تابلوهای نشان‌داده‌شده فقط پیش از تقاطع‌های ریلی بدون راه‌بند هستند.",
+   "why": {
+    "it": "Si trovano prima di tutti i tipi di passaggio a livello.",
+    "fa": "پیش از همه نوع تقاطع ریلی هستند."
+   },
+   "fig": "per-pannelli-distanziometrici",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-044",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l04",
+   "answer": true,
+   "it": "Il segnale raffigurato preannuncia l'incrocio con una linea tranviaria non regolata da semafori.",
+   "fa": "تابلوی نشان‌داده‌شده تقاطع با خط ترامواییِ بدون چراغ راهنمایی را خبر می‌دهد.",
+   "why": {
+    "it": "Annuncia l'attraversamento dei binari del tram senza semaforo.",
+    "fa": "عبور از ریل تراموا بدون چراغ راهنمایی را خبر می‌دهد."
+   },
+   "fig": "per-tram",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-045",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l04",
+   "answer": false,
+   "it": "Il segnale raffigurato interessa anche il transito dei filobus.",
+   "fa": "تابلوی نشان‌داده‌شده به عبور اتوبوس‌های برقی هم مربوط است.",
+   "why": {
+    "it": "I filobus non viaggiano su binari: il segnale riguarda solo il tram.",
+    "fa": "اتوبوس برقی روی ریل نمی‌رود: تابلو فقط به تراموا مربوط است."
+   },
+   "fig": "per-tram",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-046",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l04",
+   "answer": true,
+   "it": "In presenza del segnale raffigurato si può sorpassare a destra il tram in marcia, se c'è spazio sufficiente.",
+   "fa": "با این تابلو اگر جای کافی باشد می‌توان از سمت راست از ترامواییِ در حال حرکت سبقت گرفت.",
+   "why": {
+    "it": "Il tram in movimento si sorpassa a destra.",
+    "fa": "از ترامواییِ در حال حرکت از سمت راست سبقت می‌گیرند."
+   },
+   "fig": "per-tram",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-047",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l04",
+   "answer": false,
+   "it": "Un tram fermo al centro della strada per la salita e la discesa dei passeggeri si può superare a destra anche se non c'è il salvagente.",
+   "fa": "از ترامواییِ که برای سوار و پیاده شدن مسافران وسط خیابان ایستاده، حتی بدون سکوی ایمنی می‌توان از سمت راست گذشت.",
+   "why": {
+    "it": "Senza salvagente bisogna fermarsi: i passeggeri attraversano la carreggiata.",
+    "fa": "بدون سکوی ایمنی باید ایستاد: مسافران از عرض سواره‌رو می‌گذرند."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-048",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l04",
+   "answer": true,
+   "it": "Il tram ha bisogno di uno spazio di arresto più lungo di quello di un'automobile.",
+   "fa": "تراموا به مسافت توقفی بیشتر از خودرو نیاز دارد.",
+   "why": {
+    "it": "È pesante e viaggia su rotaie: per fermarsi gli serve più spazio.",
+    "fa": "سنگین است و روی ریل حرکت می‌کند: برای ایستادن مسافت بیشتری لازم دارد."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-049",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l04",
+   "answer": true,
+   "it": "Frenando sui binari del tram le ruote dell'auto possono avere meno aderenza.",
+   "fa": "هنگام ترمز روی ریل تراموا، چرخ‌های خودرو ممکن است چسبندگی کمتری داشته باشند.",
+   "why": {
+    "it": "Le rotaie di metallo sono più scivolose dell'asfalto.",
+    "fa": "ریل فلزی از آسفالت لغزنده‌تر است."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-050",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l04",
+   "answer": false,
+   "it": "Il segnale raffigurato è posto esattamente in corrispondenza delle strisce pedonali.",
+   "fa": "تابلوی نشان‌داده‌شده دقیقاً روی خط‌کشی عابر پیاده نصب می‌شود.",
+   "why": {
+    "it": "È un segnale di pericolo: di norma sta 150 metri prima delle strisce.",
+    "fa": "تابلوی خطر است: معمولاً ۱۵۰ متر پیش از خط‌کشی است."
+   },
+   "fig": "per-attraversamento-pedonale",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-051",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l04",
+   "answer": true,
+   "it": "In presenza del segnale raffigurato non si devono sorpassare i veicoli che si fermano per far attraversare i pedoni.",
+   "fa": "با این تابلو نباید از وسایلی که برای عبور عابران ایستاده‌اند سبقت گرفت.",
+   "why": {
+    "it": "Superandoli si rischia di investire un pedone che non si vede.",
+    "fa": "با سبقت ممکن است به عابری بزنید که دیده نمی‌شود."
+   },
+   "fig": "per-attraversamento-pedonale",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-052",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l04",
+   "answer": true,
+   "it": "Chi non dà la precedenza ai pedoni sulle strisce perde punti della patente.",
+   "fa": "کسی که روی خط‌کشی به عابران حق تقدم ندهد از نمره گواهینامه‌اش کم می‌شود.",
+   "why": {
+    "it": "È un'infrazione che comporta la decurtazione di punti.",
+    "fa": "این تخلف کسر نمره گواهینامه را در پی دارد."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-053",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l04",
+   "answer": true,
+   "it": "Il segnale raffigurato preannuncia un attraversamento ciclabile.",
+   "fa": "تابلوی نشان‌داده‌شده گذرگاه دوچرخه را خبر می‌دهد.",
+   "why": {
+    "it": "La bicicletta indica il punto in cui attraversano i ciclisti.",
+    "fa": "دوچرخه نشان‌دهنده جایی است که دوچرخه‌سواران عبور می‌کنند."
+   },
+   "fig": "per-attraversamento-ciclabile",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-054",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l04",
+   "answer": false,
+   "it": "In presenza del segnale raffigurato è consentito sostare sull'attraversamento, se non passano ciclisti.",
+   "fa": "با این تابلو پارک روی گذرگاه مجاز است اگر دوچرخه‌سواری عبور نمی‌کند.",
+   "why": {
+    "it": "Sull'attraversamento ciclabile sosta e fermata sono vietate.",
+    "fa": "روی گذرگاه دوچرخه پارک و توقف کوتاه ممنوع است."
+   },
+   "fig": "per-attraversamento-ciclabile",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-055",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l04",
+   "answer": true,
+   "it": "Il segnale raffigurato preannuncia luoghi frequentati da bambini, come scuole e giardini.",
+   "fa": "تابلوی نشان‌داده‌شده جاهایی را خبر می‌دهد که کودکان زیاد رفت‌وآمد می‌کنند، مثل مدرسه و پارک.",
+   "why": {
+    "it": "Annuncia scuole, giardini e campi da gioco.",
+    "fa": "مدرسه، پارک و زمین بازی را خبر می‌دهد."
+   },
+   "fig": "per-bambini",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-056",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l04",
+   "answer": false,
+   "it": "Il segnale raffigurato impone un limite di velocità di 30 km/h.",
+   "fa": "تابلوی نشان‌داده‌شده محدودیت سرعت ۳۰ کیلومتر بر ساعت را اجباری می‌کند.",
+   "why": {
+    "it": "Chiede una velocità moderata, ma non impone un limite preciso.",
+    "fa": "سرعت کم را می‌خواهد، اما محدودیت مشخصی نمی‌گذارد."
+   },
+   "fig": "per-bambini",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-057",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l04",
+   "answer": false,
+   "it": "Il segnale raffigurato si trova sul retro degli scuolabus.",
+   "fa": "تابلوی نشان‌داده‌شده پشت سرویس‌های مدرسه نصب می‌شود.",
+   "why": {
+    "it": "Non è il segnale dello scuolabus: annuncia luoghi frequentati da bambini.",
+    "fa": "تابلوی سرویس مدرسه نیست: جاهایی را خبر می‌دهد که کودکان رفت‌وآمد می‌کنند."
+   },
+   "fig": "per-bambini",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-058",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l04",
+   "answer": true,
+   "it": "In presenza del segnale raffigurato bisogna considerare che i bambini possono comportarsi in modo imprudente, anche se sono sul marciapiede.",
+   "fa": "با این تابلو باید در نظر داشت که کودکان ممکن است بی‌احتیاط رفتار کنند، حتی اگر روی پیاده‌رو باشند.",
+   "why": {
+    "it": "Un bambino può scendere in strada all'improvviso.",
+    "fa": "کودک ممکن است ناگهان به خیابان بیاید."
+   },
+   "fig": "per-bambini",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-059",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l05",
+   "answer": true,
+   "it": "Il segnale raffigurato preannuncia una discesa pericolosa e ne indica la pendenza.",
+   "fa": "تابلوی نشان‌داده‌شده سرازیری خطرناکی را خبر می‌دهد و شیب آن را نشان می‌دهد.",
+   "why": {
+    "it": "Il pendio scende e il numero è la pendenza.",
+    "fa": "شیب پایین می‌رود و عدد، میزان شیب است."
+   },
+   "fig": "per-discesa-pericolosa",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-060",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l05",
+   "answer": false,
+   "it": "In presenza del segnale raffigurato conviene procedere con la frizione premuta.",
+   "fa": "با این تابلو بهتر است با کلاچ گرفته حرکت کرد.",
+   "why": {
+    "it": "Con la frizione premuta si perde il freno motore.",
+    "fa": "با کلاچ گرفته ترمز موتور از دست می‌رود."
+   },
+   "fig": "per-discesa-pericolosa",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-061",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l05",
+   "answer": true,
+   "it": "In presenza del segnale raffigurato una marcia bassa permette di sfruttare il freno motore.",
+   "fa": "با این تابلو دنده سنگین امکان استفاده از ترمز موتور را می‌دهد.",
+   "why": {
+    "it": "Il motore trattiene il veicolo e i freni si scaldano meno.",
+    "fa": "موتور خودرو را نگه می‌دارد و ترمزها کمتر داغ می‌شوند."
+   },
+   "fig": "per-discesa-pericolosa",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-062",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l05",
+   "answer": true,
+   "it": "In presenza del segnale raffigurato bisogna evitare l'uso prolungato dei freni, perché si surriscaldano e frenano meno.",
+   "fa": "با این تابلو باید از استفاده طولانی از ترمز پرهیز کرد، چون بیش از حد داغ می‌شود و کمتر ترمز می‌گیرد.",
+   "why": {
+    "it": "Freni troppo caldi diventano poco efficaci.",
+    "fa": "ترمزهای بیش از حد داغ کارایی کمی دارند."
+   },
+   "fig": "per-discesa-pericolosa",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-063",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l05",
+   "answer": true,
+   "it": "Il segnale raffigurato preannuncia un tratto lungo il quale lo spazio di frenatura aumenta.",
+   "fa": "تابلوی نشان‌داده‌شده بخشی را خبر می‌دهد که در آن مسافت ترمز افزایش می‌یابد.",
+   "why": {
+    "it": "In discesa il veicolo ha bisogno di più spazio per fermarsi.",
+    "fa": "در سرازیری خودرو برای ایستادن به مسافت بیشتری نیاز دارد."
+   },
+   "fig": "per-discesa-pericolosa",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-064",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l05",
+   "answer": false,
+   "it": "Il segnale raffigurato preannuncia un tratto lungo il quale lo spazio di frenatura aumenta.",
+   "fa": "تابلوی نشان‌داده‌شده بخشی را خبر می‌دهد که در آن مسافت ترمز افزایش می‌یابد.",
+   "why": {
+    "it": "È la salita ripida: lo spazio di frenatura aumenta in discesa, non in salita.",
+    "fa": "این سربالایی تند است: مسافت ترمز در سرازیری بیشتر می‌شود، نه در سربالایی."
+   },
+   "fig": "per-salita-ripida",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-065",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l05",
+   "answer": true,
+   "it": "In presenza del segnale raffigurato la salita va percorsa con prudenza e con una marcia adeguatamente bassa.",
+   "fa": "با این تابلو باید با احتیاط و با دنده‌ای به اندازه کافی سنگین از سربالایی بالا رفت.",
+   "why": {
+    "it": "Una marcia bassa dà la forza per salire.",
+    "fa": "دنده سنگین قدرت بالا رفتن را می‌دهد."
+   },
+   "fig": "per-salita-ripida",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-066",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l05",
+   "answer": true,
+   "it": "Una pendenza del 10% indica un dislivello di 10 metri ogni 100 metri.",
+   "fa": "شیب ۱۰٪ یعنی ۱۰ متر اختلاف ارتفاع در هر ۱۰۰ متر.",
+   "why": {
+    "it": "La percentuale dice di quanti metri si sale o si scende ogni 100 metri.",
+    "fa": "درصد می‌گوید در هر ۱۰۰ متر چند متر بالا یا پایین می‌روید."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-067",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l05",
+   "answer": true,
+   "it": "Il segnale raffigurato preannuncia un restringimento della carreggiata su entrambi i lati.",
+   "fa": "تابلوی نشان‌داده‌شده باریک شدن سواره‌رو از هر دو طرف را خبر می‌دهد.",
+   "why": {
+    "it": "È la strettoia simmetrica.",
+    "fa": "این باریک‌شدگی متقارن است."
+   },
+   "fig": "per-strettoia-simmetrica",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-068",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l05",
+   "answer": false,
+   "it": "Il segnale raffigurato preannuncia un senso unico alternato con l'obbligo di dare la precedenza a chi arriva di fronte.",
+   "fa": "تابلوی نشان‌داده‌شده یک‌طرفه نوبتی با اجبار حق تقدم دادن به خودروی روبه‌رو را خبر می‌دهد.",
+   "why": {
+    "it": "Annuncia solo il restringimento; la precedenza è regolata da altri segnali.",
+    "fa": "فقط باریک‌شدگی را خبر می‌دهد؛ حق تقدم را تابلوهای دیگر تعیین می‌کنند."
+   },
+   "fig": "per-strettoia-simmetrica",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-069",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l05",
+   "answer": false,
+   "it": "Il segnale raffigurato preannuncia una strettoia sul lato destro della carreggiata.",
+   "fa": "تابلوی نشان‌داده‌شده باریک‌شدگی در سمت راست سواره‌رو را خبر می‌دهد.",
+   "why": {
+    "it": "La linea che piega è quella di sinistra: strettoia asimmetrica a sinistra.",
+    "fa": "خطی که خم می‌شود سمت چپ است: باریک‌شدگی نامتقارن از چپ."
+   },
+   "fig": "per-strettoia-sinistra",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-070",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l05",
+   "answer": true,
+   "it": "Il segnale raffigurato preannuncia una strettoia asimmetrica a destra.",
+   "fa": "تابلوی نشان‌داده‌شده باریک‌شدگی نامتقارن از سمت راست را خبر می‌دهد.",
+   "why": {
+    "it": "Si restringe il lato destro.",
+    "fa": "سمت راست باریک می‌شود."
+   },
+   "fig": "per-strettoia-destra",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-071",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l05",
+   "answer": true,
+   "it": "In presenza del segnale raffigurato è vietato il sorpasso.",
+   "fa": "با این تابلو سبقت ممنوع است.",
+   "why": {
+    "it": "Nelle strettoie sorpasso, sosta, inversione di marcia e retromarcia sono vietati.",
+    "fa": "در باریک‌شدگی سبقت، پارک، دور زدن و دنده‌عقب ممنوع است."
+   },
+   "fig": "per-strettoia-destra",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-072",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l05",
+   "answer": false,
+   "it": "In presenza del segnale raffigurato è consentita l'inversione di marcia, se la strada è libera.",
+   "fa": "با این تابلو دور زدن مجاز است، اگر جاده خلوت باشد.",
+   "why": {
+    "it": "Nelle strettoie l'inversione di marcia è vietata.",
+    "fa": "در باریک‌شدگی دور زدن ممنوع است."
+   },
+   "fig": "per-strettoia-sinistra",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-073",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l06",
+   "answer": true,
+   "it": "Il segnale raffigurato preannuncia un ponte mobile.",
+   "fa": "تابلوی نشان‌داده‌شده یک پل متحرک را خبر می‌دهد.",
+   "why": {
+    "it": "Il disegno mostra un ponte con le due metà sollevate.",
+    "fa": "تصویر پلی را نشان می‌دهد که دو نیمه‌اش بالا رفته است."
+   },
+   "fig": "per-ponte-mobile",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-074",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l06",
+   "answer": false,
+   "it": "Il segnale raffigurato obbliga sempre a fermarsi prima di attraversare il ponte.",
+   "fa": "تابلوی نشان‌داده‌شده همیشه ایستادن پیش از عبور از پل را اجباری می‌کند.",
+   "why": {
+    "it": "Ci si ferma solo se le luci rosse lampeggianti sono accese.",
+    "fa": "فقط وقتی چراغ‌های قرمز چشمک‌زن روشن‌اند می‌ایستید."
+   },
+   "fig": "per-ponte-mobile",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-075",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l06",
+   "answer": true,
+   "it": "Il segnale raffigurato può essere integrato con un pannello che indica gli orari di funzionamento del ponte.",
+   "fa": "تابلوی نشان‌داده‌شده ممکن است تابلویی تکمیلی با ساعت‌های کار پل داشته باشد.",
+   "why": {
+    "it": "Il pannello dice quando il ponte può muoversi.",
+    "fa": "این تابلو می‌گوید پل چه زمانی ممکن است حرکت کند."
+   },
+   "fig": "per-ponte-mobile",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-076",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l06",
+   "answer": false,
+   "it": "Il segnale raffigurato preannuncia un'area portuale.",
+   "fa": "تابلوی نشان‌داده‌شده منطقه بندری را خبر می‌دهد.",
+   "why": {
+    "it": "Annuncia un ponte mobile; per l'arrivo su un molo c'è un altro segnale.",
+    "fa": "پل متحرک را خبر می‌دهد؛ برای رسیدن به اسکله تابلوی دیگری هست."
+   },
+   "fig": "per-ponte-mobile",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-077",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l06",
+   "answer": true,
+   "it": "Prima di un ponte mobile ci si deve fermare se le luci rosse lampeggianti sono accese.",
+   "fa": "پیش از پل متحرک اگر چراغ‌های قرمز چشمک‌زن روشن باشند باید ایستاد.",
+   "why": {
+    "it": "Le luci accese indicano che il ponte sta per muoversi o si sta muovendo.",
+    "fa": "چراغ‌های روشن یعنی پل در حال حرکت است یا به‌زودی حرکت می‌کند."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-078",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l06",
+   "answer": true,
+   "it": "Il segnale raffigurato preannuncia una banchina cedevole, con il pericolo di finire nel fosso laterale.",
+   "fa": "تابلوی نشان‌داده‌شده شانه سست جاده را با خطر افتادن در جوی کنار جاده خبر می‌دهد.",
+   "why": {
+    "it": "È la banchina pericolosa: non è praticabile.",
+    "fa": "این شانه خطرناک است: نمی‌شود از آن عبور کرد."
+   },
+   "fig": "per-banchina-pericolosa",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-079",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l06",
+   "answer": false,
+   "it": "Il segnale raffigurato preannuncia la presenza di pietrisco sulla carreggiata.",
+   "fa": "تابلوی نشان‌داده‌شده وجود سنگ‌ریزه روی سواره‌رو را خبر می‌دهد.",
+   "why": {
+    "it": "Per il pietrisco c'è il segnale materiale instabile; questo riguarda la banchina.",
+    "fa": "برای سنگ‌ریزه تابلوی مصالح ناپایدار هست؛ این یکی مربوط به شانه جاده است."
+   },
+   "fig": "per-banchina-pericolosa",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-080",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l06",
+   "answer": true,
+   "it": "In presenza del segnale raffigurato è consigliabile non avvicinarsi troppo al margine destro.",
+   "fa": "با این تابلو توصیه می‌شود زیاد به لبه راست نزدیک نشوید.",
+   "why": {
+    "it": "Sulla banchina cedevole le ruote possono scivolare nel fosso.",
+    "fa": "روی شانه سست، چرخ‌ها ممکن است به داخل جوی بلغزند."
+   },
+   "fig": "per-banchina-pericolosa",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-081",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l06",
+   "answer": false,
+   "it": "Il segnale raffigurato deve essere sempre integrato con un limite di velocità.",
+   "fa": "تابلوی نشان‌داده‌شده همیشه باید همراه محدودیت سرعت باشد.",
+   "why": {
+    "it": "Non c'è questo obbligo.",
+    "fa": "چنین اجباری وجود ندارد."
+   },
+   "fig": "per-banchina-pericolosa",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-082",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l06",
+   "answer": true,
+   "it": "Il segnale raffigurato preannuncia lo sbocco su un molo o sull'argine di un fiume, con il pericolo di cadere in acqua.",
+   "fa": "تابلوی نشان‌داده‌شده رسیدن جاده به اسکله یا خاکریز رودخانه را با خطر افتادن در آب خبر می‌دهد.",
+   "why": {
+    "it": "Il disegno mostra un'auto che cade in acqua.",
+    "fa": "تصویر خودرویی را نشان می‌دهد که در آب می‌افتد."
+   },
+   "fig": "per-sbocco-molo",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-083",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l06",
+   "answer": false,
+   "it": "Il segnale raffigurato si riferisce soltanto alle autovetture.",
+   "fa": "تابلوی نشان‌داده‌شده فقط به خودروهای سواری مربوط است.",
+   "why": {
+    "it": "Vale per tutti i veicoli.",
+    "fa": "برای همه وسایل نقلیه است."
+   },
+   "fig": "per-sbocco-molo",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-084",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l06",
+   "answer": true,
+   "it": "In presenza del segnale raffigurato bisogna usare particolare prudenza, soprattutto di notte.",
+   "fa": "با این تابلو باید احتیاط ویژه داشت، به‌ویژه در شب.",
+   "why": {
+    "it": "Di notte l'acqua e il bordo del molo si vedono poco.",
+    "fa": "در شب آب و لبه اسکله کم دیده می‌شوند."
+   },
+   "fig": "per-sbocco-molo",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-085",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l07",
+   "answer": true,
+   "it": "Il segnale raffigurato preannuncia un tratto di strada che può diventare sdrucciolevole.",
+   "fa": "تابلوی نشان‌داده‌شده بخشی از جاده را خبر می‌دهد که ممکن است لغزنده شود.",
+   "why": {
+    "it": "Le tracce a zigzag mostrano un veicolo che slitta.",
+    "fa": "ردهای زیگزاگ خودرویی را نشان می‌دهند که لیز می‌خورد."
+   },
+   "fig": "per-strada-sdrucciolevole",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-086",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l07",
+   "answer": false,
+   "it": "Il segnale raffigurato preannuncia la possibilità di sbandamenti per forte vento laterale.",
+   "fa": "تابلوی نشان‌داده‌شده احتمال منحرف شدن به خاطر باد شدید از پهلو را خبر می‌دهد.",
+   "why": {
+    "it": "Per il vento c'è il segnale con la manica a vento.",
+    "fa": "برای باد، تابلوی بادنما وجود دارد."
+   },
+   "fig": "per-strada-sdrucciolevole",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-087",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l07",
+   "answer": false,
+   "it": "In presenza del segnale raffigurato è obbligatorio montare le catene da neve.",
+   "fa": "با این تابلو بستن زنجیر چرخ اجباری است.",
+   "why": {
+    "it": "Il segnale non impone le catene: chiede velocità moderata e manovre dolci.",
+    "fa": "این تابلو زنجیر را اجباری نمی‌کند: سرعت کم و حرکات نرم می‌خواهد."
+   },
+   "fig": "per-strada-sdrucciolevole",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-088",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l07",
+   "answer": true,
+   "it": "In presenza del segnale raffigurato bisogna aumentare la distanza di sicurezza, perché aumenta lo spazio di frenatura.",
+   "fa": "با این تابلو باید فاصله ایمنی را بیشتر کرد، چون مسافت ترمز بیشتر می‌شود.",
+   "why": {
+    "it": "Con meno aderenza servono più metri per fermarsi.",
+    "fa": "با چسبندگی کمتر، برای ایستادن متر بیشتری لازم است."
+   },
+   "fig": "per-strada-sdrucciolevole",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-089",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l07",
+   "answer": true,
+   "it": "Il segnale di strada sdrucciolevole può avere un pannello che indica la causa, per esempio il ghiaccio.",
+   "fa": "تابلوی جاده لغزنده ممکن است تابلویی تکمیلی داشته باشد که علت را نشان می‌دهد، مثلاً یخ.",
+   "why": {
+    "it": "I pannelli integrativi specificano le condizioni: ghiaccio o pioggia.",
+    "fa": "تابلوهای تکمیلی شرایط را مشخص می‌کنند: یخ یا باران."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-090",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l07",
+   "answer": true,
+   "it": "Il segnale raffigurato preannuncia un tratto di strada dove può esserci del pietrisco.",
+   "fa": "تابلوی نشان‌داده‌شده بخشی از جاده را خبر می‌دهد که ممکن است در آن سنگ‌ریزه باشد.",
+   "why": {
+    "it": "È il segnale materiale instabile sulla strada.",
+    "fa": "این تابلوی مصالح ناپایدار روی جاده است."
+   },
+   "fig": "per-materiale-instabile",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-091",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l07",
+   "answer": false,
+   "it": "Il segnale raffigurato preannuncia un tratto di strada soggetto a frane.",
+   "fa": "تابلوی نشان‌داده‌شده بخشی از جاده را خبر می‌دهد که در معرض رانش زمین است.",
+   "why": {
+    "it": "Annuncia pietrisco sull'asfalto, non frane o caduta massi.",
+    "fa": "سنگ‌ریزه روی آسفالت را خبر می‌دهد، نه رانش زمین یا ریزش سنگ."
+   },
+   "fig": "per-materiale-instabile",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-092",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l07",
+   "answer": true,
+   "it": "In presenza del segnale raffigurato bisogna fare attenzione ai pedoni, anche se sono fuori dalla carreggiata.",
+   "fa": "با این تابلو باید مراقب عابران بود، حتی اگر بیرون از سواره‌رو باشند.",
+   "why": {
+    "it": "Le ruote possono lanciare i sassolini lontano.",
+    "fa": "چرخ‌ها ممکن است سنگ‌ریزه‌ها را به دور پرتاب کنند."
+   },
+   "fig": "per-materiale-instabile",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-093",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l07",
+   "answer": true,
+   "it": "Il segnale raffigurato preannuncia il pericolo di caduta di pietre da destra.",
+   "fa": "تابلوی نشان‌داده‌شده خطر ریزش سنگ از سمت راست را خبر می‌دهد.",
+   "why": {
+    "it": "La parete rocciosa è disegnata a destra.",
+    "fa": "دیواره سنگی در سمت راست کشیده شده است."
+   },
+   "fig": "per-caduta-massi-destra",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-094",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l07",
+   "answer": false,
+   "it": "Il segnale raffigurato preannuncia il pericolo di caduta di pietre da destra.",
+   "fa": "تابلوی نشان‌داده‌شده خطر ریزش سنگ از سمت راست را خبر می‌دهد.",
+   "why": {
+    "it": "La parete rocciosa è a sinistra: i massi cadono da sinistra.",
+    "fa": "دیواره سنگی در سمت چپ است: سنگ‌ها از چپ می‌ریزند."
+   },
+   "fig": "per-caduta-massi-sinistra",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-095",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l07",
+   "answer": false,
+   "it": "In presenza del segnale raffigurato il sorpasso è vietato.",
+   "fa": "با این تابلو سبقت ممنوع است.",
+   "why": {
+    "it": "La caduta massi non comporta il divieto di sorpasso.",
+    "fa": "ریزش سنگ ممنوعیت سبقت به همراه ندارد."
+   },
+   "fig": "per-caduta-massi-sinistra",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-096",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l07",
+   "answer": true,
+   "it": "In presenza del segnale raffigurato è opportuno evitare soste lunghe.",
+   "fa": "با این تابلو بهتر است از توقف طولانی پرهیز کرد.",
+   "why": {
+    "it": "Le pietre possono cadere in qualsiasi momento.",
+    "fa": "سنگ‌ها ممکن است هر لحظه بریزند."
+   },
+   "fig": "per-caduta-massi-destra",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-097",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l07",
+   "answer": false,
+   "it": "Il segnale raffigurato vieta di circolare a più di 30 km/h.",
+   "fa": "تابلوی نشان‌داده‌شده رانندگی با سرعت بیش از ۳۰ کیلومتر بر ساعت را ممنوع می‌کند.",
+   "why": {
+    "it": "Non impone un limite preciso: chiede di moderare la velocità.",
+    "fa": "محدودیت مشخصی نمی‌گذارد: می‌خواهد سرعت را کم کنید."
+   },
+   "fig": "per-caduta-massi-destra",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-098",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l08",
+   "answer": true,
+   "it": "Il segnale raffigurato preannuncia un tratto di strada con probabile attraversamento di animali domestici.",
+   "fa": "تابلوی نشان‌داده‌شده بخشی از جاده را خبر می‌دهد که احتمالاً حیوانات اهلی از آن عبور می‌کنند.",
+   "why": {
+    "it": "La mucca rappresenta gli animali domestici.",
+    "fa": "گاو نماینده حیوانات اهلی است."
+   },
+   "fig": "per-animali-domestici",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-099",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l08",
+   "answer": false,
+   "it": "In presenza del segnale raffigurato, se gli animali non si spostano, conviene suonare il clacson.",
+   "fa": "با این تابلو، اگر حیوانات کنار نمی‌روند، بهتر است بوق زد.",
+   "why": {
+    "it": "Il clacson li spaventa: bisogna rallentare o fermarsi.",
+    "fa": "بوق آن‌ها را می‌ترساند: باید آهسته کرد یا ایستاد."
+   },
+   "fig": "per-animali-domestici",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-100",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l08",
+   "answer": true,
+   "it": "In presenza del segnale raffigurato bisogna fermarsi se gli animali danno segni di spavento.",
+   "fa": "با این تابلو اگر حیوانات نشانه ترس نشان دهند باید ایستاد.",
+   "why": {
+    "it": "Un animale spaventato può muoversi all'improvviso.",
+    "fa": "حیوان ترسیده ممکن است ناگهان حرکت کند."
+   },
+   "fig": "per-animali-domestici",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-101",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l08",
+   "answer": true,
+   "it": "Il segnale raffigurato preannuncia un probabile e improvviso attraversamento di animali selvatici.",
+   "fa": "تابلوی نشان‌داده‌شده عبور احتمالی و ناگهانی حیوانات وحشی را خبر می‌دهد.",
+   "why": {
+    "it": "Il cervo rappresenta gli animali selvatici.",
+    "fa": "گوزن نماینده حیوانات وحشی است."
+   },
+   "fig": "per-animali-selvatici",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-102",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l08",
+   "answer": false,
+   "it": "Il segnale raffigurato preannuncia un recinto per animali selvatici in cui è vietato fermarsi.",
+   "fa": "تابلوی نشان‌داده‌شده محوطه‌ای حصارکشی‌شده برای حیوانات وحشی را خبر می‌دهد که توقف در آن ممنوع است.",
+   "why": {
+    "it": "Annuncia animali che possono attraversare la strada, non un recinto.",
+    "fa": "حیواناتی را خبر می‌دهد که ممکن است از جاده عبور کنند، نه یک محوطه حصارکشی‌شده."
+   },
+   "fig": "per-animali-selvatici",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-103",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l08",
+   "answer": true,
+   "it": "In presenza del segnale raffigurato bisogna rallentare e, se gli animali attraversano, fermarsi.",
+   "fa": "با این تابلو باید آهسته کرد و اگر حیوانات عبور می‌کنند، ایستاد.",
+   "why": {
+    "it": "Gli animali selvatici sono imprevedibili.",
+    "fa": "حیوانات وحشی غیرقابل پیش‌بینی‌اند."
+   },
+   "fig": "per-animali-selvatici",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-104",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l08",
+   "answer": true,
+   "it": "Il segnale raffigurato preannuncia che la carreggiata a senso unico diventa a doppio senso di circolazione.",
+   "fa": "تابلوی نشان‌داده‌شده خبر می‌دهد که سواره‌روی یک‌طرفه، دوطرفه می‌شود.",
+   "why": {
+    "it": "Da quel punto arrivano veicoli anche di fronte.",
+    "fa": "از آنجا خودروها از روبه‌رو هم می‌آیند."
+   },
+   "fig": "per-doppio-senso",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-105",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l08",
+   "answer": false,
+   "it": "Il segnale raffigurato preannuncia un senso unico alternato.",
+   "fa": "تابلوی نشان‌داده‌شده یک‌طرفه نوبتی را خبر می‌دهد.",
+   "why": {
+    "it": "Annuncia il doppio senso di circolazione, non il senso unico alternato.",
+    "fa": "جاده دوطرفه را خبر می‌دهد، نه یک‌طرفه نوبتی."
+   },
+   "fig": "per-doppio-senso",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-106",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l08",
+   "answer": false,
+   "it": "Il segnale raffigurato impone di dare la precedenza ai veicoli che arrivano in senso contrario.",
+   "fa": "تابلوی نشان‌داده‌شده حق تقدم دادن به وسایلی را که از جهت مقابل می‌آیند اجباری می‌کند.",
+   "why": {
+    "it": "Non regola la precedenza: avverte solo che arrivano veicoli di fronte.",
+    "fa": "حق تقدم را تعیین نمی‌کند: فقط هشدار می‌دهد که از روبه‌رو خودرو می‌آید."
+   },
+   "fig": "per-doppio-senso",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-107",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l08",
+   "answer": true,
+   "it": "In presenza del segnale raffigurato il sorpasso, se consentito, va fatto con particolare prudenza.",
+   "fa": "با این تابلو سبقت، اگر مجاز باشد، باید با احتیاط ویژه انجام شود.",
+   "why": {
+    "it": "Possono arrivare veicoli di fronte.",
+    "fa": "ممکن است از روبه‌رو خودرو بیاید."
+   },
+   "fig": "per-doppio-senso",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-108",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l08",
+   "answer": true,
+   "it": "Il segnale di doppio senso di circolazione a fondo giallo si usa in presenza di lavori in corso.",
+   "fa": "تابلوی جاده دوطرفه با زمینه زرد هنگام کارهای در حال انجام به کار می‌رود.",
+   "why": {
+    "it": "Il fondo giallo indica un segnale temporaneo di cantiere.",
+    "fa": "زمینه زرد یعنی تابلوی موقت کارگاه."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-109",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l09",
+   "answer": true,
+   "it": "Il segnale raffigurato preannuncia un incrocio regolato con circolazione rotatoria.",
+   "fa": "تابلوی نشان‌داده‌شده تقاطعی را خبر می‌دهد که با میدان (حرکت دورانی) اداره می‌شود.",
+   "why": {
+    "it": "Le frecce in cerchio indicano la rotatoria.",
+    "fa": "پیکان‌های دایره‌ای یعنی میدان."
+   },
+   "fig": "per-rotatoria",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-110",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l09",
+   "answer": false,
+   "it": "Il segnale raffigurato si trova solo sulle strade extraurbane.",
+   "fa": "تابلوی نشان‌داده‌شده فقط در جاده‌های برون‌شهری است.",
+   "why": {
+    "it": "La rotatoria può essere sia in città sia fuori città.",
+    "fa": "میدان هم در شهر و هم بیرون شهر می‌تواند باشد."
+   },
+   "fig": "per-rotatoria",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-111",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l09",
+   "answer": false,
+   "it": "Le frecce del segnale raffigurato indicano che nella rotatoria si gira in senso orario.",
+   "fa": "پیکان‌های تابلوی نشان‌داده‌شده نشان می‌دهند که در میدان در جهت عقربه‌های ساعت می‌چرخند.",
+   "why": {
+    "it": "Si gira in senso antiorario, con il centro della rotatoria a sinistra.",
+    "fa": "خلاف عقربه‌های ساعت می‌چرخند و وسط میدان در سمت چپ است."
+   },
+   "fig": "per-rotatoria",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-112",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l09",
+   "answer": true,
+   "it": "Il segnale raffigurato preannuncia un semaforo con le luci disposte in verticale.",
+   "fa": "تابلوی نشان‌داده‌شده چراغ راهنمایی‌ای را خبر می‌دهد که چراغ‌هایش عمودی چیده شده‌اند.",
+   "why": {
+    "it": "Le luci sono una sopra l'altra.",
+    "fa": "چراغ‌ها زیر هم هستند."
+   },
+   "fig": "per-semaforo-verticale",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-113",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l09",
+   "answer": true,
+   "it": "In presenza del segnale raffigurato bisogna moderare la velocità per potersi fermare, se necessario.",
+   "fa": "با این تابلو باید سرعت را کم کرد تا در صورت لزوم بتوان ایستاد.",
+   "why": {
+    "it": "Il semaforo potrebbe diventare giallo o rosso.",
+    "fa": "چراغ ممکن است زرد یا قرمز شود."
+   },
+   "fig": "per-semaforo-verticale",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-114",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l09",
+   "answer": true,
+   "it": "Il segnale raffigurato è obbligatorio sulle strade extraurbane prima di un semaforo.",
+   "fa": "تابلوی نشان‌داده‌شده در جاده‌های برون‌شهری پیش از چراغ راهنمایی اجباری است.",
+   "why": {
+    "it": "Fuori città un semaforo è meno atteso e va annunciato.",
+    "fa": "بیرون شهر چراغ راهنمایی کمتر انتظار می‌رود و باید از قبل اعلام شود."
+   },
+   "fig": "per-semaforo-orizzontale",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-115",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l09",
+   "answer": true,
+   "it": "Nel segnale raffigurato il disco giallo può essere sostituito da una luce gialla lampeggiante.",
+   "fa": "در تابلوی نشان‌داده‌شده، دایره زرد ممکن است با چراغ زرد چشمک‌زن جایگزین شود.",
+   "why": {
+    "it": "La luce lampeggiante rende il segnale più visibile.",
+    "fa": "چراغ چشمک‌زن تابلو را بیشتر به چشم می‌آورد."
+   },
+   "fig": "per-semaforo-orizzontale",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-116",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l09",
+   "answer": false,
+   "it": "Nel segnale raffigurato il disco rosso può essere sostituito da una luce rossa lampeggiante.",
+   "fa": "در تابلوی نشان‌داده‌شده، دایره قرمز ممکن است با چراغ قرمز چشمک‌زن جایگزین شود.",
+   "why": {
+    "it": "Solo il disco giallo può essere sostituito, da una luce gialla lampeggiante.",
+    "fa": "فقط دایره زرد می‌تواند جایگزین شود، آن هم با چراغ زرد چشمک‌زن."
+   },
+   "fig": "per-semaforo-verticale",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-117",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l09",
+   "answer": false,
+   "it": "Il segnale raffigurato può avere al centro una luce gialla fissa.",
+   "fa": "تابلوی نشان‌داده‌شده ممکن است در وسط یک چراغ زرد ثابت داشته باشد.",
+   "why": {
+    "it": "Al centro può esserci solo una luce gialla lampeggiante, mai fissa.",
+    "fa": "در وسط فقط چراغ زرد چشمک‌زن ممکن است باشد، هرگز ثابت."
+   },
+   "fig": "per-semaforo-orizzontale",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-118",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l09",
+   "answer": true,
+   "it": "Il preavviso di semaforo a fondo giallo si trova prima di un cantiere stradale.",
+   "fa": "پیش‌اخطار چراغ راهنمایی با زمینه زرد پیش از کارگاه جاده‌ای نصب می‌شود.",
+   "why": {
+    "it": "I cantieri hanno spesso un semaforo provvisorio.",
+    "fa": "کارگاه‌ها اغلب چراغ راهنمایی موقت دارند."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-119",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l10",
+   "answer": true,
+   "it": "Il segnale raffigurato si trova vicino ad aeroporti e piste di decollo e atterraggio.",
+   "fa": "تابلوی نشان‌داده‌شده نزدیک فرودگاه‌ها و باندهای برخاست و فرود است.",
+   "why": {
+    "it": "Annuncia aerei che volano a bassa quota.",
+    "fa": "هواپیماهایی را خبر می‌دهد که در ارتفاع پایین پرواز می‌کنند."
+   },
+   "fig": "per-aeromobili",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-120",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l10",
+   "answer": true,
+   "it": "Il segnale raffigurato avverte della possibilità di un improvviso abbagliamento o di un forte rumore.",
+   "fa": "تابلوی نشان‌داده‌شده درباره احتمال خیره شدن ناگهانی چشم یا صدای بلند هشدار می‌دهد.",
+   "why": {
+    "it": "Un aereo che passa basso può sorprendere chi guida.",
+    "fa": "هواپیمایی که پایین می‌گذرد ممکن است راننده را غافلگیر کند."
+   },
+   "fig": "per-aeromobili",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-121",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l10",
+   "answer": false,
+   "it": "Il segnale raffigurato vieta la sosta nei parcheggi degli aeroporti.",
+   "fa": "تابلوی نشان‌داده‌شده پارک در پارکینگ‌های فرودگاه را ممنوع می‌کند.",
+   "why": {
+    "it": "È un segnale di pericolo, non di divieto.",
+    "fa": "تابلوی خطر است، نه ممنوعیت."
+   },
+   "fig": "per-aeromobili",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-122",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l10",
+   "answer": true,
+   "it": "Il segnale raffigurato preannuncia un tratto di strada con possibili forti raffiche di vento laterale.",
+   "fa": "تابلوی نشان‌داده‌شده بخشی از جاده را با احتمال تندبادهای شدید از پهلو خبر می‌دهد.",
+   "why": {
+    "it": "La manica a vento indica il pericolo di vento.",
+    "fa": "بادنما خطر باد را نشان می‌دهد."
+   },
+   "fig": "per-vento-laterale",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-123",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l10",
+   "answer": false,
+   "it": "Il pericolo indicato dal segnale raffigurato è maggiore all'entrata delle gallerie.",
+   "fa": "خطری که تابلوی نشان‌داده‌شده نشان می‌دهد در ورودی تونل‌ها بیشتر است.",
+   "why": {
+    "it": "È maggiore all'uscita: si passa all'improvviso dal riparo al vento.",
+    "fa": "در خروجی بیشتر است: ناگهان از جای بی‌باد وارد باد می‌شوید."
+   },
+   "fig": "per-vento-laterale",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-124",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l10",
+   "answer": false,
+   "it": "Il segnale raffigurato indica la direzione da cui proviene il vento.",
+   "fa": "تابلوی نشان‌داده‌شده جهتی را که باد از آن می‌وزد نشان می‌دهد.",
+   "why": {
+    "it": "La manica a vento disegnata non indica la direzione del vento.",
+    "fa": "بادنمای روی تابلو جهت باد را نشان نمی‌دهد."
+   },
+   "fig": "per-vento-laterale",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-125",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l10",
+   "answer": true,
+   "it": "Il pericolo indicato dal segnale raffigurato è maggiore per i veicoli con ampia superficie laterale, soprattutto se viaggiano scarichi.",
+   "fa": "خطری که تابلوی نشان‌داده‌شده نشان می‌دهد برای وسایل با بدنه بزرگ، به‌ویژه وقتی خالی‌اند، بیشتر است.",
+   "why": {
+    "it": "Il vento spinge su una superficie più grande e il veicolo vuoto è più leggero.",
+    "fa": "باد به سطح بزرگ‌تری فشار می‌آورد و وسیله خالی سبک‌تر است."
+   },
+   "fig": "per-vento-laterale",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-126",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l10",
+   "answer": true,
+   "it": "Il segnale raffigurato è sempre integrato dal pannello ESTESA.",
+   "fa": "تابلوی نشان‌داده‌شده همیشه همراه تابلوی ESTESA است.",
+   "why": {
+    "it": "Il pannello dice quanto è lungo il tratto a rischio di incendio.",
+    "fa": "این تابلو می‌گوید بخش در معرض آتش‌سوزی چقدر طول دارد."
+   },
+   "fig": "per-pericolo-incendio",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-127",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l10",
+   "answer": false,
+   "it": "Il segnale raffigurato vieta il transito ai veicoli che trasportano materiali infiammabili.",
+   "fa": "تابلوی نشان‌داده‌شده عبور وسایل حامل مواد آتش‌گیر را ممنوع می‌کند.",
+   "why": {
+    "it": "Annuncia zone a rischio di incendio, non vieta il transito.",
+    "fa": "مناطق در معرض آتش‌سوزی را خبر می‌دهد و عبور را ممنوع نمی‌کند."
+   },
+   "fig": "per-pericolo-incendio",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-128",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l10",
+   "answer": true,
+   "it": "In presenza del segnale raffigurato è opportuno non fermarsi sulla sterpaglia con un veicolo che ha la marmitta catalitica.",
+   "fa": "با این تابلو بهتر است با خودرویی که اگزوز کاتالیزوری دارد روی بوته‌های خشک توقف نکنید.",
+   "why": {
+    "it": "La marmitta catalitica diventa molto calda e può incendiare l'erba secca.",
+    "fa": "اگزوز کاتالیزوری بسیار داغ می‌شود و ممکن است علف خشک را آتش بزند."
+   },
+   "fig": "per-pericolo-incendio",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-129",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l10",
+   "answer": true,
+   "it": "Il segnale raffigurato preannuncia un pericolo diverso da quelli indicati dagli altri segnali di pericolo.",
+   "fa": "تابلوی نشان‌داده‌شده خطری غیر از آن‌هایی را خبر می‌دهد که تابلوهای خطر دیگر نشان می‌دهند.",
+   "why": {
+    "it": "È il segnale «altri pericoli»: un pannello sotto spiega quale.",
+    "fa": "این تابلوی «خطرهای دیگر» است: تابلوی زیر آن توضیح می‌دهد کدام خطر."
+   },
+   "fig": "per-altri-pericoli",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-130",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l10",
+   "answer": false,
+   "it": "Il segnale raffigurato non può mai essere usato senza pannello integrativo.",
+   "fa": "تابلوی نشان‌داده‌شده هرگز بدون تابلوی تکمیلی به کار نمی‌رود.",
+   "why": {
+    "it": "In caso di emergenza può essere usato anche senza pannello.",
+    "fa": "در موقعیت اضطراری می‌تواند بدون تابلوی تکمیلی هم به کار رود."
+   },
+   "fig": "per-altri-pericoli",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s02-131",
+   "topic": 2,
+   "season": 2,
+   "lesson": "s02-l10",
+   "answer": true,
+   "it": "Sotto il segnale raffigurato un pannello può indicare, per esempio, «sgombraneve in azione».",
+   "fa": "زیر تابلوی نشان‌داده‌شده ممکن است تابلویی تکمیلی مثلاً «برف‌روب در حال کار» را نشان دهد.",
+   "why": {
+    "it": "Il pannello specifica il tipo di pericolo.",
+    "fa": "تابلوی تکمیلی نوع خطر را مشخص می‌کند."
+   },
+   "fig": "per-altri-pericoli",
+   "source": "original",
+   "status": "active"
+  }
+ ]
+}

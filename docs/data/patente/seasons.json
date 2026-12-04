@@ -39,7 +39,18 @@
     "it": "Segnali di pericolo",
     "fa": "تابلوهای خطر"
    },
-   "lessons": [],
+   "lessons": [
+    "s02-l01",
+    "s02-l02",
+    "s02-l03",
+    "s02-l04",
+    "s02-l05",
+    "s02-l06",
+    "s02-l07",
+    "s02-l08",
+    "s02-l09",
+    "s02-l10"
+   ],
    "test": {
     "questions": 20,
     "seconds": 900,

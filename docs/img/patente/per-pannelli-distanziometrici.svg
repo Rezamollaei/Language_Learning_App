@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 230">
+<clipPath id="pc22"><rect x="22" y="20" width="56" height="170"/></clipPath>
+<rect x="22" y="20" width="56" height="170" fill="#fff" stroke="#111" stroke-width="3"/>
+<polygon points="22,71.5 78,43.5 78,65.5 22,93.5" fill="#d52b1e" clip-path="url(#pc22)"/>
+<polygon points="22,109 78,81 78,103 22,131" fill="#d52b1e" clip-path="url(#pc22)"/>
+<polygon points="22,146.5 78,118.5 78,140.5 22,168.5" fill="#d52b1e" clip-path="url(#pc22)"/>
+<text x="50" y="218" font-family="Arial,sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#111">150 m</text>
+<clipPath id="pc122"><rect x="122" y="20" width="56" height="170"/></clipPath>
+<rect x="122" y="20" width="56" height="170" fill="#fff" stroke="#111" stroke-width="3"/>
+<polygon points="122,84 178,56 178,78 122,106" fill="#d52b1e" clip-path="url(#pc122)"/>
+<polygon points="122,134 178,106 178,128 122,156" fill="#d52b1e" clip-path="url(#pc122)"/>
+<text x="150" y="218" font-family="Arial,sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#111">100 m</text>
+<clipPath id="pc222"><rect x="222" y="20" width="56" height="170"/></clipPath>
+<rect x="222" y="20" width="56" height="170" fill="#fff" stroke="#111" stroke-width="3"/>
+<polygon points="222,109 278,81 278,103 222,131" fill="#d52b1e" clip-path="url(#pc222)"/>
+<text x="250" y="218" font-family="Arial,sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#111">50 m</text>
+</svg>
