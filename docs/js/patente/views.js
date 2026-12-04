@@ -376,15 +376,17 @@ function practiceView() {
   const p = P();
   const mistakes = mistakeIds(p).length, due = dueItems(p).length;
   const ready = seasons.filter(hasContent).length;
-  const card = (icon, title, sub, onclick) => h("button", { class: "practice-card", type: "button", disabled: !onclick, onclick },
-    h("span", { class: "pc-icon", "aria-hidden": "true" }, icon), h("strong", {}, title), h("span", { class: "muted small" }, sub));
+  const card = (icon, title, sub, onclick, note) => h("button", { class: "practice-card", type: "button", disabled: !onclick, onclick },
+    h("span", { class: "pc-icon", "aria-hidden": "true" }, icon), h("strong", {}, title), h("span", { class: "muted small" }, sub),
+    note ? h("span", { class: "pt-card-note" }, note) : null);
   const attempts = p.attempts.slice().reverse().slice(0, 20);
   return h("div", { class: "panel-page" },
     h("h1", {}, T("pt_practice")),
     h("div", { class: "practice-cards" },
       card("🧯", T("pt_mistakes"), mistakes ? T("pt_mistakesSub", { n: mistakes }) : T("pt_mistakesEmpty"), mistakes ? guard(startMistakes) : null),
       card("🔁", T("pt_due"), due ? T("pt_dueSub", { n: due }) : T("pt_dueEmpty"), due ? guard(startReview) : null),
-      card("⏱️", T("pt_fullExam"), ready === seasons.length ? T("pt_fullExamSub") : T("pt_fullExamLocked", { n: ready }), ready === seasons.length ? guard(startFullExam) : null)),
+      // Always open: until every topic has statements, the sheet is drawn from the topics that are ready.
+      card("⏱️", T("pt_fullExam"), T("pt_fullExamSub"), ready ? guard(startFullExam) : null, ready < seasons.length ? T("pt_fullExamPartial", { n: ready }) : null)),
     h("div", { class: "card-list" },
       h("h2", {}, T("pt_seasonTest")),
       seasons.filter(hasContent).map((s) => {
@@ -650,8 +652,8 @@ async function startSeasonTest(s) {
 
 async function startFullExam() {
   await ensureBase();
-  const bank = await loadBank(seasons.map((s) => s.topic));
-  const { questions } = generateExam(bank, { topics: seasons.map((s) => s.topic) });
+  const topics = seasons.filter(hasContent).map((s) => s.topic); // topics without statements yet are skipped
+  const { questions } = generateExam(await loadBank(topics), { topics });
   runExam({ kind: "exam", title: T("pt_fullExam"), questions, seconds: EXAM.seconds, maxErrors: EXAM.maxErrors, onExit: () => showPatente("practice"), again: guard(startFullExam) });
 }
 
