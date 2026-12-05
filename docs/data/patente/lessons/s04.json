@@ -1,0 +1,165 @@
+{
+  "season": 4,
+  "lessons": [
+    {
+      "id": "s04-l01",
+      "sections": ["4.1", "4.2", "4.3", "4.4", "4.5"],
+      "minutes": 10,
+      "title": { "it": "Segnali di obbligo e direzione obbligatoria", "fa": "تابلوهای الزامی و جهت اجباری", "en": "Mandatory signs and compulsory direction" },
+      "blocks": [
+        { "type": "text", "it": "I segnali di obbligo dicono che cosa si deve fare da quel punto in poi. Sono rotondi, con il fondo blu e il disegno bianco. Valgono per tutti i veicoli, salvo un pannello integrativo che li limiti ad alcune categorie.", "fa": "تابلوهای الزامی می‌گویند از آن نقطه به بعد چه کاری باید انجام داد. گرد هستند، با زمینه آبی و تصویر سفید. برای همه وسایل نقلیه معتبرند، مگر اینکه تابلوی تکمیلی آن‌ها را به گروه‌های خاصی محدود کند.", "en": "Mandatory signs say what you must do from that point on. They are round, with a blue background and a white symbol. They apply to all vehicles, unless a supplementary panel limits them to certain categories." },
+        { "type": "list", "it": "Da ricordare:", "fa": "به خاطر بسپارید:", "en": "Remember:", "items": [
+          { "it": "rotondo e blu = obbligo; rotondo con bordo rosso = divieto", "fa": "گرد و آبی = الزام؛ گرد با حاشیه قرمز = ممنوعیت", "en": "round and blue = obligation; round with a red border = prohibition" },
+          { "it": "la fine di un obbligo si indica con lo stesso segnale attraversato da una barra rossa", "fa": "پایان یک الزام با همان تابلو و یک خط مورب قرمز روی آن نشان داده می‌شود", "en": "the end of an obligation is shown by the same sign crossed by a red bar" },
+          { "it": "fanno eccezione i segnali di alt (dogana, polizia, stazione), che hanno il bordo rosso", "fa": "استثنا تابلوهای توقف (گمرک، پلیس، ایستگاه عوارض) هستند که حاشیه قرمز دارند", "en": "the exceptions are the stop signs (customs, police, toll station), which have a red border" }
+        ] },
+        { "type": "figure", "sign": "obb-diritto" },
+        { "type": "text", "it": "Direzione obbligatoria diritto: una freccia bianca verso l'alto. All'incrocio si deve proseguire diritto: è vietato svoltare a destra, svoltare a sinistra e fare inversione di marcia. Il segnale si trova all'incrocio.", "fa": "جهت اجباری مستقیم: یک پیکان سفید رو به بالا. در تقاطع باید مستقیم ادامه داد: گردش به راست، گردش به چپ و دور زدن ممنوع است. این تابلو در خود تقاطع نصب می‌شود.", "en": "Compulsory direction straight ahead: a white arrow pointing up. At the junction you must go straight on: turning right, turning left and U-turns are forbidden. The sign is placed at the junction." },
+        { "type": "figure", "sign": "obb-sinistra" },
+        { "type": "text", "it": "Direzione obbligatoria a sinistra: la freccia punta a sinistra. All'incrocio si può solo svoltare a sinistra; non si può andare diritto né a destra.", "fa": "جهت اجباری به چپ: پیکان به سمت چپ است. در تقاطع فقط می‌توان به چپ پیچید؛ نه می‌شود مستقیم رفت و نه به راست.", "en": "Compulsory direction left: the arrow points left. At the junction you may only turn left; you may not go straight on or turn right." },
+        { "type": "figure", "sign": "obb-destra" },
+        { "type": "text", "it": "Direzione obbligatoria a destra: la freccia punta a destra. All'incrocio si può solo svoltare a destra; diritto e a sinistra sono vietati.", "fa": "جهت اجباری به راست: پیکان به سمت راست است. در تقاطع فقط می‌توان به راست پیچید؛ مستقیم و چپ ممنوع است.", "en": "Compulsory direction right: the arrow points right. At the junction you may only turn right; straight on and left are forbidden." },
+        { "type": "figure", "sign": "obb-preavviso-sinistra" },
+        { "type": "text", "it": "Preavviso di direzione obbligatoria: la freccia sale e poi piega, a sinistra o a destra. Si trova prima dell'incrocio e annuncia che, arrivati all'incrocio, si dovrà svoltare in quella direzione. Serve a mettersi per tempo nella corsia giusta.", "fa": "پیش‌آگاهی جهت اجباری: پیکان بالا می‌رود و سپس به چپ یا راست خم می‌شود. قبل از تقاطع نصب می‌شود و خبر می‌دهد که در تقاطع باید به همان جهت پیچید. کمک می‌کند به‌موقع در خط درست قرار بگیرید.", "en": "Advance notice of compulsory direction: the arrow goes up and then bends, left or right. It is placed before the junction and announces that, at the junction, you will have to turn that way. It helps you move into the right lane in time." },
+        { "type": "figure", "sign": "obb-preavviso-destra" },
+        { "type": "note", "kind": "trap", "it": "Freccia diritta orizzontale = obbligo all'incrocio; freccia piegata = preavviso prima dell'incrocio. Nessuno dei due vieta il sorpasso o impone di fermarsi.", "fa": "پیکان افقی صاف = الزام در خود تقاطع؛ پیکان خمیده = پیش‌آگاهی قبل از تقاطع. هیچ‌کدام سبقت را ممنوع نمی‌کند و توقف را الزامی نمی‌کند.", "en": "Straight horizontal arrow = obligation at the junction; bent arrow = advance notice before the junction. Neither forbids overtaking or requires you to stop." }
+      ],
+      "keyPoints": [
+        { "it": "Segnali di obbligo: rotondi, fondo blu, disegno bianco; la fine si indica con una barra rossa.", "fa": "تابلوهای الزامی: گرد، زمینه آبی، تصویر سفید؛ پایانشان با یک خط مورب قرمز نشان داده می‌شود.", "en": "Mandatory signs: round, blue background, white symbol; the end is shown with a red bar." },
+        { "it": "Diritto: vietate le svolte e l'inversione di marcia all'incrocio.", "fa": "مستقیم: گردش‌ها و دور زدن در تقاطع ممنوع است.", "en": "Straight ahead: turns and U-turns at the junction are forbidden." },
+        { "it": "A sinistra o a destra: si può svoltare solo da quella parte.", "fa": "به چپ یا به راست: فقط به همان طرف می‌توان پیچید.", "en": "Left or right: you may turn only that way." },
+        { "it": "Preavviso (freccia piegata): sta prima dell'incrocio e annuncia la svolta obbligatoria.", "fa": "پیش‌آگاهی (پیکان خمیده): قبل از تقاطع است و گردش اجباری را اعلام می‌کند.", "en": "Advance notice (bent arrow): it is before the junction and announces the compulsory turn." }
+      ]
+    },
+    {
+      "id": "s04-l02",
+      "sections": ["4.6", "4.7", "4.8", "4.9"],
+      "minutes": 9,
+      "title": { "it": "Direzioni consentite e deviazione per autocarri", "fa": "جهت‌های مجاز و انحراف مسیر کامیون‌ها", "en": "Permitted directions and the lorry diversion" },
+      "blocks": [
+        { "type": "text", "it": "Le direzioni consentite sono segnali con due frecce: all'incrocio si può scegliere solo tra quelle due direzioni. La terza direzione, quella senza freccia, è vietata.", "fa": "جهت‌های مجاز تابلوهایی با دو پیکان هستند: در تقاطع فقط می‌توان بین همین دو جهت انتخاب کرد. جهت سوم، که پیکانی ندارد، ممنوع است.", "en": "Permitted directions are signs with two arrows: at the junction you may choose only between those two directions. The third direction, the one without an arrow, is forbidden." },
+        { "type": "figure", "sign": "obb-destra-sinistra" },
+        { "type": "text", "it": "Direzioni consentite destra e sinistra: si può svoltare a destra o a sinistra, ma non proseguire diritto. Si trova spesso dove la strada finisce contro un'altra, a T.", "fa": "جهت‌های مجاز راست و چپ: می‌توان به راست یا چپ پیچید، اما نمی‌توان مستقیم ادامه داد. اغلب جایی است که جاده به جاده دیگری می‌رسد و تقاطع T شکل است.", "en": "Permitted directions right and left: you may turn right or left, but not go straight on. It is often found where the road ends against another one, in a T." },
+        { "type": "figure", "sign": "obb-diritto-destra" },
+        { "type": "text", "it": "Direzioni consentite diritto e destra: si può andare diritto o svoltare a destra. È vietato svoltare a sinistra e, di conseguenza, fare inversione di marcia all'incrocio.", "fa": "جهت‌های مجاز مستقیم و راست: می‌توان مستقیم رفت یا به راست پیچید. گردش به چپ و در نتیجه دور زدن در تقاطع ممنوع است.", "en": "Permitted directions straight and right: you may go straight on or turn right. Turning left is forbidden, and so is a U-turn at the junction." },
+        { "type": "figure", "sign": "obb-diritto-sinistra" },
+        { "type": "text", "it": "Direzioni consentite diritto e sinistra: si può andare diritto o svoltare a sinistra. È vietato svoltare a destra.", "fa": "جهت‌های مجاز مستقیم و چپ: می‌توان مستقیم رفت یا به چپ پیچید. گردش به راست ممنوع است.", "en": "Permitted directions straight and left: you may go straight on or turn left. Turning right is forbidden." },
+        { "type": "note", "kind": "tip", "it": "Guarda quale freccia manca: è la direzione vietata.", "fa": "ببینید کدام پیکان نیست: همان جهت ممنوع است.", "en": "Look at which arrow is missing: that is the forbidden direction." },
+        { "type": "figure", "sign": "obb-deviazione-autocarri" },
+        { "type": "text", "it": "Preavviso di deviazione obbligatoria per autocarri in transito: è un rettangolo blu con un autocarro e una freccia. Gli autocarri in transito, cioè di passaggio, che non devono fermarsi nella zona, devono seguire la direzione indicata, per esempio per evitare un centro abitato. Gli altri veicoli possono proseguire.", "fa": "پیش‌آگاهی انحراف اجباری برای کامیون‌های عبوری: مستطیل آبی با تصویر کامیون و یک پیکان است. کامیون‌هایی که فقط از منطقه عبور می‌کنند و قرار نیست آنجا توقف کنند، باید جهت نشان‌داده‌شده را دنبال کنند، مثلاً برای اینکه وارد شهر نشوند. وسایل دیگر می‌توانند ادامه دهند.", "en": "Advance notice of compulsory diversion for lorries in transit: a blue rectangle with a lorry and an arrow. Lorries in transit, that is, passing through and not stopping in the area, must follow the direction shown, for example to avoid a town. Other vehicles may carry on." },
+        { "type": "note", "kind": "trap", "it": "Il segnale per autocarri in transito non vieta il transito alle autovetture e non riguarda gli autocarri che devono consegnare merci nella zona.", "fa": "تابلوی کامیون‌های عبوری عبور خودروهای سواری را ممنوع نمی‌کند و شامل کامیون‌هایی که باید در همان منطقه بار تحویل دهند نمی‌شود.", "en": "The sign for lorries in transit does not ban cars and does not concern lorries that must deliver goods in the area." }
+      ],
+      "keyPoints": [
+        { "it": "Due frecce = due direzioni consentite; la direzione senza freccia è vietata.", "fa": "دو پیکان = دو جهت مجاز؛ جهتی که پیکان ندارد ممنوع است.", "en": "Two arrows = two permitted directions; the direction without an arrow is forbidden." },
+        { "it": "Destra e sinistra: vietato diritto.", "fa": "راست و چپ: مستقیم ممنوع.", "en": "Right and left: straight on forbidden." },
+        { "it": "Diritto e destra: vietata la sinistra; diritto e sinistra: vietata la destra.", "fa": "مستقیم و راست: چپ ممنوع؛ مستقیم و چپ: راست ممنوع.", "en": "Straight and right: left forbidden; straight and left: right forbidden." },
+        { "it": "Deviazione per autocarri in transito: rettangolo blu; solo per gli autocarri di passaggio.", "fa": "انحراف برای کامیون‌های عبوری: مستطیل آبی؛ فقط برای کامیون‌هایی که عبوری هستند.", "en": "Diversion for lorries in transit: blue rectangle; only for lorries passing through." }
+      ]
+    },
+    {
+      "id": "s04-l03",
+      "sections": ["4.10", "4.11", "4.12", "4.13"],
+      "minutes": 9,
+      "title": { "it": "Passaggi obbligatori e rotatoria", "fa": "عبور اجباری و میدان", "en": "Compulsory passing side and roundabout" },
+      "blocks": [
+        { "type": "figure", "sign": "obb-passaggio-destra" },
+        { "type": "text", "it": "Passaggio obbligatorio a destra: la freccia punta in basso a destra. Si trova su un ostacolo, come un'isola di traffico, uno spartitraffico o un cantiere, e obbliga a passare alla destra dell'ostacolo.", "fa": "عبور اجباری از راست: پیکان به پایین و راست اشاره می‌کند. روی یک مانع، مثل جزیره ترافیکی، جداکننده یا محل کار، نصب می‌شود و الزام می‌کند از سمت راست مانع عبور کنید.", "en": "Compulsory pass on the right: the arrow points down to the right. It is placed on an obstacle, such as a traffic island, a central reservation or roadworks, and requires you to pass on the right of the obstacle." },
+        { "type": "figure", "sign": "obb-passaggio-sinistra" },
+        { "type": "text", "it": "Passaggio obbligatorio a sinistra: la freccia punta in basso a sinistra. Obbliga a passare alla sinistra dell'ostacolo, per esempio quando la parte destra della carreggiata è occupata da lavori.", "fa": "عبور اجباری از چپ: پیکان به پایین و چپ اشاره می‌کند. الزام می‌کند از سمت چپ مانع عبور کنید، مثلاً وقتی سمت راست سواره‌رو به خاطر کار بسته است.", "en": "Compulsory pass on the left: the arrow points down to the left. It requires you to pass on the left of the obstacle, for example when the right side of the carriageway is taken up by works." },
+        { "type": "note", "kind": "trap", "it": "La freccia del passaggio obbligatorio è inclinata verso il basso: non indica una svolta all'incrocio, ma da che parte superare l'ostacolo.", "fa": "پیکان عبور اجباری مورب و رو به پایین است: گردش در تقاطع را نشان نمی‌دهد، بلکه نشان می‌دهد از کدام طرف از مانع بگذرید.", "en": "The compulsory pass arrow slants downwards: it does not show a turn at the junction, but which side to pass the obstacle on." },
+        { "type": "figure", "sign": "obb-passaggi-consentiti" },
+        { "type": "text", "it": "Passaggi consentiti: due frecce inclinate, una a destra e una a sinistra. Si può superare l'ostacolo da entrambi i lati, perché le due strade portano nella stessa direzione.", "fa": "عبورهای مجاز: دو پیکان مورب، یکی به راست و یکی به چپ. می‌توان از هر دو طرف مانع عبور کرد، چون هر دو مسیر به یک جهت می‌روند.", "en": "Permitted passing sides: two slanting arrows, one right and one left. You may pass the obstacle on either side, because both ways lead in the same direction." },
+        { "type": "figure", "sign": "obb-rotatoria" },
+        { "type": "text", "it": "Rotatoria: tre frecce in cerchio. Si trova all'ingresso di una rotatoria e obbliga a girare intorno all'isola centrale in senso antiorario, cioè tenendo il centro alla propria sinistra. Di solito è insieme al segnale di dare precedenza a chi è già nella rotatoria.", "fa": "میدان: سه پیکان دایره‌وار. در ورودی میدان نصب می‌شود و الزام می‌کند دور جزیره وسط، خلاف جهت عقربه‌های ساعت بچرخید، یعنی وسط میدان در سمت چپ شما باشد. معمولاً همراه با تابلوی حق تقدم دادن به کسانی است که داخل میدان هستند.", "en": "Roundabout: three arrows in a circle. It is placed at the entrance to a roundabout and requires you to go round the central island anticlockwise, that is, keeping the centre on your left. It usually comes with the sign to give way to those already on the roundabout." },
+        { "type": "note", "kind": "tip", "it": "Triangolo con le frecce = pericolo, rotatoria più avanti. Cerchio blu con le frecce = obbligo, sei all'ingresso della rotatoria.", "fa": "مثلث با پیکان‌ها = خطر، میدان جلوتر است. دایره آبی با پیکان‌ها = الزام، در ورودی میدان هستید.", "en": "Triangle with arrows = danger, roundabout ahead. Blue circle with arrows = obligation, you are at the roundabout entrance." }
+      ],
+      "keyPoints": [
+        { "it": "Passaggio obbligatorio: freccia inclinata, si passa dal lato indicato dell'ostacolo.", "fa": "عبور اجباری: پیکان مورب؛ از همان طرف نشان‌داده‌شده از مانع می‌گذرید.", "en": "Compulsory pass: slanting arrow, you pass the obstacle on the side shown." },
+        { "it": "Si trova su isole di traffico, spartitraffico e cantieri.", "fa": "روی جزیره‌های ترافیکی، جداکننده‌ها و محل‌های کار نصب می‌شود.", "en": "It is found on traffic islands, central reservations and roadworks." },
+        { "it": "Passaggi consentiti: si può passare da entrambi i lati.", "fa": "عبورهای مجاز: می‌توان از هر دو طرف گذشت.", "en": "Permitted passing sides: you may pass on either side." },
+        { "it": "Rotatoria: si gira in senso antiorario, con il centro a sinistra.", "fa": "میدان: خلاف جهت عقربه‌های ساعت می‌چرخید، وسط میدان در سمت چپ.", "en": "Roundabout: you go round anticlockwise, with the centre on your left." }
+      ]
+    },
+    {
+      "id": "s04-l04",
+      "sections": ["4.14", "4.15", "4.16"],
+      "minutes": 8,
+      "title": { "it": "Velocità minima e catene obbligatorie", "fa": "حداقل سرعت و زنجیر چرخ اجباری", "en": "Minimum speed and compulsory snow chains" },
+      "blocks": [
+        { "type": "figure", "sign": "obb-limite-minimo-30" },
+        { "type": "text", "it": "Limite minimo di velocità: un numero bianco su fondo blu, qui 30. Obbliga a non andare più piano di 30 km/h, se le condizioni del traffico e della strada lo permettono. È vietato il transito ai veicoli che non possono raggiungere quella velocità.", "fa": "حداقل سرعت: یک عدد سفید روی زمینه آبی، اینجا ۳۰. الزام می‌کند آهسته‌تر از ۳۰ کیلومتر در ساعت نرانید، اگر شرایط ترافیک و جاده اجازه دهد. عبور وسایلی که نمی‌توانند به این سرعت برسند ممنوع است.", "en": "Minimum speed limit: a white number on a blue background, here 30. It requires you not to go slower than 30 km/h, if traffic and road conditions allow. Vehicles that cannot reach that speed are banned." },
+        { "type": "note", "kind": "trap", "it": "Numero bianco su blu = velocità minima. Numero nero in un cerchio con bordo rosso = velocità massima. Il limite minimo non vieta di andare più veloce di 30.", "fa": "عدد سفید روی آبی = حداقل سرعت. عدد سیاه در دایره با حاشیه قرمز = حداکثر سرعت. حداقل سرعت، رانندگی سریع‌تر از ۳۰ را ممنوع نمی‌کند.", "en": "White number on blue = minimum speed. Black number in a circle with a red border = maximum speed. The minimum limit does not forbid going faster than 30." },
+        { "type": "figure", "sign": "obb-fine-limite-minimo-30" },
+        { "type": "text", "it": "Fine del limite minimo di velocità: lo stesso segnale con una barra rossa. Da qui si può andare anche più piano di 30 km/h. Non indica la fine di un limite massimo.", "fa": "پایان حداقل سرعت: همان تابلو با یک خط مورب قرمز. از اینجا می‌توان آهسته‌تر از ۳۰ کیلومتر در ساعت هم رفت. پایان حداکثر سرعت را نشان نمی‌دهد.", "en": "End of minimum speed limit: the same sign with a red bar. From here you may also go slower than 30 km/h. It does not mark the end of a maximum limit." },
+        { "type": "figure", "sign": "obb-catene" },
+        { "type": "text", "it": "Catene obbligatorie: una ruota con le catene. Da quel punto si può circolare solo con le catene da neve montate oppure con pneumatici invernali (da neve). Un pannello sotto il segnale può indicare per quanti chilometri o in quale periodo vale l'obbligo.", "fa": "زنجیر چرخ اجباری: یک چرخ با زنجیر. از آن نقطه فقط با زنجیر چرخ بسته‌شده یا با لاستیک زمستانی (برفی) می‌توان رانندگی کرد. تابلوی تکمیلی زیر آن ممکن است بگوید الزام برای چند کیلومتر یا در چه دوره‌ای است.", "en": "Snow chains compulsory: a wheel with chains. From that point you may drive only with snow chains fitted or with winter (snow) tyres. A panel below the sign may say for how many kilometres or in which period the obligation applies." },
+        { "type": "list", "it": "Con le catene:", "fa": "با زنجیر چرخ:", "en": "With chains:", "items": [
+          { "it": "si montano sulle ruote motrici, prima del tratto innevato", "fa": "روی چرخ‌های محرک و قبل از مسیر برفی بسته می‌شوند", "en": "they go on the driving wheels, before the snowy stretch" },
+          { "it": "bisogna andare piano ed evitare frenate e accelerazioni brusche", "fa": "باید آهسته رفت و از ترمز و گاز ناگهانی پرهیز کرد", "en": "you must drive slowly and avoid sharp braking and acceleration" },
+          { "it": "vanno tolte quando la strada è di nuovo pulita, perché sull'asfalto si rovinano", "fa": "وقتی جاده دوباره تمیز شد باید باز شوند، چون روی آسفالت خراب می‌شوند", "en": "they must be taken off when the road is clear again, because they wear out on asphalt" }
+        ] }
+      ],
+      "keyPoints": [
+        { "it": "Limite minimo: non più piano del numero indicato, se il traffico lo permette.", "fa": "حداقل سرعت: آهسته‌تر از عدد نشان‌داده‌شده نه، اگر ترافیک اجازه دهد.", "en": "Minimum limit: no slower than the number shown, if traffic allows." },
+        { "it": "Vietato ai veicoli che non raggiungono quella velocità.", "fa": "برای وسایلی که به آن سرعت نمی‌رسند ممنوع است.", "en": "Banned for vehicles that cannot reach that speed." },
+        { "it": "Fine del limite minimo: barra rossa; si può andare più piano.", "fa": "پایان حداقل سرعت: خط مورب قرمز؛ می‌توان آهسته‌تر رفت.", "en": "End of the minimum limit: red bar; you may go slower." },
+        { "it": "Catene obbligatorie: catene montate oppure pneumatici invernali.", "fa": "زنجیر اجباری: زنجیر بسته‌شده یا لاستیک زمستانی.", "en": "Chains compulsory: chains fitted or winter tyres." }
+      ]
+    },
+    {
+      "id": "s04-l05",
+      "sections": ["4.17", "4.18", "4.19", "4.20", "4.21", "4.22", "4.23", "4.24", "4.25", "4.26"],
+      "minutes": 12,
+      "title": { "it": "Percorsi pedonali, piste ciclabili e quadrupedi", "fa": "مسیرهای پیاده، مسیرهای دوچرخه و چهارپایان", "en": "Footpaths, cycle lanes and animal tracks" },
+      "blocks": [
+        { "type": "text", "it": "Questi segnali riservano una strada o una parte di essa a una sola categoria di utenti. Chi non è disegnato non può usare quel percorso. Il segnale con la barra rossa indica dove il percorso finisce.", "fa": "این تابلوها یک راه یا بخشی از آن را فقط به یک گروه از کاربران اختصاص می‌دهند. کسی که در تصویر نیست نمی‌تواند از آن مسیر استفاده کند. تابلوی با خط مورب قرمز نشان می‌دهد مسیر کجا تمام می‌شود.", "en": "These signs reserve a road, or part of it, for a single category of users. Anyone not shown may not use that path. The sign with the red bar shows where the path ends." },
+        { "type": "figure", "sign": "obb-percorso-pedonale" },
+        { "type": "text", "it": "Percorso pedonale: un adulto e un bambino. La strada è riservata ai pedoni: è vietata a tutti i veicoli, anche alle biciclette. Un ciclista può passare solo scendendo e spingendo la bici a mano, perché allora è un pedone.", "fa": "مسیر پیاده: یک بزرگسال و یک کودک. راه مخصوص عابران پیاده است: برای همه وسایل نقلیه، حتی دوچرخه، ممنوع است. دوچرخه‌سوار فقط وقتی می‌تواند عبور کند که پیاده شود و دوچرخه را با دست ببرد، چون در آن صورت عابر پیاده حساب می‌شود.", "en": "Footpath: an adult and a child. The path is reserved for pedestrians: it is forbidden to all vehicles, bicycles included. A cyclist may pass only by getting off and pushing the bike, because then they count as a pedestrian." },
+        { "type": "figure", "sign": "obb-fine-percorso-pedonale" },
+        { "type": "figure", "sign": "obb-pista-ciclabile" },
+        { "type": "text", "it": "Pista ciclabile: una bicicletta. Il percorso è riservato ai velocipedi; i ciclisti, dove c'è la pista, devono usarla. È vietata ai ciclomotori, alle moto e alle auto, e i pedoni non possono camminarci, salvo per attraversarla.", "fa": "مسیر دوچرخه: یک دوچرخه. مسیر مخصوص دوچرخه‌هاست؛ هر جا مسیر دوچرخه باشد، دوچرخه‌سواران باید از آن استفاده کنند. برای موتور گازی، موتورسیکلت و خودرو ممنوع است و عابران پیاده نمی‌توانند در آن راه بروند، مگر برای عبور از عرض آن.", "en": "Cycle lane: a bicycle. The path is reserved for pedal cycles; where there is a cycle lane, cyclists must use it. It is forbidden to mopeds, motorcycles and cars, and pedestrians may not walk on it, except to cross it." },
+        { "type": "figure", "sign": "obb-fine-pista-ciclabile" },
+        { "type": "text", "it": "Fine pista ciclabile: da quel punto i ciclisti tornano a circolare sulla carreggiata insieme agli altri veicoli e devono fare attenzione al traffico.", "fa": "پایان مسیر دوچرخه: از آن نقطه دوچرخه‌سواران دوباره همراه با وسایل دیگر در سواره‌رو حرکت می‌کنند و باید مراقب ترافیک باشند.", "en": "End of cycle lane: from that point cyclists go back to the carriageway with the other vehicles and must watch out for traffic." },
+        { "type": "figure", "sign": "obb-ciclabile-marciapiede" },
+        { "type": "text", "it": "Pista ciclabile accanto al marciapiede: il segnale è diviso da una linea verticale, con la bici da una parte e il pedone dall'altra. I due percorsi sono affiancati ma separati: i ciclisti usano la loro parte, i pedoni la loro.", "fa": "مسیر دوچرخه کنار پیاده‌رو: تابلو با یک خط عمودی تقسیم شده، دوچرخه یک طرف و عابر پیاده طرف دیگر. دو مسیر کنار هم ولی جدا هستند: دوچرخه‌سواران از بخش خودشان و عابران پیاده از بخش خودشان استفاده می‌کنند.", "en": "Cycle lane next to the pavement: the sign is split by a vertical line, with the bike on one side and the pedestrian on the other. The two paths are side by side but separate: cyclists use their part, pedestrians theirs." },
+        { "type": "figure", "sign": "obb-fine-ciclabile-marciapiede" },
+        { "type": "figure", "sign": "obb-pedonale-ciclabile" },
+        { "type": "text", "it": "Percorso pedonale e ciclabile: bici e pedoni uno sopra l'altro, divisi da una linea orizzontale. È un unico percorso, condiviso da pedoni e ciclisti. I ciclisti devono andare piano e fare attenzione ai pedoni.", "fa": "مسیر مشترک پیاده و دوچرخه: دوچرخه و عابران پیاده بالای هم، جداشده با یک خط افقی. یک مسیر واحد است که عابران پیاده و دوچرخه‌سواران با هم از آن استفاده می‌کنند. دوچرخه‌سواران باید آهسته بروند و مراقب عابران باشند.", "en": "Shared footpath and cycle path: bike and pedestrians one above the other, divided by a horizontal line. It is a single path, shared by pedestrians and cyclists. Cyclists must ride slowly and watch out for pedestrians." },
+        { "type": "note", "kind": "tip", "it": "Linea verticale = percorsi separati, ognuno nella sua parte. Linea orizzontale = percorso unico, condiviso.", "fa": "خط عمودی = مسیرهای جدا، هر کس در بخش خودش. خط افقی = یک مسیر مشترک.", "en": "Vertical line = separate paths, each in its own part. Horizontal line = one shared path." },
+        { "type": "figure", "sign": "obb-fine-pedonale-ciclabile" },
+        { "type": "figure", "sign": "obb-quadrupedi" },
+        { "type": "text", "it": "Percorso riservato ai quadrupedi da soma e da sella: un cavallo con il cavaliere. Il percorso è riservato agli animali che portano persone o pesi, come cavalli, muli e asini. È vietato ai veicoli e ai pedoni. Lo stesso segnale con la barra rossa ne indica la fine.", "fa": "مسیر مخصوص چهارپایان باربر و سواری: یک اسب با سوارکار. مسیر مخصوص حیواناتی است که آدم یا بار حمل می‌کنند، مثل اسب، قاطر و الاغ. برای وسایل نقلیه و عابران پیاده ممنوع است. همین تابلو با خط مورب قرمز پایان آن را نشان می‌دهد.", "en": "Path reserved for pack and saddle animals: a horse with its rider. The path is reserved for animals that carry people or loads, such as horses, mules and donkeys. It is forbidden to vehicles and pedestrians. The same sign with the red bar marks its end." },
+        { "type": "figure", "sign": "obb-fine-quadrupedi" }
+      ],
+      "keyPoints": [
+        { "it": "Percorso pedonale: solo pedoni; la bici si può solo spingere a mano.", "fa": "مسیر پیاده: فقط عابران پیاده؛ دوچرخه را فقط می‌توان با دست برد.", "en": "Footpath: pedestrians only; a bike may only be pushed by hand." },
+        { "it": "Pista ciclabile: solo biciclette; i ciclisti devono usarla; vietata ai ciclomotori.", "fa": "مسیر دوچرخه: فقط دوچرخه؛ دوچرخه‌سواران باید از آن استفاده کنند؛ برای موتور گازی ممنوع.", "en": "Cycle lane: bicycles only; cyclists must use it; forbidden to mopeds." },
+        { "it": "Linea verticale = percorsi separati; linea orizzontale = percorso condiviso.", "fa": "خط عمودی = مسیرهای جدا؛ خط افقی = مسیر مشترک.", "en": "Vertical line = separate paths; horizontal line = shared path." },
+        { "it": "Quadrupedi da soma e da sella: solo cavalli, muli, asini; vietato a veicoli e pedoni.", "fa": "چهارپایان باربر و سواری: فقط اسب، قاطر، الاغ؛ برای وسایل نقلیه و عابران ممنوع.", "en": "Pack and saddle animals: horses, mules and donkeys only; forbidden to vehicles and pedestrians." },
+        { "it": "Barra rossa = fine del percorso riservato.", "fa": "خط مورب قرمز = پایان مسیر اختصاصی.", "en": "Red bar = end of the reserved path." }
+      ]
+    },
+    {
+      "id": "s04-l06",
+      "sections": ["4.27", "4.28", "4.29"],
+      "minutes": 6,
+      "title": { "it": "Alt: dogana, polizia, stazione", "fa": "ایست: گمرک، پلیس، ایستگاه عوارض", "en": "Stop: customs, police, toll station" },
+      "blocks": [
+        { "type": "text", "it": "I segnali di alt sono segnali di obbligo particolari: sono rotondi, bianchi con il bordo rosso, e hanno una fascia rossa con la scritta ALT. Obbligano a fermarsi, non solo a rallentare. La parola sopra dice dove e perché ci si ferma.", "fa": "تابلوهای ایست تابلوهای الزامی ویژه‌ای هستند: گرد، سفید با حاشیه قرمز، و یک نوار قرمز با نوشته ALT دارند. الزام به توقف کامل می‌کنند، نه فقط کم کردن سرعت. کلمه بالای آن می‌گوید کجا و چرا باید ایستاد.", "en": "Stop signs are special mandatory signs: they are round, white with a red border, and have a red band with the word ALT. They require you to stop, not just slow down. The word above says where and why you stop." },
+        { "type": "figure", "sign": "alt-dogana" },
+        { "type": "text", "it": "Alt-dogana: si trova vicino a un confine di Stato, dove c'è un posto di dogana. Bisogna fermarsi per i controlli doganali.", "fa": "ایست-گمرک: نزدیک مرز کشور، جایی که پست گمرک هست، نصب می‌شود. باید برای بازرسی گمرکی توقف کرد.", "en": "Stop-customs: found near a national border, where there is a customs post. You must stop for customs checks." },
+        { "type": "figure", "sign": "alt-polizia" },
+        { "type": "text", "it": "Alt-polizia: indica un posto di blocco della polizia. Bisogna fermarsi e seguire le indicazioni degli agenti.", "fa": "ایست-پلیس: یک ایست بازرسی پلیس را نشان می‌دهد. باید توقف کرد و از دستورهای مأموران پیروی کرد.", "en": "Stop-police: it marks a police checkpoint. You must stop and follow the officers' instructions." },
+        { "type": "figure", "sign": "alt-stazione" },
+        { "type": "text", "it": "Alt-stazione: si trova in autostrada, alla stazione del casello. Bisogna fermarsi per ritirare il biglietto o pagare il pedaggio. Non riguarda le stazioni ferroviarie.", "fa": "ایست-ایستگاه: در آزادراه، در ایستگاه عوارضی نصب می‌شود. باید برای گرفتن بلیط یا پرداخت عوارض توقف کرد. ربطی به ایستگاه قطار ندارد.", "en": "Stop-station: found on the motorway, at the toll station. You must stop to take the ticket or pay the toll. It has nothing to do with railway stations." },
+        { "type": "note", "kind": "trap", "it": "Alt-stazione non vuol dire stazione dei treni, e gli alt non sono segnali di pericolo: obbligano a fermarsi.", "fa": "ایست-ایستگاه به معنای ایستگاه قطار نیست، و تابلوهای ایست تابلوی خطر نیستند: الزام به توقف می‌کنند.", "en": "Stop-station does not mean a train station, and the stop signs are not danger signs: they require you to stop." }
+      ],
+      "keyPoints": [
+        { "it": "Segnali di alt: bianchi con bordo rosso e fascia ALT; obbligano a fermarsi.", "fa": "تابلوهای ایست: سفید با حاشیه قرمز و نوار ALT؛ الزام به توقف.", "en": "Stop signs: white with a red border and an ALT band; they require you to stop." },
+        { "it": "Dogana: confine di Stato, controlli doganali.", "fa": "گمرک: مرز کشور، بازرسی گمرکی.", "en": "Customs: national border, customs checks." },
+        { "it": "Polizia: posto di blocco.", "fa": "پلیس: ایست بازرسی.", "en": "Police: checkpoint." },
+        { "it": "Stazione: casello autostradale, biglietto o pedaggio.", "fa": "ایستگاه: عوارضی آزادراه، بلیط یا عوارض.", "en": "Station: motorway toll booth, ticket or toll." }
+      ]
+    }
+  ]
+}

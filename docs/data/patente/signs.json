@@ -658,6 +658,209 @@
       "meaning": { "it": "Sotto il divieto di sosta (o di fermata): INIZIO = il divieto comincia qui; CONTINUA = vale prima e dopo il segnale; FINE = il divieto finisce qui.", "fa": "زیر تابلوی پارک ممنوع (یا توقف ممنوع): INIZIO = ممنوعیت از اینجا شروع می‌شود؛ CONTINUA = قبل و بعد از تابلو برقرار است؛ FINE = ممنوعیت اینجا تمام می‌شود.", "en": "Below the no parking (or no stopping) sign: INIZIO (start) = the ban begins here; CONTINUA (continues) = it applies before and after the sign; FINE (end) = the ban ends here." },
       "applies": { "it": "CONTINUA non vuol dire divieto permanente.", "fa": "CONTINUA به معنای ممنوعیت دائمی نیست.", "en": "CONTINUA does not mean a permanent ban." },
       "alt": { "it": "Tre segnali di divieto di sosta con sotto i pannelli INIZIO, CONTINUA e FINE.", "fa": "سه تابلوی پارک ممنوع با تابلوهای INIZIO، CONTINUA و FINE زیرشان.", "en": "Three no parking signs with the INIZIO, CONTINUA and FINE panels below them." }
+    },
+    {
+      "id": "obb-diritto", "img": "img/patente/obb-diritto.svg", "category": "segnale di obbligo", "season": 4,
+      "name": { "it": "Direzione obbligatoria diritto", "fa": "جهت اجباری مستقیم", "en": "Compulsory direction straight ahead" },
+      "meaning": { "it": "All'incrocio si deve proseguire diritto.", "fa": "در تقاطع باید مستقیم ادامه داد.", "en": "At the junction you must go straight on." },
+      "applies": { "it": "Vietato svoltare a destra, a sinistra e fare inversione di marcia; è posto all'incrocio.", "fa": "گردش به راست، به چپ و دور زدن ممنوع است؛ در تقاطع نصب می‌شود.", "en": "Turning right, left and U-turns are forbidden; it is placed at the junction." },
+      "alt": { "it": "Cerchio blu con una freccia bianca verso l'alto.", "fa": "دایره آبی با یک پیکان سفید رو به بالا.", "en": "Blue circle with a white arrow pointing up." }
+    },
+    {
+      "id": "obb-sinistra", "img": "img/patente/obb-sinistra.svg", "category": "segnale di obbligo", "season": 4,
+      "name": { "it": "Direzione obbligatoria a sinistra", "fa": "جهت اجباری به چپ", "en": "Compulsory direction left" },
+      "meaning": { "it": "All'incrocio si deve svoltare a sinistra.", "fa": "در تقاطع باید به چپ پیچید.", "en": "At the junction you must turn left." },
+      "applies": { "it": "Vietato andare diritto e a destra.", "fa": "رفتن مستقیم و به راست ممنوع است.", "en": "Going straight on and right is forbidden." },
+      "alt": { "it": "Cerchio blu con una freccia bianca verso sinistra.", "fa": "دایره آبی با یک پیکان سفید رو به چپ.", "en": "Blue circle with a white arrow pointing left." }
+    },
+    {
+      "id": "obb-preavviso-sinistra", "img": "img/patente/obb-preavviso-sinistra.svg", "category": "segnale di obbligo", "season": 4,
+      "name": { "it": "Preavviso di direzione obbligatoria a sinistra", "fa": "پیش‌آگاهی جهت اجباری به چپ", "en": "Advance notice: compulsory turn left" },
+      "meaning": { "it": "Al prossimo incrocio si dovrà svoltare a sinistra.", "fa": "در تقاطع بعدی باید به چپ پیچید.", "en": "At the next junction you will have to turn left." },
+      "applies": { "it": "È posto prima dell'incrocio, per mettersi per tempo nella corsia giusta.", "fa": "قبل از تقاطع نصب می‌شود تا به‌موقع در خط درست قرار بگیرید.", "en": "It is placed before the junction, so you can move into the right lane in time." },
+      "alt": { "it": "Cerchio blu con una freccia bianca che sale e piega a sinistra.", "fa": "دایره آبی با پیکان سفیدی که بالا می‌رود و به چپ خم می‌شود.", "en": "Blue circle with a white arrow that goes up and bends left." }
+    },
+    {
+      "id": "obb-destra", "img": "img/patente/obb-destra.svg", "category": "segnale di obbligo", "season": 4,
+      "name": { "it": "Direzione obbligatoria a destra", "fa": "جهت اجباری به راست", "en": "Compulsory direction right" },
+      "meaning": { "it": "All'incrocio si deve svoltare a destra.", "fa": "در تقاطع باید به راست پیچید.", "en": "At the junction you must turn right." },
+      "applies": { "it": "Vietato andare diritto e a sinistra.", "fa": "رفتن مستقیم و به چپ ممنوع است.", "en": "Going straight on and left is forbidden." },
+      "alt": { "it": "Cerchio blu con una freccia bianca verso destra.", "fa": "دایره آبی با یک پیکان سفید رو به راست.", "en": "Blue circle with a white arrow pointing right." }
+    },
+    {
+      "id": "obb-preavviso-destra", "img": "img/patente/obb-preavviso-destra.svg", "category": "segnale di obbligo", "season": 4,
+      "name": { "it": "Preavviso di direzione obbligatoria a destra", "fa": "پیش‌آگاهی جهت اجباری به راست", "en": "Advance notice: compulsory turn right" },
+      "meaning": { "it": "Al prossimo incrocio si dovrà svoltare a destra.", "fa": "در تقاطع بعدی باید به راست پیچید.", "en": "At the next junction you will have to turn right." },
+      "applies": { "it": "È posto prima dell'incrocio.", "fa": "قبل از تقاطع نصب می‌شود.", "en": "It is placed before the junction." },
+      "alt": { "it": "Cerchio blu con una freccia bianca che sale e piega a destra.", "fa": "دایره آبی با پیکان سفیدی که بالا می‌رود و به راست خم می‌شود.", "en": "Blue circle with a white arrow that goes up and bends right." }
+    },
+    {
+      "id": "obb-deviazione-autocarri", "img": "img/patente/obb-deviazione-autocarri.svg", "category": "segnale di obbligo", "season": 4,
+      "name": { "it": "Preavviso di deviazione obbligatoria per autocarri in transito", "fa": "پیش‌آگاهی انحراف اجباری برای کامیون‌های عبوری", "en": "Advance notice: compulsory diversion for lorries in transit" },
+      "meaning": { "it": "Gli autocarri di passaggio devono seguire la direzione indicata.", "fa": "کامیون‌هایی که عبوری هستند باید جهت نشان‌داده‌شده را دنبال کنند.", "en": "Lorries passing through must follow the direction shown." },
+      "applies": { "it": "Non riguarda le autovetture né gli autocarri che devono fermarsi nella zona.", "fa": "شامل خودروهای سواری و کامیون‌هایی که باید در منطقه توقف کنند نمی‌شود.", "en": "It does not concern cars or lorries that must stop in the area." },
+      "alt": { "it": "Rettangolo blu con un autocarro bianco, una freccia e la scritta TRANSITO.", "fa": "مستطیل آبی با کامیون سفید، یک پیکان و نوشته TRANSITO.", "en": "Blue rectangle with a white lorry, an arrow and the word TRANSITO." }
+    },
+    {
+      "id": "obb-destra-sinistra", "img": "img/patente/obb-destra-sinistra.svg", "category": "segnale di obbligo", "season": 4,
+      "name": { "it": "Direzioni consentite destra e sinistra", "fa": "جهت‌های مجاز راست و چپ", "en": "Permitted directions right and left" },
+      "meaning": { "it": "All'incrocio si può svoltare a destra o a sinistra.", "fa": "در تقاطع می‌توان به راست یا چپ پیچید.", "en": "At the junction you may turn right or left." },
+      "applies": { "it": "Vietato proseguire diritto.", "fa": "ادامه دادن مستقیم ممنوع است.", "en": "Going straight on is forbidden." },
+      "alt": { "it": "Cerchio blu con una freccia che sale e si divide a destra e a sinistra.", "fa": "دایره آبی با پیکانی که بالا می‌رود و به راست و چپ تقسیم می‌شود.", "en": "Blue circle with an arrow that goes up and splits right and left." }
+    },
+    {
+      "id": "obb-diritto-destra", "img": "img/patente/obb-diritto-destra.svg", "category": "segnale di obbligo", "season": 4,
+      "name": { "it": "Direzioni consentite diritto e destra", "fa": "جهت‌های مجاز مستقیم و راست", "en": "Permitted directions straight and right" },
+      "meaning": { "it": "All'incrocio si può andare diritto o svoltare a destra.", "fa": "در تقاطع می‌توان مستقیم رفت یا به راست پیچید.", "en": "At the junction you may go straight on or turn right." },
+      "applies": { "it": "Vietato svoltare a sinistra e fare inversione di marcia.", "fa": "گردش به چپ و دور زدن ممنوع است.", "en": "Turning left and U-turns are forbidden." },
+      "alt": { "it": "Cerchio blu con una freccia verso l'alto e una verso destra.", "fa": "دایره آبی با یک پیکان رو به بالا و یکی رو به راست.", "en": "Blue circle with one arrow pointing up and one pointing right." }
+    },
+    {
+      "id": "obb-diritto-sinistra", "img": "img/patente/obb-diritto-sinistra.svg", "category": "segnale di obbligo", "season": 4,
+      "name": { "it": "Direzioni consentite diritto e sinistra", "fa": "جهت‌های مجاز مستقیم و چپ", "en": "Permitted directions straight and left" },
+      "meaning": { "it": "All'incrocio si può andare diritto o svoltare a sinistra.", "fa": "در تقاطع می‌توان مستقیم رفت یا به چپ پیچید.", "en": "At the junction you may go straight on or turn left." },
+      "applies": { "it": "Vietato svoltare a destra.", "fa": "گردش به راست ممنوع است.", "en": "Turning right is forbidden." },
+      "alt": { "it": "Cerchio blu con una freccia verso l'alto e una verso sinistra.", "fa": "دایره آبی با یک پیکان رو به بالا و یکی رو به چپ.", "en": "Blue circle with one arrow pointing up and one pointing left." }
+    },
+    {
+      "id": "obb-passaggio-sinistra", "img": "img/patente/obb-passaggio-sinistra.svg", "category": "segnale di obbligo", "season": 4,
+      "name": { "it": "Passaggio obbligatorio a sinistra", "fa": "عبور اجباری از چپ", "en": "Compulsory pass on the left" },
+      "meaning": { "it": "Si deve passare alla sinistra dell'ostacolo.", "fa": "باید از سمت چپ مانع عبور کرد.", "en": "You must pass on the left of the obstacle." },
+      "applies": { "it": "È posto su ostacoli, isole di traffico, spartitraffico e cantieri.", "fa": "روی مانع‌ها، جزیره‌های ترافیکی، جداکننده‌ها و محل‌های کار نصب می‌شود.", "en": "It is placed on obstacles, traffic islands, central reservations and roadworks." },
+      "alt": { "it": "Cerchio blu con una freccia bianca inclinata in basso a sinistra.", "fa": "دایره آبی با پیکان سفید مورب رو به پایین و چپ.", "en": "Blue circle with a white arrow slanting down to the left." }
+    },
+    {
+      "id": "obb-passaggio-destra", "img": "img/patente/obb-passaggio-destra.svg", "category": "segnale di obbligo", "season": 4,
+      "name": { "it": "Passaggio obbligatorio a destra", "fa": "عبور اجباری از راست", "en": "Compulsory pass on the right" },
+      "meaning": { "it": "Si deve passare alla destra dell'ostacolo.", "fa": "باید از سمت راست مانع عبور کرد.", "en": "You must pass on the right of the obstacle." },
+      "applies": { "it": "È posto su ostacoli, isole di traffico, spartitraffico e cantieri.", "fa": "روی مانع‌ها، جزیره‌های ترافیکی، جداکننده‌ها و محل‌های کار نصب می‌شود.", "en": "It is placed on obstacles, traffic islands, central reservations and roadworks." },
+      "alt": { "it": "Cerchio blu con una freccia bianca inclinata in basso a destra.", "fa": "دایره آبی با پیکان سفید مورب رو به پایین و راست.", "en": "Blue circle with a white arrow slanting down to the right." }
+    },
+    {
+      "id": "obb-passaggi-consentiti", "img": "img/patente/obb-passaggi-consentiti.svg", "category": "segnale di obbligo", "season": 4,
+      "name": { "it": "Passaggi consentiti", "fa": "عبورهای مجاز", "en": "Permitted passing sides" },
+      "meaning": { "it": "Si può passare sia a destra sia a sinistra dell'ostacolo.", "fa": "می‌توان هم از راست و هم از چپ مانع عبور کرد.", "en": "You may pass the obstacle on either the right or the left." },
+      "applies": { "it": "Le due strade portano nella stessa direzione.", "fa": "هر دو مسیر به یک جهت می‌روند.", "en": "Both ways lead in the same direction." },
+      "alt": { "it": "Cerchio blu con due frecce bianche inclinate, a destra e a sinistra.", "fa": "دایره آبی با دو پیکان سفید مورب، به راست و به چپ.", "en": "Blue circle with two white arrows slanting right and left." }
+    },
+    {
+      "id": "obb-rotatoria", "img": "img/patente/obb-rotatoria.svg", "category": "segnale di obbligo", "season": 4,
+      "name": { "it": "Rotatoria", "fa": "میدان", "en": "Roundabout" },
+      "meaning": { "it": "Obbligo di girare intorno all'isola centrale in senso antiorario.", "fa": "الزام به چرخیدن دور جزیره وسط، خلاف جهت عقربه‌های ساعت.", "en": "You must go round the central island anticlockwise." },
+      "applies": { "it": "È posto all'ingresso della rotatoria, di solito con il segnale di dare precedenza.", "fa": "در ورودی میدان نصب می‌شود، معمولاً همراه با تابلوی حق تقدم دادن.", "en": "It is placed at the roundabout entrance, usually with the give way sign." },
+      "alt": { "it": "Cerchio blu con tre frecce bianche disposte in cerchio.", "fa": "دایره آبی با سه پیکان سفید دایره‌وار.", "en": "Blue circle with three white arrows arranged in a circle." }
+    },
+    {
+      "id": "obb-limite-minimo-30", "img": "img/patente/obb-limite-minimo-30.svg", "category": "segnale di obbligo", "season": 4,
+      "name": { "it": "Limite minimo di velocità", "fa": "حداقل سرعت", "en": "Minimum speed limit" },
+      "meaning": { "it": "Non si deve andare più piano di 30 km/h, se le condizioni lo permettono.", "fa": "اگر شرایط اجازه دهد، نباید آهسته‌تر از ۳۰ کیلومتر در ساعت رفت.", "en": "You must not go slower than 30 km/h, if conditions allow." },
+      "applies": { "it": "Vietato ai veicoli che non possono raggiungere quella velocità.", "fa": "برای وسایلی که نمی‌توانند به آن سرعت برسند ممنوع است.", "en": "Forbidden to vehicles that cannot reach that speed." },
+      "alt": { "it": "Cerchio blu con il numero 30 bianco.", "fa": "دایره آبی با عدد ۳۰ سفید.", "en": "Blue circle with the white number 30." }
+    },
+    {
+      "id": "obb-fine-limite-minimo-30", "img": "img/patente/obb-fine-limite-minimo-30.svg", "category": "segnale di fine obbligo", "season": 4,
+      "name": { "it": "Fine del limite minimo di velocità", "fa": "پایان حداقل سرعت", "en": "End of minimum speed limit" },
+      "meaning": { "it": "Da qui si può andare anche più piano di 30 km/h.", "fa": "از اینجا می‌توان آهسته‌تر از ۳۰ کیلومتر در ساعت هم رفت.", "en": "From here you may also go slower than 30 km/h." },
+      "applies": { "it": "Non indica la fine di un limite massimo.", "fa": "پایان حداکثر سرعت را نشان نمی‌دهد.", "en": "It does not mark the end of a maximum limit." },
+      "alt": { "it": "Cerchio blu con il numero 30 e una barra rossa diagonale.", "fa": "دایره آبی با عدد ۳۰ و یک خط مورب قرمز.", "en": "Blue circle with the number 30 and a red diagonal bar." }
+    },
+    {
+      "id": "obb-catene", "img": "img/patente/obb-catene.svg", "category": "segnale di obbligo", "season": 4,
+      "name": { "it": "Catene obbligatorie", "fa": "زنجیر چرخ اجباری", "en": "Snow chains compulsory" },
+      "meaning": { "it": "Si circola solo con le catene da neve montate o con pneumatici invernali.", "fa": "فقط با زنجیر چرخ بسته‌شده یا لاستیک زمستانی می‌توان رانندگی کرد.", "en": "You may drive only with snow chains fitted or with winter tyres." },
+      "applies": { "it": "Un pannello può indicare la lunghezza del tratto o il periodo.", "fa": "تابلوی تکمیلی ممکن است طول مسیر یا دوره زمانی را بگوید.", "en": "A panel may give the length of the stretch or the period." },
+      "alt": { "it": "Cerchio blu con una ruota bianca avvolta dalle catene.", "fa": "دایره آبی با یک چرخ سفید که زنجیر دورش پیچیده شده.", "en": "Blue circle with a white wheel wrapped in chains." }
+    },
+    {
+      "id": "obb-percorso-pedonale", "img": "img/patente/obb-percorso-pedonale.svg", "category": "segnale di obbligo", "season": 4,
+      "name": { "it": "Percorso pedonale", "fa": "مسیر پیاده", "en": "Footpath" },
+      "meaning": { "it": "Percorso riservato ai pedoni.", "fa": "مسیر مخصوص عابران پیاده.", "en": "Path reserved for pedestrians." },
+      "applies": { "it": "Vietato a tutti i veicoli, anche alle biciclette; la bici si può spingere a mano.", "fa": "برای همه وسایل نقلیه، حتی دوچرخه، ممنوع است؛ دوچرخه را می‌توان با دست برد.", "en": "Forbidden to all vehicles, bicycles included; a bike may be pushed by hand." },
+      "alt": { "it": "Cerchio blu con un adulto e un bambino bianchi.", "fa": "دایره آبی با یک بزرگسال و یک کودک سفید.", "en": "Blue circle with a white adult and child." }
+    },
+    {
+      "id": "obb-fine-percorso-pedonale", "img": "img/patente/obb-fine-percorso-pedonale.svg", "category": "segnale di fine obbligo", "season": 4,
+      "name": { "it": "Fine del percorso pedonale", "fa": "پایان مسیر پیاده", "en": "End of footpath" },
+      "meaning": { "it": "Il percorso riservato ai pedoni finisce qui.", "fa": "مسیر مخصوص عابران پیاده اینجا تمام می‌شود.", "en": "The path reserved for pedestrians ends here." },
+      "applies": { "it": "Da qui valgono le regole normali della strada.", "fa": "از اینجا قوانین عادی جاده اعمال می‌شود.", "en": "From here the normal road rules apply." },
+      "alt": { "it": "Il segnale del percorso pedonale con una barra rossa diagonale.", "fa": "تابلوی مسیر پیاده با یک خط مورب قرمز.", "en": "The footpath sign with a red diagonal bar." }
+    },
+    {
+      "id": "obb-pista-ciclabile", "img": "img/patente/obb-pista-ciclabile.svg", "category": "segnale di obbligo", "season": 4,
+      "name": { "it": "Pista ciclabile", "fa": "مسیر دوچرخه", "en": "Cycle lane" },
+      "meaning": { "it": "Percorso riservato ai velocipedi; i ciclisti devono usarlo.", "fa": "مسیر مخصوص دوچرخه؛ دوچرخه‌سواران باید از آن استفاده کنند.", "en": "Path reserved for pedal cycles; cyclists must use it." },
+      "applies": { "it": "Vietato a ciclomotori, moto e auto; i pedoni possono solo attraversarlo.", "fa": "برای موتور گازی، موتورسیکلت و خودرو ممنوع است؛ عابران فقط می‌توانند از عرض آن بگذرند.", "en": "Forbidden to mopeds, motorcycles and cars; pedestrians may only cross it." },
+      "alt": { "it": "Cerchio blu con una bicicletta bianca.", "fa": "دایره آبی با یک دوچرخه سفید.", "en": "Blue circle with a white bicycle." }
+    },
+    {
+      "id": "obb-fine-pista-ciclabile", "img": "img/patente/obb-fine-pista-ciclabile.svg", "category": "segnale di fine obbligo", "season": 4,
+      "name": { "it": "Fine pista ciclabile", "fa": "پایان مسیر دوچرخه", "en": "End of cycle lane" },
+      "meaning": { "it": "La pista ciclabile finisce: i ciclisti tornano sulla carreggiata.", "fa": "مسیر دوچرخه تمام می‌شود: دوچرخه‌سواران به سواره‌رو برمی‌گردند.", "en": "The cycle lane ends: cyclists go back onto the carriageway." },
+      "applies": { "it": "I ciclisti devono fare attenzione al traffico.", "fa": "دوچرخه‌سواران باید مراقب ترافیک باشند.", "en": "Cyclists must watch out for traffic." },
+      "alt": { "it": "Cerchio blu con una bicicletta e una barra rossa diagonale.", "fa": "دایره آبی با یک دوچرخه و یک خط مورب قرمز.", "en": "Blue circle with a bicycle and a red diagonal bar." }
+    },
+    {
+      "id": "obb-ciclabile-marciapiede", "img": "img/patente/obb-ciclabile-marciapiede.svg", "category": "segnale di obbligo", "season": 4,
+      "name": { "it": "Pista ciclabile accanto al marciapiede", "fa": "مسیر دوچرخه کنار پیاده‌رو", "en": "Cycle lane next to the pavement" },
+      "meaning": { "it": "Due percorsi affiancati e separati: uno per le biciclette, uno per i pedoni.", "fa": "دو مسیر کنار هم و جدا: یکی برای دوچرخه، یکی برای عابران پیاده.", "en": "Two separate paths side by side: one for bicycles, one for pedestrians." },
+      "applies": { "it": "Ognuno usa la propria parte.", "fa": "هر کس از بخش خودش استفاده می‌کند.", "en": "Each uses their own part." },
+      "alt": { "it": "Cerchio blu diviso da una linea verticale, con una bici e un pedone.", "fa": "دایره آبی تقسیم‌شده با یک خط عمودی، با یک دوچرخه و یک عابر پیاده.", "en": "Blue circle split by a vertical line, with a bike and a pedestrian." }
+    },
+    {
+      "id": "obb-fine-ciclabile-marciapiede", "img": "img/patente/obb-fine-ciclabile-marciapiede.svg", "category": "segnale di fine obbligo", "season": 4,
+      "name": { "it": "Fine della pista ciclabile accanto al marciapiede", "fa": "پایان مسیر دوچرخه کنار پیاده‌رو", "en": "End of cycle lane next to the pavement" },
+      "meaning": { "it": "I due percorsi separati finiscono qui.", "fa": "دو مسیر جدا اینجا تمام می‌شوند.", "en": "The two separate paths end here." },
+      "applies": { "it": "I ciclisti tornano sulla carreggiata.", "fa": "دوچرخه‌سواران به سواره‌رو برمی‌گردند.", "en": "Cyclists go back onto the carriageway." },
+      "alt": { "it": "Lo stesso segnale con una barra rossa diagonale.", "fa": "همان تابلو با یک خط مورب قرمز.", "en": "The same sign with a red diagonal bar." }
+    },
+    {
+      "id": "obb-pedonale-ciclabile", "img": "img/patente/obb-pedonale-ciclabile.svg", "category": "segnale di obbligo", "season": 4,
+      "name": { "it": "Percorso pedonale e ciclabile", "fa": "مسیر مشترک پیاده و دوچرخه", "en": "Shared footpath and cycle path" },
+      "meaning": { "it": "Un unico percorso condiviso da pedoni e ciclisti.", "fa": "یک مسیر واحد که عابران پیاده و دوچرخه‌سواران با هم از آن استفاده می‌کنند.", "en": "A single path shared by pedestrians and cyclists." },
+      "applies": { "it": "I ciclisti devono andare piano e fare attenzione ai pedoni.", "fa": "دوچرخه‌سواران باید آهسته بروند و مراقب عابران باشند.", "en": "Cyclists must ride slowly and watch out for pedestrians." },
+      "alt": { "it": "Cerchio blu con una bici sopra e due pedoni sotto, divisi da una linea orizzontale.", "fa": "دایره آبی با یک دوچرخه در بالا و دو عابر در پایین، جداشده با یک خط افقی.", "en": "Blue circle with a bike above and two pedestrians below, divided by a horizontal line." }
+    },
+    {
+      "id": "obb-fine-pedonale-ciclabile", "img": "img/patente/obb-fine-pedonale-ciclabile.svg", "category": "segnale di fine obbligo", "season": 4,
+      "name": { "it": "Fine del percorso pedonale e ciclabile", "fa": "پایان مسیر مشترک پیاده و دوچرخه", "en": "End of shared footpath and cycle path" },
+      "meaning": { "it": "Il percorso condiviso finisce qui.", "fa": "مسیر مشترک اینجا تمام می‌شود.", "en": "The shared path ends here." },
+      "applies": { "it": "Da qui valgono le regole normali della strada.", "fa": "از اینجا قوانین عادی جاده اعمال می‌شود.", "en": "From here the normal road rules apply." },
+      "alt": { "it": "Lo stesso segnale con una barra rossa diagonale.", "fa": "همان تابلو با یک خط مورب قرمز.", "en": "The same sign with a red diagonal bar." }
+    },
+    {
+      "id": "obb-quadrupedi", "img": "img/patente/obb-quadrupedi.svg", "category": "segnale di obbligo", "season": 4,
+      "name": { "it": "Percorso riservato ai quadrupedi da soma e da sella", "fa": "مسیر مخصوص چهارپایان باربر و سواری", "en": "Path for pack and saddle animals" },
+      "meaning": { "it": "Percorso riservato ad animali che portano persone o pesi, come cavalli, muli e asini.", "fa": "مسیر مخصوص حیواناتی که آدم یا بار حمل می‌کنند، مثل اسب، قاطر و الاغ.", "en": "Path reserved for animals that carry people or loads, such as horses, mules and donkeys." },
+      "applies": { "it": "Vietato ai veicoli e ai pedoni.", "fa": "برای وسایل نقلیه و عابران پیاده ممنوع است.", "en": "Forbidden to vehicles and pedestrians." },
+      "alt": { "it": "Cerchio blu con un cavallo e il cavaliere bianchi.", "fa": "دایره آبی با یک اسب و سوارکار سفید.", "en": "Blue circle with a white horse and rider." }
+    },
+    {
+      "id": "obb-fine-quadrupedi", "img": "img/patente/obb-fine-quadrupedi.svg", "category": "segnale di fine obbligo", "season": 4,
+      "name": { "it": "Fine del percorso riservato ai quadrupedi", "fa": "پایان مسیر چهارپایان", "en": "End of path for pack and saddle animals" },
+      "meaning": { "it": "Il percorso riservato ai quadrupedi finisce qui.", "fa": "مسیر مخصوص چهارپایان اینجا تمام می‌شود.", "en": "The path reserved for animals ends here." },
+      "applies": { "it": "Da qui valgono le regole normali della strada.", "fa": "از اینجا قوانین عادی جاده اعمال می‌شود.", "en": "From here the normal road rules apply." },
+      "alt": { "it": "Lo stesso segnale con una barra rossa diagonale.", "fa": "همان تابلو با یک خط مورب قرمز.", "en": "The same sign with a red diagonal bar." }
+    },
+    {
+      "id": "alt-dogana", "img": "img/patente/alt-dogana.svg", "category": "segnale di obbligo", "season": 4,
+      "name": { "it": "Alt-dogana", "fa": "ایست-گمرک", "en": "Stop-customs" },
+      "meaning": { "it": "Obbligo di fermarsi al posto di dogana.", "fa": "الزام به توقف در پست گمرک.", "en": "You must stop at the customs post." },
+      "applies": { "it": "Si trova vicino al confine di Stato, per i controlli doganali.", "fa": "نزدیک مرز کشور، برای بازرسی گمرکی نصب می‌شود.", "en": "It is found near the national border, for customs checks." },
+      "alt": { "it": "Cerchio bianco con bordo rosso, fascia rossa con ALT e la scritta DOGANA.", "fa": "دایره سفید با حاشیه قرمز، نوار قرمز با ALT و نوشته DOGANA.", "en": "White circle with a red border, a red ALT band and the word DOGANA." }
+    },
+    {
+      "id": "alt-polizia", "img": "img/patente/alt-polizia.svg", "category": "segnale di obbligo", "season": 4,
+      "name": { "it": "Alt-polizia", "fa": "ایست-پلیس", "en": "Stop-police" },
+      "meaning": { "it": "Obbligo di fermarsi al posto di blocco della polizia.", "fa": "الزام به توقف در ایست بازرسی پلیس.", "en": "You must stop at the police checkpoint." },
+      "applies": { "it": "Bisogna seguire le indicazioni degli agenti.", "fa": "باید از دستورهای مأموران پیروی کرد.", "en": "You must follow the officers' instructions." },
+      "alt": { "it": "Cerchio bianco con bordo rosso, fascia rossa con ALT e la scritta POLIZIA.", "fa": "دایره سفید با حاشیه قرمز، نوار قرمز با ALT و نوشته POLIZIA.", "en": "White circle with a red border, a red ALT band and the word POLIZIA." }
+    },
+    {
+      "id": "alt-stazione", "img": "img/patente/alt-stazione.svg", "category": "segnale di obbligo", "season": 4,
+      "name": { "it": "Alt-stazione", "fa": "ایست-ایستگاه عوارض", "en": "Stop-toll station" },
+      "meaning": { "it": "Obbligo di fermarsi al casello autostradale.", "fa": "الزام به توقف در عوارضی آزادراه.", "en": "You must stop at the motorway toll station." },
+      "applies": { "it": "Ci si ferma per ritirare il biglietto o pagare il pedaggio; non riguarda le stazioni ferroviarie.", "fa": "برای گرفتن بلیط یا پرداخت عوارض توقف می‌کنید؛ ربطی به ایستگاه قطار ندارد.", "en": "You stop to take the ticket or pay the toll; it has nothing to do with railway stations." },
+      "alt": { "it": "Cerchio bianco con bordo rosso, fascia rossa con ALT e la scritta STAZIONE.", "fa": "دایره سفید با حاشیه قرمز، نوار قرمز با ALT و نوشته STAZIONE.", "en": "White circle with a red border, a red ALT band and the word STAZIONE." }
     }
   ]
 }

@@ -1,0 +1,1740 @@
+{
+ "topic": 4,
+ "questions": [
+  {
+   "id": "s04-001",
+   "topic": 4,
+   "season": 4,
+   "lesson": "s04-l01",
+   "answer": true,
+   "it": "I segnali di obbligo sono rotondi, con il fondo blu e il disegno bianco.",
+   "fa": "تابلوهای الزامی گرد هستند، با زمینه آبی و تصویر سفید.",
+   "en": "Mandatory signs are round, with a blue background and a white symbol.",
+   "why": {
+    "it": "È la forma tipica dei segnali di obbligo.",
+    "fa": "این شکل معمول تابلوهای الزامی است.",
+    "en": "That is the typical look of mandatory signs."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s04-002",
+   "topic": 4,
+   "season": 4,
+   "lesson": "s04-l01",
+   "answer": false,
+   "it": "I segnali di obbligo hanno il bordo rosso e il fondo bianco.",
+   "fa": "تابلوهای الزامی حاشیه قرمز و زمینه سفید دارند.",
+   "en": "Mandatory signs have a red border and a white background.",
+   "why": {
+    "it": "Bordo rosso e fondo bianco sono dei segnali di divieto; quelli di obbligo hanno il fondo blu.",
+    "fa": "حاشیه قرمز و زمینه سفید مال تابلوهای ممنوعیت است؛ تابلوهای الزامی زمینه آبی دارند.",
+    "en": "A red border and white background belong to prohibition signs; mandatory signs are blue."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s04-003",
+   "topic": 4,
+   "season": 4,
+   "lesson": "s04-l01",
+   "answer": true,
+   "it": "La fine di un obbligo si indica con lo stesso segnale attraversato da una barra rossa.",
+   "fa": "پایان یک الزام با همان تابلو و یک خط مورب قرمز روی آن نشان داده می‌شود.",
+   "en": "The end of an obligation is shown by the same sign crossed by a red bar.",
+   "why": {
+    "it": "La barra rossa diagonale indica la fine dell'obbligo.",
+    "fa": "خط مورب قرمز پایان الزام را نشان می‌دهد.",
+    "en": "The red diagonal bar marks the end of the obligation."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s04-004",
+   "topic": 4,
+   "season": 4,
+   "lesson": "s04-l01",
+   "answer": true,
+   "it": "Il segnale raffigurato obbliga a proseguire diritto all'incrocio.",
+   "fa": "تابلوی نشان‌داده‌شده الزام می‌کند در تقاطع مستقیم ادامه دهید.",
+   "en": "The sign shown requires you to go straight on at the junction.",
+   "why": {
+    "it": "È la direzione obbligatoria diritto.",
+    "fa": "این تابلوی جهت اجباری مستقیم است.",
+    "en": "It is the compulsory direction straight ahead sign."
+   },
+   "fig": "obb-diritto",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s04-005",
+   "topic": 4,
+   "season": 4,
+   "lesson": "s04-l01",
+   "answer": false,
+   "it": "In presenza del segnale raffigurato è consentito svoltare a destra.",
+   "fa": "با تابلوی نشان‌داده‌شده گردش به راست مجاز است.",
+   "en": "With the sign shown, turning right is allowed.",
+   "why": {
+    "it": "Si può solo proseguire diritto: le svolte sono vietate.",
+    "fa": "فقط می‌توان مستقیم رفت: گردش‌ها ممنوع است.",
+    "en": "You may only go straight on: turns are forbidden."
+   },
+   "fig": "obb-diritto",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s04-006",
+   "topic": 4,
+   "season": 4,
+   "lesson": "s04-l01",
+   "answer": true,
+   "it": "In presenza del segnale raffigurato è vietato fare inversione di marcia all'incrocio.",
+   "fa": "با تابلوی نشان‌داده‌شده دور زدن در تقاطع ممنوع است.",
+   "en": "With the sign shown, a U-turn at the junction is forbidden.",
+   "why": {
+    "it": "L'unica direzione consentita è diritto.",
+    "fa": "تنها جهت مجاز مستقیم است.",
+    "en": "The only permitted direction is straight on."
+   },
+   "fig": "obb-diritto",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s04-007",
+   "topic": 4,
+   "season": 4,
+   "lesson": "s04-l01",
+   "answer": false,
+   "it": "Il segnale raffigurato vieta il sorpasso.",
+   "fa": "تابلوی نشان‌داده‌شده سبقت را ممنوع می‌کند.",
+   "en": "The sign shown forbids overtaking.",
+   "why": {
+    "it": "Indica solo la direzione da seguire all'incrocio.",
+    "fa": "فقط جهتی را که در تقاطع باید رفت نشان می‌دهد.",
+    "en": "It only shows the direction to take at the junction."
+   },
+   "fig": "obb-diritto",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s04-008",
+   "topic": 4,
+   "season": 4,
+   "lesson": "s04-l01",
+   "answer": true,
+   "it": "Il segnale raffigurato obbliga a svoltare a sinistra all'incrocio.",
+   "fa": "تابلوی نشان‌داده‌شده الزام می‌کند در تقاطع به چپ بپیچید.",
+   "en": "The sign shown requires you to turn left at the junction.",
+   "why": {
+    "it": "La freccia orizzontale punta a sinistra.",
+    "fa": "پیکان افقی به سمت چپ است.",
+    "en": "The horizontal arrow points left."
+   },
+   "fig": "obb-sinistra",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s04-009",
+   "topic": 4,
+   "season": 4,
+   "lesson": "s04-l01",
+   "answer": false,
+   "it": "In presenza del segnale raffigurato si può proseguire diritto.",
+   "fa": "با تابلوی نشان‌داده‌شده می‌توان مستقیم ادامه داد.",
+   "en": "With the sign shown, you may go straight on.",
+   "why": {
+    "it": "Si può solo svoltare a sinistra.",
+    "fa": "فقط می‌توان به چپ پیچید.",
+    "en": "You may only turn left."
+   },
+   "fig": "obb-sinistra",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s04-010",
+   "topic": 4,
+   "season": 4,
+   "lesson": "s04-l01",
+   "answer": true,
+   "it": "Il segnale raffigurato obbliga a svoltare a destra all'incrocio.",
+   "fa": "تابلوی نشان‌داده‌شده الزام می‌کند در تقاطع به راست بپیچید.",
+   "en": "The sign shown requires you to turn right at the junction.",
+   "why": {
+    "it": "È la direzione obbligatoria a destra.",
+    "fa": "این تابلوی جهت اجباری به راست است.",
+    "en": "It is the compulsory direction right sign."
+   },
+   "fig": "obb-destra",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s04-011",
+   "topic": 4,
+   "season": 4,
+   "lesson": "s04-l01",
+   "answer": false,
+   "it": "Il segnale raffigurato indica una strada a senso unico verso destra.",
+   "fa": "تابلوی نشان‌داده‌شده یک خیابان یک‌طرفه به سمت راست را نشان می‌دهد.",
+   "en": "The sign shown indicates a one-way street to the right.",
+   "why": {
+    "it": "È un obbligo di svolta all'incrocio, non un segnale di senso unico.",
+    "fa": "الزام گردش در تقاطع است، نه تابلوی یک‌طرفه.",
+    "en": "It is a compulsory turn at the junction, not a one-way sign."
+   },
+   "fig": "obb-destra",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s04-012",
+   "topic": 4,
+   "season": 4,
+   "lesson": "s04-l01",
+   "answer": true,
+   "it": "Il segnale raffigurato si trova prima dell'incrocio e annuncia l'obbligo di svoltare a sinistra.",
+   "fa": "تابلوی نشان‌داده‌شده قبل از تقاطع است و الزام گردش به چپ را اعلام می‌کند.",
+   "en": "The sign shown is placed before the junction and announces that you must turn left.",
+   "why": {
+    "it": "È il preavviso di direzione obbligatoria a sinistra.",
+    "fa": "این پیش‌آگاهی جهت اجباری به چپ است.",
+    "en": "It is the advance notice of compulsory turn left."
+   },
+   "fig": "obb-preavviso-sinistra",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s04-013",
+   "topic": 4,
+   "season": 4,
+   "lesson": "s04-l01",
+   "answer": false,
+   "it": "Il segnale raffigurato è posto esattamente all'incrocio.",
+   "fa": "تابلوی نشان‌داده‌شده دقیقاً در خود تقاطع نصب می‌شود.",
+   "en": "The sign shown is placed exactly at the junction.",
+   "why": {
+    "it": "La freccia piegata indica un preavviso: si trova prima dell'incrocio.",
+    "fa": "پیکان خمیده یعنی پیش‌آگاهی: قبل از تقاطع نصب می‌شود.",
+    "en": "The bent arrow means advance notice: it is placed before the junction."
+   },
+   "fig": "obb-preavviso-sinistra",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s04-014",
+   "topic": 4,
+   "season": 4,
+   "lesson": "s04-l01",
+   "answer": true,
+   "it": "Il segnale raffigurato aiuta a mettersi per tempo nella corsia giusta per svoltare a destra.",
+   "fa": "تابلوی نشان‌داده‌شده کمک می‌کند به‌موقع در خط درست برای گردش به راست قرار بگیرید.",
+   "en": "The sign shown helps you move into the right lane in time to turn right.",
+   "why": {
+    "it": "Annuncia la svolta obbligatoria a destra al prossimo incrocio.",
+    "fa": "گردش اجباری به راست در تقاطع بعدی را اعلام می‌کند.",
+    "en": "It announces the compulsory right turn at the next junction."
+   },
+   "fig": "obb-preavviso-destra",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s04-015",
+   "topic": 4,
+   "season": 4,
+   "lesson": "s04-l01",
+   "answer": false,
+   "it": "Il segnale raffigurato indica una curva pericolosa a destra.",
+   "fa": "تابلوی نشان‌داده‌شده یک پیچ خطرناک به راست را نشان می‌دهد.",
+   "en": "The sign shown indicates a dangerous bend to the right.",
+   "why": {
+    "it": "Le curve pericolose hanno segnali triangolari; questo è un preavviso di obbligo.",
+    "fa": "پیچ‌های خطرناک تابلوی مثلثی دارند؛ این پیش‌آگاهی الزام است.",
+    "en": "Dangerous bends have triangular signs; this is an advance notice of an obligation."
+   },
+   "fig": "obb-preavviso-destra",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s04-016",
+   "topic": 4,
+   "season": 4,
+   "lesson": "s04-l01",
+   "answer": true,
+   "it": "Un segnale di obbligo può avere un pannello integrativo che lo limita ad alcune categorie di veicoli.",
+   "fa": "یک تابلوی الزامی می‌تواند تابلوی تکمیلی داشته باشد که آن را به گروه‌های خاصی از وسایل محدود کند.",
+   "en": "A mandatory sign may have a supplementary panel that limits it to certain categories of vehicles.",
+   "why": {
+    "it": "Senza pannello vale per tutti i veicoli.",
+    "fa": "بدون تابلوی تکمیلی برای همه وسایل معتبر است.",
+    "en": "Without a panel it applies to all vehicles."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s04-017",
+   "topic": 4,
+   "season": 4,
+   "lesson": "s04-l01",
+   "answer": false,
+   "it": "I segnali di obbligo sono semplici consigli e non è obbligatorio rispettarli.",
+   "fa": "تابلوهای الزامی فقط توصیه هستند و رعایتشان اجباری نیست.",
+   "en": "Mandatory signs are just advice and you do not have to follow them.",
+   "why": {
+    "it": "Sono obblighi: chi non li rispetta commette un'infrazione.",
+    "fa": "الزام هستند: هر کس رعایت نکند تخلف کرده است.",
+    "en": "They are obligations: anyone who ignores them commits an offence."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s04-018",
+   "topic": 4,
+   "season": 4,
+   "lesson": "s04-l02",
+   "answer": true,
+   "it": "Il segnale raffigurato consente di svoltare a destra o a sinistra.",
+   "fa": "تابلوی نشان‌داده‌شده اجازه می‌دهد به راست یا چپ بپیچید.",
+   "en": "The sign shown lets you turn right or left.",
+   "why": {
+    "it": "Sono le direzioni consentite destra e sinistra.",
+    "fa": "این‌ها جهت‌های مجاز راست و چپ هستند.",
+    "en": "These are the permitted directions right and left."
+   },
+   "fig": "obb-destra-sinistra",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s04-019",
+   "topic": 4,
+   "season": 4,
+   "lesson": "s04-l02",
+   "answer": false,
+   "it": "In presenza del segnale raffigurato si può proseguire diritto.",
+   "fa": "با تابلوی نشان‌داده‌شده می‌توان مستقیم ادامه داد.",
+   "en": "With the sign shown, you may go straight on.",
+   "why": {
+    "it": "Manca la freccia verso l'alto: diritto è vietato.",
+    "fa": "پیکان رو به بالا نیست: مستقیم ممنوع است.",
+    "en": "There is no upward arrow: straight on is forbidden."
+   },
+   "fig": "obb-destra-sinistra",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s04-020",
+   "topic": 4,
+   "season": 4,
+   "lesson": "s04-l02",
+   "answer": true,
+   "it": "Il segnale raffigurato si trova spesso dove la strada finisce contro un'altra, a T.",
+   "fa": "تابلوی نشان‌داده‌شده اغلب جایی است که جاده به جاده دیگری می‌رسد، در تقاطع T شکل.",
+   "en": "The sign shown is often found where the road ends against another one, in a T.",
+   "why": {
+    "it": "Lì non si può andare diritto.",
+    "fa": "آنجا نمی‌شود مستقیم رفت.",
+    "en": "There you cannot go straight on."
+   },
+   "fig": "obb-destra-sinistra",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s04-021",
+   "topic": 4,
+   "season": 4,
+   "lesson": "s04-l02",
+   "answer": true,
+   "it": "Il segnale raffigurato consente di andare diritto o di svoltare a destra.",
+   "fa": "تابلوی نشان‌داده‌شده اجازه می‌دهد مستقیم بروید یا به راست بپیچید.",
+   "en": "The sign shown lets you go straight on or turn right.",
+   "why": {
+    "it": "Sono le direzioni consentite diritto e destra.",
+    "fa": "این‌ها جهت‌های مجاز مستقیم و راست هستند.",
+    "en": "These are the permitted directions straight and right."
+   },
+   "fig": "obb-diritto-destra",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s04-022",
+   "topic": 4,
+   "season": 4,
+   "lesson": "s04-l02",
+   "answer": false,
+   "it": "In presenza del segnale raffigurato è consentito svoltare a sinistra.",
+   "fa": "با تابلوی نشان‌داده‌شده گردش به چپ مجاز است.",
+   "en": "With the sign shown, turning left is allowed.",
+   "why": {
+    "it": "Manca la freccia a sinistra: la svolta a sinistra è vietata.",
+    "fa": "پیکان چپ نیست: گردش به چپ ممنوع است.",
+    "en": "There is no left arrow: turning left is forbidden."
+   },
+   "fig": "obb-diritto-destra",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s04-023",
+   "topic": 4,
+   "season": 4,
+   "lesson": "s04-l02",
+   "answer": true,
+   "it": "In presenza del segnale raffigurato è vietato fare inversione di marcia all'incrocio.",
+   "fa": "با تابلوی نشان‌داده‌شده دور زدن در تقاطع ممنوع است.",
+   "en": "With the sign shown, a U-turn at the junction is forbidden.",
+   "why": {
+    "it": "Per invertire la marcia bisognerebbe girare a sinistra, che è vietato.",
+    "fa": "برای دور زدن باید به چپ پیچید که ممنوع است.",
+    "en": "A U-turn would mean turning left, which is forbidden."
+   },
+   "fig": "obb-diritto-destra",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s04-024",
+   "topic": 4,
+   "season": 4,
+   "lesson": "s04-l02",
+   "answer": true,
+   "it": "Il segnale raffigurato vieta di svoltare a destra.",
+   "fa": "تابلوی نشان‌داده‌شده گردش به راست را ممنوع می‌کند.",
+   "en": "The sign shown forbids turning right.",
+   "why": {
+    "it": "Sono consentiti solo diritto e sinistra.",
+    "fa": "فقط مستقیم و چپ مجاز است.",
+    "en": "Only straight on and left are allowed."
+   },
+   "fig": "obb-diritto-sinistra",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s04-025",
+   "topic": 4,
+   "season": 4,
+   "lesson": "s04-l02",
+   "answer": false,
+   "it": "Il segnale raffigurato obbliga a svoltare a sinistra.",
+   "fa": "تابلوی نشان‌داده‌شده الزام می‌کند به چپ بپیچید.",
+   "en": "The sign shown requires you to turn left.",
+   "why": {
+    "it": "Si può scegliere: diritto oppure a sinistra.",
+    "fa": "می‌توان انتخاب کرد: مستقیم یا چپ.",
+    "en": "You may choose: straight on or left."
+   },
+   "fig": "obb-diritto-sinistra",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s04-026",
+   "topic": 4,
+   "season": 4,
+   "lesson": "s04-l02",
+   "answer": false,
+   "it": "Il segnale raffigurato vale solo per i veicoli pesanti.",
+   "fa": "تابلوی نشان‌داده‌شده فقط برای وسایل سنگین معتبر است.",
+   "en": "The sign shown applies only to heavy vehicles.",
+   "why": {
+    "it": "Senza pannello integrativo vale per tutti i veicoli.",
+    "fa": "بدون تابلوی تکمیلی برای همه وسایل معتبر است.",
+    "en": "Without a supplementary panel it applies to all vehicles."
+   },
+   "fig": "obb-diritto-sinistra",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s04-027",
+   "topic": 4,
+   "season": 4,
+   "lesson": "s04-l02",
+   "answer": true,
+   "it": "Il segnale raffigurato riguarda gli autocarri in transito, che devono seguire la direzione indicata.",
+   "fa": "تابلوی نشان‌داده‌شده مربوط به کامیون‌های عبوری است که باید جهت نشان‌داده‌شده را دنبال کنند.",
+   "en": "The sign shown concerns lorries in transit, which must follow the direction shown.",
+   "why": {
+    "it": "È il preavviso di deviazione obbligatoria per autocarri in transito.",
+    "fa": "این پیش‌آگاهی انحراف اجباری برای کامیون‌های عبوری است.",
+    "en": "It is the advance notice of compulsory diversion for lorries in transit."
+   },
+   "fig": "obb-deviazione-autocarri",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s04-028",
+   "topic": 4,
+   "season": 4,
+   "lesson": "s04-l02",
+   "answer": false,
+   "it": "Il segnale raffigurato obbliga anche le autovetture a seguire la deviazione.",
+   "fa": "تابلوی نشان‌داده‌شده خودروهای سواری را هم ملزم به پیروی از انحراف می‌کند.",
+   "en": "The sign shown also requires cars to follow the diversion.",
+   "why": {
+    "it": "Riguarda solo gli autocarri in transito.",
+    "fa": "فقط مربوط به کامیون‌های عبوری است.",
+    "en": "It concerns only lorries in transit."
+   },
+   "fig": "obb-deviazione-autocarri",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s04-029",
+   "topic": 4,
+   "season": 4,
+   "lesson": "s04-l02",
+   "answer": false,
+   "it": "Il segnale raffigurato vale anche per gli autocarri che devono consegnare merci nella zona.",
+   "fa": "تابلوی نشان‌داده‌شده برای کامیون‌هایی که باید در همان منطقه بار تحویل دهند هم معتبر است.",
+   "en": "The sign shown also applies to lorries that must deliver goods in the area.",
+   "why": {
+    "it": "Riguarda gli autocarri di passaggio, non quelli diretti in quella zona.",
+    "fa": "مربوط به کامیون‌های عبوری است، نه کامیون‌هایی که مقصدشان همان منطقه است.",
+    "en": "It concerns lorries passing through, not those going to that area."
+   },
+   "fig": "obb-deviazione-autocarri",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s04-030",
+   "topic": 4,
+   "season": 4,
+   "lesson": "s04-l02",
+   "answer": true,
+   "it": "Il segnale raffigurato può servire a far evitare un centro abitato ai mezzi pesanti.",
+   "fa": "تابلوی نشان‌داده‌شده می‌تواند برای دور نگه داشتن وسایل سنگین از شهر باشد.",
+   "en": "The sign shown can serve to keep heavy vehicles out of a town.",
+   "why": {
+    "it": "La deviazione porta gli autocarri di passaggio su un altro percorso.",
+    "fa": "انحراف، کامیون‌های عبوری را به مسیر دیگری می‌برد.",
+    "en": "The diversion takes lorries passing through onto another route."
+   },
+   "fig": "obb-deviazione-autocarri",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s04-031",
+   "topic": 4,
+   "season": 4,
+   "lesson": "s04-l02",
+   "answer": true,
+   "it": "Nei segnali con due frecce, la direzione senza freccia è vietata.",
+   "fa": "در تابلوهای دو پیکانی، جهتی که پیکان ندارد ممنوع است.",
+   "en": "On signs with two arrows, the direction without an arrow is forbidden.",
+   "why": {
+    "it": "Si può scegliere solo tra le due direzioni indicate.",
+    "fa": "فقط بین دو جهت نشان‌داده‌شده می‌توان انتخاب کرد.",
+    "en": "You may choose only between the two directions shown."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s04-032",
+   "topic": 4,
+   "season": 4,
+   "lesson": "s04-l03",
+   "answer": true,
+   "it": "Il segnale raffigurato obbliga a passare alla destra dell'ostacolo.",
+   "fa": "تابلوی نشان‌داده‌شده الزام می‌کند از سمت راست مانع عبور کنید.",
+   "en": "The sign shown requires you to pass on the right of the obstacle.",
+   "why": {
+    "it": "È il passaggio obbligatorio a destra.",
+    "fa": "این تابلوی عبور اجباری از راست است.",
+    "en": "It is the compulsory pass on the right sign."
+   },
+   "fig": "obb-passaggio-destra",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s04-033",
+   "topic": 4,
+   "season": 4,
+   "lesson": "s04-l03",
+   "answer": false,
+   "it": "Il segnale raffigurato obbliga a svoltare a destra al prossimo incrocio.",
+   "fa": "تابلوی نشان‌داده‌شده الزام می‌کند در تقاطع بعدی به راست بپیچید.",
+   "en": "The sign shown requires you to turn right at the next junction.",
+   "why": {
+    "it": "La freccia inclinata indica da che parte superare l'ostacolo, non una svolta.",
+    "fa": "پیکان مورب نشان می‌دهد از کدام طرف از مانع بگذرید، نه گردش.",
+    "en": "The slanting arrow shows which side to pass the obstacle on, not a turn."
+   },
+   "fig": "obb-passaggio-destra",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s04-034",
+   "topic": 4,
+   "season": 4,
+   "lesson": "s04-l03",
+   "answer": true,
+   "it": "Il segnale raffigurato può trovarsi su un'isola di traffico o uno spartitraffico.",
+   "fa": "تابلوی نشان‌داده‌شده ممکن است روی جزیره ترافیکی یا جداکننده باشد.",
+   "en": "The sign shown can be found on a traffic island or a central reservation.",
+   "why": {
+    "it": "Si mette sugli ostacoli da superare.",
+    "fa": "روی مانع‌هایی که باید از کنارشان گذشت نصب می‌شود.",
+    "en": "It is placed on obstacles to be passed."
+   },
+   "fig": "obb-passaggio-destra",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s04-035",
+   "topic": 4,
+   "season": 4,
+   "lesson": "s04-l03",
+   "answer": true,
+   "it": "Il segnale raffigurato obbliga a passare alla sinistra dell'ostacolo.",
+   "fa": "تابلوی نشان‌داده‌شده الزام می‌کند از سمت چپ مانع عبور کنید.",
+   "en": "The sign shown requires you to pass on the left of the obstacle.",
+   "why": {
+    "it": "La freccia punta in basso a sinistra.",
+    "fa": "پیکان به پایین و چپ اشاره می‌کند.",
+    "en": "The arrow points down to the left."
+   },
+   "fig": "obb-passaggio-sinistra",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s04-036",
+   "topic": 4,
+   "season": 4,
+   "lesson": "s04-l03",
+   "answer": false,
+   "it": "Il segnale raffigurato obbliga a passare alla destra dell'ostacolo.",
+   "fa": "تابلوی نشان‌داده‌شده الزام می‌کند از سمت راست مانع عبور کنید.",
+   "en": "The sign shown requires you to pass on the right of the obstacle.",
+   "why": {
+    "it": "La freccia punta a sinistra: si passa a sinistra.",
+    "fa": "پیکان به چپ اشاره می‌کند: از چپ عبور می‌کنید.",
+    "en": "The arrow points left: you pass on the left."
+   },
+   "fig": "obb-passaggio-sinistra",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s04-037",
+   "topic": 4,
+   "season": 4,
+   "lesson": "s04-l03",
+   "answer": true,
+   "it": "Il segnale raffigurato può trovarsi in un cantiere che occupa la parte destra della carreggiata.",
+   "fa": "تابلوی نشان‌داده‌شده ممکن است در محل کاری باشد که سمت راست سواره‌رو را گرفته است.",
+   "en": "The sign shown can be found at roadworks taking up the right side of the carriageway.",
+   "why": {
+    "it": "Così i veicoli superano il cantiere passando a sinistra.",
+    "fa": "این‌طور وسایل از سمت چپ از محل کار می‌گذرند.",
+    "en": "That way vehicles pass the works on the left."
+   },
+   "fig": "obb-passaggio-sinistra",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s04-038",
+   "topic": 4,
+   "season": 4,
+   "lesson": "s04-l03",
+   "answer": false,
+   "it": "Il segnale raffigurato vieta il sorpasso.",
+   "fa": "تابلوی نشان‌داده‌شده سبقت را ممنوع می‌کند.",
+   "en": "The sign shown forbids overtaking.",
+   "why": {
+    "it": "Indica solo il lato da cui superare l'ostacolo.",
+    "fa": "فقط طرفی را که باید از مانع گذشت نشان می‌دهد.",
+    "en": "It only shows the side on which to pass the obstacle."
+   },
+   "fig": "obb-passaggio-sinistra",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s04-039",
+   "topic": 4,
+   "season": 4,
+   "lesson": "s04-l03",
+   "answer": true,
+   "it": "Il segnale raffigurato consente di passare sia a destra sia a sinistra dell'ostacolo.",
+   "fa": "تابلوی نشان‌داده‌شده اجازه می‌دهد هم از راست و هم از چپ مانع عبور کنید.",
+   "en": "The sign shown lets you pass the obstacle on either the right or the left.",
+   "why": {
+    "it": "Sono i passaggi consentiti.",
+    "fa": "این تابلوی عبورهای مجاز است.",
+    "en": "It is the permitted passing sides sign."
+   },
+   "fig": "obb-passaggi-consentiti",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s04-040",
+   "topic": 4,
+   "season": 4,
+   "lesson": "s04-l03",
+   "answer": false,
+   "it": "Il segnale raffigurato indica che la strada si divide e le due direzioni portano in luoghi diversi.",
+   "fa": "تابلوی نشان‌داده‌شده یعنی جاده دوشاخه می‌شود و دو جهت به جاهای مختلف می‌روند.",
+   "en": "The sign shown means the road splits and the two ways lead to different places.",
+   "why": {
+    "it": "Le due strade intorno all'ostacolo portano nella stessa direzione.",
+    "fa": "دو مسیر دور مانع به یک جهت می‌روند.",
+    "en": "The two ways around the obstacle lead in the same direction."
+   },
+   "fig": "obb-passaggi-consentiti",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s04-041",
+   "topic": 4,
+   "season": 4,
+   "lesson": "s04-l03",
+   "answer": false,
+   "it": "Il segnale raffigurato obbliga a fermarsi davanti all'ostacolo.",
+   "fa": "تابلوی نشان‌داده‌شده الزام می‌کند جلوی مانع توقف کنید.",
+   "en": "The sign shown requires you to stop in front of the obstacle.",
+   "why": {
+    "it": "Non impone di fermarsi: indica da che parte si può passare.",
+    "fa": "الزام به توقف نمی‌کند: نشان می‌دهد از کدام طرف می‌شود گذشت.",
+    "en": "It does not require you to stop: it shows which side you may pass on."
+   },
+   "fig": "obb-passaggi-consentiti",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s04-042",
+   "topic": 4,
+   "season": 4,
+   "lesson": "s04-l03",
+   "answer": true,
+   "it": "Il segnale raffigurato obbliga a girare intorno all'isola centrale in senso antiorario.",
+   "fa": "تابلوی نشان‌داده‌شده الزام می‌کند دور جزیره وسط خلاف جهت عقربه‌های ساعت بچرخید.",
+   "en": "The sign shown requires you to go round the central island anticlockwise.",
+   "why": {
+    "it": "È il segnale di obbligo di rotatoria.",
+    "fa": "این تابلوی الزامی میدان است.",
+    "en": "It is the mandatory roundabout sign."
+   },
+   "fig": "obb-rotatoria",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s04-043",
+   "topic": 4,
+   "season": 4,
+   "lesson": "s04-l03",
+   "answer": false,
+   "it": "In una rotatoria si gira in senso orario.",
+   "fa": "در میدان در جهت عقربه‌های ساعت می‌چرخند.",
+   "en": "On a roundabout you go round clockwise.",
+   "why": {
+    "it": "Si gira in senso antiorario, con il centro alla propria sinistra.",
+    "fa": "خلاف جهت عقربه‌های ساعت می‌چرخند، با وسط میدان در سمت چپ.",
+    "en": "You go round anticlockwise, with the centre on your left."
+   },
+   "fig": "obb-rotatoria",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s04-044",
+   "topic": 4,
+   "season": 4,
+   "lesson": "s04-l03",
+   "answer": true,
+   "it": "Il segnale raffigurato si trova all'ingresso della rotatoria.",
+   "fa": "تابلوی نشان‌داده‌شده در ورودی میدان است.",
+   "en": "The sign shown is found at the entrance to the roundabout.",
+   "why": {
+    "it": "Il triangolo con le frecce, invece, annuncia la rotatoria più avanti.",
+    "fa": "در مقابل، مثلث با پیکان‌ها میدانِ جلوتر را اعلام می‌کند.",
+    "en": "The triangle with arrows, instead, announces the roundabout ahead."
+   },
+   "fig": "obb-rotatoria",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s04-045",
+   "topic": 4,
+   "season": 4,
+   "lesson": "s04-l03",
+   "answer": false,
+   "it": "Il segnale raffigurato è un segnale di pericolo.",
+   "fa": "تابلوی نشان‌داده‌شده یک تابلوی خطر است.",
+   "en": "The sign shown is a danger sign.",
+   "why": {
+    "it": "È rotondo e blu: è un segnale di obbligo.",
+    "fa": "گرد و آبی است: تابلوی الزامی است.",
+    "en": "It is round and blue: it is a mandatory sign."
+   },
+   "fig": "obb-rotatoria",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s04-046",
+   "topic": 4,
+   "season": 4,
+   "lesson": "s04-l03",
+   "answer": true,
+   "it": "Il segnale di rotatoria è spesso insieme al segnale di dare precedenza.",
+   "fa": "تابلوی میدان اغلب همراه با تابلوی حق تقدم دادن است.",
+   "en": "The roundabout sign often comes with the give way sign.",
+   "why": {
+    "it": "Di solito chi entra dà la precedenza a chi è già nella rotatoria.",
+    "fa": "معمولاً کسی که وارد می‌شود به کسی که داخل میدان است حق تقدم می‌دهد.",
+    "en": "Usually those entering give way to those already on the roundabout."
+   },
+   "fig": "obb-rotatoria",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s04-047",
+   "topic": 4,
+   "season": 4,
+   "lesson": "s04-l04",
+   "answer": true,
+   "it": "Il segnale raffigurato obbliga a non andare più piano di 30 km/h, se le condizioni lo permettono.",
+   "fa": "تابلوی نشان‌داده‌شده الزام می‌کند اگر شرایط اجازه دهد آهسته‌تر از ۳۰ کیلومتر در ساعت نروید.",
+   "en": "The sign shown requires you not to go slower than 30 km/h, if conditions allow.",
+   "why": {
+    "it": "È il limite minimo di velocità.",
+    "fa": "این تابلوی حداقل سرعت است.",
+    "en": "It is the minimum speed limit."
+   },
+   "fig": "obb-limite-minimo-30",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s04-048",
+   "topic": 4,
+   "season": 4,
+   "lesson": "s04-l04",
+   "answer": false,
+   "it": "Il segnale raffigurato vieta di superare i 30 km/h.",
+   "fa": "تابلوی نشان‌داده‌شده رفتن سریع‌تر از ۳۰ کیلومتر در ساعت را ممنوع می‌کند.",
+   "en": "The sign shown forbids going faster than 30 km/h.",
+   "why": {
+    "it": "Numero bianco su blu è un minimo, non un massimo.",
+    "fa": "عدد سفید روی آبی حداقل است، نه حداکثر.",
+    "en": "A white number on blue is a minimum, not a maximum."
+   },
+   "fig": "obb-limite-minimo-30",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s04-049",
+   "topic": 4,
+   "season": 4,
+   "lesson": "s04-l04",
+   "answer": true,
+   "it": "In presenza del segnale raffigurato è vietato il transito ai veicoli che non possono raggiungere 30 km/h.",
+   "fa": "با تابلوی نشان‌داده‌شده عبور وسایلی که نمی‌توانند به ۳۰ کیلومتر در ساعت برسند ممنوع است.",
+   "en": "With the sign shown, vehicles that cannot reach 30 km/h are banned.",
+   "why": {
+    "it": "Non potrebbero rispettare il minimo.",
+    "fa": "آن‌ها نمی‌توانند حداقل سرعت را رعایت کنند.",
+    "en": "They could not respect the minimum."
+   },
+   "fig": "obb-limite-minimo-30",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s04-050",
+   "topic": 4,
+   "season": 4,
+   "lesson": "s04-l04",
+   "answer": false,
+   "it": "In presenza del segnale raffigurato bisogna andare almeno a 30 km/h anche in coda.",
+   "fa": "با تابلوی نشان‌داده‌شده حتی در صف ترافیک باید دست‌کم ۳۰ کیلومتر در ساعت رفت.",
+   "en": "With the sign shown, you must do at least 30 km/h even in a queue.",
+   "why": {
+    "it": "Il minimo vale solo se il traffico e la strada lo permettono.",
+    "fa": "حداقل سرعت فقط وقتی معتبر است که ترافیک و جاده اجازه دهد.",
+    "en": "The minimum applies only if traffic and the road allow it."
+   },
+   "fig": "obb-limite-minimo-30",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s04-051",
+   "topic": 4,
+   "season": 4,
+   "lesson": "s04-l04",
+   "answer": true,
+   "it": "Il segnale raffigurato indica la fine del limite minimo di velocità.",
+   "fa": "تابلوی نشان‌داده‌شده پایان حداقل سرعت را نشان می‌دهد.",
+   "en": "The sign shown marks the end of the minimum speed limit.",
+   "why": {
+    "it": "Barra rossa sul segnale blu: fine dell'obbligo.",
+    "fa": "خط مورب قرمز روی تابلوی آبی: پایان الزام.",
+    "en": "A red bar on the blue sign: end of the obligation."
+   },
+   "fig": "obb-fine-limite-minimo-30",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s04-052",
+   "topic": 4,
+   "season": 4,
+   "lesson": "s04-l04",
+   "answer": true,
+   "it": "Dopo il segnale raffigurato si può andare anche più piano di 30 km/h.",
+   "fa": "بعد از تابلوی نشان‌داده‌شده می‌توان آهسته‌تر از ۳۰ کیلومتر در ساعت هم رفت.",
+   "en": "After the sign shown you may also go slower than 30 km/h.",
+   "why": {
+    "it": "Il minimo non vale più.",
+    "fa": "حداقل سرعت دیگر معتبر نیست.",
+    "en": "The minimum no longer applies."
+   },
+   "fig": "obb-fine-limite-minimo-30",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s04-053",
+   "topic": 4,
+   "season": 4,
+   "lesson": "s04-l04",
+   "answer": false,
+   "it": "Il segnale raffigurato indica la fine del limite massimo di 30 km/h.",
+   "fa": "تابلوی نشان‌داده‌شده پایان حداکثر سرعت ۳۰ کیلومتر در ساعت را نشان می‌دهد.",
+   "en": "The sign shown marks the end of the 30 km/h maximum limit.",
+   "why": {
+    "it": "Riguarda il limite minimo, non quello massimo.",
+    "fa": "مربوط به حداقل سرعت است، نه حداکثر.",
+    "en": "It concerns the minimum limit, not the maximum."
+   },
+   "fig": "obb-fine-limite-minimo-30",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s04-054",
+   "topic": 4,
+   "season": 4,
+   "lesson": "s04-l04",
+   "answer": false,
+   "it": "Dopo il segnale raffigurato non ci sono più limiti di velocità.",
+   "fa": "بعد از تابلوی نشان‌داده‌شده دیگر هیچ محدودیت سرعتی نیست.",
+   "en": "After the sign shown there are no more speed limits.",
+   "why": {
+    "it": "Restano sempre i limiti massimi della strada.",
+    "fa": "محدودیت‌های حداکثر سرعت جاده همیشه باقی است.",
+    "en": "The road's maximum limits always remain."
+   },
+   "fig": "obb-fine-limite-minimo-30",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s04-055",
+   "topic": 4,
+   "season": 4,
+   "lesson": "s04-l04",
+   "answer": true,
+   "it": "Il segnale raffigurato obbliga a circolare con le catene da neve montate o con pneumatici invernali.",
+   "fa": "تابلوی نشان‌داده‌شده الزام می‌کند با زنجیر چرخ بسته‌شده یا لاستیک زمستانی رانندگی کنید.",
+   "en": "The sign shown requires you to drive with snow chains fitted or with winter tyres.",
+   "why": {
+    "it": "È il segnale di catene obbligatorie.",
+    "fa": "این تابلوی زنجیر چرخ اجباری است.",
+    "en": "It is the snow chains compulsory sign."
+   },
+   "fig": "obb-catene",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s04-056",
+   "topic": 4,
+   "season": 4,
+   "lesson": "s04-l04",
+   "answer": false,
+   "it": "In presenza del segnale raffigurato basta avere le catene nel bagagliaio.",
+   "fa": "با تابلوی نشان‌داده‌شده کافی است زنجیر در صندوق عقب باشد.",
+   "en": "With the sign shown it is enough to have chains in the boot.",
+   "why": {
+    "it": "Le catene devono essere montate, a meno di avere pneumatici invernali.",
+    "fa": "زنجیر باید بسته شده باشد، مگر اینکه لاستیک زمستانی داشته باشید.",
+    "en": "The chains must be fitted, unless you have winter tyres."
+   },
+   "fig": "obb-catene",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s04-057",
+   "topic": 4,
+   "season": 4,
+   "lesson": "s04-l04",
+   "answer": true,
+   "it": "Sotto il segnale raffigurato un pannello può indicare per quanti chilometri vale l'obbligo.",
+   "fa": "زیر تابلوی نشان‌داده‌شده یک تابلوی تکمیلی ممکن است بگوید الزام برای چند کیلومتر است.",
+   "en": "Below the sign shown a panel may say for how many kilometres the obligation applies.",
+   "why": {
+    "it": "Il pannello può indicare anche il periodo.",
+    "fa": "تابلوی تکمیلی ممکن است دوره زمانی را هم بگوید.",
+    "en": "The panel may also give the period."
+   },
+   "fig": "obb-catene",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s04-058",
+   "topic": 4,
+   "season": 4,
+   "lesson": "s04-l04",
+   "answer": false,
+   "it": "Il segnale raffigurato vieta il transito alle biciclette.",
+   "fa": "تابلوی نشان‌داده‌شده عبور دوچرخه را ممنوع می‌کند.",
+   "en": "The sign shown bans bicycles.",
+   "why": {
+    "it": "È un obbligo di catene o pneumatici invernali, non un divieto per le bici.",
+    "fa": "الزام زنجیر یا لاستیک زمستانی است، نه ممنوعیت دوچرخه.",
+    "en": "It is an obligation to have chains or winter tyres, not a bicycle ban."
+   },
+   "fig": "obb-catene",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s04-059",
+   "topic": 4,
+   "season": 4,
+   "lesson": "s04-l04",
+   "answer": true,
+   "it": "Le catene da neve si montano sulle ruote motrici.",
+   "fa": "زنجیر چرخ روی چرخ‌های محرک بسته می‌شود.",
+   "en": "Snow chains are fitted on the driving wheels.",
+   "why": {
+    "it": "Sono le ruote che spingono il veicolo.",
+    "fa": "این‌ها چرخ‌هایی هستند که خودرو را حرکت می‌دهند.",
+    "en": "Those are the wheels that drive the vehicle."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s04-060",
+   "topic": 4,
+   "season": 4,
+   "lesson": "s04-l04",
+   "answer": false,
+   "it": "Con le catene montate si può viaggiare a velocità normale anche sull'asfalto pulito.",
+   "fa": "با زنجیر بسته‌شده می‌توان روی آسفالت تمیز هم با سرعت عادی رفت.",
+   "en": "With chains fitted you may drive at normal speed even on clear asphalt.",
+   "why": {
+    "it": "Con le catene si va piano; sull'asfalto pulito vanno tolte.",
+    "fa": "با زنجیر باید آهسته رفت؛ روی آسفالت تمیز باید بازشان کرد.",
+    "en": "With chains you drive slowly; on clear asphalt they must be taken off."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s04-061",
+   "topic": 4,
+   "season": 4,
+   "lesson": "s04-l04",
+   "answer": true,
+   "it": "Con le catene montate bisogna evitare frenate e accelerazioni brusche.",
+   "fa": "با زنجیر بسته‌شده باید از ترمز و گاز ناگهانی پرهیز کرد.",
+   "en": "With chains fitted you must avoid sharp braking and acceleration.",
+   "why": {
+    "it": "Sulla neve l'aderenza resta bassa.",
+    "fa": "روی برف چسبندگی کم می‌ماند.",
+    "en": "On snow the grip stays low."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s04-062",
+   "topic": 4,
+   "season": 4,
+   "lesson": "s04-l05",
+   "answer": true,
+   "it": "Il segnale raffigurato indica un percorso riservato ai pedoni.",
+   "fa": "تابلوی نشان‌داده‌شده مسیر مخصوص عابران پیاده را نشان می‌دهد.",
+   "en": "The sign shown marks a path reserved for pedestrians.",
+   "why": {
+    "it": "È il percorso pedonale.",
+    "fa": "این تابلوی مسیر پیاده است.",
+    "en": "It is the footpath sign."
+   },
+   "fig": "obb-percorso-pedonale",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s04-063",
+   "topic": 4,
+   "season": 4,
+   "lesson": "s04-l05",
+   "answer": false,
+   "it": "In presenza del segnale raffigurato le biciclette possono circolare.",
+   "fa": "با تابلوی نشان‌داده‌شده دوچرخه‌ها می‌توانند تردد کنند.",
+   "en": "With the sign shown bicycles may ride there.",
+   "why": {
+    "it": "Il percorso pedonale è vietato a tutti i veicoli, anche alle bici.",
+    "fa": "مسیر پیاده برای همه وسایل نقلیه، حتی دوچرخه، ممنوع است.",
+    "en": "The footpath is forbidden to all vehicles, bicycles included."
+   },
+   "fig": "obb-percorso-pedonale",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s04-064",
+   "topic": 4,
+   "season": 4,
+   "lesson": "s04-l05",
+   "answer": true,
+   "it": "In presenza del segnale raffigurato un ciclista può passare spingendo la bicicletta a mano.",
+   "fa": "با تابلوی نشان‌داده‌شده دوچرخه‌سوار می‌تواند در حالی که دوچرخه را با دست می‌برد عبور کند.",
+   "en": "With the sign shown a cyclist may pass pushing the bicycle by hand.",
+   "why": {
+    "it": "A piedi, con la bici a mano, è un pedone.",
+    "fa": "پیاده و با دوچرخه در دست، عابر پیاده حساب می‌شود.",
+    "en": "On foot, pushing the bike, they are a pedestrian."
+   },
+   "fig": "obb-percorso-pedonale",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s04-065",
+   "topic": 4,
+   "season": 4,
+   "lesson": "s04-l05",
+   "answer": false,
+   "it": "Il segnale raffigurato indica un attraversamento pedonale.",
+   "fa": "تابلوی نشان‌داده‌شده یک گذرگاه عابر پیاده را نشان می‌دهد.",
+   "en": "The sign shown indicates a pedestrian crossing.",
+   "why": {
+    "it": "Indica un percorso riservato ai pedoni, non le strisce.",
+    "fa": "مسیر مخصوص عابران را نشان می‌دهد، نه خط‌کشی عابر.",
+    "en": "It marks a path reserved for pedestrians, not a zebra crossing."
+   },
+   "fig": "obb-percorso-pedonale",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s04-066",
+   "topic": 4,
+   "season": 4,
+   "lesson": "s04-l05",
+   "answer": true,
+   "it": "Il segnale raffigurato indica la fine del percorso pedonale.",
+   "fa": "تابلوی نشان‌داده‌شده پایان مسیر پیاده را نشان می‌دهد.",
+   "en": "The sign shown marks the end of the footpath.",
+   "why": {
+    "it": "Barra rossa sul percorso pedonale.",
+    "fa": "خط مورب قرمز روی تابلوی مسیر پیاده.",
+    "en": "A red bar on the footpath sign."
+   },
+   "fig": "obb-fine-percorso-pedonale",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s04-067",
+   "topic": 4,
+   "season": 4,
+   "lesson": "s04-l05",
+   "answer": false,
+   "it": "Il segnale raffigurato vieta il transito ai pedoni.",
+   "fa": "تابلوی نشان‌داده‌شده عبور عابران پیاده را ممنوع می‌کند.",
+   "en": "The sign shown bans pedestrians.",
+   "why": {
+    "it": "Indica solo che il percorso riservato finisce.",
+    "fa": "فقط نشان می‌دهد مسیر اختصاصی تمام می‌شود.",
+    "en": "It only shows that the reserved path ends."
+   },
+   "fig": "obb-fine-percorso-pedonale",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s04-068",
+   "topic": 4,
+   "season": 4,
+   "lesson": "s04-l05",
+   "answer": true,
+   "it": "Il segnale raffigurato indica una pista riservata alle biciclette.",
+   "fa": "تابلوی نشان‌داده‌شده مسیر مخصوص دوچرخه را نشان می‌دهد.",
+   "en": "The sign shown marks a lane reserved for bicycles.",
+   "why": {
+    "it": "È la pista ciclabile.",
+    "fa": "این تابلوی مسیر دوچرخه است.",
+    "en": "It is the cycle lane sign."
+   },
+   "fig": "obb-pista-ciclabile",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s04-069",
+   "topic": 4,
+   "season": 4,
+   "lesson": "s04-l05",
+   "answer": false,
+   "it": "Sulla pista ciclabile possono circolare anche i ciclomotori.",
+   "fa": "موتور گازی هم می‌تواند در مسیر دوچرخه تردد کند.",
+   "en": "Mopeds may also ride on the cycle lane.",
+   "why": {
+    "it": "La pista è riservata ai velocipedi; i ciclomotori hanno il motore.",
+    "fa": "مسیر مخصوص دوچرخه است؛ موتور گازی موتور دارد.",
+    "en": "The lane is for pedal cycles; mopeds have an engine."
+   },
+   "fig": "obb-pista-ciclabile",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s04-070",
+   "topic": 4,
+   "season": 4,
+   "lesson": "s04-l05",
+   "answer": true,
+   "it": "Dove c'è la pista ciclabile, i ciclisti devono usarla.",
+   "fa": "هر جا مسیر دوچرخه باشد، دوچرخه‌سواران باید از آن استفاده کنند.",
+   "en": "Where there is a cycle lane, cyclists must use it.",
+   "why": {
+    "it": "È un segnale di obbligo anche per loro.",
+    "fa": "برای آن‌ها هم تابلوی الزامی است.",
+    "en": "It is a mandatory sign for them too."
+   },
+   "fig": "obb-pista-ciclabile",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s04-071",
+   "topic": 4,
+   "season": 4,
+   "lesson": "s04-l05",
+   "answer": false,
+   "it": "I pedoni possono camminare lungo la pista ciclabile.",
+   "fa": "عابران پیاده می‌توانند در طول مسیر دوچرخه راه بروند.",
+   "en": "Pedestrians may walk along the cycle lane.",
+   "why": {
+    "it": "I pedoni possono solo attraversarla.",
+    "fa": "عابران فقط می‌توانند از عرض آن بگذرند.",
+    "en": "Pedestrians may only cross it."
+   },
+   "fig": "obb-pista-ciclabile",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s04-072",
+   "topic": 4,
+   "season": 4,
+   "lesson": "s04-l05",
+   "answer": true,
+   "it": "Il segnale raffigurato indica che i ciclisti tornano a circolare sulla carreggiata.",
+   "fa": "تابلوی نشان‌داده‌شده یعنی دوچرخه‌سواران دوباره در سواره‌رو تردد می‌کنند.",
+   "en": "The sign shown means cyclists go back to riding on the carriageway.",
+   "why": {
+    "it": "È la fine della pista ciclabile.",
+    "fa": "این پایان مسیر دوچرخه است.",
+    "en": "It is the end of the cycle lane."
+   },
+   "fig": "obb-fine-pista-ciclabile",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s04-073",
+   "topic": 4,
+   "season": 4,
+   "lesson": "s04-l05",
+   "answer": false,
+   "it": "Il segnale raffigurato vieta il transito alle biciclette.",
+   "fa": "تابلوی نشان‌داده‌شده عبور دوچرخه را ممنوع می‌کند.",
+   "en": "The sign shown bans bicycles.",
+   "why": {
+    "it": "Il divieto per le bici è rotondo con bordo rosso; questo è la fine della pista.",
+    "fa": "ممنوعیت دوچرخه گرد با حاشیه قرمز است؛ این پایان مسیر دوچرخه است.",
+    "en": "The bicycle ban is round with a red border; this is the end of the cycle lane."
+   },
+   "fig": "obb-fine-pista-ciclabile",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s04-074",
+   "topic": 4,
+   "season": 4,
+   "lesson": "s04-l05",
+   "answer": true,
+   "it": "Il segnale raffigurato indica due percorsi affiancati: uno per le biciclette e uno per i pedoni.",
+   "fa": "تابلوی نشان‌داده‌شده دو مسیر کنار هم را نشان می‌دهد: یکی برای دوچرخه و یکی برای عابران.",
+   "en": "The sign shown marks two paths side by side: one for bicycles and one for pedestrians.",
+   "why": {
+    "it": "La linea verticale separa i due percorsi.",
+    "fa": "خط عمودی دو مسیر را از هم جدا می‌کند.",
+    "en": "The vertical line separates the two paths."
+   },
+   "fig": "obb-ciclabile-marciapiede",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s04-075",
+   "topic": 4,
+   "season": 4,
+   "lesson": "s04-l05",
+   "answer": false,
+   "it": "In presenza del segnale raffigurato i ciclisti possono usare tutta la larghezza del percorso.",
+   "fa": "با تابلوی نشان‌داده‌شده دوچرخه‌سواران می‌توانند از تمام عرض مسیر استفاده کنند.",
+   "en": "With the sign shown cyclists may use the whole width of the path.",
+   "why": {
+    "it": "Ognuno usa la propria parte: i ciclisti la loro, i pedoni la loro.",
+    "fa": "هر کس از بخش خودش: دوچرخه‌سواران از بخش خود، عابران از بخش خود.",
+    "en": "Each uses their own part: cyclists theirs, pedestrians theirs."
+   },
+   "fig": "obb-ciclabile-marciapiede",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s04-076",
+   "topic": 4,
+   "season": 4,
+   "lesson": "s04-l05",
+   "answer": true,
+   "it": "Il segnale raffigurato indica la fine della pista ciclabile accanto al marciapiede.",
+   "fa": "تابلوی نشان‌داده‌شده پایان مسیر دوچرخه کنار پیاده‌رو را نشان می‌دهد.",
+   "en": "The sign shown marks the end of the cycle lane next to the pavement.",
+   "why": {
+    "it": "La barra rossa indica la fine.",
+    "fa": "خط مورب قرمز پایان را نشان می‌دهد.",
+    "en": "The red bar marks the end."
+   },
+   "fig": "obb-fine-ciclabile-marciapiede",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s04-077",
+   "topic": 4,
+   "season": 4,
+   "lesson": "s04-l05",
+   "answer": true,
+   "it": "Il segnale raffigurato indica un unico percorso condiviso da pedoni e ciclisti.",
+   "fa": "تابلوی نشان‌داده‌شده یک مسیر واحد و مشترک برای عابران و دوچرخه‌سواران را نشان می‌دهد.",
+   "en": "The sign shown marks a single path shared by pedestrians and cyclists.",
+   "why": {
+    "it": "La linea orizzontale indica un percorso condiviso.",
+    "fa": "خط افقی یعنی مسیر مشترک.",
+    "en": "The horizontal line means a shared path."
+   },
+   "fig": "obb-pedonale-ciclabile",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s04-078",
+   "topic": 4,
+   "season": 4,
+   "lesson": "s04-l05",
+   "answer": true,
+   "it": "Sul percorso pedonale e ciclabile i ciclisti devono andare piano e fare attenzione ai pedoni.",
+   "fa": "در مسیر مشترک پیاده و دوچرخه، دوچرخه‌سواران باید آهسته بروند و مراقب عابران باشند.",
+   "en": "On a shared footpath and cycle path, cyclists must ride slowly and watch out for pedestrians.",
+   "why": {
+    "it": "I pedoni sono più vulnerabili.",
+    "fa": "عابران پیاده آسیب‌پذیرترند.",
+    "en": "Pedestrians are more vulnerable."
+   },
+   "fig": "obb-pedonale-ciclabile",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s04-079",
+   "topic": 4,
+   "season": 4,
+   "lesson": "s04-l05",
+   "answer": false,
+   "it": "Il segnale raffigurato consente il transito anche ai ciclomotori.",
+   "fa": "تابلوی نشان‌داده‌شده عبور موتور گازی را هم مجاز می‌کند.",
+   "en": "The sign shown also allows mopeds.",
+   "why": {
+    "it": "È riservato a pedoni e biciclette.",
+    "fa": "مخصوص عابران پیاده و دوچرخه است.",
+    "en": "It is reserved for pedestrians and bicycles."
+   },
+   "fig": "obb-pedonale-ciclabile",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s04-080",
+   "topic": 4,
+   "season": 4,
+   "lesson": "s04-l05",
+   "answer": false,
+   "it": "Nel segnale raffigurato la linea orizzontale indica che pedoni e ciclisti hanno due percorsi separati.",
+   "fa": "در تابلوی نشان‌داده‌شده خط افقی یعنی عابران و دوچرخه‌سواران دو مسیر جدا دارند.",
+   "en": "In the sign shown, the horizontal line means pedestrians and cyclists have two separate paths.",
+   "why": {
+    "it": "Linea orizzontale = percorso condiviso; i percorsi separati hanno la linea verticale.",
+    "fa": "خط افقی = مسیر مشترک؛ مسیرهای جدا خط عمودی دارند.",
+    "en": "Horizontal line = shared path; separate paths have a vertical line."
+   },
+   "fig": "obb-pedonale-ciclabile",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s04-081",
+   "topic": 4,
+   "season": 4,
+   "lesson": "s04-l05",
+   "answer": true,
+   "it": "Il segnale raffigurato indica la fine del percorso pedonale e ciclabile.",
+   "fa": "تابلوی نشان‌داده‌شده پایان مسیر مشترک پیاده و دوچرخه را نشان می‌دهد.",
+   "en": "The sign shown marks the end of the shared footpath and cycle path.",
+   "why": {
+    "it": "La barra rossa indica la fine.",
+    "fa": "خط مورب قرمز پایان را نشان می‌دهد.",
+    "en": "The red bar marks the end."
+   },
+   "fig": "obb-fine-pedonale-ciclabile",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s04-082",
+   "topic": 4,
+   "season": 4,
+   "lesson": "s04-l05",
+   "answer": true,
+   "it": "Il segnale raffigurato indica un percorso riservato ai quadrupedi da soma e da sella.",
+   "fa": "تابلوی نشان‌داده‌شده مسیر مخصوص چهارپایان باربر و سواری را نشان می‌دهد.",
+   "en": "The sign shown marks a path reserved for pack and saddle animals.",
+   "why": {
+    "it": "Cavallo con cavaliere su fondo blu.",
+    "fa": "اسب و سوارکار روی زمینه آبی.",
+    "en": "A horse and rider on a blue background."
+   },
+   "fig": "obb-quadrupedi",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s04-083",
+   "topic": 4,
+   "season": 4,
+   "lesson": "s04-l05",
+   "answer": false,
+   "it": "Il segnale raffigurato vieta il transito ai cavalli.",
+   "fa": "تابلوی نشان‌داده‌شده عبور اسب را ممنوع می‌کند.",
+   "en": "The sign shown bans horses.",
+   "why": {
+    "it": "Al contrario: il percorso è riservato a loro.",
+    "fa": "برعکس: مسیر مخصوص آن‌هاست.",
+    "en": "The opposite: the path is reserved for them."
+   },
+   "fig": "obb-quadrupedi",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s04-084",
+   "topic": 4,
+   "season": 4,
+   "lesson": "s04-l05",
+   "answer": false,
+   "it": "Sul percorso raffigurato possono circolare anche i veicoli a trazione animale.",
+   "fa": "در مسیر نشان‌داده‌شده گاری‌هایی که حیوان می‌کشد هم می‌توانند تردد کنند.",
+   "en": "Animal-drawn vehicles may also use the path shown.",
+   "why": {
+    "it": "È vietato ai veicoli: solo animali da soma e da sella.",
+    "fa": "برای وسایل نقلیه ممنوع است: فقط حیوانات باربر و سواری.",
+    "en": "It is forbidden to vehicles: only pack and saddle animals."
+   },
+   "fig": "obb-quadrupedi",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s04-085",
+   "topic": 4,
+   "season": 4,
+   "lesson": "s04-l05",
+   "answer": true,
+   "it": "Sul percorso raffigurato i pedoni non possono camminare.",
+   "fa": "عابران پیاده نمی‌توانند در مسیر نشان‌داده‌شده راه بروند.",
+   "en": "Pedestrians may not walk on the path shown.",
+   "why": {
+    "it": "È riservato ai quadrupedi.",
+    "fa": "مخصوص چهارپایان است.",
+    "en": "It is reserved for animals."
+   },
+   "fig": "obb-quadrupedi",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s04-086",
+   "topic": 4,
+   "season": 4,
+   "lesson": "s04-l05",
+   "answer": true,
+   "it": "Il segnale raffigurato indica la fine del percorso riservato ai quadrupedi.",
+   "fa": "تابلوی نشان‌داده‌شده پایان مسیر مخصوص چهارپایان را نشان می‌دهد.",
+   "en": "The sign shown marks the end of the path reserved for animals.",
+   "why": {
+    "it": "La barra rossa indica la fine.",
+    "fa": "خط مورب قرمز پایان را نشان می‌دهد.",
+    "en": "The red bar marks the end."
+   },
+   "fig": "obb-fine-quadrupedi",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s04-087",
+   "topic": 4,
+   "season": 4,
+   "lesson": "s04-l06",
+   "answer": true,
+   "it": "Il segnale raffigurato obbliga a fermarsi al posto di dogana.",
+   "fa": "تابلوی نشان‌داده‌شده الزام می‌کند در پست گمرک توقف کنید.",
+   "en": "The sign shown requires you to stop at the customs post.",
+   "why": {
+    "it": "È l'alt-dogana.",
+    "fa": "این تابلوی ایست-گمرک است.",
+    "en": "It is the stop-customs sign."
+   },
+   "fig": "alt-dogana",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s04-088",
+   "topic": 4,
+   "season": 4,
+   "lesson": "s04-l06",
+   "answer": true,
+   "it": "Il segnale raffigurato si trova vicino a un confine di Stato.",
+   "fa": "تابلوی نشان‌داده‌شده نزدیک مرز کشور است.",
+   "en": "The sign shown is found near a national border.",
+   "why": {
+    "it": "Lì ci sono i controlli doganali.",
+    "fa": "آنجا بازرسی گمرکی هست.",
+    "en": "Customs checks take place there."
+   },
+   "fig": "alt-dogana",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s04-089",
+   "topic": 4,
+   "season": 4,
+   "lesson": "s04-l06",
+   "answer": false,
+   "it": "In presenza del segnale raffigurato basta rallentare.",
+   "fa": "با تابلوی نشان‌داده‌شده کافی است سرعت را کم کنید.",
+   "en": "With the sign shown it is enough to slow down.",
+   "why": {
+    "it": "ALT vuol dire fermarsi.",
+    "fa": "ALT یعنی توقف.",
+    "en": "ALT means stop."
+   },
+   "fig": "alt-dogana",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s04-090",
+   "topic": 4,
+   "season": 4,
+   "lesson": "s04-l06",
+   "answer": true,
+   "it": "Il segnale raffigurato indica un posto di blocco della polizia.",
+   "fa": "تابلوی نشان‌داده‌شده یک ایست بازرسی پلیس را نشان می‌دهد.",
+   "en": "The sign shown marks a police checkpoint.",
+   "why": {
+    "it": "È l'alt-polizia.",
+    "fa": "این تابلوی ایست-پلیس است.",
+    "en": "It is the stop-police sign."
+   },
+   "fig": "alt-polizia",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s04-091",
+   "topic": 4,
+   "season": 4,
+   "lesson": "s04-l06",
+   "answer": true,
+   "it": "In presenza del segnale raffigurato bisogna fermarsi e seguire le indicazioni degli agenti.",
+   "fa": "با تابلوی نشان‌داده‌شده باید توقف کرد و از دستورهای مأموران پیروی کرد.",
+   "en": "With the sign shown you must stop and follow the officers' instructions.",
+   "why": {
+    "it": "Gli agenti dicono quando si può ripartire.",
+    "fa": "مأموران می‌گویند کی می‌شود دوباره حرکت کرد.",
+    "en": "The officers say when you may move off again."
+   },
+   "fig": "alt-polizia",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s04-092",
+   "topic": 4,
+   "season": 4,
+   "lesson": "s04-l06",
+   "answer": false,
+   "it": "Il segnale raffigurato annuncia una caserma della polizia dove è vietato sostare.",
+   "fa": "تابلوی نشان‌داده‌شده یک پاسگاه پلیس را اعلام می‌کند که پارک کنارش ممنوع است.",
+   "en": "The sign shown announces a police station where parking is forbidden.",
+   "why": {
+    "it": "Indica un posto di blocco dove ci si deve fermare.",
+    "fa": "یک ایست بازرسی را نشان می‌دهد که باید آنجا توقف کرد.",
+    "en": "It marks a checkpoint where you must stop."
+   },
+   "fig": "alt-polizia",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s04-093",
+   "topic": 4,
+   "season": 4,
+   "lesson": "s04-l06",
+   "answer": true,
+   "it": "Il segnale raffigurato si trova al casello autostradale.",
+   "fa": "تابلوی نشان‌داده‌شده در عوارضی آزادراه است.",
+   "en": "The sign shown is found at the motorway toll booth.",
+   "why": {
+    "it": "È l'alt-stazione.",
+    "fa": "این تابلوی ایست-ایستگاه عوارض است.",
+    "en": "It is the stop-toll station sign."
+   },
+   "fig": "alt-stazione",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s04-094",
+   "topic": 4,
+   "season": 4,
+   "lesson": "s04-l06",
+   "answer": true,
+   "it": "In presenza del segnale raffigurato ci si ferma per ritirare il biglietto o pagare il pedaggio.",
+   "fa": "با تابلوی نشان‌داده‌شده برای گرفتن بلیط یا پرداخت عوارض توقف می‌کنید.",
+   "en": "With the sign shown you stop to take the ticket or pay the toll.",
+   "why": {
+    "it": "Al casello si paga l'autostrada.",
+    "fa": "در عوارضی هزینه آزادراه پرداخت می‌شود.",
+    "en": "At the toll booth you pay for the motorway."
+   },
+   "fig": "alt-stazione",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s04-095",
+   "topic": 4,
+   "season": 4,
+   "lesson": "s04-l06",
+   "answer": false,
+   "it": "Il segnale raffigurato indica una stazione ferroviaria.",
+   "fa": "تابلوی نشان‌داده‌شده یک ایستگاه قطار را نشان می‌دهد.",
+   "en": "The sign shown indicates a railway station.",
+   "why": {
+    "it": "Stazione qui vuol dire casello autostradale.",
+    "fa": "اینجا «ایستگاه» یعنی عوارضی آزادراه.",
+    "en": "Station here means the motorway toll booth."
+   },
+   "fig": "alt-stazione",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s04-096",
+   "topic": 4,
+   "season": 4,
+   "lesson": "s04-l06",
+   "answer": false,
+   "it": "I segnali di alt sono segnali di pericolo.",
+   "fa": "تابلوهای ایست تابلوی خطر هستند.",
+   "en": "Stop signs are danger signs.",
+   "why": {
+    "it": "Sono segnali di obbligo: impongono di fermarsi.",
+    "fa": "تابلوهای الزامی هستند: توقف را الزامی می‌کنند.",
+    "en": "They are mandatory signs: they require you to stop."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s04-097",
+   "topic": 4,
+   "season": 4,
+   "lesson": "s04-l06",
+   "answer": true,
+   "it": "I segnali di alt hanno una fascia rossa con la scritta ALT.",
+   "fa": "تابلوهای ایست یک نوار قرمز با نوشته ALT دارند.",
+   "en": "Stop signs have a red band with the word ALT.",
+   "why": {
+    "it": "Sopra la fascia c'è la parola che dice il motivo.",
+    "fa": "بالای نوار کلمه‌ای هست که دلیل توقف را می‌گوید.",
+    "en": "Above the band is the word that gives the reason."
+   },
+   "source": "original",
+   "status": "active"
+  }
+ ]
+}
