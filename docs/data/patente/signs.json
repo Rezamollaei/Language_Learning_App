@@ -1197,6 +1197,391 @@
       "meaning": { "it": "Alt per chi arriva di fronte o di spalle all'agente; via libera per chi arriva dai suoi fianchi.", "fa": "ایست برای کسی که از جلو یا پشت مأمور می‌آید؛ راه باز برای کسی که از پهلوهای او می‌آید.", "en": "Stop for those coming towards the officer's front or back; go for those coming from the officer's sides." },
       "applies": { "it": "La posizione resta valida finché l'agente non la cambia.", "fa": "این حالت تا وقتی مأمور آن را عوض نکند معتبر است.", "en": "The position stays valid until the officer changes it." },
       "alt": { "it": "Incrocio visto dall'alto: auto da nord e da sud ferme con barre rosse, auto da est e da ovest procedono con frecce verdi.", "fa": "تقاطع از بالا: خودروهای شمال و جنوب با خط قرمز متوقف، خودروهای شرق و غرب با فلش سبز در حال حرکت.", "en": "Junction seen from above: cars from north and south held by red bars, cars from east and west going with green arrows." }
+    },
+    {
+      "id": "ind-senso-unico-parallelo", "img": "img/patente/ind-senso-unico-parallelo.svg", "category": "indicazione", "season": 8,
+      "name": { "it": "Senso unico parallelo", "fa": "یک‌طرفه (موازی با جاده)", "en": "One way (parallel sign)" },
+      "meaning": { "it": "La strada su cui si trova il segnale è a senso unico nella direzione della freccia.", "fa": "خیابانی که تابلو در آن است در جهت فلش یک‌طرفه است.", "en": "The road where the sign stands is one way in the direction of the arrow." },
+      "applies": { "it": "È posto parallelo all'asse della strada, di solito all'inizio della via o nelle intersezioni.", "fa": "موازی با محور خیابان نصب می‌شود، معمولاً در ابتدای خیابان یا در تقاطع‌ها.", "en": "It is placed parallel to the road, usually at the start of the street or at junctions." },
+      "alt": { "it": "Pannello rettangolare blu orizzontale con una freccia bianca verso destra e la scritta SENSO UNICO.", "fa": "تابلوی مستطیل افقی آبی با یک فلش سفید به راست و نوشته SENSO UNICO.", "en": "Horizontal blue rectangular panel with a white arrow pointing right and the words SENSO UNICO." }
+    },
+    {
+      "id": "ind-senso-unico-frontale", "img": "img/patente/ind-senso-unico-frontale.svg", "category": "indicazione", "season": 8,
+      "name": { "it": "Senso unico frontale", "fa": "یک‌طرفه (روبه‌روی راننده)", "en": "One way (facing sign)" },
+      "meaning": { "it": "La strada che si sta per percorrere è a senso unico nella direzione della freccia.", "fa": "خیابانی که در آن حرکت می‌کنید در جهت فلش یک‌طرفه است.", "en": "The road ahead is one way in the direction of the arrow." },
+      "applies": { "it": "È posto di fronte a chi arriva; i veicoli possono procedere solo nel senso indicato.", "fa": "روبه‌روی کسی که می‌آید نصب می‌شود؛ وسایل فقط در جهت نشان‌داده‌شده حرکت می‌کنند.", "en": "It faces approaching drivers; vehicles may only go in the direction shown." },
+      "alt": { "it": "Pannello quadrato blu con una freccia bianca rivolta in alto.", "fa": "تابلوی مربع آبی با یک فلش سفید رو به بالا.", "en": "Square blue panel with a white arrow pointing up." }
+    },
+    {
+      "id": "ind-preavviso-urbano", "img": "img/patente/ind-preavviso-urbano.svg", "category": "indicazione", "season": 8,
+      "name": { "it": "Preavviso di intersezione urbana", "fa": "پیش‌آگاهی تقاطع شهری", "en": "Urban junction advance sign" },
+      "meaning": { "it": "Annuncia un incrocio in città e mostra le direzioni per le varie destinazioni.", "fa": "یک تقاطع در شهر را اعلام می‌کند و جهت مقصدها را نشان می‌دهد.", "en": "It announces a junction in town and shows the directions to the destinations." },
+      "applies": { "it": "Fondo bianco: destinazioni urbane. Le frecce indicano dove svoltare.", "fa": "زمینه سفید: مقصدهای شهری. فلش‌ها محل گردش را نشان می‌دهند.", "en": "White background: destinations in town. The arrows show where to turn." },
+      "alt": { "it": "Pannello bianco con lo schema nero di un incrocio e tre destinazioni: Centro a sinistra, Stazione diritto, Ospedale a destra.", "fa": "تابلوی سفید با طرح سیاه یک تقاطع و سه مقصد: مرکز در چپ، ایستگاه مستقیم، بیمارستان در راست.", "en": "White panel with a black junction diagram and three destinations: Centro left, Stazione ahead, Ospedale right." }
+    },
+    {
+      "id": "ind-incroci-ravvicinati", "img": "img/patente/ind-incroci-ravvicinati.svg", "category": "indicazione", "season": 8,
+      "name": { "it": "Preavviso di incroci ravvicinati", "fa": "پیش‌آگاهی تقاطع‌های نزدیک به هم", "en": "Advance sign for closely spaced junctions" },
+      "meaning": { "it": "Mostra due incroci vicini e le destinazioni raggiungibili da ciascuno.", "fa": "دو تقاطع نزدیک به هم و مقصدهای هر کدام را نشان می‌دهد.", "en": "It shows two junctions close together and the destinations reached from each." },
+      "applies": { "it": "Aiuta a scegliere per tempo la svolta giusta.", "fa": "کمک می‌کند گردش درست را به موقع انتخاب کنید.", "en": "It helps you choose the right turn in good time." },
+      "alt": { "it": "Pannello bianco con una linea nera verticale e due bracci laterali a diverse altezze, con nomi di destinazioni.", "fa": "تابلوی سفید با یک خط سیاه عمودی و دو شاخه جانبی در ارتفاع‌های مختلف، با نام مقصدها.", "en": "White panel with a vertical black line and two side branches at different heights, with destination names." }
+    },
+    {
+      "id": "ind-preavviso-rotatoria", "img": "img/patente/ind-preavviso-rotatoria.svg", "category": "indicazione", "season": 8,
+      "name": { "it": "Preavviso di intersezione con rotatoria", "fa": "پیش‌آگاهی تقاطع با میدان", "en": "Advance sign for a roundabout" },
+      "meaning": { "it": "Annuncia una rotatoria e indica le uscite per le varie destinazioni.", "fa": "یک میدان را اعلام می‌کند و خروجی‌های مقصدها را نشان می‌دهد.", "en": "It announces a roundabout and shows the exits for the destinations." },
+      "applies": { "it": "Nella rotatoria si circola in senso antiorario.", "fa": "در میدان در جهت خلاف عقربه‌های ساعت حرکت می‌شود.", "en": "In the roundabout you drive anticlockwise." },
+      "alt": { "it": "Pannello bianco con un cerchio nero al centro e bracci verso tre destinazioni.", "fa": "تابلوی سفید با یک دایره سیاه در وسط و شاخه‌هایی به سمت سه مقصد.", "en": "White panel with a black circle in the middle and arms towards three destinations." }
+    },
+    {
+      "id": "ind-preavviso-divieto", "img": "img/patente/ind-preavviso-divieto.svg", "category": "indicazione", "season": 8,
+      "name": { "it": "Preavviso con divieto per una categoria", "fa": "پیش‌آگاهی با ممنوعیت برای یک دسته", "en": "Advance sign with a ban for one category" },
+      "meaning": { "it": "Indica che in una delle direzioni è vietato il transito a una categoria di veicoli.", "fa": "نشان می‌دهد که در یکی از جهت‌ها عبور برای یک دسته از وسایل ممنوع است.", "en": "It shows that in one direction a category of vehicles is not allowed through." },
+      "applies": { "it": "Chi appartiene a quella categoria deve scegliere un'altra direzione.", "fa": "کسی که از آن دسته است باید جهت دیگری انتخاب کند.", "en": "Anyone in that category must choose another direction." },
+      "alt": { "it": "Pannello bianco con schema d'incrocio; sul braccio di destra un piccolo segnale rotondo di divieto per autocarri.", "fa": "تابلوی سفید با طرح تقاطع؛ روی شاخه راست یک تابلوی گرد کوچک ممنوعیت کامیون.", "en": "White panel with a junction diagram; on the right arm a small round no-lorries sign." }
+    },
+    {
+      "id": "ind-preavviso-pl", "img": "img/patente/ind-preavviso-pl.svg", "category": "indicazione", "season": 8,
+      "name": { "it": "Preavviso di intersezione extraurbana con passaggio a livello", "fa": "پیش‌آگاهی تقاطع برون‌شهری با گذرگاه راه‌آهن", "en": "Rural junction advance sign with level crossing" },
+      "meaning": { "it": "Annuncia un incrocio fuori città e avverte che, svoltando, si trova subito un passaggio a livello.", "fa": "یک تقاطع برون‌شهری را اعلام می‌کند و هشدار می‌دهد که بعد از گردش بلافاصله گذرگاه راه‌آهن هست.", "en": "It announces a rural junction and warns that after the turn there is a level crossing straight away." },
+      "applies": { "it": "Fondo blu: strade extraurbane.", "fa": "زمینه آبی: جاده‌های برون‌شهری.", "en": "Blue background: roads outside towns." },
+      "alt": { "it": "Pannello blu con schema d'incrocio bianco; sul braccio di sinistra un piccolo cancello di passaggio a livello.", "fa": "تابلوی آبی با طرح سفید تقاطع؛ روی شاخه چپ یک دروازه کوچک گذرگاه راه‌آهن.", "en": "Blue panel with a white junction diagram; on the left arm a small level-crossing gate." }
+    },
+    {
+      "id": "ind-diramazione-autostradale", "img": "img/patente/ind-diramazione-autostradale.svg", "category": "indicazione", "season": 8,
+      "name": { "it": "Preavviso di diramazione autostradale", "fa": "پیش‌آگاهی انشعاب آزادراه", "en": "Motorway fork advance sign" },
+      "meaning": { "it": "Annuncia il punto in cui l'autostrada si divide in due direzioni.", "fa": "نقطه‌ای را اعلام می‌کند که آزادراه به دو جهت تقسیم می‌شود.", "en": "It announces the point where the motorway splits into two directions." },
+      "applies": { "it": "Fondo verde: autostrade. Bisogna mettersi per tempo nella corsia giusta.", "fa": "زمینه سبز: آزادراه‌ها. باید به موقع در خط درست قرار گرفت.", "en": "Green background: motorways. Get into the right lane in good time." },
+      "alt": { "it": "Pannello verde con due frecce bianche che si dividono e le sigle A1 e A14.", "fa": "تابلوی سبز با دو فلش سفید که از هم جدا می‌شوند و کدهای A1 و A14.", "en": "Green panel with two white arrows splitting apart and the codes A1 and A14." }
+    },
+    {
+      "id": "ind-deviazione-temporanea", "img": "img/patente/ind-deviazione-temporanea.svg", "category": "indicazione", "season": 8,
+      "name": { "it": "Preavviso di deviazione temporanea", "fa": "پیش‌آگاهی انحراف موقت", "en": "Temporary diversion advance sign" },
+      "meaning": { "it": "Indica il percorso da seguire perché la strada normale è chiusa per un periodo.", "fa": "مسیری را نشان می‌دهد که باید رفت چون جاده معمول برای مدتی بسته است.", "en": "It shows the route to follow because the normal road is closed for a while." },
+      "applies": { "it": "Fondo giallo: segnale temporaneo, per esempio per lavori.", "fa": "زمینه زرد: تابلوی موقت، مثلاً برای کارهای جاده‌ای.", "en": "Yellow background: temporary sign, for example for roadworks." },
+      "alt": { "it": "Pannello giallo con lo schema di una strada sbarrata e una freccia nera che la aggira.", "fa": "تابلوی زرد با طرح یک جاده بسته و یک فلش سیاه که آن را دور می‌زند.", "en": "Yellow panel showing a closed road and a black arrow going round it." }
+    },
+    {
+      "id": "ind-preselezione-urbano", "img": "img/patente/ind-preselezione-urbano.svg", "category": "indicazione", "season": 8,
+      "name": { "it": "Segnale di preselezione urbano", "fa": "تابلوی پیش‌انتخاب شهری", "en": "Urban lane selection sign" },
+      "meaning": { "it": "Indica in quale corsia mettersi per raggiungere ciascuna destinazione.", "fa": "نشان می‌دهد برای رسیدن به هر مقصد در کدام خط قرار بگیرید.", "en": "It shows which lane to take for each destination." },
+      "applies": { "it": "Ci si mette nella corsia giusta prima dell'incrocio, senza cambi improvvisi.", "fa": "قبل از تقاطع و بدون تغییر ناگهانی در خط درست قرار می‌گیرید.", "en": "Get into the right lane before the junction, without sudden changes." },
+      "alt": { "it": "Pannello bianco diviso in tre colonne, ciascuna con una freccia e un nome di destinazione.", "fa": "تابلوی سفید سه‌ستونه که هر ستون یک فلش و نام مقصد دارد.", "en": "White panel in three columns, each with an arrow and a destination name." }
+    },
+    {
+      "id": "ind-preselezione-extraurbano", "img": "img/patente/ind-preselezione-extraurbano.svg", "category": "indicazione", "season": 8,
+      "name": { "it": "Segnale di preselezione extraurbano", "fa": "تابلوی پیش‌انتخاب برون‌شهری", "en": "Rural lane selection sign" },
+      "meaning": { "it": "Fuori città indica la corsia da scegliere per ogni direzione.", "fa": "در خارج شهر خطی را که برای هر جهت باید انتخاب کرد نشان می‌دهد.", "en": "Outside towns it shows the lane to choose for each direction." },
+      "applies": { "it": "Fondo blu, come gli altri segnali extraurbani.", "fa": "زمینه آبی، مثل دیگر تابلوهای برون‌شهری.", "en": "Blue background, like other rural signs." },
+      "alt": { "it": "Pannello blu diviso in due colonne con frecce bianche e nomi di città.", "fa": "تابلوی آبی دوستونه با فلش‌های سفید و نام شهرها.", "en": "Blue panel in two columns with white arrows and town names." }
+    },
+    {
+      "id": "ind-progressiva", "img": "img/patente/ind-progressiva.svg", "category": "indicazione", "season": 8,
+      "name": { "it": "Progressiva distanziometrica", "fa": "تابلوی کیلومترشمار", "en": "Kilometre marker" },
+      "meaning": { "it": "Indica la distanza in chilometri dall'inizio della strada.", "fa": "فاصله از ابتدای جاده را به کیلومتر نشان می‌دهد.", "en": "It shows the distance in kilometres from the start of the road." },
+      "applies": { "it": "Serve anche a dire con precisione dove ci si trova, per esempio quando si chiamano i soccorsi.", "fa": "برای گفتن دقیق محل خودتان هم به کار می‌رود، مثلاً هنگام تماس با امداد.", "en": "It also helps to say exactly where you are, for example when calling for help." },
+      "alt": { "it": "Piccolo pannello bianco con la scritta km 125.", "fa": "تابلوی کوچک سفید با نوشته km 125.", "en": "Small white panel reading km 125." }
+    },
+    {
+      "id": "ind-itinerario", "img": "img/patente/ind-itinerario.svg", "category": "indicazione", "season": 8,
+      "name": { "it": "Segnale di itinerario extraurbano", "fa": "تابلوی مسیر برون‌شهری", "en": "Rural route sign" },
+      "meaning": { "it": "Indica le località che si incontrano proseguendo e la loro distanza.", "fa": "مکان‌هایی که در ادامه راه هستند و فاصله آن‌ها را نشان می‌دهد.", "en": "It shows the places ahead and their distance." },
+      "applies": { "it": "Si trova dopo gli incroci, per confermare la strada.", "fa": "بعد از تقاطع‌ها برای تأیید مسیر قرار دارد.", "en": "It is found after junctions, to confirm the road." },
+      "alt": { "it": "Pannello blu con tre nomi di località e le distanze in chilometri.", "fa": "تابلوی آبی با سه نام مکان و فاصله‌ها به کیلومتر.", "en": "Blue panel with three place names and distances in kilometres." }
+    },
+    {
+      "id": "ind-inizio-centro", "img": "img/patente/ind-inizio-centro.svg", "category": "indicazione", "season": 8,
+      "name": { "it": "Inizio centro abitato", "fa": "ابتدای منطقه مسکونی", "en": "Start of built-up area" },
+      "meaning": { "it": "Da qui valgono le regole del centro abitato, come il limite di 50 km/h.", "fa": "از این‌جا قانون‌های منطقه مسکونی، مثل حد سرعت ۵۰ کیلومتر، معتبر است.", "en": "From here built-up area rules apply, such as the 50 km/h limit." },
+      "applies": { "it": "Nel centro abitato l'uso del clacson è limitato ai casi di pericolo.", "fa": "در منطقه مسکونی استفاده از بوق به موارد خطر محدود است.", "en": "In a built-up area the horn may be used only in danger." },
+      "alt": { "it": "Pannello rettangolare bianco con il nome della località in nero.", "fa": "تابلوی مستطیل سفید با نام محل به رنگ سیاه.", "en": "White rectangular panel with the name of the place in black." }
+    },
+    {
+      "id": "ind-fine-centro", "img": "img/patente/ind-fine-centro.svg", "category": "indicazione", "season": 8,
+      "name": { "it": "Fine centro abitato", "fa": "پایان منطقه مسکونی", "en": "End of built-up area" },
+      "meaning": { "it": "Finiscono le regole del centro abitato; valgono i limiti delle strade extraurbane.", "fa": "قانون‌های منطقه مسکونی تمام می‌شود؛ حد سرعت جاده‌های برون‌شهری معتبر است.", "en": "Built-up area rules end; rural road limits apply." },
+      "applies": { "it": "È posto sul retro o di fronte al segnale di inizio, all'uscita dal paese.", "fa": "پشت یا روبه‌روی تابلوی ابتدا، در خروجی شهر نصب می‌شود.", "en": "It is placed on the back of or opposite the start sign, as you leave the town." },
+      "alt": { "it": "Pannello bianco con il nome della località attraversato da una barra rossa obliqua.", "fa": "تابلوی سفید با نام محل که یک خط قرمز مورب روی آن کشیده شده است.", "en": "White panel with the name of the place crossed by a slanting red bar." }
+    },
+    {
+      "id": "ind-conferma-autostradale", "img": "img/patente/ind-conferma-autostradale.svg", "category": "indicazione", "season": 8,
+      "name": { "it": "Segnale di conferma autostradale", "fa": "تابلوی تأیید آزادراه", "en": "Motorway confirmation sign" },
+      "meaning": { "it": "Conferma l'autostrada percorsa e indica le prossime destinazioni con le distanze.", "fa": "آزادراهی را که در آن هستید تأیید می‌کند و مقصدهای بعدی و فاصله‌ها را نشان می‌دهد.", "en": "It confirms the motorway you are on and shows the next destinations with distances." },
+      "applies": { "it": "Si trova dopo un'entrata o una diramazione.", "fa": "بعد از یک ورودی یا انشعاب قرار دارد.", "en": "It is found after an entrance or a fork." },
+      "alt": { "it": "Pannello verde con la sigla A1 e due città con le distanze.", "fa": "تابلوی سبز با کد A1 و دو شهر با فاصله‌ها.", "en": "Green panel with the code A1 and two cities with distances." }
+    },
+    {
+      "id": "ind-identificazione-strade", "img": "img/patente/ind-identificazione-strade.svg", "category": "indicazione", "season": 8,
+      "name": { "it": "Segnali di identificazione delle strade", "fa": "تابلوهای شناسایی جاده‌ها", "en": "Road identification signs" },
+      "meaning": { "it": "Indicano il tipo e il numero della strada: A autostrada, SS statale, SP provinciale, SC comunale, E itinerario internazionale.", "fa": "نوع و شماره جاده را نشان می‌دهند: A آزادراه، SS ملی، SP استانی، SC شهری، E مسیر بین‌المللی.", "en": "They show the type and number of the road: A motorway, SS state road, SP provincial, SC municipal, E international route." },
+      "applies": { "it": "Il colore segue il tipo di strada: verde per autostrade e itinerari E, blu per le altre.", "fa": "رنگ از نوع جاده پیروی می‌کند: سبز برای آزادراه‌ها و مسیرهای E، آبی برای بقیه.", "en": "The colour follows the road type: green for motorways and E routes, blue for the others." },
+      "alt": { "it": "Quattro piccoli pannelli: A14 verde, SS16 blu, SP23 blu, E45 verde.", "fa": "چهار تابلوی کوچک: A14 سبز، SS16 آبی، SP23 آبی، E45 سبز.", "en": "Four small panels: green A14, blue SS16, blue SP23, green E45." }
+    },
+    {
+      "id": "ind-confine-ue", "img": "img/patente/ind-confine-ue.svg", "category": "indicazione", "season": 8,
+      "name": { "it": "Confine di stato tra paesi dell'Unione Europea", "fa": "مرز کشور بین کشورهای اتحادیه اروپا", "en": "State border between EU countries" },
+      "meaning": { "it": "Indica che si entra in un altro paese dell'Unione Europea.", "fa": "نشان می‌دهد که وارد کشور دیگری از اتحادیه اروپا می‌شوید.", "en": "It shows that you are entering another European Union country." },
+      "applies": { "it": "Dopo il confine valgono le regole stradali di quel paese.", "fa": "بعد از مرز، قانون‌های رانندگی آن کشور معتبر است.", "en": "After the border that country's traffic rules apply." },
+      "alt": { "it": "Pannello blu con un cerchio di stelle gialle e il nome ITALIA.", "fa": "تابلوی آبی با دایره‌ای از ستاره‌های زرد و نام ITALIA.", "en": "Blue panel with a circle of yellow stars and the name ITALIA." }
+    },
+    {
+      "id": "ind-preavviso-confine", "img": "img/patente/ind-preavviso-confine.svg", "category": "indicazione", "season": 8,
+      "name": { "it": "Preavviso di confine di stato", "fa": "پیش‌آگاهی مرز کشور", "en": "Advance sign for a state border" },
+      "meaning": { "it": "Avverte che il confine di stato è vicino.", "fa": "هشدار می‌دهد که مرز کشور نزدیک است.", "en": "It warns that the state border is near." },
+      "applies": { "it": "Indica la distanza dal confine.", "fa": "فاصله تا مرز را نشان می‌دهد.", "en": "It shows the distance to the border." },
+      "alt": { "it": "Pannello blu con la scritta CONFINE DI STATO e la distanza 500 m.", "fa": "تابلوی آبی با نوشته CONFINE DI STATO و فاصله ۵۰۰ متر.", "en": "Blue panel with the words CONFINE DI STATO and the distance 500 m." }
+    },
+    {
+      "id": "ind-area-pedonale", "img": "img/patente/ind-area-pedonale.svg", "category": "indicazione", "season": 8,
+      "name": { "it": "Area pedonale", "fa": "منطقه پیاده", "en": "Pedestrian zone" },
+      "meaning": { "it": "Inizio di una zona dove è vietata la circolazione dei veicoli.", "fa": "آغاز منطقه‌ای که در آن حرکت وسایل نقلیه ممنوع است.", "en": "Start of a zone where vehicles are not allowed." },
+      "applies": { "it": "Possono entrare solo i veicoli autorizzati, come quelli di soccorso o al servizio di persone con disabilità; possono essere ammesse le biciclette.", "fa": "فقط وسایل مجاز، مثل امدادی یا در خدمت افراد دارای معلولیت، می‌توانند وارد شوند؛ ممکن است دوچرخه هم مجاز باشد.", "en": "Only authorised vehicles may enter, such as emergency vehicles or those serving disabled people; bicycles may be allowed." },
+      "alt": { "it": "Pannello bianco con un cerchio rosso che contiene un adulto e un bambino che camminano, e la scritta AREA PEDONALE.", "fa": "تابلوی سفید با یک دایره قرمز که یک بزرگسال و یک کودک در حال راه رفتن در آن است، و نوشته AREA PEDONALE.", "en": "White panel with a red circle containing an adult and a child walking, and the words AREA PEDONALE." }
+    },
+    {
+      "id": "ind-ztl", "img": "img/patente/ind-ztl.svg", "category": "indicazione", "season": 8,
+      "name": { "it": "Zona a traffico limitato", "fa": "منطقه با تردد محدود", "en": "Restricted traffic zone" },
+      "meaning": { "it": "Inizio di una zona dove possono entrare solo alcune categorie di veicoli, negli orari indicati.", "fa": "آغاز منطقه‌ای که فقط برخی دسته‌های وسایل در ساعت‌های نوشته‌شده می‌توانند وارد شوند.", "en": "Start of a zone that only some categories of vehicles may enter, at the times shown." },
+      "applies": { "it": "L'ingresso è spesso controllato da telecamere: senza permesso si prende la multa.", "fa": "ورود اغلب با دوربین کنترل می‌شود: بدون مجوز جریمه می‌شوید.", "en": "Entry is often checked by cameras: without a permit you get a fine." },
+      "alt": { "it": "Pannello bianco con un cerchio rosso di divieto, la scritta ZONA TRAFFICO LIMITATO e l'orario 7.30-19.30.", "fa": "تابلوی سفید با دایره قرمز ممنوعیت، نوشته ZONA TRAFFICO LIMITATO و ساعت ۷:۳۰ تا ۱۹:۳۰.", "en": "White panel with a red no-entry-for-vehicles circle, the words ZONA TRAFFICO LIMITATO and the times 7.30-19.30." }
+    },
+    {
+      "id": "ind-transitabilita", "img": "img/patente/ind-transitabilita.svg", "category": "indicazione", "season": 8,
+      "name": { "it": "Transitabilità dei passi di montagna", "fa": "وضعیت عبور از گردنه‌های کوهستانی", "en": "Mountain pass status" },
+      "meaning": { "it": "Indica se un passo di montagna è aperto, aperto con obbligo di catene, oppure chiuso.", "fa": "نشان می‌دهد که گردنه کوهستانی باز است، با زنجیر چرخ باز است، یا بسته است.", "en": "It shows whether a mountain pass is open, open with chains required, or closed." },
+      "applies": { "it": "Se il passo è chiuso bisogna scegliere un altro percorso.", "fa": "اگر گردنه بسته باشد باید مسیر دیگری انتخاب کرد.", "en": "If the pass is closed you must choose another route." },
+      "alt": { "it": "Pannello blu con due righe: un passo con riquadro verde APERTO e simbolo delle catene, un altro con riquadro rosso CHIUSO.", "fa": "تابلوی آبی با دو ردیف: یک گردنه با کادر سبز APERTO و نماد زنجیر، دیگری با کادر قرمز CHIUSO.", "en": "Blue panel with two rows: one pass with a green OPEN box and a chains symbol, another with a red CLOSED box." }
+    },
+    {
+      "id": "ind-extraurbana-principale", "img": "img/patente/ind-extraurbana-principale.svg", "category": "indicazione", "season": 8,
+      "name": { "it": "Inizio strada extraurbana principale", "fa": "ابتدای جاده برون‌شهری اصلی", "en": "Start of main rural road" },
+      "meaning": { "it": "Inizia una strada extraurbana principale: carreggiate separate e incroci a livelli sfalsati.", "fa": "یک جاده برون‌شهری اصلی آغاز می‌شود: سواره‌روهای جدا و تقاطع‌های غیرهم‌سطح.", "en": "A main rural road begins: separate carriageways and grade-separated junctions." },
+      "applies": { "it": "Limite generale 110 km/h; vietata a pedoni, biciclette, ciclomotori e altri veicoli lenti.", "fa": "حد سرعت عمومی ۱۱۰ کیلومتر؛ برای عابران، دوچرخه، موتور گازی و دیگر وسایل کند ممنوع است.", "en": "General limit 110 km/h; not allowed for pedestrians, bicycles, mopeds and other slow vehicles." },
+      "alt": { "it": "Pannello quadrato blu con il simbolo bianco di una strada a due carreggiate che passa sotto un cavalcavia.", "fa": "تابلوی مربع آبی با نماد سفید یک جاده دوسواره‌رو که از زیر یک پل می‌گذرد.", "en": "Square blue panel with a white symbol of a dual carriageway passing under a bridge." }
+    },
+    {
+      "id": "ind-inversione", "img": "img/patente/ind-inversione.svg", "category": "indicazione", "season": 8,
+      "name": { "it": "Inversione di marcia", "fa": "دور زدن", "en": "U-turn point" },
+      "meaning": { "it": "Indica il punto dove è possibile fare inversione di marcia.", "fa": "محلی را نشان می‌دهد که می‌توان در آن دور زد.", "en": "It shows the place where you can make a U-turn." },
+      "applies": { "it": "Si usa sulle strade a carreggiate separate, dove altrove l'inversione è vietata.", "fa": "در جاده‌های با سواره‌روهای جدا به کار می‌رود که در جای دیگر دور زدن ممنوع است.", "en": "It is used on roads with separate carriageways, where U-turns are forbidden elsewhere." },
+      "alt": { "it": "Pannello quadrato blu con una freccia bianca a forma di U.", "fa": "تابلوی مربع آبی با یک فلش سفید به شکل U.", "en": "Square blue panel with a white U-shaped arrow." }
+    },
+    {
+      "id": "ind-limiti-generali", "img": "img/patente/ind-limiti-generali.svg", "category": "indicazione", "season": 8,
+      "name": { "it": "Limiti di velocità generali", "fa": "حدهای سرعت عمومی", "en": "General speed limits" },
+      "meaning": { "it": "Ricorda i limiti di velocità in Italia: 50 nei centri abitati, 90 sulle extraurbane secondarie, 110 sulle extraurbane principali, 130 in autostrada.", "fa": "حدهای سرعت در ایتالیا را یادآوری می‌کند: ۵۰ در مناطق مسکونی، ۹۰ در جاده‌های برون‌شهری فرعی، ۱۱۰ در جاده‌های برون‌شهری اصلی، ۱۳۰ در آزادراه.", "en": "It recalls the speed limits in Italy: 50 in built-up areas, 90 on secondary rural roads, 110 on main rural roads, 130 on motorways." },
+      "applies": { "it": "Si trova ai confini di stato. Con pioggia o neve i limiti scendono a 110 in autostrada e 90 sulle extraurbane principali.", "fa": "در مرزهای کشور قرار دارد. هنگام باران یا برف حدها در آزادراه به ۱۱۰ و در برون‌شهری اصلی به ۹۰ کاهش می‌یابد.", "en": "It is found at state borders. In rain or snow the limits drop to 110 on motorways and 90 on main rural roads." },
+      "alt": { "it": "Pannello blu con la scritta ITALIA e quattro cerchi rossi con 50, 90, 110 e 130.", "fa": "تابلوی آبی با نوشته ITALIA و چهار دایره قرمز با ۵۰، ۹۰، ۱۱۰ و ۱۳۰.", "en": "Blue panel with the word ITALIA and four red circles with 50, 90, 110 and 130." }
+    },
+    {
+      "id": "ind-pronto-soccorso", "img": "img/patente/ind-pronto-soccorso.svg", "category": "indicazione", "season": 8,
+      "name": { "it": "Pronto soccorso", "fa": "اورژانس", "en": "First aid" },
+      "meaning": { "it": "Indica un posto di pronto soccorso.", "fa": "یک مرکز اورژانس را نشان می‌دهد.", "en": "It shows a first aid post." },
+      "applies": { "it": "Segnale di servizio: fondo blu con riquadro bianco.", "fa": "تابلوی خدمات: زمینه آبی با کادر سفید.", "en": "Service sign: blue background with a white square." },
+      "alt": { "it": "Pannello blu con un riquadro bianco che contiene una croce rossa.", "fa": "تابلوی آبی با کادر سفیدی که یک صلیب قرمز در آن است.", "en": "Blue panel with a white square containing a red cross." }
+    },
+    {
+      "id": "ind-ospedale", "img": "img/patente/ind-ospedale.svg", "category": "indicazione", "season": 8,
+      "name": { "it": "Ospedale", "fa": "بیمارستان", "en": "Hospital" },
+      "meaning": { "it": "Indica la vicinanza di un ospedale.", "fa": "نزدیک بودن یک بیمارستان را نشان می‌دهد.", "en": "It shows that a hospital is near." },
+      "applies": { "it": "Bisogna evitare rumori inutili, per esempio non usare il clacson.", "fa": "باید از سروصدای بی‌مورد، مثلاً بوق زدن، خودداری کرد.", "en": "Avoid unnecessary noise, for example do not use the horn." },
+      "alt": { "it": "Pannello quadrato blu con una grande H bianca.", "fa": "تابلوی مربع آبی با یک H بزرگ سفید.", "en": "Square blue panel with a large white H." }
+    },
+    {
+      "id": "ind-localizzazione", "img": "img/patente/ind-localizzazione.svg", "category": "indicazione", "season": 8,
+      "name": { "it": "Segnale di localizzazione territoriale", "fa": "تابلوی معرفی مکان طبیعی", "en": "Place identification sign" },
+      "meaning": { "it": "Indica il nome di un luogo, come un fiume, un lago o un monte.", "fa": "نام یک مکان، مثل رودخانه، دریاچه یا کوه را نشان می‌دهد.", "en": "It gives the name of a place, such as a river, lake or mountain." },
+      "applies": { "it": "Fondo marrone: indicazioni turistiche e territoriali.", "fa": "زمینه قهوه‌ای: نشانه‌های گردشگری و جغرافیایی.", "en": "Brown background: tourist and territorial information." },
+      "alt": { "it": "Pannello marrone con la scritta Fiume Po.", "fa": "تابلوی قهوه‌ای با نوشته Fiume Po.", "en": "Brown panel with the words Fiume Po." }
+    },
+    {
+      "id": "ind-info-turistiche", "img": "img/patente/ind-info-turistiche.svg", "category": "indicazione", "season": 8,
+      "name": { "it": "Informazioni turistico-alberghiere", "fa": "اطلاعات گردشگری و هتل", "en": "Tourist and hotel information" },
+      "meaning": { "it": "Indica un ufficio o un punto di informazioni turistiche e alberghiere.", "fa": "یک دفتر یا نقطه اطلاعات گردشگری و هتل را نشان می‌دهد.", "en": "It shows a tourist and hotel information office or point." },
+      "applies": { "it": "Può essere preceduto da un preavviso con la distanza.", "fa": "ممکن است پیش از آن تابلوی پیش‌آگاهی با فاصله باشد.", "en": "It may be preceded by an advance sign with the distance." },
+      "alt": { "it": "Pannello blu con riquadro bianco che contiene una i minuscola.", "fa": "تابلوی آبی با کادر سفید که یک حرف i کوچک در آن است.", "en": "Blue panel with a white square containing a small letter i." }
+    },
+    {
+      "id": "ind-campeggio", "img": "img/patente/ind-campeggio.svg", "category": "indicazione", "season": 8,
+      "name": { "it": "Campeggio", "fa": "کمپینگ", "en": "Campsite" },
+      "meaning": { "it": "Indica un campeggio per tende.", "fa": "یک کمپینگ برای چادر را نشان می‌دهد.", "en": "It shows a campsite for tents." },
+      "applies": { "it": "Segnale di servizio.", "fa": "تابلوی خدمات.", "en": "Service sign." },
+      "alt": { "it": "Pannello blu con riquadro bianco che contiene una tenda nera.", "fa": "تابلوی آبی با کادر سفید که یک چادر سیاه در آن است.", "en": "Blue panel with a white square containing a black tent." }
+    },
+    {
+      "id": "ind-area-camper", "img": "img/patente/ind-area-camper.svg", "category": "indicazione", "season": 8,
+      "name": { "it": "Area attrezzata per autocaravan", "fa": "محل خدمات کاروان", "en": "Motorhome service area" },
+      "meaning": { "it": "Indica un'area dove gli autocaravan possono sostare e scaricare le acque usate.", "fa": "محلی را نشان می‌دهد که کاروان‌ها می‌توانند توقف کنند و آب مصرف‌شده را تخلیه کنند.", "en": "It shows an area where motorhomes can stop and empty used water." },
+      "applies": { "it": "Lo scarico delle acque si fa solo negli impianti appositi.", "fa": "تخلیه آب فقط در تأسیسات مخصوص انجام می‌شود.", "en": "Waste water is emptied only at the proper facilities." },
+      "alt": { "it": "Pannello blu con riquadro bianco che contiene un autocaravan e sotto un tombino di scarico.", "fa": "تابلوی آبی با کادر سفید که یک کاروان و زیر آن دریچه تخلیه در آن است.", "en": "Blue panel with a white square containing a motorhome and a drain below it." }
+    },
+    {
+      "id": "ind-attraversamento-pedonale", "img": "img/patente/ind-attraversamento-pedonale.svg", "category": "indicazione", "season": 8,
+      "name": { "it": "Segnale di attraversamento pedonale", "fa": "تابلوی محل گذرگاه عابر پیاده", "en": "Pedestrian crossing sign" },
+      "meaning": { "it": "Indica il punto esatto dell'attraversamento pedonale.", "fa": "محل دقیق گذرگاه عابر پیاده را نشان می‌دهد.", "en": "It marks the exact place of the pedestrian crossing." },
+      "applies": { "it": "Si mette proprio sull'attraversamento; il triangolo rosso di pericolo invece lo annuncia prima.", "fa": "درست روی گذرگاه نصب می‌شود؛ اما مثلث قرمز خطر آن را از قبل اعلام می‌کند.", "en": "It is placed right at the crossing; the red danger triangle instead announces it beforehand." },
+      "alt": { "it": "Pannello quadrato blu con un triangolo bianco che contiene un pedone su strisce.", "fa": "تابلوی مربع آبی با مثلث سفید که یک عابر روی خط‌کشی در آن است.", "en": "Square blue panel with a white triangle containing a pedestrian on stripes." }
+    },
+    {
+      "id": "ind-attraversamento-ciclabile", "img": "img/patente/ind-attraversamento-ciclabile.svg", "category": "indicazione", "season": 8,
+      "name": { "it": "Segnale di attraversamento ciclabile", "fa": "تابلوی محل گذرگاه دوچرخه", "en": "Cycle crossing sign" },
+      "meaning": { "it": "Indica il punto esatto dell'attraversamento ciclabile.", "fa": "محل دقیق گذرگاه دوچرخه را نشان می‌دهد.", "en": "It marks the exact place of the cycle crossing." },
+      "applies": { "it": "I veicoli devono dare la precedenza ai ciclisti che attraversano.", "fa": "وسایل نقلیه باید به دوچرخه‌سوارانی که عبور می‌کنند حق تقدم بدهند.", "en": "Vehicles must give way to cyclists crossing." },
+      "alt": { "it": "Pannello quadrato blu con un triangolo bianco che contiene una bicicletta.", "fa": "تابلوی مربع آبی با مثلث سفید که یک دوچرخه در آن است.", "en": "Square blue panel with a white triangle containing a bicycle." }
+    },
+    {
+      "id": "ind-scuolabus", "img": "img/patente/ind-scuolabus.svg", "category": "indicazione", "season": 8,
+      "name": { "it": "Fermata dello scuolabus", "fa": "ایستگاه سرویس مدرسه", "en": "School bus stop" },
+      "meaning": { "it": "Indica la fermata dello scuolabus.", "fa": "ایستگاه سرویس مدرسه را نشان می‌دهد.", "en": "It marks the school bus stop." },
+      "applies": { "it": "Vicino alla fermata bisogna rallentare: i bambini possono attraversare all'improvviso.", "fa": "نزدیک ایستگاه باید سرعت را کم کرد: بچه‌ها ممکن است ناگهان عبور کنند.", "en": "Near the stop slow down: children may cross suddenly." },
+      "alt": { "it": "Pannello blu con riquadro bianco che contiene un autobus e la scritta SCUOLABUS.", "fa": "تابلوی آبی با کادر سفید که یک اتوبوس و نوشته SCUOLABUS در آن است.", "en": "Blue panel with a white square containing a bus and the word SCUOLABUS." }
+    },
+    {
+      "id": "ind-fermata-autobus", "img": "img/patente/ind-fermata-autobus.svg", "category": "indicazione", "season": 8,
+      "name": { "it": "Fermata autobus", "fa": "ایستگاه اتوبوس", "en": "Bus stop" },
+      "meaning": { "it": "Indica la fermata degli autobus.", "fa": "ایستگاه اتوبوس را نشان می‌دهد.", "en": "It marks the bus stop." },
+      "applies": { "it": "Nello spazio della fermata è vietata la sosta degli altri veicoli.", "fa": "در محدوده ایستگاه توقف طولانی دیگر وسایل ممنوع است.", "en": "Other vehicles may not park in the bus stop area." },
+      "alt": { "it": "Pannello blu con riquadro bianco che contiene un autobus nero.", "fa": "تابلوی آبی با کادر سفید که یک اتوبوس سیاه در آن است.", "en": "Blue panel with a white square containing a black bus." }
+    },
+    {
+      "id": "ind-parcheggio-scambio", "img": "img/patente/ind-parcheggio-scambio.svg", "category": "indicazione", "season": 8,
+      "name": { "it": "Parcheggio di scambio con linee autobus", "fa": "پارکینگ تعویض با خط اتوبوس", "en": "Park and ride with bus lines" },
+      "meaning": { "it": "Indica un parcheggio dove si lascia l'auto per proseguire con l'autobus.", "fa": "پارکینگی را نشان می‌دهد که خودرو را آن‌جا می‌گذارید و با اتوبوس ادامه می‌دهید.", "en": "It shows a car park where you leave the car and go on by bus." },
+      "applies": { "it": "Serve a ridurre il traffico in città.", "fa": "برای کم کردن ترافیک شهر است.", "en": "It helps reduce traffic in town." },
+      "alt": { "it": "Pannello blu con una P bianca e, sotto, un riquadro bianco con un autobus.", "fa": "تابلوی آبی با یک P سفید و زیر آن کادر سفید با یک اتوبوس.", "en": "Blue panel with a white P and, below, a white box with a bus." }
+    },
+    {
+      "id": "ind-sos", "img": "img/patente/ind-sos.svg", "category": "indicazione", "season": 8,
+      "name": { "it": "Colonnina SOS", "fa": "ستون تماس اضطراری", "en": "SOS call point" },
+      "meaning": { "it": "Indica una colonnina per chiamare i soccorsi.", "fa": "ستونی برای تماس با امداد را نشان می‌دهد.", "en": "It shows a call point for calling for help." },
+      "applies": { "it": "Si trova soprattutto in autostrada e nelle gallerie.", "fa": "بیشتر در آزادراه و تونل‌ها دیده می‌شود.", "en": "It is found mainly on motorways and in tunnels." },
+      "alt": { "it": "Pannello blu con riquadro bianco che contiene la scritta SOS.", "fa": "تابلوی آبی با کادر سفید که نوشته SOS در آن است.", "en": "Blue panel with a white square containing the letters SOS." }
+    },
+    {
+      "id": "ind-senza-uscita", "img": "img/patente/ind-senza-uscita.svg", "category": "indicazione", "season": 8,
+      "name": { "it": "Strada senza uscita", "fa": "بن‌بست", "en": "Dead end" },
+      "meaning": { "it": "La strada in cui si entra non ha uscita.", "fa": "خیابانی که وارد آن می‌شوید راه خروج ندارد.", "en": "The road you are entering has no way out." },
+      "applies": { "it": "Alla fine bisogna tornare indietro.", "fa": "در انتها باید برگشت.", "en": "At the end you have to turn back." },
+      "alt": { "it": "Pannello quadrato blu con una T bianca il cui tratto orizzontale è rosso.", "fa": "تابلوی مربع آبی با یک T سفید که خط افقی آن قرمز است.", "en": "Square blue panel with a white T whose top bar is red." }
+    },
+    {
+      "id": "ind-preavviso-senza-uscita", "img": "img/patente/ind-preavviso-senza-uscita.svg", "category": "indicazione", "season": 8,
+      "name": { "it": "Preavviso di strada senza uscita", "fa": "پیش‌آگاهی بن‌بست", "en": "Advance sign for a dead end" },
+      "meaning": { "it": "Avverte che la strada laterale indicata è senza uscita.", "fa": "هشدار می‌دهد که خیابان فرعی نشان‌داده‌شده بن‌بست است.", "en": "It warns that the side road shown is a dead end." },
+      "applies": { "it": "Chi deve proseguire non deve svoltare in quella strada.", "fa": "کسی که باید ادامه دهد نباید به آن خیابان بپیچد.", "en": "Anyone going further should not turn into that road." },
+      "alt": { "it": "Pannello quadrato blu con una linea bianca verticale e un ramo a destra che termina con una barra rossa.", "fa": "تابلوی مربع آبی با یک خط سفید عمودی و شاخه‌ای به راست که با خط قرمز تمام می‌شود.", "en": "Square blue panel with a white vertical line and a branch to the right ending in a red bar." }
+    },
+    {
+      "id": "ind-velocita-consigliata", "img": "img/patente/ind-velocita-consigliata.svg", "category": "indicazione", "season": 8,
+      "name": { "it": "Velocità consigliata", "fa": "سرعت پیشنهادی", "en": "Advised speed" },
+      "meaning": { "it": "Indica la velocità consigliata in quel tratto, per esempio in una curva.", "fa": "سرعت پیشنهادی در آن بخش، مثلاً در یک پیچ، را نشان می‌دهد.", "en": "It shows the advised speed on that stretch, for example on a bend." },
+      "applies": { "it": "È un consiglio, non un limite: non è vietato andare più piano o, se consentito, un po' più veloce.", "fa": "توصیه است، نه حد مجاز: آهسته‌تر رفتن ممنوع نیست.", "en": "It is advice, not a limit: going slower is not forbidden." },
+      "alt": { "it": "Pannello quadrato blu con il numero bianco 60.", "fa": "تابلوی مربع آبی با عدد سفید ۶۰.", "en": "Square blue panel with the white number 60." }
+    },
+    {
+      "id": "ind-riservata-motore", "img": "img/patente/ind-riservata-motore.svg", "category": "indicazione", "season": 8,
+      "name": { "it": "Strada riservata ai veicoli a motore", "fa": "جاده مخصوص وسایل موتوری", "en": "Road for motor vehicles only" },
+      "meaning": { "it": "Inizia una strada su cui possono circolare solo i veicoli a motore.", "fa": "جاده‌ای آغاز می‌شود که فقط وسایل موتوری می‌توانند در آن حرکت کنند.", "en": "A road begins on which only motor vehicles may travel." },
+      "applies": { "it": "Vietata a pedoni, biciclette e veicoli a trazione animale.", "fa": "برای عابران، دوچرخه و وسایل کشیده‌شده با حیوان ممنوع است.", "en": "Not allowed for pedestrians, bicycles and animal-drawn vehicles." },
+      "alt": { "it": "Pannello quadrato blu con il profilo bianco di un'automobile.", "fa": "تابلوی مربع آبی با نیم‌رخ سفید یک خودرو.", "en": "Square blue panel with the white side view of a car." }
+    },
+    {
+      "id": "ind-galleria", "img": "img/patente/ind-galleria.svg", "category": "indicazione", "season": 8,
+      "name": { "it": "Galleria", "fa": "تونل", "en": "Tunnel" },
+      "meaning": { "it": "Indica l'inizio di una galleria, il suo nome e la lunghezza.", "fa": "آغاز یک تونل، نام و طول آن را نشان می‌دهد.", "en": "It shows the start of a tunnel, its name and length." },
+      "applies": { "it": "In galleria si accendono gli anabbaglianti e non si fa inversione né sosta.", "fa": "در تونل چراغ نور پایین روشن می‌شود و دور زدن و توقف ممنوع است.", "en": "In a tunnel switch on dipped headlights; no U-turns and no stopping." },
+      "alt": { "it": "Pannello verde con il simbolo bianco di un tunnel, la scritta GALLERIA e 1250 m.", "fa": "تابلوی سبز با نماد سفید تونل، نوشته GALLERIA و ۱۲۵۰ متر.", "en": "Green panel with a white tunnel symbol, the word GALLERIA and 1250 m." }
+    },
+    {
+      "id": "ind-ponte", "img": "img/patente/ind-ponte.svg", "category": "indicazione", "season": 8,
+      "name": { "it": "Ponte", "fa": "پل", "en": "Bridge" },
+      "meaning": { "it": "Indica un ponte, con il suo nome o quello del corso d'acqua e la lunghezza.", "fa": "یک پل را با نام آن یا نام رودخانه و طولش نشان می‌دهد.", "en": "It shows a bridge, with its name or that of the river and its length." },
+      "applies": { "it": "Sui ponti stretti non si sorpassa e non si sosta.", "fa": "روی پل‌های باریک سبقت و توقف نمی‌شود.", "en": "On narrow bridges do not overtake or stop." },
+      "alt": { "it": "Pannello blu con il simbolo bianco di un ponte ad arco e la scritta PONTE 820 m.", "fa": "تابلوی آبی با نماد سفید پل قوسی و نوشته PONTE 820 m.", "en": "Blue panel with a white arch bridge symbol and the words PONTE 820 m." }
+    },
+    {
+      "id": "ind-svolta-indiretta", "img": "img/patente/ind-svolta-indiretta.svg", "category": "indicazione", "season": 8,
+      "name": { "it": "Svolta a sinistra indiretta", "fa": "گردش به چپ غیرمستقیم", "en": "Indirect left turn" },
+      "meaning": { "it": "Per andare a sinistra bisogna prima svoltare a destra e poi fare il giro indicato.", "fa": "برای رفتن به چپ باید اول به راست پیچید و بعد دوری را که نشان داده شده زد.", "en": "To go left you must first turn right and then go round as shown." },
+      "applies": { "it": "Si usa dove la svolta diretta a sinistra è pericolosa o vietata.", "fa": "در جایی به کار می‌رود که گردش مستقیم به چپ خطرناک یا ممنوع است.", "en": "It is used where a direct left turn is dangerous or forbidden." },
+      "alt": { "it": "Pannello bianco con una freccia nera che sale, gira a destra, compie un giro e attraversa la strada verso sinistra.", "fa": "تابلوی سفید با فلش سیاهی که بالا می‌رود، به راست می‌پیچد، دوری می‌زند و به سمت چپ از جاده عبور می‌کند.", "en": "White panel with a black arrow that goes up, turns right, loops round and crosses the road to the left." }
+    },
+    {
+      "id": "ind-piazzola", "img": "img/patente/ind-piazzola.svg", "category": "indicazione", "season": 8,
+      "name": { "it": "Piazzola", "fa": "محل توقف کنار جاده", "en": "Lay-by" },
+      "meaning": { "it": "Indica una piazzola dove fermarsi fuori dalla carreggiata, per esempio in caso di emergenza.", "fa": "محلی را کنار جاده نشان می‌دهد که می‌توان بیرون از سواره‌رو توقف کرد، مثلاً در مواقع اضطراری.", "en": "It shows a lay-by where you can stop off the carriageway, for example in an emergency." },
+      "applies": { "it": "Non è un parcheggio: ci si ferma solo per il tempo necessario.", "fa": "پارکینگ نیست: فقط به اندازه زمان لازم توقف می‌کنید.", "en": "It is not a car park: stop only as long as needed." },
+      "alt": { "it": "Pannello quadrato blu con una strada bianca vista dall'alto che si allarga su un lato, e una P.", "fa": "تابلوی مربع آبی با جاده سفید از بالا که در یک طرف پهن می‌شود، و یک حرف P.", "en": "Square blue panel with a white road seen from above that widens on one side, and a P." }
+    },
+    {
+      "id": "ind-uso-corsie", "img": "img/patente/ind-uso-corsie.svg", "category": "indicazione", "season": 8,
+      "name": { "it": "Uso delle corsie", "fa": "استفاده از خط‌ها", "en": "Lane use" },
+      "meaning": { "it": "Mostra come vanno usate le corsie più avanti, per esempio una corsia riservata ai veicoli lenti o pesanti.", "fa": "نشان می‌دهد خط‌ها در ادامه چگونه استفاده می‌شوند، مثلاً خطی مخصوص وسایل کند یا سنگین.", "en": "It shows how the lanes ahead are to be used, for example a lane for slow or heavy vehicles." },
+      "applies": { "it": "Il colore segue la strada: bianco in città, blu fuori città, verde in autostrada.", "fa": "رنگ از نوع جاده پیروی می‌کند: سفید در شهر، آبی در خارج شهر، سبز در آزادراه.", "en": "The colour follows the road: white in town, blue outside towns, green on motorways." },
+      "alt": { "it": "Pannello blu con tre frecce bianche verso l'alto, una per corsia; sopra quella di destra il simbolo di un autocarro.", "fa": "تابلوی آبی با سه فلش سفید رو به بالا، یکی برای هر خط؛ بالای فلش راست نماد کامیون.", "en": "Blue panel with three white arrows pointing up, one per lane; above the right one a lorry symbol." }
+    },
+    {
+      "id": "ind-corsie-aumento", "img": "img/patente/ind-corsie-aumento.svg", "category": "indicazione", "season": 8,
+      "name": { "it": "Aumento delle corsie disponibili", "fa": "افزایش تعداد خط‌ها", "en": "Lanes increase" },
+      "meaning": { "it": "Avverte che più avanti si aggiunge una corsia.", "fa": "هشدار می‌دهد که در ادامه یک خط اضافه می‌شود.", "en": "It warns that a lane is added ahead." },
+      "applies": { "it": "Si può usare la nuova corsia quando inizia.", "fa": "وقتی خط جدید شروع شد می‌توان از آن استفاده کرد.", "en": "You may use the new lane when it starts." },
+      "alt": { "it": "Pannello blu con due frecce bianche diritte e una terza che si apre a destra.", "fa": "تابلوی آبی با دو فلش سفید مستقیم و فلش سوم که به راست باز می‌شود.", "en": "Blue panel with two straight white arrows and a third opening to the right." }
+    },
+    {
+      "id": "ind-corsie-diminuzione", "img": "img/patente/ind-corsie-diminuzione.svg", "category": "indicazione", "season": 8,
+      "name": { "it": "Diminuzione delle corsie disponibili", "fa": "کاهش تعداد خط‌ها", "en": "Lanes decrease" },
+      "meaning": { "it": "Avverte che più avanti una corsia finisce.", "fa": "هشدار می‌دهد که در ادامه یک خط تمام می‌شود.", "en": "It warns that a lane ends ahead." },
+      "applies": { "it": "Chi è nella corsia che finisce deve spostarsi per tempo, dando la precedenza.", "fa": "کسی که در خطی است که تمام می‌شود باید به موقع و با رعایت حق تقدم جابه‌جا شود.", "en": "Anyone in the ending lane must move over in time, giving way." },
+      "alt": { "it": "Pannello blu con tre frecce bianche di cui quella di destra piega e si unisce alla centrale.", "fa": "تابلوی آبی با سه فلش سفید که فلش راست خم می‌شود و به وسطی می‌پیوندد.", "en": "Blue panel with three white arrows; the right one bends and joins the middle one." }
+    },
+    {
+      "id": "ind-direzione-autotreni", "img": "img/patente/ind-direzione-autotreni.svg", "category": "indicazione", "season": 8,
+      "name": { "it": "Direzione obbligatoria per autotreni e autoarticolati", "fa": "جهت اجباری برای کامیون‌های تریلی‌دار", "en": "Compulsory route for lorries with trailers" },
+      "meaning": { "it": "Indica la direzione che devono seguire autotreni e autoarticolati.", "fa": "جهتی را نشان می‌دهد که کامیون‌های تریلی‌دار و نیم‌تریلی باید بروند.", "en": "It shows the direction that lorries with trailers and articulated lorries must follow." },
+      "applies": { "it": "Gli altri veicoli possono proseguire normalmente.", "fa": "دیگر وسایل می‌توانند به طور عادی ادامه دهند.", "en": "Other vehicles may carry on normally." },
+      "alt": { "it": "Pannello blu con il simbolo bianco di un autoarticolato e una freccia verso destra.", "fa": "تابلوی آبی با نماد سفید یک کامیون نیم‌تریلی و یک فلش به راست.", "en": "Blue panel with a white articulated lorry symbol and an arrow to the right." }
+    },
+    {
+      "id": "ind-assistenza-meccanica", "img": "img/patente/ind-assistenza-meccanica.svg", "category": "indicazione", "season": 8,
+      "name": { "it": "Assistenza meccanica", "fa": "امداد مکانیکی", "en": "Breakdown assistance" },
+      "meaning": { "it": "Indica un'officina o un servizio di assistenza meccanica.", "fa": "یک تعمیرگاه یا خدمات امداد مکانیکی را نشان می‌دهد.", "en": "It shows a garage or breakdown service." },
+      "applies": { "it": "Segnale di servizio.", "fa": "تابلوی خدمات.", "en": "Service sign." },
+      "alt": { "it": "Pannello blu con riquadro bianco che contiene una chiave inglese.", "fa": "تابلوی آبی با کادر سفید که یک آچار در آن است.", "en": "Blue panel with a white square containing a spanner." }
+    },
+    {
+      "id": "ind-telefono", "img": "img/patente/ind-telefono.svg", "category": "indicazione", "season": 8,
+      "name": { "it": "Telefono", "fa": "تلفن", "en": "Telephone" },
+      "meaning": { "it": "Indica un telefono pubblico.", "fa": "یک تلفن عمومی را نشان می‌دهد.", "en": "It shows a public telephone." },
+      "applies": { "it": "Segnale di servizio.", "fa": "تابلوی خدمات.", "en": "Service sign." },
+      "alt": { "it": "Pannello blu con riquadro bianco che contiene un telefono.", "fa": "تابلوی آبی با کادر سفید که یک تلفن در آن است.", "en": "Blue panel with a white square containing a telephone." }
+    },
+    {
+      "id": "ind-rifornimento", "img": "img/patente/ind-rifornimento.svg", "category": "indicazione", "season": 8,
+      "name": { "it": "Rifornimento", "fa": "سوخت‌گیری", "en": "Fuel station" },
+      "meaning": { "it": "Indica un distributore di carburante.", "fa": "یک پمپ بنزین را نشان می‌دهد.", "en": "It shows a fuel station." },
+      "applies": { "it": "Durante il rifornimento il motore va spento.", "fa": "هنگام سوخت‌گیری موتور باید خاموش باشد.", "en": "The engine must be off while refuelling." },
+      "alt": { "it": "Pannello blu con riquadro bianco che contiene una pompa di carburante.", "fa": "تابلوی آبی با کادر سفید که یک پمپ سوخت در آن است.", "en": "Blue panel with a white square containing a fuel pump." }
+    },
+    {
+      "id": "ind-auto-al-seguito", "img": "img/patente/ind-auto-al-seguito.svg", "category": "indicazione", "season": 8,
+      "name": { "it": "Auto al seguito", "fa": "حمل خودرو با قطار", "en": "Car-carrying train" },
+      "meaning": { "it": "Indica una stazione dove si può caricare l'auto sul treno.", "fa": "ایستگاهی را نشان می‌دهد که می‌توان خودرو را روی قطار بار زد.", "en": "It shows a station where you can load your car onto the train." },
+      "applies": { "it": "Segnale di servizio.", "fa": "تابلوی خدمات.", "en": "Service sign." },
+      "alt": { "it": "Pannello blu con riquadro bianco che contiene un'automobile su un carro ferroviario.", "fa": "تابلوی آبی با کادر سفید که یک خودرو روی واگن قطار در آن است.", "en": "Blue panel with a white square containing a car on a railway wagon." }
+    },
+    {
+      "id": "ind-taxi", "img": "img/patente/ind-taxi.svg", "category": "indicazione", "season": 8,
+      "name": { "it": "Posteggio per taxi", "fa": "ایستگاه تاکسی", "en": "Taxi rank" },
+      "meaning": { "it": "Indica lo spazio riservato alla sosta dei taxi.", "fa": "فضای مخصوص توقف تاکسی را نشان می‌دهد.", "en": "It shows the space reserved for taxis." },
+      "applies": { "it": "Gli altri veicoli non possono sostarvi.", "fa": "دیگر وسایل نمی‌توانند آن‌جا پارک کنند.", "en": "Other vehicles may not park there." },
+      "alt": { "it": "Pannello blu con riquadro bianco che contiene la scritta TAXI.", "fa": "تابلوی آبی با کادر سفید که نوشته TAXI در آن است.", "en": "Blue panel with a white square containing the word TAXI." }
+    },
+    {
+      "id": "ind-polizia-stradale", "img": "img/patente/ind-polizia-stradale.svg", "category": "indicazione", "season": 8,
+      "name": { "it": "Polizia stradale", "fa": "پلیس راه", "en": "Traffic police" },
+      "meaning": { "it": "Indica un posto della polizia stradale.", "fa": "یک پاسگاه پلیس راه را نشان می‌دهد.", "en": "It shows a traffic police station." },
+      "applies": { "it": "Segnale di servizio.", "fa": "تابلوی خدمات.", "en": "Service sign." },
+      "alt": { "it": "Pannello blu con riquadro bianco che contiene la scritta POLIZIA.", "fa": "تابلوی آبی با کادر سفید که نوشته POLIZIA در آن است.", "en": "Blue panel with a white square containing the word POLIZIA." }
     }
   ]
 }

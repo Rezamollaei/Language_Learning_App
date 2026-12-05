@@ -199,7 +199,17 @@
     "fa": "تابلوهای راهنما و اطلاعاتی",
     "en": "Information signs"
    },
-   "lessons": [],
+   "lessons": [
+    "s08-l01",
+    "s08-l02",
+    "s08-l03",
+    "s08-l04",
+    "s08-l05",
+    "s08-l06",
+    "s08-l07",
+    "s08-l08",
+    "s08-l09"
+   ],
    "test": {
     "questions": 20,
     "seconds": 900,

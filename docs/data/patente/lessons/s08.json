@@ -1,0 +1,244 @@
+{
+  "season": 8,
+  "lessons": [
+    {
+      "id": "s08-l01",
+      "sections": ["8.1", "8.2", "8.3", "8.4", "8.5", "8.6", "8.7", "8.8"],
+      "minutes": 10,
+      "title": { "it": "Segnali di indicazione: colori, senso unico e preavvisi urbani", "fa": "تابلوهای راهنما: رنگ‌ها، یک‌طرفه و پیش‌آگاهی‌های شهری", "en": "Information signs: colours, one way and urban advance signs" },
+      "blocks": [
+        { "type": "text", "it": "I segnali di indicazione danno informazioni utili per la guida: direzioni, destinazioni, servizi e luoghi. Di solito sono rettangolari o quadrati. Non vietano e non obbligano, ma alcuni annunciano regole precise, come il senso unico o l'inizio del centro abitato.", "fa": "تابلوهای راهنما اطلاعات مفیدی برای رانندگی می‌دهند: جهت‌ها، مقصدها، خدمات و مکان‌ها. معمولاً مستطیل یا مربع هستند. ممنوع یا اجباری نمی‌کنند، اما برخی قانون‌های مشخصی را اعلام می‌کنند، مثل یک‌طرفه یا آغاز منطقه مسکونی.", "en": "Information signs give useful information for driving: directions, destinations, services and places. They are usually rectangular or square. They do not forbid or require, but some announce specific rules, such as one way or the start of a built-up area." },
+        { "type": "list", "it": "Il colore del fondo dice il tipo di strada o di informazione:", "fa": "رنگ زمینه نوع جاده یا اطلاعات را می‌گوید:", "en": "The background colour tells the type of road or information:", "items": [
+          { "it": "bianco: destinazioni dentro la città;", "fa": "سفید: مقصدهای داخل شهر؛", "en": "white: destinations in town;" },
+          { "it": "blu: strade extraurbane e segnali di servizio;", "fa": "آبی: جاده‌های برون‌شهری و تابلوهای خدمات؛", "en": "blue: rural roads and service signs;" },
+          { "it": "verde: autostrade;", "fa": "سبز: آزادراه‌ها؛", "en": "green: motorways;" },
+          { "it": "marrone: luoghi turistici e territoriali;", "fa": "قهوه‌ای: مکان‌های گردشگری و جغرافیایی؛", "en": "brown: tourist and territorial places;" },
+          { "it": "giallo: segnali temporanei, per esempio di cantiere.", "fa": "زرد: تابلوهای موقت، مثلاً کارهای جاده‌ای.", "en": "yellow: temporary signs, for example for roadworks." }
+        ] },
+        { "type": "figure", "sign": "ind-senso-unico-parallelo" },
+        { "type": "text", "it": "Il senso unico parallelo è posto parallelo alla strada e indica che quella via è a senso unico nella direzione della freccia. Il senso unico frontale è posto di fronte a chi arriva e indica che la strada che si sta per percorrere è a senso unico.", "fa": "تابلوی یک‌طرفه موازی، موازی با خیابان نصب می‌شود و نشان می‌دهد آن خیابان در جهت فلش یک‌طرفه است. تابلوی یک‌طرفه روبه‌رو، روبه‌روی کسی که می‌آید نصب می‌شود و نشان می‌دهد خیابانی که در آن حرکت می‌کنید یک‌طرفه است.", "en": "The parallel one-way sign stands parallel to the road and shows that the street is one way in the direction of the arrow. The facing one-way sign faces approaching drivers and shows that the road ahead is one way." },
+        { "type": "figure", "sign": "ind-senso-unico-frontale" },
+        { "type": "note", "kind": "trap", "it": "Il senso unico non è un obbligo di direzione come il segnale rotondo blu: dice solo da che parte va il traffico in quella strada.", "fa": "تابلوی یک‌طرفه مانند تابلوی گرد آبی جهت اجباری نیست: فقط می‌گوید ترافیک آن خیابان به کدام طرف می‌رود.", "en": "The one-way sign is not a compulsory direction like the round blue sign: it only says which way traffic goes on that road." },
+        { "type": "figure", "sign": "ind-preavviso-urbano" },
+        { "type": "text", "it": "I segnali di preavviso si trovano prima di un incrocio e mostrano lo schema dell'incrocio con le destinazioni. In città hanno il fondo bianco. Possono mostrare due incroci ravvicinati o una rotatoria.", "fa": "تابلوهای پیش‌آگاهی قبل از تقاطع قرار دارند و طرح تقاطع را با مقصدها نشان می‌دهند. در شهر زمینه سفید دارند. ممکن است دو تقاطع نزدیک به هم یا یک میدان را نشان دهند.", "en": "Advance signs stand before a junction and show its layout with the destinations. In town they have a white background. They may show two close junctions or a roundabout." },
+        { "type": "figure", "sign": "ind-incroci-ravvicinati" },
+        { "type": "figure", "sign": "ind-preavviso-rotatoria" }
+      ],
+      "keyPoints": [
+        { "it": "Bianco = città, blu = extraurbane e servizi, verde = autostrade, marrone = turismo, giallo = temporaneo.", "fa": "سفید = شهر، آبی = برون‌شهری و خدمات، سبز = آزادراه، قهوه‌ای = گردشگری، زرد = موقت.", "en": "White = town, blue = rural and services, green = motorways, brown = tourism, yellow = temporary." },
+        { "it": "Il senso unico indica la direzione del traffico nella strada.", "fa": "تابلوی یک‌طرفه جهت ترافیک خیابان را نشان می‌دهد.", "en": "One way shows the direction of traffic on the road." },
+        { "it": "I preavvisi mostrano lo schema dell'incrocio prima di arrivarci.", "fa": "پیش‌آگاهی‌ها طرح تقاطع را قبل از رسیدن به آن نشان می‌دهند.", "en": "Advance signs show the junction layout before you reach it." }
+      ]
+    },
+    {
+      "id": "s08-l02",
+      "sections": ["8.9", "8.10", "8.11", "8.12", "8.13"],
+      "minutes": 10,
+      "title": { "it": "Preavvisi extraurbani, deviazioni e preselezione urbana", "fa": "پیش‌آگاهی‌های برون‌شهری، انحراف و پیش‌انتخاب شهری", "en": "Rural advance signs, diversions and urban lane selection" },
+      "blocks": [
+        { "type": "figure", "sign": "ind-preavviso-divieto" },
+        { "type": "text", "it": "Un preavviso può contenere un piccolo segnale di divieto su uno dei bracci: in quella direzione una categoria di veicoli, per esempio gli autocarri, non può passare.", "fa": "یک تابلوی پیش‌آگاهی ممکن است روی یکی از شاخه‌ها یک تابلوی کوچک ممنوعیت داشته باشد: در آن جهت یک دسته از وسایل، مثلاً کامیون‌ها، نمی‌توانند عبور کنند.", "en": "An advance sign may carry a small ban sign on one arm: in that direction one category of vehicles, for example lorries, may not go." },
+        { "type": "figure", "sign": "ind-preavviso-pl" },
+        { "type": "text", "it": "Fuori città il preavviso ha il fondo blu. Un simbolo sul braccio può avvertire di un pericolo subito dopo la svolta, come un passaggio a livello.", "fa": "در خارج شهر پیش‌آگاهی زمینه آبی دارد. یک نماد روی شاخه ممکن است درباره خطری بلافاصله بعد از گردش، مثل گذرگاه راه‌آهن، هشدار دهد.", "en": "Outside towns the advance sign has a blue background. A symbol on an arm may warn of a danger just after the turn, such as a level crossing." },
+        { "type": "figure", "sign": "ind-diramazione-autostradale" },
+        { "type": "text", "it": "Il preavviso di diramazione autostradale, verde, annuncia il punto in cui l'autostrada si divide. Bisogna scegliere per tempo la corsia della propria direzione.", "fa": "پیش‌آگاهی انشعاب آزادراه، سبز رنگ، نقطه‌ای را اعلام می‌کند که آزادراه تقسیم می‌شود. باید به موقع خط جهت خود را انتخاب کرد.", "en": "The green motorway fork sign announces the point where the motorway splits. Choose the lane for your direction in good time." },
+        { "type": "figure", "sign": "ind-deviazione-temporanea" },
+        { "type": "text", "it": "Il preavviso di deviazione temporanea ha il fondo giallo e indica il percorso da seguire quando la strada è chiusa, per esempio per lavori.", "fa": "پیش‌آگاهی انحراف موقت زمینه زرد دارد و مسیری را نشان می‌دهد که وقتی جاده، مثلاً برای کار، بسته است باید رفت.", "en": "The temporary diversion sign has a yellow background and shows the route to take when the road is closed, for example for works." },
+        { "type": "figure", "sign": "ind-preselezione-urbano" },
+        { "type": "text", "it": "Il segnale di preselezione mostra le corsie con le loro frecce e destinazioni. Va letto prima dell'incrocio per mettersi nella corsia giusta senza manovre improvvise.", "fa": "تابلوی پیش‌انتخاب خط‌ها را با فلش‌ها و مقصدهایشان نشان می‌دهد. باید پیش از تقاطع خوانده شود تا بدون حرکت ناگهانی در خط درست قرار بگیرید.", "en": "The lane selection sign shows the lanes with their arrows and destinations. Read it before the junction to get into the right lane without sudden moves." },
+        { "type": "note", "kind": "tip", "it": "Preavviso = come è fatto l'incrocio. Preselezione = quale corsia prendere.", "fa": "پیش‌آگاهی = تقاطع چه شکلی است. پیش‌انتخاب = کدام خط را بگیرید.", "en": "Advance sign = what the junction looks like. Lane selection = which lane to take." }
+      ],
+      "keyPoints": [
+        { "it": "Un divieto sul braccio del preavviso vale solo per quella direzione e categoria.", "fa": "ممنوعیت روی شاخه پیش‌آگاهی فقط برای همان جهت و دسته است.", "en": "A ban on an advance-sign arm applies only to that direction and category." },
+        { "it": "La diramazione autostradale è verde.", "fa": "انشعاب آزادراه سبز است.", "en": "The motorway fork sign is green." },
+        { "it": "La deviazione temporanea è gialla.", "fa": "انحراف موقت زرد است.", "en": "The temporary diversion is yellow." },
+        { "it": "La preselezione indica la corsia da prendere.", "fa": "پیش‌انتخاب خطی را که باید گرفت نشان می‌دهد.", "en": "Lane selection shows the lane to take." }
+      ]
+    },
+    {
+      "id": "s08-l03",
+      "sections": ["8.14", "8.15", "8.16", "8.17", "8.18", "8.19"],
+      "minutes": 11,
+      "title": { "it": "Preselezione extraurbana, chilometri, itinerari e centro abitato", "fa": "پیش‌انتخاب برون‌شهری، کیلومتر، مسیرها و منطقه مسکونی", "en": "Rural lane selection, kilometres, routes and built-up areas" },
+      "blocks": [
+        { "type": "figure", "sign": "ind-preselezione-extraurbano" },
+        { "type": "text", "it": "Fuori città anche il segnale di preselezione ha il fondo blu.", "fa": "در خارج شهر تابلوی پیش‌انتخاب هم زمینه آبی دارد.", "en": "Outside towns the lane selection sign also has a blue background." },
+        { "type": "figure", "sign": "ind-progressiva" },
+        { "type": "text", "it": "La progressiva distanziometrica indica i chilometri dall'inizio della strada. È utile per dire con precisione dove ci si trova quando si chiamano i soccorsi.", "fa": "تابلوی کیلومترشمار کیلومترها را از ابتدای جاده نشان می‌دهد. برای گفتن دقیق محل هنگام تماس با امداد مفید است.", "en": "The kilometre marker shows the kilometres from the start of the road. It is useful for saying exactly where you are when calling for help." },
+        { "type": "figure", "sign": "ind-itinerario" },
+        { "type": "text", "it": "Il segnale di itinerario elenca le località che si incontrano proseguendo, con la distanza. Si trova dopo gli incroci e conferma che si è sulla strada giusta.", "fa": "تابلوی مسیر مکان‌هایی را که در ادامه راه هستند با فاصله فهرست می‌کند. بعد از تقاطع‌ها قرار دارد و تأیید می‌کند که در جاده درست هستید.", "en": "The route sign lists the places ahead with their distance. It is found after junctions and confirms you are on the right road." },
+        { "type": "figure", "sign": "ind-inizio-centro" },
+        { "type": "text", "it": "Il segnale di inizio centro abitato, bianco con il nome della località, è importante: da lì valgono le regole urbane, come il limite di 50 km/h e l'uso del clacson solo in caso di pericolo.", "fa": "تابلوی آغاز منطقه مسکونی، سفید با نام محل، مهم است: از آن‌جا قانون‌های شهری معتبر است، مثل حد سرعت ۵۰ کیلومتر و استفاده از بوق فقط در خطر.", "en": "The start of built-up area sign, white with the place name, is important: from there urban rules apply, such as the 50 km/h limit and using the horn only in danger." },
+        { "type": "figure", "sign": "ind-fine-centro" },
+        { "type": "text", "it": "Il segnale di fine centro abitato ha il nome barrato in rosso: da lì valgono i limiti delle strade extraurbane.", "fa": "تابلوی پایان منطقه مسکونی نام محل را با خط قرمز خط‌خورده دارد: از آن‌جا حدهای سرعت برون‌شهری معتبر است.", "en": "The end of built-up area sign has the name crossed in red: from there rural road limits apply." },
+        { "type": "note", "kind": "trap", "it": "Il segnale di centro abitato non è un semplice cartello turistico: cambia le regole di guida.", "fa": "تابلوی منطقه مسکونی فقط یک تابلوی گردشگری نیست: قانون‌های رانندگی را عوض می‌کند.", "en": "The built-up area sign is not just a tourist sign: it changes the driving rules." },
+        { "type": "figure", "sign": "ind-conferma-autostradale" },
+        { "type": "text", "it": "Il segnale di conferma autostradale, verde, si trova dopo un'entrata o una diramazione e indica l'autostrada percorsa e le prossime destinazioni.", "fa": "تابلوی تأیید آزادراه، سبز رنگ، بعد از یک ورودی یا انشعاب قرار دارد و آزادراهی را که در آن هستید و مقصدهای بعدی را نشان می‌دهد.", "en": "The green motorway confirmation sign is found after an entrance or fork and shows the motorway you are on and the next destinations." }
+      ],
+      "keyPoints": [
+        { "it": "La progressiva indica i chilometri dall'inizio della strada.", "fa": "کیلومترشمار کیلومترها را از ابتدای جاده نشان می‌دهد.", "en": "The marker shows kilometres from the start of the road." },
+        { "it": "Itinerario e conferma elencano le destinazioni successive con le distanze.", "fa": "تابلوی مسیر و تأیید مقصدهای بعدی را با فاصله فهرست می‌کنند.", "en": "Route and confirmation signs list the next destinations with distances." },
+        { "it": "Inizio centro abitato: valgono le regole urbane, limite 50 km/h.", "fa": "آغاز منطقه مسکونی: قانون‌های شهری معتبر است، حد ۵۰ کیلومتر.", "en": "Start of built-up area: urban rules apply, 50 km/h limit." },
+        { "it": "Fine centro abitato: nome barrato in rosso.", "fa": "پایان منطقه مسکونی: نام با خط قرمز خط‌خورده.", "en": "End of built-up area: name crossed in red." }
+      ]
+    },
+    {
+      "id": "s08-l04",
+      "sections": ["8.20", "8.21", "8.22", "8.23", "8.24", "8.25", "8.26"],
+      "minutes": 10,
+      "title": { "it": "Identificazione delle strade, confini e area pedonale", "fa": "شناسایی جاده‌ها، مرزها و منطقه پیاده", "en": "Road identification, borders and pedestrian zones" },
+      "blocks": [
+        { "type": "figure", "sign": "ind-identificazione-strade" },
+        { "type": "text", "it": "I segnali di identificazione indicano il tipo e il numero della strada. A significa autostrada, SS strada statale, SP strada provinciale, SC strada comunale, E itinerario internazionale europeo.", "fa": "تابلوهای شناسایی نوع و شماره جاده را نشان می‌دهند. A یعنی آزادراه، SS جاده ملی (statale)، SP جاده استانی، SC جاده شهرداری، E مسیر بین‌المللی اروپایی.", "en": "Identification signs show the type and number of the road. A means motorway, SS state road, SP provincial road, SC municipal road, E European international route." },
+        { "type": "text", "it": "Le sigle delle autostrade e degli itinerari internazionali sono su fondo verde; quelle delle altre strade su fondo blu.", "fa": "کد آزادراه‌ها و مسیرهای بین‌المللی روی زمینه سبز است؛ کد دیگر جاده‌ها روی زمینه آبی.", "en": "Codes for motorways and international routes are on green; those for other roads on blue." },
+        { "type": "figure", "sign": "ind-confine-ue" },
+        { "type": "text", "it": "Il segnale di confine di stato tra paesi dell'Unione Europea è blu con il cerchio di stelle e il nome del paese. Può essere preceduto da un preavviso con la distanza. Dopo il confine valgono le regole di quel paese.", "fa": "تابلوی مرز کشور بین کشورهای اتحادیه اروپا آبی است با دایره ستاره‌ها و نام کشور. ممکن است پیش از آن تابلوی پیش‌آگاهی با فاصله باشد. بعد از مرز قانون‌های آن کشور معتبر است.", "en": "The state border sign between European Union countries is blue with the circle of stars and the country name. It may be preceded by an advance sign with the distance. After the border that country's rules apply." },
+        { "type": "figure", "sign": "ind-preavviso-confine" },
+        { "type": "figure", "sign": "ind-area-pedonale" },
+        { "type": "text", "it": "L'area pedonale è una zona dove è vietata la circolazione dei veicoli. Possono entrare solo i veicoli autorizzati, come quelli di soccorso e quelli al servizio di persone con disabilità; le biciclette possono essere ammesse.", "fa": "منطقه پیاده محدوده‌ای است که حرکت وسایل نقلیه در آن ممنوع است. فقط وسایل مجاز، مثل امدادی و وسایل در خدمت افراد دارای معلولیت، می‌توانند وارد شوند؛ ممکن است دوچرخه هم مجاز باشد.", "en": "A pedestrian zone is an area where vehicles are not allowed. Only authorised vehicles may enter, such as emergency vehicles and those serving disabled people; bicycles may be allowed." }
+      ],
+      "keyPoints": [
+        { "it": "A = autostrada, SS = statale, SP = provinciale, SC = comunale, E = itinerario europeo.", "fa": "A = آزادراه، SS = ملی، SP = استانی، SC = شهرداری، E = مسیر اروپایی.", "en": "A = motorway, SS = state, SP = provincial, SC = municipal, E = European route." },
+        { "it": "Il confine UE è blu con le stelle; dopo valgono le regole dell'altro paese.", "fa": "مرز اتحادیه اروپا آبی با ستاره است؛ بعد از آن قانون‌های کشور دیگر معتبر است.", "en": "The EU border sign is blue with stars; after it the other country's rules apply." },
+        { "it": "Area pedonale: veicoli vietati salvo quelli autorizzati.", "fa": "منطقه پیاده: وسایل ممنوع جز وسایل مجاز.", "en": "Pedestrian zone: vehicles banned except authorised ones." }
+      ]
+    },
+    {
+      "id": "s08-l05",
+      "sections": ["8.27", "8.28", "8.29", "8.30", "8.31", "8.32"],
+      "minutes": 10,
+      "title": { "it": "ZTL, passi di montagna, strade principali e limiti generali", "fa": "منطقه تردد محدود، گردنه‌ها، جاده‌های اصلی و حدهای سرعت عمومی", "en": "Restricted zones, mountain passes, main roads and general limits" },
+      "blocks": [
+        { "type": "figure", "sign": "ind-ztl" },
+        { "type": "text", "it": "La zona a traffico limitato (ZTL) è un'area dove possono entrare solo alcune categorie di veicoli, negli orari indicati sul segnale. L'ingresso è spesso controllato da telecamere: chi entra senza permesso riceve la multa.", "fa": "منطقه با تردد محدود (ZTL) محدوده‌ای است که فقط برخی دسته‌های وسایل در ساعت‌های نوشته‌شده روی تابلو می‌توانند وارد آن شوند. ورود اغلب با دوربین کنترل می‌شود: کسی که بدون مجوز وارد شود جریمه می‌شود.", "en": "A restricted traffic zone (ZTL) is an area that only some categories of vehicles may enter, at the times shown on the sign. Entry is often checked by cameras: anyone entering without a permit gets a fine." },
+        { "type": "figure", "sign": "ind-transitabilita" },
+        { "type": "text", "it": "Il segnale di transitabilità indica se i passi di montagna sono aperti, aperti con obbligo di catene o chiusi. Con l'obbligo di catene bisogna averle montate o avere pneumatici invernali.", "fa": "تابلوی وضعیت عبور نشان می‌دهد گردنه‌های کوهستانی باز، با الزام زنجیر چرخ باز، یا بسته‌اند. وقتی زنجیر الزامی است باید زنجیر بسته باشید یا لاستیک زمستانی داشته باشید.", "en": "The passability sign shows whether mountain passes are open, open with chains required, or closed. When chains are required you must have them fitted or have winter tyres." },
+        { "type": "figure", "sign": "ind-extraurbana-principale" },
+        { "type": "text", "it": "Il segnale di inizio strada extraurbana principale è blu con il simbolo di una strada a carreggiate separate. Su queste strade il limite generale è 110 km/h e non possono circolare pedoni, biciclette e ciclomotori.", "fa": "تابلوی آغاز جاده برون‌شهری اصلی آبی است با نماد جاده‌ای با سواره‌روهای جدا. در این جاده‌ها حد سرعت عمومی ۱۱۰ کیلومتر است و عابر، دوچرخه و موتور گازی نمی‌توانند تردد کنند.", "en": "The start of main rural road sign is blue with the symbol of a road with separate carriageways. On these roads the general limit is 110 km/h and pedestrians, bicycles and mopeds are not allowed." },
+        { "type": "note", "kind": "tip", "it": "Lo stesso simbolo su fondo verde indica l'autostrada.", "fa": "همین نماد روی زمینه سبز نشان‌دهنده آزادراه است.", "en": "The same symbol on green means motorway." },
+        { "type": "figure", "sign": "ind-inversione" },
+        { "type": "text", "it": "Il segnale di inversione di marcia indica il punto dove si può fare inversione, sulle strade dove altrimenti è vietata.", "fa": "تابلوی دور زدن محلی را نشان می‌دهد که می‌توان در آن دور زد، در جاده‌هایی که در جای دیگر ممنوع است.", "en": "The U-turn sign shows where you may turn round, on roads where it is otherwise forbidden." },
+        { "type": "figure", "sign": "ind-limiti-generali" },
+        { "type": "text", "it": "Ai confini di stato un pannello ricorda i limiti generali italiani: 50 km/h nei centri abitati, 90 sulle extraurbane secondarie, 110 sulle extraurbane principali, 130 in autostrada. Con pioggia o neve: 110 in autostrada e 90 sulle extraurbane principali.", "fa": "در مرزهای کشور یک تابلو حدهای سرعت عمومی ایتالیا را یادآوری می‌کند: ۵۰ در مناطق مسکونی، ۹۰ در برون‌شهری فرعی، ۱۱۰ در برون‌شهری اصلی، ۱۳۰ در آزادراه. با باران یا برف: ۱۱۰ در آزادراه و ۹۰ در برون‌شهری اصلی.", "en": "At state borders a panel recalls the general Italian limits: 50 km/h in built-up areas, 90 on secondary rural roads, 110 on main rural roads, 130 on motorways. In rain or snow: 110 on motorways and 90 on main rural roads." }
+      ],
+      "keyPoints": [
+        { "it": "ZTL: entrano solo i veicoli autorizzati, negli orari indicati.", "fa": "ZTL: فقط وسایل مجاز در ساعت‌های نوشته‌شده وارد می‌شوند.", "en": "ZTL: only authorised vehicles enter, at the times shown." },
+        { "it": "Transitabilità: passo aperto, aperto con catene o chiuso.", "fa": "وضعیت عبور: گردنه باز، باز با زنجیر یا بسته.", "en": "Passability: pass open, open with chains or closed." },
+        { "it": "Extraurbana principale: 110 km/h, niente pedoni, biciclette e ciclomotori.", "fa": "برون‌شهری اصلی: ۱۱۰ کیلومتر، بدون عابر، دوچرخه و موتور گازی.", "en": "Main rural road: 110 km/h, no pedestrians, bicycles or mopeds." },
+        { "it": "Limiti generali: 50, 90, 110, 130 km/h.", "fa": "حدهای عمومی: ۵۰، ۹۰، ۱۱۰، ۱۳۰ کیلومتر.", "en": "General limits: 50, 90, 110, 130 km/h." }
+      ]
+    },
+    {
+      "id": "s08-l06",
+      "sections": ["8.33", "8.34", "8.35", "8.36", "8.37", "8.38", "8.39", "8.40", "8.41", "8.42"],
+      "minutes": 10,
+      "title": { "it": "Segnali di servizio e luoghi", "fa": "تابلوهای خدمات و مکان‌ها", "en": "Service signs and places" },
+      "blocks": [
+        { "type": "text", "it": "I segnali di servizio hanno il fondo blu con un riquadro bianco e un simbolo. Indicano servizi utili come il pronto soccorso, i campeggi o le fermate.", "fa": "تابلوهای خدمات زمینه آبی با یک کادر سفید و یک نماد دارند. خدمات مفیدی مثل اورژانس، کمپینگ یا ایستگاه‌ها را نشان می‌دهند.", "en": "Service signs have a blue background with a white square and a symbol. They show useful services such as first aid, campsites or stops." },
+        { "type": "figure", "sign": "ind-pronto-soccorso" },
+        { "type": "figure", "sign": "ind-ospedale" },
+        { "type": "text", "it": "La H bianca su fondo blu indica un ospedale vicino: bisogna evitare rumori inutili, come il clacson. La croce rossa nel riquadro bianco indica un posto di pronto soccorso.", "fa": "حرف H سفید روی زمینه آبی نشان‌دهنده بیمارستان نزدیک است: باید از سروصدای بی‌مورد مثل بوق خودداری کرد. صلیب قرمز در کادر سفید نشان‌دهنده مرکز اورژانس است.", "en": "The white H on blue shows a nearby hospital: avoid unnecessary noise such as the horn. The red cross in the white square shows a first aid post." },
+        { "type": "figure", "sign": "ind-localizzazione" },
+        { "type": "text", "it": "I segnali marroni indicano luoghi turistici e territoriali, per esempio il nome di un fiume o di un monte.", "fa": "تابلوهای قهوه‌ای مکان‌های گردشگری و جغرافیایی را نشان می‌دهند، مثلاً نام یک رودخانه یا کوه.", "en": "Brown signs show tourist and territorial places, for example the name of a river or mountain." },
+        { "type": "figure", "sign": "ind-info-turistiche" },
+        { "type": "figure", "sign": "ind-campeggio" },
+        { "type": "figure", "sign": "ind-area-camper" },
+        { "type": "text", "it": "Altri segnali indicano informazioni turistiche e alberghiere, un campeggio o un'area attrezzata dove gli autocaravan possono scaricare le acque usate.", "fa": "تابلوهای دیگر اطلاعات گردشگری و هتل، کمپینگ یا محل خدماتی را نشان می‌دهند که کاروان‌ها می‌توانند آب مصرف‌شده را در آن تخلیه کنند.", "en": "Other signs show tourist and hotel information, a campsite or a service area where motorhomes can empty used water." },
+        { "type": "figure", "sign": "ind-attraversamento-pedonale" },
+        { "type": "text", "it": "Il segnale quadrato blu con il pedone nel triangolo bianco si trova proprio sull'attraversamento pedonale. Non va confuso con il triangolo rosso di pericolo, che annuncia l'attraversamento prima. Lo stesso vale per l'attraversamento ciclabile.", "fa": "تابلوی مربع آبی با عابر در مثلث سفید درست روی گذرگاه عابر قرار دارد. نباید با مثلث قرمز خطر اشتباه شود که گذرگاه را از قبل اعلام می‌کند. همین برای گذرگاه دوچرخه هم صادق است.", "en": "The square blue sign with the pedestrian in a white triangle stands right at the pedestrian crossing. Do not confuse it with the red danger triangle, which announces the crossing beforehand. The same goes for the cycle crossing." },
+        { "type": "figure", "sign": "ind-attraversamento-ciclabile" },
+        { "type": "figure", "sign": "ind-scuolabus" },
+        { "type": "figure", "sign": "ind-fermata-autobus" },
+        { "type": "text", "it": "I segnali di fermata indicano dove si fermano lo scuolabus e gli autobus. Vicino alla fermata dello scuolabus bisogna rallentare, perché i bambini possono attraversare all'improvviso.", "fa": "تابلوهای ایستگاه نشان می‌دهند سرویس مدرسه و اتوبوس‌ها کجا می‌ایستند. نزدیک ایستگاه سرویس مدرسه باید سرعت را کم کرد، چون بچه‌ها ممکن است ناگهان عبور کنند.", "en": "Stop signs show where the school bus and buses stop. Near the school bus stop slow down, because children may cross suddenly." }
+      ],
+      "keyPoints": [
+        { "it": "Servizi: fondo blu con riquadro bianco e simbolo.", "fa": "خدمات: زمینه آبی با کادر سفید و نماد.", "en": "Services: blue background with a white square and symbol." },
+        { "it": "H = ospedale: niente rumori inutili.", "fa": "H = بیمارستان: بدون سروصدای بی‌مورد.", "en": "H = hospital: no unnecessary noise." },
+        { "it": "Marrone = luoghi turistici e territoriali.", "fa": "قهوه‌ای = مکان‌های گردشگری و جغرافیایی.", "en": "Brown = tourist and territorial places." },
+        { "it": "Quadrato blu con pedone: proprio sull'attraversamento.", "fa": "مربع آبی با عابر: درست روی گذرگاه.", "en": "Blue square with pedestrian: right at the crossing." }
+      ]
+    },
+    {
+      "id": "s08-l07",
+      "sections": ["8.43", "8.44", "8.45", "8.46", "8.47", "8.48", "8.49", "8.50"],
+      "minutes": 11,
+      "title": { "it": "Parcheggio di scambio, SOS, senza uscita e velocità consigliata", "fa": "پارکینگ تعویض، SOS، بن‌بست و سرعت پیشنهادی", "en": "Park and ride, SOS, dead ends and advised speed" },
+      "blocks": [
+        { "type": "figure", "sign": "ind-parcheggio-scambio" },
+        { "type": "text", "it": "Il parcheggio di scambio è un parcheggio dove si lascia l'auto per proseguire con l'autobus. La colonnina SOS, soprattutto in autostrada e in galleria, serve a chiamare i soccorsi.", "fa": "پارکینگ تعویض جایی است که خودرو را می‌گذارید و با اتوبوس ادامه می‌دهید. ستون SOS، بیشتر در آزادراه و تونل، برای تماس با امداد است.", "en": "A park and ride is a car park where you leave the car and go on by bus. The SOS call point, mainly on motorways and in tunnels, is for calling for help." },
+        { "type": "figure", "sign": "ind-sos" },
+        { "type": "figure", "sign": "ind-senza-uscita" },
+        { "type": "text", "it": "Il segnale di strada senza uscita ha una T bianca con la barra rossa: la strada non porta da nessuna parte e alla fine bisogna tornare indietro. Il preavviso indica che è senza uscita la strada laterale verso cui punta il ramo.", "fa": "تابلوی بن‌بست یک T سفید با خط قرمز دارد: خیابان به جایی راه ندارد و در انتها باید برگشت. پیش‌آگاهی نشان می‌دهد خیابان فرعی‌ای که شاخه به آن اشاره دارد بن‌بست است.", "en": "The dead end sign has a white T with a red bar: the road leads nowhere and at the end you must turn back. The advance sign shows that the side road the branch points to is a dead end." },
+        { "type": "figure", "sign": "ind-preavviso-senza-uscita" },
+        { "type": "figure", "sign": "ind-velocita-consigliata" },
+        { "type": "text", "it": "La velocità consigliata è scritta in bianco su un quadrato blu. È un consiglio per quel tratto, per esempio una curva; non va confusa con il limite massimo, che è un cerchio con il bordo rosso.", "fa": "سرعت پیشنهادی با رنگ سفید روی مربع آبی نوشته می‌شود. یک توصیه برای آن بخش، مثلاً یک پیچ، است؛ نباید با حد سرعت مجاز که دایره با حاشیه قرمز است اشتباه شود.", "en": "The advised speed is written in white on a blue square. It is advice for that stretch, for example a bend; do not confuse it with the speed limit, which is a circle with a red border." },
+        { "type": "note", "kind": "trap", "it": "Blu quadrato = velocità consigliata. Cerchio rosso = limite obbligatorio. Cerchio blu = velocità minima.", "fa": "مربع آبی = سرعت پیشنهادی. دایره قرمز = حد اجباری. دایره آبی = حداقل سرعت.", "en": "Blue square = advised speed. Red circle = compulsory limit. Blue circle = minimum speed." },
+        { "type": "figure", "sign": "ind-riservata-motore" },
+        { "type": "text", "it": "La strada riservata ai veicoli a motore è indicata da un'auto bianca su fondo blu: non possono circolarvi pedoni, biciclette e veicoli a trazione animale.", "fa": "جاده مخصوص وسایل موتوری با یک خودروی سفید روی زمینه آبی نشان داده می‌شود: عابر، دوچرخه و وسایل کشیده‌شده با حیوان نمی‌توانند در آن تردد کنند.", "en": "A road for motor vehicles only is shown by a white car on blue: pedestrians, bicycles and animal-drawn vehicles may not use it." },
+        { "type": "figure", "sign": "ind-galleria" },
+        { "type": "text", "it": "I segnali di galleria e di ponte ne indicano il nome e la lunghezza. In galleria si accendono gli anabbaglianti e non si sosta.", "fa": "تابلوهای تونل و پل نام و طول آن‌ها را نشان می‌دهند. در تونل چراغ نور پایین روشن می‌شود و توقف نمی‌شود.", "en": "Tunnel and bridge signs give their name and length. In a tunnel switch on dipped headlights and do not stop." },
+        { "type": "figure", "sign": "ind-ponte" }
+      ],
+      "keyPoints": [
+        { "it": "Parcheggio di scambio: lasci l'auto e prendi l'autobus.", "fa": "پارکینگ تعویض: خودرو را می‌گذاری و اتوبوس می‌گیری.", "en": "Park and ride: leave the car, take the bus." },
+        { "it": "T bianca con barra rossa: strada senza uscita.", "fa": "T سفید با خط قرمز: بن‌بست.", "en": "White T with red bar: dead end." },
+        { "it": "Quadrato blu con numero: velocità consigliata, non obbligatoria.", "fa": "مربع آبی با عدد: سرعت پیشنهادی، نه اجباری.", "en": "Blue square with a number: advised speed, not compulsory." },
+        { "it": "Auto bianca su blu: solo veicoli a motore.", "fa": "خودروی سفید روی آبی: فقط وسایل موتوری.", "en": "White car on blue: motor vehicles only." }
+      ]
+    },
+    {
+      "id": "s08-l08",
+      "sections": ["8.51", "8.52", "8.53", "8.54", "8.55", "8.56"],
+      "minutes": 10,
+      "title": { "it": "Svolta indiretta, piazzole e uso delle corsie", "fa": "گردش غیرمستقیم، محل توقف و استفاده از خط‌ها", "en": "Indirect turns, lay-bys and lane use" },
+      "blocks": [
+        { "type": "figure", "sign": "ind-svolta-indiretta" },
+        { "type": "text", "it": "Il segnale di svolta a sinistra indiretta indica che per andare a sinistra bisogna prima svoltare a destra e poi fare il giro mostrato, attraversando la strada principale più avanti. Si usa dove la svolta diretta sarebbe pericolosa.", "fa": "تابلوی گردش به چپ غیرمستقیم نشان می‌دهد که برای رفتن به چپ باید اول به راست پیچید و بعد دوری را که نشان داده شده زد و جلوتر از جاده اصلی عبور کرد. جایی به کار می‌رود که گردش مستقیم خطرناک است.", "en": "The indirect left turn sign shows that to go left you must first turn right and then go round as shown, crossing the main road further on. It is used where a direct turn would be dangerous." },
+        { "type": "figure", "sign": "ind-piazzola" },
+        { "type": "text", "it": "La piazzola è uno spazio fuori dalla carreggiata dove fermarsi in caso di necessità, per esempio per un guasto. Non è un parcheggio.", "fa": "محل توقف کنار جاده فضایی بیرون از سواره‌رو است که در صورت نیاز، مثلاً خرابی، می‌توان آن‌جا ایستاد. پارکینگ نیست.", "en": "A lay-by is a space off the carriageway where you can stop when necessary, for example for a breakdown. It is not a car park." },
+        { "type": "figure", "sign": "ind-uso-corsie" },
+        { "type": "text", "it": "I segnali di uso delle corsie mostrano come vanno usate le corsie più avanti, per esempio quale corsia è riservata ai veicoli pesanti o lenti. Hanno il fondo bianco in città, blu fuori città e verde in autostrada.", "fa": "تابلوهای استفاده از خط‌ها نشان می‌دهند خط‌ها در ادامه چگونه استفاده می‌شوند، مثلاً کدام خط مخصوص وسایل سنگین یا کند است. در شهر زمینه سفید، در خارج شهر آبی و در آزادراه سبز دارند.", "en": "Lane use signs show how the lanes ahead are to be used, for example which lane is for heavy or slow vehicles. They have a white background in town, blue outside towns and green on motorways." },
+        { "type": "figure", "sign": "ind-corsie-aumento" },
+        { "type": "text", "it": "Il segnale di aumento delle corsie avverte che più avanti si aggiunge una corsia.", "fa": "تابلوی افزایش خط‌ها هشدار می‌دهد که در ادامه یک خط اضافه می‌شود.", "en": "The lanes increase sign warns that a lane is added ahead." }
+      ],
+      "keyPoints": [
+        { "it": "Svolta indiretta: prima a destra, poi il giro per andare a sinistra.", "fa": "گردش غیرمستقیم: اول راست، بعد دور زدن برای رفتن به چپ.", "en": "Indirect turn: first right, then round to go left." },
+        { "it": "Piazzola: fermata d'emergenza, non parcheggio.", "fa": "محل توقف کنار جاده: توقف اضطراری، نه پارکینگ.", "en": "Lay-by: emergency stop, not a car park." },
+        { "it": "Uso corsie: bianco in città, blu fuori, verde in autostrada.", "fa": "استفاده از خط‌ها: سفید در شهر، آبی بیرون، سبز در آزادراه.", "en": "Lane use: white in town, blue outside, green on motorways." }
+      ]
+    },
+    {
+      "id": "s08-l09",
+      "sections": ["8.57", "8.58", "8.59", "8.60", "8.61", "8.62", "8.63", "8.64", "8.65"],
+      "minutes": 11,
+      "title": { "it": "Corsie che diminuiscono, deviazioni e altri servizi", "fa": "کاهش خط‌ها، انحراف‌ها و خدمات دیگر", "en": "Lanes ending, diversions and other services" },
+      "blocks": [
+        { "type": "figure", "sign": "ind-corsie-diminuzione" },
+        { "type": "text", "it": "Il segnale di diminuzione delle corsie avverte che una corsia finisce. Chi la occupa deve spostarsi per tempo nella corsia accanto, dando la precedenza a chi la percorre.", "fa": "تابلوی کاهش خط‌ها هشدار می‌دهد که یک خط تمام می‌شود. کسی که در آن است باید به موقع به خط کناری برود و به کسانی که در آن هستند حق تقدم بدهد.", "en": "The lanes decrease sign warns that a lane ends. Anyone in it must move into the next lane in time, giving way to those already in it." },
+        { "type": "text", "it": "Il preavviso di deviazione consigliata suggerisce un percorso alternativo, per esempio per evitare il traffico; non è obbligatorio.", "fa": "پیش‌آگاهی انحراف پیشنهادی یک مسیر جایگزین را پیشنهاد می‌کند، مثلاً برای دوری از ترافیک؛ اجباری نیست.", "en": "The advised diversion sign suggests an alternative route, for example to avoid traffic; it is not compulsory." },
+        { "type": "figure", "sign": "ind-direzione-autotreni" },
+        { "type": "text", "it": "Il segnale di direzione obbligatoria per autotreni e autoarticolati indica la strada che questi veicoli devono seguire; gli altri proseguono normalmente.", "fa": "تابلوی جهت اجباری برای کامیون‌های تریلی‌دار و نیم‌تریلی مسیری را نشان می‌دهد که این وسایل باید بروند؛ بقیه به طور عادی ادامه می‌دهند.", "en": "The compulsory route sign for lorries with trailers and articulated lorries shows the road these vehicles must take; others carry on normally." },
+        { "type": "list", "it": "Altri segnali di servizio indicano:", "fa": "تابلوهای خدمات دیگر نشان می‌دهند:", "en": "Other service signs show:", "items": [
+          { "it": "assistenza meccanica (chiave inglese);", "fa": "امداد مکانیکی (آچار)؛", "en": "breakdown assistance (spanner);" },
+          { "it": "telefono;", "fa": "تلفن؛", "en": "telephone;" },
+          { "it": "rifornimento di carburante (pompa);", "fa": "سوخت‌گیری (پمپ)؛", "en": "fuel station (pump);" },
+          { "it": "auto al seguito, cioè il carico dell'auto sul treno;", "fa": "حمل خودرو، یعنی بار زدن خودرو روی قطار؛", "en": "car-carrying train, that is loading the car onto the train;" },
+          { "it": "posteggio per taxi;", "fa": "ایستگاه تاکسی؛", "en": "taxi rank;" },
+          { "it": "polizia stradale.", "fa": "پلیس راه.", "en": "traffic police." }
+        ] },
+        { "type": "figure", "sign": "ind-assistenza-meccanica" },
+        { "type": "figure", "sign": "ind-telefono" },
+        { "type": "figure", "sign": "ind-rifornimento" },
+        { "type": "figure", "sign": "ind-auto-al-seguito" },
+        { "type": "figure", "sign": "ind-taxi" },
+        { "type": "figure", "sign": "ind-polizia-stradale" },
+        { "type": "note", "kind": "tip", "it": "Durante il rifornimento il motore va spento e non si fuma.", "fa": "هنگام سوخت‌گیری موتور باید خاموش باشد و سیگار کشیده نشود.", "en": "While refuelling switch the engine off and do not smoke." }
+      ],
+      "keyPoints": [
+        { "it": "Corsia che finisce: spostarsi per tempo dando precedenza.", "fa": "خطی که تمام می‌شود: به موقع و با حق تقدم دادن جابه‌جا شوید.", "en": "Lane ending: move over in time, giving way." },
+        { "it": "Deviazione consigliata: suggerimento, non obbligo.", "fa": "انحراف پیشنهادی: توصیه، نه الزام.", "en": "Advised diversion: suggestion, not obligation." },
+        { "it": "Servizi: assistenza meccanica, telefono, rifornimento, auto al seguito, taxi, polizia.", "fa": "خدمات: امداد مکانیکی، تلفن، سوخت، حمل خودرو با قطار، تاکسی، پلیس.", "en": "Services: breakdown help, telephone, fuel, car train, taxi, police." }
+      ]
+    }
+  ]
+}
