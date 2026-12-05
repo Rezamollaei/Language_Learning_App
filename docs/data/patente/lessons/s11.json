@@ -1,0 +1,82 @@
+{
+  "season": 11,
+  "lessons": [
+    {
+      "id": "s11-l01",
+      "sections": ["11.1", "11.2", "11.3", "11.4"],
+      "minutes": 11,
+      "title": { "it": "Pericoli: passaggi a livello, discese, bambini e portiere", "fa": "خطرها: گذرگاه راه‌آهن، سرازیری، کودکان و درها", "en": "Hazards: level crossings, downhill, children and car doors" },
+      "blocks": [
+        { "type": "figure", "sign": "fig-pl-comportamento" },
+        { "type": "text", "it": "Avvicinandosi a un passaggio a livello si rallenta. Quando le barriere si abbassano, suona il segnale acustico o lampeggiano le luci rosse, bisogna fermarsi prima della striscia di arresto. Non si sorpassa nelle vicinanze e non si attraversa se dall'altra parte non c'è spazio per uscire dai binari.", "fa": "هنگام نزدیک شدن به گذرگاه راه‌آهن سرعت را کم کنید. وقتی موانع پایین می‌آیند، صدای هشدار بلند می‌شود یا چراغ‌های قرمز چشمک می‌زنند، باید قبل از خط ایست توقف کرد. در نزدیکی آن سبقت نگیرید و اگر آن طرف جایی برای خارج شدن از ریل نیست، عبور نکنید.", "en": "Slow down when approaching a level crossing. When the barriers come down, the bell rings or the red lights flash, stop before the stop line. Do not overtake nearby and do not cross if there is no room on the other side to get clear of the tracks." },
+        { "type": "note", "kind": "trap", "it": "Non si passa mai sotto le barriere mentre si alzano o si abbassano, e non si gira intorno alle semibarriere.", "fa": "هرگز وقتی موانع بالا یا پایین می‌روند از زیرشان رد نشوید و نیم‌موانع را دور نزنید.", "en": "Never drive under the barriers while they are rising or falling, and never weave round half-barriers." },
+        { "type": "text", "it": "Se il veicolo si ferma sui binari, si fanno scendere subito i passeggeri e si cerca di spostarlo; se non si riesce, si avvisa il treno in arrivo in ogni modo possibile.", "fa": "اگر خودرو روی ریل از کار بیفتد، فوراً سرنشینان را پیاده کنید و سعی کنید آن را جابه‌جا کنید؛ اگر نشد، با هر وسیله ممکن قطار در حال آمدن را باخبر کنید.", "en": "If the vehicle stops on the tracks, get the passengers out at once and try to move it; if you cannot, warn the approaching train in any way possible." },
+        { "type": "figure", "sign": "fig-discesa-folle" },
+        { "type": "text", "it": "È vietato percorrere le discese con il cambio in folle o con la frizione premuta: il motore non frena e i freni si scaldano troppo. Si tiene una marcia inserita, spesso la stessa che servirebbe in salita, e si usa il freno motore.", "fa": "پایین رفتن از سرازیری با دنده خلاص یا کلاچ گرفته ممنوع است: موتور ترمز نمی‌کند و ترمزها بیش از حد داغ می‌شوند. دنده را درگیر نگه دارید، اغلب همان دنده‌ای که برای سربالایی لازم است، و از ترمز موتور استفاده کنید.", "en": "Going downhill in neutral or with the clutch pressed is forbidden: the engine does not brake and the brakes overheat. Keep a gear engaged, often the same one you would need uphill, and use engine braking." },
+        { "type": "figure", "sign": "fig-pallone" },
+        { "type": "text", "it": "Un pallone che rotola sulla carreggiata è un segnale di pericolo: spesso un bambino gli corre dietro senza guardare. Bisogna rallentare subito ed essere pronti a fermarsi.", "fa": "توپی که روی سواره‌رو می‌غلتد نشانه خطر است: اغلب کودکی بدون نگاه کردن دنبالش می‌دود. باید فوراً سرعت را کم کرد و آماده توقف بود.", "en": "A ball rolling into the road is a warning: often a child runs after it without looking. Slow down at once and be ready to stop." },
+        { "type": "figure", "sign": "fig-auto-parcheggiata" },
+        { "type": "text", "it": "Passando molto vicino a un'auto parcheggiata, qualcuno può aprire la portiera o un pedone può uscire da dietro. Si lascia una distanza laterale sufficiente e si modera la velocità.", "fa": "هنگام عبور خیلی نزدیک از کنار خودروی پارک‌شده، ممکن است کسی در را باز کند یا عابری از پشت آن بیرون بیاید. فاصله جانبی کافی بگذارید و سرعت را کم کنید.", "en": "When passing very close to a parked car, someone may open a door or a pedestrian may step out from behind it. Leave enough side distance and keep your speed down." }
+      ],
+      "keyPoints": [
+        { "it": "Barriere in movimento o luci rosse: fermarsi prima della striscia.", "fa": "موانع در حال حرکت یا چراغ قرمز: قبل از خط بایستید.", "en": "Barriers moving or red lights: stop before the line." },
+        { "it": "Mai fermarsi sui binari; non sorpassare vicino al passaggio a livello.", "fa": "هرگز روی ریل نایستید؛ نزدیک گذرگاه سبقت نگیرید.", "en": "Never stop on the tracks; do not overtake near the level crossing." },
+        { "it": "Vietato scendere in folle: usare il freno motore.", "fa": "پایین رفتن با دنده خلاص ممنوع: از ترمز موتور استفاده کنید.", "en": "No coasting downhill in neutral: use engine braking." },
+        { "it": "Pallone in strada = possibile bambino: rallentare.", "fa": "توپ در خیابان = احتمال کودک: سرعت را کم کنید.", "en": "Ball in the road = possible child: slow down." }
+      ]
+    },
+    {
+      "id": "s11-l02",
+      "sections": ["11.5"],
+      "minutes": 12,
+      "title": { "it": "Regolare la velocità", "fa": "تنظیم سرعت", "en": "Adjusting your speed" },
+      "blocks": [
+        { "type": "figure", "sign": "fig-velocita-condizioni" },
+        { "type": "text", "it": "Il conducente deve regolare la velocità in modo da potersi fermare entro lo spazio libero che vede davanti a sé. I limiti sono valori massimi: spesso bisogna andare più piano.", "fa": "راننده باید سرعت را طوری تنظیم کند که بتواند در فضای خالی که جلوی خود می‌بیند توقف کند. حد سرعت‌ها حداکثر هستند: اغلب باید آهسته‌تر رفت.", "en": "Drivers must adjust their speed so they can stop within the clear distance they can see ahead. Limits are maximum values: often you must go slower." },
+        { "type": "list", "it": "La velocità va adattata a:", "fa": "سرعت باید متناسب باشد با:", "en": "Speed must be suited to:", "items": [
+          { "it": "visibilità: notte, nebbia, pioggia, curve, dossi;", "fa": "دید: شب، مه، باران، پیچ‌ها، برآمدگی‌ها؛", "en": "visibility: night, fog, rain, bends, hill crests;" },
+          { "it": "stato della strada: bagnata, ghiacciata, con ghiaia o foglie;", "fa": "وضعیت جاده: خیس، یخ‌زده، با شن یا برگ؛", "en": "road condition: wet, icy, with gravel or leaves;" },
+          { "it": "traffico e utenti deboli: pedoni, ciclisti, bambini, anziani;", "fa": "ترافیک و کاربران آسیب‌پذیر: عابران، دوچرخه‌سواران، کودکان، سالمندان؛", "en": "traffic and vulnerable users: pedestrians, cyclists, children, elderly people;" },
+          { "it": "veicolo e carico: freni, pneumatici, peso;", "fa": "خودرو و بار: ترمز، لاستیک، وزن؛", "en": "vehicle and load: brakes, tyres, weight;" },
+          { "it": "condizioni del conducente: stanchezza, poca esperienza.", "fa": "شرایط راننده: خستگی، کم‌تجربگی.", "en": "the driver's condition: tiredness, little experience." }
+        ] },
+        { "type": "list", "it": "Bisogna rallentare e, se serve, fermarsi in particolare:", "fa": "به‌ویژه در این موارد باید سرعت را کم کرد و در صورت لزوم ایستاد:", "en": "You must slow down and, if needed, stop especially:", "items": [
+          { "it": "vicino a scuole, attraversamenti pedonali e fermate degli autobus;", "fa": "نزدیک مدرسه‌ها، گذرگاه‌های عابر و ایستگاه‌های اتوبوس؛", "en": "near schools, pedestrian crossings and bus stops;" },
+          { "it": "agli incroci, nelle curve e nelle strettoie;", "fa": "در تقاطع‌ها، پیچ‌ها و تنگی‌ها؛", "en": "at junctions, bends and narrow points;" },
+          { "it": "quando gli animali sono sulla strada o i pedoni esitano;", "fa": "وقتی حیوانات روی جاده‌اند یا عابران مردد هستند؛", "en": "when animals are on the road or pedestrians hesitate;" },
+          { "it": "quando un altro utente fa segno di pericolo o di fermarsi;", "fa": "وقتی کاربر دیگری علامت خطر یا توقف می‌دهد؛", "en": "when another road user signals danger or to stop;" },
+          { "it": "di notte e con visibilità ridotta.", "fa": "در شب و با دید کم.", "en": "at night and in poor visibility." }
+        ] },
+        { "type": "note", "kind": "trap", "it": "Rispettare il limite non basta: se la strada è ghiacciata, anche 30 km/h possono essere troppi.", "fa": "رعایت حد سرعت کافی نیست: اگر جاده یخ‌زده باشد، حتی ۳۰ کیلومتر ممکن است زیاد باشد.", "en": "Keeping to the limit is not enough: on an icy road even 30 km/h can be too fast." },
+        { "type": "text", "it": "Non bisogna però nemmeno andare così piano da intralciare la circolazione senza motivo. Si evitano anche le frenate brusche, salvo in caso di pericolo.", "fa": "اما نباید آن‌قدر آهسته رفت که بی‌دلیل مانع تردد شد. همچنین از ترمزهای ناگهانی، جز در خطر، پرهیز کنید.", "en": "But you must not go so slowly that you obstruct traffic for no reason. Also avoid sudden braking, except in danger." }
+      ],
+      "keyPoints": [
+        { "it": "Bisogna potersi fermare entro lo spazio libero visibile.", "fa": "باید بتوان در فضای خالی قابل دید توقف کرد.", "en": "You must be able to stop within the clear distance you can see." },
+        { "it": "I limiti sono massimi: la velocità giusta dipende dalle condizioni.", "fa": "حد سرعت‌ها حداکثرند: سرعت درست به شرایط بستگی دارد.", "en": "Limits are maximums: the right speed depends on conditions." },
+        { "it": "Rallentare vicino a scuole, attraversamenti, incroci e curve.", "fa": "نزدیک مدرسه، گذرگاه، تقاطع و پیچ سرعت را کم کنید.", "en": "Slow down near schools, crossings, junctions and bends." },
+        { "it": "Non andare così piano da intralciare senza motivo.", "fa": "آن‌قدر آهسته نروید که بی‌دلیل مانع ایجاد کنید.", "en": "Do not go so slowly that you obstruct for no reason." }
+      ]
+    },
+    {
+      "id": "s11-l03",
+      "sections": ["11.6", "11.7", "11.8"],
+      "minutes": 10,
+      "title": { "it": "Limiti di velocità e sanzioni", "fa": "حدهای سرعت و جریمه‌ها", "en": "Speed limits and penalties" },
+      "blocks": [
+        { "type": "text", "it": "I limiti generali per le auto sono: 50 km/h nei centri abitati, 90 sulle extraurbane secondarie, 110 sulle extraurbane principali, 130 in autostrada. Con pioggia o neve scendono a 110 in autostrada e 90 sulle extraurbane principali. Con nebbia e visibilità inferiore a 100 metri il limite è 50 km/h.", "fa": "حدهای عمومی برای خودروها: ۵۰ در مناطق مسکونی، ۹۰ در برون‌شهری فرعی، ۱۱۰ در برون‌شهری اصلی، ۱۳۰ در آزادراه. با باران یا برف در آزادراه به ۱۱۰ و در برون‌شهری اصلی به ۹۰ کاهش می‌یابد. با مه و دید کمتر از ۱۰۰ متر حد سرعت ۵۰ کیلومتر است.", "en": "General limits for cars are: 50 km/h in built-up areas, 90 on secondary rural roads, 110 on main rural roads, 130 on motorways. In rain or snow they drop to 110 on motorways and 90 on main rural roads. In fog with visibility under 100 metres the limit is 50 km/h." },
+        { "type": "figure", "sign": "ind-limiti-generali" },
+        { "type": "figure", "sign": "fig-limiti-veicoli" },
+        { "type": "text", "it": "Alcuni conducenti e veicoli hanno limiti più bassi. I neopatentati, nei primi tre anni, non possono superare 100 km/h in autostrada e 90 km/h sulle extraurbane principali. Le auto che trainano un rimorchio non superano 80 km/h in autostrada e 70 fuori città. Anche gli autocarri pesanti e gli autobus hanno limiti ridotti. I ciclomotori non superano 45 km/h.", "fa": "برخی رانندگان و وسایل حد سرعت پایین‌تری دارند. رانندگان تازه‌کار در سه سال اول نمی‌توانند در آزادراه از ۱۰۰ و در برون‌شهری اصلی از ۹۰ کیلومتر بیشتر بروند. خودروهایی که تریلر می‌کشند در آزادراه از ۸۰ و در خارج شهر از ۷۰ بیشتر نمی‌روند. کامیون‌های سنگین و اتوبوس‌ها هم حد کمتری دارند. موتور گازی از ۴۵ کیلومتر بیشتر نمی‌رود.", "en": "Some drivers and vehicles have lower limits. New drivers, in their first three years, may not exceed 100 km/h on motorways and 90 km/h on main rural roads. Cars towing a trailer do not exceed 80 km/h on motorways and 70 outside towns. Heavy lorries and buses also have lower limits. Mopeds do not exceed 45 km/h." },
+        { "type": "figure", "sign": "dischi-velocita" },
+        { "type": "text", "it": "Sul retro dei veicoli con limiti ridotti, come gli autocarri pesanti, si applicano i dischi con le velocità massime consentite, così chi segue sa quanto possono andare veloci.", "fa": "پشت وسایلی که حد سرعت کمتری دارند، مثل کامیون‌های سنگین، دیسک‌هایی با حداکثر سرعت مجاز نصب می‌شود تا پشت‌سری‌ها بدانند تا چه سرعتی می‌توانند بروند.", "en": "On the back of vehicles with lower limits, such as heavy lorries, discs with the maximum permitted speeds are fitted, so those behind know how fast they can go." },
+        { "type": "text", "it": "L'eccesso di velocità è punito con multa e perdita di punti; oltre 40 km/h sopra il limite si aggiunge la sospensione della patente. La velocità è controllata anche con apparecchi automatici, segnalati prima del controllo.", "fa": "سرعت غیرمجاز با جریمه و کسر امتیاز مجازات می‌شود؛ بیش از ۴۰ کیلومتر بالاتر از حد، تعلیق گواهینامه هم اضافه می‌شود. سرعت با دستگاه‌های خودکار هم کنترل می‌شود که قبل از محل کنترل اعلام می‌شوند.", "en": "Speeding is punished with a fine and loss of points; more than 40 km/h over the limit also brings licence suspension. Speed is also checked by automatic devices, announced before the check point." }
+      ],
+      "keyPoints": [
+        { "it": "Auto: 50, 90, 110, 130 km/h; con pioggia 110 e 90.", "fa": "خودرو: ۵۰، ۹۰، ۱۱۰، ۱۳۰؛ با باران ۱۱۰ و ۹۰.", "en": "Cars: 50, 90, 110, 130 km/h; in rain 110 and 90." },
+        { "it": "Nebbia con visibilità sotto 100 m: 50 km/h.", "fa": "مه با دید کمتر از ۱۰۰ متر: ۵۰ کیلومتر.", "en": "Fog with visibility under 100 m: 50 km/h." },
+        { "it": "Neopatentati (3 anni): 100 in autostrada, 90 extraurbane principali.", "fa": "تازه‌کارها (۳ سال): ۱۰۰ در آزادراه، ۹۰ در برون‌شهری اصلی.", "en": "New drivers (3 years): 100 on motorways, 90 on main rural roads." },
+        { "it": "Oltre 40 km/h sopra il limite: anche sospensione della patente.", "fa": "بیش از ۴۰ کیلومتر بالاتر از حد: تعلیق گواهینامه هم.", "en": "Over 40 km/h above the limit: licence suspension too." }
+      ]
+    }
+  ]
+}

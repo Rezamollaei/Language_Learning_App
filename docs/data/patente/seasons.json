@@ -271,7 +271,11 @@
     "fa": "محدودیت سرعت، خطر و ایجاد مانع در تردد",
     "en": "Speed limits, danger and obstructing traffic"
    },
-   "lessons": [],
+   "lessons": [
+    "s11-l01",
+    "s11-l02",
+    "s11-l03"
+   ],
    "test": {
     "questions": 20,
     "seconds": 900,

@@ -296,6 +296,15 @@
     { "id": "cono", "it": "coni", "alt": ["cono"], "fa": "مخروط ترافیکی", "en": "traffic cone", "lesson": "s10-l03" },
     { "id": "corsia-chiusa", "it": "corsia chiusa", "fa": "خط بسته", "en": "closed lane", "lesson": "s10-l03" },
     { "id": "cantiere-mobile", "it": "cantiere mobile", "fa": "کارگاه متحرک", "en": "mobile roadworks", "lesson": "s10-l03" },
-    { "id": "massa", "it": "massa", "fa": "جرم (وزن) خودرو", "en": "mass (weight)", "lesson": "s10-l03" }
+    { "id": "massa", "it": "massa", "fa": "جرم (وزن) خودرو", "en": "mass (weight)", "lesson": "s10-l03" },
+    { "id": "in-folle", "it": "folle", "alt": ["in folle"], "fa": "دنده خلاص", "en": "neutral (gear)", "lesson": "s11-l01" },
+    { "id": "pallone", "it": "pallone", "fa": "توپ", "en": "ball", "lesson": "s11-l01" },
+    { "id": "distanza-laterale", "it": "distanza laterale", "fa": "فاصله جانبی", "en": "side distance", "lesson": "s11-l01" },
+    { "id": "regolazione-velocita", "it": "regolare la velocità", "alt": ["regolazione della velocità"], "fa": "تنظیم سرعت", "en": "adjusting speed", "lesson": "s11-l02" },
+    { "id": "campo-visivo", "it": "spazio libero", "fa": "فضای خالی قابل دید", "en": "clear distance ahead", "lesson": "s11-l02" },
+    { "id": "intralciare", "it": "intralciare", "alt": ["intralcio"], "fa": "مانع ایجاد کردن", "en": "to obstruct", "lesson": "s11-l02" },
+    { "id": "neopatentato", "it": "neopatentati", "alt": ["neopatentato"], "fa": "رانندگان تازه‌کار", "en": "new drivers", "lesson": "s11-l03" },
+    { "id": "superamento-limiti", "it": "eccesso di velocità", "fa": "سرعت غیرمجاز", "en": "speeding", "lesson": "s11-l03" },
+    { "id": "nebbia", "it": "nebbia", "fa": "مه", "en": "fog", "lesson": "s11-l03" }
   ]
 }

@@ -1897,6 +1897,48 @@
       "meaning": { "it": "Montato sul retro dei veicoli che lavorano, indica il lato da cui si può passare.", "fa": "پشت وسایلی که کار می‌کنند نصب می‌شود و طرفی را که می‌توان از آن عبور کرد نشان می‌دهد.", "en": "Fitted on the back of working vehicles, it shows the side on which you may pass." },
       "applies": { "it": "Ha strisce bianche e rosse e luci lampeggianti.", "fa": "نوارهای سفید و قرمز و چراغ‌های چشمک‌زن دارد.", "en": "It has red and white stripes and flashing lights." },
       "alt": { "it": "Pannello a strisce oblique bianche e rosse con al centro un riquadro blu con una freccia bianca verso sinistra in basso, e due luci arancioni in alto.", "fa": "تابلو با نوارهای مورب سفید و قرمز که در وسطش یک کادر آبی با فلش سفید رو به پایین چپ است، و دو چراغ نارنجی در بالا.", "en": "Panel with slanting red and white stripes and, in the middle, a blue disc with a white arrow pointing down-left, plus two orange lights at the top." }
+    },
+    {
+      "id": "fig-pl-comportamento", "img": "img/patente/fig-pl-comportamento.svg", "category": "figura", "season": 11,
+      "name": { "it": "Comportamento al passaggio a livello", "fa": "رفتار در گذرگاه راه‌آهن", "en": "Behaviour at a level crossing" },
+      "meaning": { "it": "Quando le barriere si abbassano o le luci rosse lampeggiano bisogna fermarsi prima della striscia di arresto.", "fa": "وقتی موانع پایین می‌آیند یا چراغ‌های قرمز چشمک می‌زنند باید قبل از خط ایست توقف کرد.", "en": "When the barriers come down or the red lights flash you must stop before the stop line." },
+      "applies": { "it": "Non si sorpassa vicino al passaggio a livello e non ci si ferma sui binari.", "fa": "نزدیک گذرگاه سبقت نمی‌گیرید و روی ریل توقف نمی‌کنید.", "en": "Do not overtake near the level crossing and never stop on the tracks." },
+      "alt": { "it": "Strada vista dall'alto che attraversa binari: le barriere sono abbassate, due luci rosse lampeggiano e un'auto è ferma prima della striscia.", "fa": "جاده از بالا که از ریل عبور می‌کند: موانع پایین است، دو چراغ قرمز چشمک می‌زنند و یک خودرو قبل از خط ایستاده است.", "en": "Road seen from above crossing railway tracks: the barriers are down, two red lights flash and a car waits before the line." }
+    },
+    {
+      "id": "fig-discesa-folle", "img": "img/patente/fig-discesa-folle.svg", "category": "figura", "season": 11,
+      "name": { "it": "Discesa con il cambio in folle", "fa": "سرازیری با دنده خلاص", "en": "Going downhill in neutral" },
+      "meaning": { "it": "È vietato scendere con il cambio in folle o con la frizione premuta.", "fa": "پایین رفتن از سرازیری با دنده خلاص یا با کلاچ گرفته ممنوع است.", "en": "Going downhill in neutral or with the clutch pressed is forbidden." },
+      "applies": { "it": "Si scende con una marcia inserita e si usa il freno motore.", "fa": "با دنده درگیر پایین بروید و از ترمز موتور استفاده کنید.", "en": "Go down with a gear engaged and use engine braking." },
+      "alt": { "it": "Auto su una strada in discesa con accanto il simbolo N di folle barrato in rosso.", "fa": "خودرو در جاده سرازیری و کنار آن نماد N دنده خلاص که با قرمز ضربدر خورده است.", "en": "Car on a downhill road with the neutral symbol N crossed out in red beside it." }
+    },
+    {
+      "id": "fig-pallone", "img": "img/patente/fig-pallone.svg", "category": "figura", "season": 11,
+      "name": { "it": "Pallone che rotola in strada", "fa": "توپی که به خیابان می‌غلتد", "en": "Ball rolling into the road" },
+      "meaning": { "it": "Un pallone in strada fa pensare che un bambino stia per corrergli dietro.", "fa": "توپ در خیابان یعنی ممکن است کودکی دنبالش بدود.", "en": "A ball in the road suggests a child may run after it." },
+      "applies": { "it": "Bisogna rallentare subito ed essere pronti a fermarsi.", "fa": "باید بلافاصله سرعت را کم کرد و آماده توقف بود.", "en": "Slow down at once and be ready to stop." },
+      "alt": { "it": "Strada vista dall'alto: un pallone esce tra due auto parcheggiate e dietro c'è un bambino.", "fa": "خیابان از بالا: یک توپ از بین دو خودروی پارک‌شده بیرون می‌آید و پشت آن یک کودک است.", "en": "Street seen from above: a ball comes out between two parked cars with a child behind it." }
+    },
+    {
+      "id": "fig-auto-parcheggiata", "img": "img/patente/fig-auto-parcheggiata.svg", "category": "figura", "season": 11,
+      "name": { "it": "Passare vicino alle auto parcheggiate", "fa": "عبور از کنار خودروهای پارک‌شده", "en": "Passing close to parked cars" },
+      "meaning": { "it": "Passando accanto a un'auto parcheggiata una portiera può aprirsi all'improvviso.", "fa": "هنگام عبور از کنار خودروی پارک‌شده ممکن است دری ناگهان باز شود.", "en": "When passing a parked car a door may open suddenly." },
+      "applies": { "it": "Si lascia una distanza laterale sufficiente e si modera la velocità.", "fa": "فاصله جانبی کافی بگذارید و سرعت را کم کنید.", "en": "Leave enough side distance and keep your speed down." },
+      "alt": { "it": "Strada vista dall'alto: un'auto parcheggiata con la portiera aperta e un'auto che passa lasciando spazio.", "fa": "خیابان از بالا: خودروی پارک‌شده با در باز و خودرویی که با فاصله عبور می‌کند.", "en": "Street seen from above: a parked car with its door open and a car passing with room to spare." }
+    },
+    {
+      "id": "fig-velocita-condizioni", "img": "img/patente/fig-velocita-condizioni.svg", "category": "figura", "season": 11,
+      "name": { "it": "Velocità adeguata alle condizioni", "fa": "سرعت متناسب با شرایط", "en": "Speed suited to conditions" },
+      "meaning": { "it": "La velocità va adattata alla visibilità, al fondo stradale, al traffico e al proprio veicolo.", "fa": "سرعت باید با دید، سطح جاده، ترافیک و خودروی خودتان متناسب باشد.", "en": "Speed must suit visibility, the road surface, traffic and your own vehicle." },
+      "applies": { "it": "Bisogna sempre potersi fermare entro lo spazio che si vede libero davanti.", "fa": "باید همیشه بتوانید در فضایی که جلوی خود خالی می‌بینید توقف کنید.", "en": "You must always be able to stop within the distance you can see to be clear." },
+      "alt": { "it": "Strada con nebbia: si vede solo un tratto breve davanti all'auto, segnato da una freccia.", "fa": "جاده مه‌آلود: فقط بخش کوتاهی جلوی خودرو دیده می‌شود که با یک فلش مشخص شده است.", "en": "Foggy road: only a short stretch ahead of the car is visible, marked by an arrow." }
+    },
+    {
+      "id": "fig-limiti-veicoli", "img": "img/patente/fig-limiti-veicoli.svg", "category": "figura", "season": 11,
+      "name": { "it": "Limiti di velocità per categoria di veicolo", "fa": "حد سرعت بر اساس نوع وسیله", "en": "Speed limits by type of vehicle" },
+      "meaning": { "it": "Alcuni veicoli hanno limiti più bassi di quelli generali.", "fa": "بعضی وسایل حد سرعت پایین‌تری از حد عمومی دارند.", "en": "Some vehicles have lower limits than the general ones." },
+      "applies": { "it": "Valori in km/h per autostrade / extraurbane principali.", "fa": "مقادیر به کیلومتر بر ساعت برای آزادراه / برون‌شهری اصلی.", "en": "Values in km/h for motorways / main rural roads." },
+      "alt": { "it": "Tabella con tre righe: neopatentati 100 e 90; auto con rimorchio 80 e 70; autocarri oltre 3,5 t 100 e 80.", "fa": "جدول با سه ردیف: رانندگان تازه‌کار ۱۰۰ و ۹۰؛ خودرو با تریلر ۸۰ و ۷۰؛ کامیون بیش از ۳٫۵ تن ۱۰۰ و ۸۰.", "en": "Table with three rows: new drivers 100 and 90; cars with a trailer 80 and 70; lorries over 3.5 t 100 and 80." }
     }
   ]
 }
