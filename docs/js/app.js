@@ -719,9 +719,26 @@ function accountParts(refresh) {
     buttons: [
       u ? btn(T("logout"), async () => { await store.signOut(); data = null; showWelcome(); }, "btn secondary")
         : store.accountsEnabled() ? btn(T("createProfileSave"), () => showAuth("signup"), "btn primary") : null,
-      !u && store.accountsEnabled() ? btn(T("loginExisting"), () => showAuth("login"), "btn ghost") : null
+      !u && store.accountsEnabled() ? btn(T("loginExisting"), () => showAuth("login"), "btn ghost") : null,
+      u ? btn(T("acct_delete"), (e) => deleteAccount(e.currentTarget), "btn danger") : null
     ]
   };
+}
+
+// Delete the account for good, after a clear warning. Progress on this device goes too.
+async function deleteAccount(button) {
+  if (!(await ask(T("acct_deleteConfirm"), { ok: T("acct_deleteYes"), danger: true }))) return;
+  button.disabled = true;
+  try {
+    await store.deleteAccount();
+  } catch (err) {
+    console.error("Deleting the account failed", err);
+    button.disabled = false;
+    return notify(T("acct_deleteFailed"));
+  }
+  data = null;
+  showWelcome();
+  notify(T("acct_deleted"));
 }
 
 function profileView() {

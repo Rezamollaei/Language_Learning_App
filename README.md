@@ -64,6 +64,8 @@ Until you do this, the app still works: progress is saved in each visitor's brow
 1. Create a free project at [supabase.com](https://supabase.com).
 2. In the project, open **SQL Editor → New query**. Paste everything from `supabase/schema.sql` and click **Run**.
    This creates one private row per user. Row Level Security makes sure each user can only read and change their own row.
+   It also adds `delete_my_account()`, which the **Delete account** button on the profile page uses: it deletes only the logged-in user's own login and data.
+   If your project was set up before that button existed, run the file again once (it is safe to re-run).
 3. Open **Project Settings → API** and copy the **Project URL** and the **anon public** key.
    Paste them into `docs/js/config.js`. These two values are meant to be public; never put the `service_role` key in the website.
 4. Open **Authentication → URL Configuration**. Set **Site URL** to your website address (your domain).
