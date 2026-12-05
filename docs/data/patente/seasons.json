@@ -176,7 +176,12 @@
     "fa": "چراغ راهنمایی و علائم مأموران راهنمایی",
     "en": "Traffic lights and signals from traffic officers"
    },
-   "lessons": [],
+   "lessons": [
+    "s07-l01",
+    "s07-l02",
+    "s07-l03",
+    "s07-l04"
+   ],
    "test": {
     "questions": 20,
     "seconds": 900,

@@ -232,6 +232,23 @@
     { "id": "zig-zag", "it": "zig-zag", "fa": "زیگزاگ", "en": "zigzag", "lesson": "s06-l05" },
     { "id": "frecce-rientro", "it": "frecce di rientro", "fa": "پیکان‌های بازگشت", "en": "return arrows", "lesson": "s06-l06" },
     { "id": "dosso-artificiale", "it": "dosso artificiale", "fa": "سرعت‌گیر", "en": "speed bump", "lesson": "s06-l06" },
-    { "id": "cordolo", "it": "cordoli", "alt": ["cordolo"], "fa": "جدول (لبه)", "en": "kerb", "lesson": "s06-l06" }
+    { "id": "cordolo", "it": "cordoli", "alt": ["cordolo"], "fa": "جدول (لبه)", "en": "kerb", "lesson": "s06-l06" },
+    { "id": "luce-rossa", "it": "luce rossa", "fa": "چراغ قرمز", "en": "red light", "lesson": "s07-l01" },
+    { "id": "luce-gialla", "it": "luce gialla", "fa": "چراغ زرد", "en": "yellow light", "lesson": "s07-l01" },
+    { "id": "luce-verde", "it": "luce verde", "fa": "چراغ سبز", "en": "green light", "lesson": "s07-l01" },
+    { "id": "sgombrare", "it": "sgombrare", "alt": ["sgombra", "sgombrarlo"], "fa": "خالی کردن (تقاطع)", "en": "to clear (the junction)", "lesson": "s07-l01" },
+    { "id": "ingombro", "it": "ingombro", "alt": ["ingombra"], "fa": "شلوغ، بسته (تقاطع)", "en": "blocked (junction)", "lesson": "s07-l01" },
+    { "id": "lanterna", "it": "lanterna", "alt": ["lanterne"], "fa": "واحد چراغ راهنمایی", "en": "traffic light unit", "lesson": "s07-l01" },
+    { "id": "corsie-reversibili", "it": "corsie reversibili", "alt": ["corsia reversibile"], "fa": "خط‌هایی که جهتشان عوض می‌شود", "en": "reversible lanes", "lesson": "s07-l02" },
+    { "id": "onda-verde", "it": "onda verde", "fa": "موج سبز (چراغ‌های هماهنگ)", "en": "green wave", "lesson": "s07-l02" },
+    { "id": "mezzi-pubblici", "it": "mezzi pubblici", "fa": "وسایل نقلیه عمومی", "en": "public transport", "lesson": "s07-l02" },
+    { "id": "paletta", "it": "paletta", "fa": "تابلوی دستی مأمور", "en": "signalling disc (police paddle)", "lesson": "s07-l03" },
+    { "id": "distintivo", "it": "distintivo", "fa": "نشان (مأمور)", "en": "badge", "lesson": "s07-l03" },
+    { "id": "in-borghese", "it": "in borghese", "fa": "با لباس شخصی", "en": "in plain clothes", "lesson": "s07-l03" },
+    { "id": "prevalere", "it": "prevalgono", "alt": ["prevale"], "fa": "مقدم بودن، برتری داشتن", "en": "to prevail", "lesson": "s07-l03" },
+    { "id": "fischietto", "it": "fischietto", "fa": "سوت", "en": "whistle", "lesson": "s07-l04" },
+    { "id": "documento-unico", "it": "documento unico", "fa": "سند واحد خودرو", "en": "single vehicle document", "lesson": "s07-l04" },
+    { "id": "certificato-assicurazione", "it": "certificato di assicurazione", "fa": "گواهی بیمه", "en": "insurance certificate", "lesson": "s07-l04" },
+    { "id": "esibire", "it": "esibire", "alt": ["esibiti", "esibirli"], "fa": "نشان دادن (مدرک)", "en": "to show (documents)", "lesson": "s07-l04" }
   ]
 }

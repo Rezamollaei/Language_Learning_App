@@ -1085,6 +1085,118 @@
       "meaning": { "it": "Rialzo sulla carreggiata per far rallentare i veicoli, segnato con strisce bianche o gialle e nere.", "fa": "برآمدگی روی سواره‌رو برای کم کردن سرعت وسایل، با خط‌های سفید یا زرد و سیاه.", "en": "A raised strip on the carriageway to slow vehicles down, marked with white or yellow and black stripes." },
       "applies": { "it": "Si può mettere solo su strade con limite di velocità non superiore a 50 km/h.", "fa": "فقط در جاده‌هایی با حداکثر سرعت ۵۰ کیلومتر در ساعت یا کمتر نصب می‌شود.", "en": "It may only be installed on roads with a speed limit of 50 km/h or less." },
       "alt": { "it": "Fascia di traverso sulla strada con strisce a punta di freccia gialle e nere.", "fa": "نواری در عرض جاده با خط‌های جناغی زرد و سیاه.", "en": "Band across the road with yellow and black chevron stripes." }
+    },
+    {
+      "id": "sem-rosso", "img": "img/patente/sem-rosso.svg", "category": "semafori", "season": 7,
+      "name": { "it": "Semaforo con luce rossa", "fa": "چراغ راهنمایی قرمز", "en": "Traffic light showing red" },
+      "meaning": { "it": "Fermarsi prima della striscia di arresto o, se manca, prima del semaforo.", "fa": "قبل از خط ایست، یا اگر نیست، قبل از چراغ بایستید.", "en": "Stop before the stop line or, if there is none, before the light." },
+      "applies": { "it": "Non si impegna l'incrocio né l'attraversamento pedonale.", "fa": "نباید وارد تقاطع یا گذرگاه عابر پیاده شد.", "en": "You must not enter the junction or the pedestrian crossing." },
+      "alt": { "it": "Lanterna semaforica verticale con la luce rossa accesa in alto.", "fa": "چراغ راهنمایی عمودی با چراغ قرمز روشن در بالا.", "en": "Vertical traffic light with the red light lit at the top." }
+    },
+    {
+      "id": "sem-giallo", "img": "img/patente/sem-giallo.svg", "category": "semafori", "season": 7,
+      "name": { "it": "Semaforo con luce gialla fissa", "fa": "چراغ راهنمایی زرد ثابت", "en": "Traffic light showing steady yellow" },
+      "meaning": { "it": "Fermarsi, a meno che si sia così vicini da non poterlo fare in sicurezza.", "fa": "بایستید، مگر آن‌قدر نزدیک باشید که نتوانید با ایمنی توقف کنید.", "en": "Stop, unless you are so close that you cannot do it safely." },
+      "applies": { "it": "Chi è già nell'incrocio deve sgombrarlo con prudenza.", "fa": "کسی که داخل تقاطع است باید با احتیاط آن را خالی کند.", "en": "Anyone already in the junction must clear it carefully." },
+      "alt": { "it": "Lanterna semaforica verticale con la luce gialla accesa al centro.", "fa": "چراغ راهنمایی عمودی با چراغ زرد روشن در وسط.", "en": "Vertical traffic light with the yellow light lit in the middle." }
+    },
+    {
+      "id": "sem-verde", "img": "img/patente/sem-verde.svg", "category": "semafori", "season": 7,
+      "name": { "it": "Semaforo con luce verde", "fa": "چراغ راهنمایی سبز", "en": "Traffic light showing green" },
+      "meaning": { "it": "Si può passare, con prudenza.", "fa": "می‌توان با احتیاط عبور کرد.", "en": "You may go, with care." },
+      "applies": { "it": "Dare precedenza ai pedoni che attraversano e non entrare se l'incrocio è ingombro.", "fa": "به عابرانی که عبور می‌کنند حق تقدم بدهید و اگر تقاطع شلوغ است وارد نشوید.", "en": "Give way to pedestrians crossing and do not enter if the junction is blocked." },
+      "alt": { "it": "Lanterna semaforica verticale con la luce verde accesa in basso.", "fa": "چراغ راهنمایی عمودی با چراغ سبز روشن در پایین.", "en": "Vertical traffic light with the green light lit at the bottom." }
+    },
+    {
+      "id": "sem-corsia", "img": "img/patente/sem-corsia.svg", "category": "semafori", "season": 7,
+      "name": { "it": "Semafori di corsia", "fa": "چراغ‌های مخصوص هر خط", "en": "Lane traffic lights" },
+      "meaning": { "it": "Le luci a forma di freccia valgono solo per i veicoli che vanno nella direzione indicata.", "fa": "چراغ‌های فلش‌دار فقط برای وسایلی است که به جهت نشان‌داده‌شده می‌روند.", "en": "Arrow-shaped lights apply only to vehicles going in the direction shown." },
+      "applies": { "it": "Ogni lanterna regola la sua corsia di preselezione.", "fa": "هر چراغ خط پیش‌انتخاب خودش را کنترل می‌کند.", "en": "Each light controls its own pre-selection lane." },
+      "alt": { "it": "Tre lanterne affiancate: freccia a sinistra rossa, freccia diritta verde, freccia a destra verde.", "fa": "سه چراغ کنار هم: فلش چپ قرمز، فلش مستقیم سبز، فلش راست سبز.", "en": "Three lights side by side: left arrow red, straight arrow green, right arrow green." }
+    },
+    {
+      "id": "sem-pedonale", "img": "img/patente/sem-pedonale.svg", "category": "semafori", "season": 7,
+      "name": { "it": "Semaforo pedonale", "fa": "چراغ عابر پیاده", "en": "Pedestrian light" },
+      "meaning": { "it": "Regola l'attraversamento dei pedoni: verde si attraversa, rosso no.", "fa": "عبور عابران را کنترل می‌کند: سبز عبور، قرمز توقف.", "en": "It controls pedestrians crossing: green means cross, red means do not." },
+      "applies": { "it": "Chi svolta col verde deve dare precedenza ai pedoni che hanno il loro verde.", "fa": "کسی که با چراغ سبز گردش می‌کند باید به عابرانی که چراغ سبز دارند حق تقدم بدهد.", "en": "Drivers turning on green must give way to pedestrians who have their green." },
+      "alt": { "it": "Lanterna con una figura rossa ferma in alto e una figura verde che cammina in basso, accesa.", "fa": "چراغی با آدمک قرمز ایستاده در بالا و آدمک سبز در حال راه رفتن در پایین که روشن است.", "en": "Light with a red standing figure at the top and a lit green walking figure at the bottom." }
+    },
+    {
+      "id": "sem-velocipedi", "img": "img/patente/sem-velocipedi.svg", "category": "semafori", "season": 7,
+      "name": { "it": "Semaforo per biciclette", "fa": "چراغ دوچرخه", "en": "Bicycle light" },
+      "meaning": { "it": "Vale solo per i ciclisti, sulla pista o sull'attraversamento ciclabile.", "fa": "فقط برای دوچرخه‌سواران روی مسیر یا گذرگاه دوچرخه است.", "en": "It applies only to cyclists, on the cycle lane or cycle crossing." },
+      "applies": { "it": "I colori hanno lo stesso significato del semaforo per veicoli.", "fa": "رنگ‌ها همان معنی چراغ وسایل نقلیه را دارند.", "en": "The colours mean the same as on the vehicle light." },
+      "alt": { "it": "Lanterna a tre luci con il simbolo di una bicicletta; accesa la verde.", "fa": "چراغ سه‌تایی با نماد دوچرخه؛ چراغ سبز روشن است.", "en": "Three-light unit with a bicycle symbol; the green one is lit." }
+    },
+    {
+      "id": "sem-tpl", "img": "img/patente/sem-tpl.svg", "category": "semafori", "season": 7,
+      "name": { "it": "Semaforo per mezzi pubblici", "fa": "چراغ مخصوص وسایل نقلیه عمومی", "en": "Public transport light" },
+      "meaning": { "it": "Luci bianche su fondo nero: barra orizzontale = fermarsi, barra verticale = avanti diritto.", "fa": "چراغ‌های سفید روی زمینه سیاه: خط افقی = ایست، خط عمودی = مستقیم بروید.", "en": "White lights on black: horizontal bar = stop, vertical bar = go straight on." },
+      "applies": { "it": "Vale solo per autobus, tram e taxi sulle corsie riservate.", "fa": "فقط برای اتوبوس، تراموا و تاکسی در خط‌های ویژه معتبر است.", "en": "It applies only to buses, trams and taxis in reserved lanes." },
+      "alt": { "it": "Due lanterne nere: una con barra bianca orizzontale, l'altra con barra bianca verticale.", "fa": "دو چراغ سیاه: یکی با خط سفید افقی و دیگری با خط سفید عمودی.", "en": "Two black units: one with a horizontal white bar, the other with a vertical white bar." }
+    },
+    {
+      "id": "sem-corsie-reversibili", "img": "img/patente/sem-corsie-reversibili.svg", "category": "semafori", "season": 7,
+      "name": { "it": "Semafori di corsie reversibili", "fa": "چراغ‌های خط‌های دوطرفه متغیر", "en": "Reversible-lane lights" },
+      "meaning": { "it": "Sopra ogni corsia: croce rossa = corsia chiusa; freccia verde verso il basso = corsia aperta.", "fa": "بالای هر خط: ضربدر قرمز = خط بسته؛ فلش سبز رو به پایین = خط باز.", "en": "Above each lane: red cross = lane closed; green arrow pointing down = lane open." },
+      "applies": { "it": "Si usano dove il senso di marcia di una corsia cambia nelle diverse ore.", "fa": "در جاهایی که جهت حرکت یک خط در ساعت‌های مختلف عوض می‌شود به کار می‌روند.", "en": "They are used where the direction of a lane changes at different times." },
+      "alt": { "it": "Portale sopra tre corsie: a sinistra una X rossa, sulle altre due frecce verdi rivolte in basso.", "fa": "سازه‌ای بالای سه خط: سمت چپ یک ضربدر قرمز، روی دو خط دیگر فلش‌های سبز رو به پایین.", "en": "Gantry above three lanes: a red X on the left, green arrows pointing down over the other two." }
+    },
+    {
+      "id": "onda-verde", "img": "img/patente/onda-verde.svg", "category": "semafori", "season": 7,
+      "name": { "it": "Onda verde", "fa": "موج سبز", "en": "Green wave" },
+      "meaning": { "it": "Mantenendo la velocità indicata si trovano i semafori successivi con il verde.", "fa": "با حفظ سرعت نوشته‌شده، چراغ‌های بعدی را سبز می‌بینید.", "en": "If you keep the speed shown, you find the next lights on green." },
+      "applies": { "it": "È un consiglio: non autorizza a superare i limiti di velocità.", "fa": "یک توصیه است: اجازه عبور از حد سرعت را نمی‌دهد.", "en": "It is advice: it does not allow you to exceed speed limits." },
+      "alt": { "it": "Pannello rettangolare blu con un piccolo semaforo verde, la scritta ONDA VERDE e 50 km/h.", "fa": "تابلوی مستطیل آبی با یک چراغ کوچک سبز، نوشته ONDA VERDE و ۵۰ کیلومتر بر ساعت.", "en": "Blue rectangular panel with a small green traffic light, the words ONDA VERDE and 50 km/h." }
+    },
+    {
+      "id": "sem-giallo-lampeggiante", "img": "img/patente/sem-giallo-lampeggiante.svg", "category": "semafori", "season": 7,
+      "name": { "it": "Luce gialla lampeggiante", "fa": "چراغ زرد چشمک‌زن", "en": "Flashing yellow light" },
+      "meaning": { "it": "Il semaforo non regola il traffico: si passa con prudenza rispettando le regole di precedenza.", "fa": "چراغ ترافیک را کنترل نمی‌کند: با احتیاط و با رعایت قانون حق تقدم عبور کنید.", "en": "The light is not controlling traffic: go carefully and follow the right-of-way rules." },
+      "applies": { "it": "Può anche segnalare un pericolo.", "fa": "می‌تواند خطری را هم نشان دهد.", "en": "It can also warn of a danger." },
+      "alt": { "it": "Lanterna semaforica con la sola luce gialla accesa e raggi intorno che indicano il lampeggio.", "fa": "چراغ راهنمایی که فقط چراغ زردش روشن است با پرتوهایی به نشانه چشمک زدن.", "en": "Traffic light with only the yellow light lit and rays around it showing it flashes." }
+    },
+    {
+      "id": "luci-rosse-lampeggianti", "img": "img/patente/luci-rosse-lampeggianti.svg", "category": "semafori", "season": 7,
+      "name": { "it": "Luci rosse lampeggianti", "fa": "چراغ‌های قرمز چشمک‌زن", "en": "Flashing red lights" },
+      "meaning": { "it": "Due luci rosse che si accendono alternate: fermarsi e non passare.", "fa": "دو چراغ قرمز که یکی‌درمیان روشن می‌شوند: بایستید و عبور نکنید.", "en": "Two red lights that flash alternately: stop and do not go." },
+      "applies": { "it": "Si trovano ai passaggi a livello, ai ponti mobili, agli imbarchi dei traghetti e alle uscite dei mezzi di soccorso.", "fa": "در گذرگاه‌های راه‌آهن، پل‌های متحرک، اسکله‌های کشتی و خروجی وسایل امدادی دیده می‌شوند.", "en": "They are found at level crossings, moving bridges, ferry landings and exits of emergency vehicles." },
+      "alt": { "it": "Pannello nero con due luci rosse affiancate, una accesa con raggi.", "fa": "صفحه سیاه با دو چراغ قرمز کنار هم که یکی با پرتو روشن است.", "en": "Black panel with two red lights side by side, one lit with rays." }
+    },
+    {
+      "id": "agente-paletta", "img": "img/patente/agente-paletta.svg", "category": "agenti del traffico", "season": 7,
+      "name": { "it": "Agente con la paletta", "fa": "مأمور با تابلوی دستی", "en": "Officer with signalling disc" },
+      "meaning": { "it": "Con la paletta o una luce rossa l'agente ordina di fermarsi.", "fa": "مأمور با تابلوی دستی یا چراغ قرمز دستور توقف می‌دهد.", "en": "With the disc or a red light the officer orders you to stop." },
+      "applies": { "it": "In borghese l'agente si fa riconoscere con il distintivo e la paletta.", "fa": "مأمور با لباس شخصی با نشان و تابلوی دستی شناخته می‌شود.", "en": "In plain clothes the officer shows the badge and the disc." },
+      "alt": { "it": "Agente in divisa con il braccio teso che regge una paletta rotonda bianca con il centro rosso.", "fa": "مأمور با لباس فرم که با دست باز یک تابلوی گرد سفید با مرکز قرمز گرفته است.", "en": "Uniformed officer holding out a round white disc with a red centre." }
+    },
+    {
+      "id": "vigile-alt", "img": "img/patente/vigile-alt.svg", "category": "agenti del traffico", "season": 7,
+      "name": { "it": "Agente visto di fronte o di spalle: alt", "fa": "مأمور از جلو یا پشت: ایست", "en": "Officer seen from front or back: stop" },
+      "meaning": { "it": "Con le braccia distese, chi vede il petto o la schiena dell'agente deve fermarsi.", "fa": "وقتی دست‌ها باز است، کسی که سینه یا پشت مأمور را می‌بیند باید بایستد.", "en": "With the arms stretched out, anyone who sees the officer's chest or back must stop." },
+      "applies": { "it": "Ci si ferma prima dell'incrocio, come con la luce rossa.", "fa": "مثل چراغ قرمز، قبل از تقاطع می‌ایستید.", "en": "You stop before the junction, as at a red light." },
+      "alt": { "it": "Incrocio visto dall'alto con l'agente al centro e le braccia verso est e ovest; un'auto da sud è fermata da una barra rossa.", "fa": "تقاطع از بالا با مأمور در وسط و دست‌ها به شرق و غرب؛ یک خودرو از جنوب با یک خط قرمز متوقف است.", "en": "Junction seen from above with the officer in the centre, arms to east and west; a car from the south is held by a red bar." }
+    },
+    {
+      "id": "vigile-avanti", "img": "img/patente/vigile-avanti.svg", "category": "agenti del traffico", "season": 7,
+      "name": { "it": "Agente visto di fianco: avanti", "fa": "مأمور از پهلو: حرکت", "en": "Officer seen from the side: go" },
+      "meaning": { "it": "Con le braccia distese, chi vede il fianco dell'agente (le braccia verso di sé) può passare.", "fa": "وقتی دست‌ها باز است، کسی که پهلوی مأمور را می‌بیند (دست به سمت او) می‌تواند عبور کند.", "en": "With the arms stretched out, anyone who sees the officer's side (arms pointing at them) may go." },
+      "applies": { "it": "Si passa con prudenza, dando precedenza ai pedoni.", "fa": "با احتیاط و با حق تقدم دادن به عابران عبور می‌کنید.", "en": "You go carefully, giving way to pedestrians." },
+      "alt": { "it": "Incrocio visto dall'alto con l'agente al centro e le braccia verso est e ovest; un'auto da est procede con una freccia verde.", "fa": "تقاطع از بالا با مأمور در وسط و دست‌ها به شرق و غرب؛ یک خودرو از شرق با فلش سبز حرکت می‌کند.", "en": "Junction seen from above with the officer in the centre, arms to east and west; a car from the east goes ahead with a green arrow." }
+    },
+    {
+      "id": "vigile-attenzione", "img": "img/patente/vigile-attenzione.svg", "category": "agenti del traffico", "season": 7,
+      "name": { "it": "Agente con il braccio alzato: attenzione", "fa": "مأمور با دست بالا: توجه", "en": "Officer with arm raised: attention" },
+      "meaning": { "it": "Chi si avvicina deve fermarsi; chi è già nell'incrocio lo sgombra. Vale come la luce gialla.", "fa": "کسی که نزدیک می‌شود باید بایستد؛ کسی که داخل تقاطع است آن را خالی می‌کند. مثل چراغ زرد است.", "en": "Those approaching must stop; those already in the junction clear it. It works like the yellow light." },
+      "applies": { "it": "Vale per tutte le direzioni.", "fa": "برای همه جهت‌ها معتبر است.", "en": "It applies to all directions." },
+      "alt": { "it": "Agente in divisa visto di fronte con un braccio alzato verticalmente.", "fa": "مأمور با لباس فرم از روبه‌رو با یک دست که عمودی بالا برده است.", "en": "Uniformed officer seen from the front with one arm raised straight up." }
+    },
+    {
+      "id": "vigile-braccia-orizzontali", "img": "img/patente/vigile-braccia-orizzontali.svg", "category": "agenti del traffico", "season": 7,
+      "name": { "it": "Agente con le braccia distese orizzontalmente", "fa": "مأمور با دست‌های باز افقی", "en": "Officer with arms stretched out horizontally" },
+      "meaning": { "it": "Alt per chi arriva di fronte o di spalle all'agente; via libera per chi arriva dai suoi fianchi.", "fa": "ایست برای کسی که از جلو یا پشت مأمور می‌آید؛ راه باز برای کسی که از پهلوهای او می‌آید.", "en": "Stop for those coming towards the officer's front or back; go for those coming from the officer's sides." },
+      "applies": { "it": "La posizione resta valida finché l'agente non la cambia.", "fa": "این حالت تا وقتی مأمور آن را عوض نکند معتبر است.", "en": "The position stays valid until the officer changes it." },
+      "alt": { "it": "Incrocio visto dall'alto: auto da nord e da sud ferme con barre rosse, auto da est e da ovest procedono con frecce verdi.", "fa": "تقاطع از بالا: خودروهای شمال و جنوب با خط قرمز متوقف، خودروهای شرق و غرب با فلش سبز در حال حرکت.", "en": "Junction seen from above: cars from north and south held by red bars, cars from east and west going with green arrows." }
     }
   ]
 }
