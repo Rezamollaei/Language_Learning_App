@@ -293,7 +293,10 @@
     "fa": "فاصله ایمنی",
     "en": "Safe distance"
    },
-   "lessons": [],
+   "lessons": [
+    "s12-l01",
+    "s12-l02"
+   ],
    "test": {
     "questions": 20,
     "seconds": 900,

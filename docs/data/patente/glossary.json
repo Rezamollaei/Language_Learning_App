@@ -305,6 +305,14 @@
     { "id": "intralciare", "it": "intralciare", "alt": ["intralcio"], "fa": "مانع ایجاد کردن", "en": "to obstruct", "lesson": "s11-l02" },
     { "id": "neopatentato", "it": "neopatentati", "alt": ["neopatentato"], "fa": "رانندگان تازه‌کار", "en": "new drivers", "lesson": "s11-l03" },
     { "id": "superamento-limiti", "it": "eccesso di velocità", "fa": "سرعت غیرمجاز", "en": "speeding", "lesson": "s11-l03" },
-    { "id": "nebbia", "it": "nebbia", "fa": "مه", "en": "fog", "lesson": "s11-l03" }
+    { "id": "nebbia", "it": "nebbia", "fa": "مه", "en": "fog", "lesson": "s11-l03" },
+    { "id": "tempo-reazione", "it": "tempo di reazione", "fa": "زمان واکنش", "en": "reaction time", "lesson": "s12-l01" },
+    { "id": "spazio-reazione", "it": "spazio di reazione", "fa": "مسافت واکنش", "en": "reaction distance", "lesson": "s12-l01" },
+    { "id": "spazio-frenata", "it": "spazio di frenata", "fa": "مسافت ترمز", "en": "braking distance", "lesson": "s12-l01" },
+    { "id": "spazio-arresto", "it": "spazio di arresto", "alt": ["spazio totale di arresto"], "fa": "مسافت توقف", "en": "stopping distance", "lesson": "s12-l01" },
+    { "id": "raddoppiare", "it": "raddoppia", "alt": ["raddoppiare"], "fa": "دو برابر شدن", "en": "to double", "lesson": "s12-l01" },
+    { "id": "distrazione", "it": "distrazione", "fa": "حواس‌پرتی", "en": "distraction", "lesson": "s12-l02" },
+    { "id": "vivavoce", "it": "vivavoce", "fa": "بلندگو (تلفن بدون دست)", "en": "hands-free (speaker)", "lesson": "s12-l02" },
+    { "id": "tamponare", "it": "tamponare", "alt": ["tamponamento"], "fa": "از پشت زدن (به خودرو)", "en": "to run into the back of", "lesson": "s12-l02" }
   ]
 }

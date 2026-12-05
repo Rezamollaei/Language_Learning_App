@@ -1939,6 +1939,34 @@
       "meaning": { "it": "Alcuni veicoli hanno limiti più bassi di quelli generali.", "fa": "بعضی وسایل حد سرعت پایین‌تری از حد عمومی دارند.", "en": "Some vehicles have lower limits than the general ones." },
       "applies": { "it": "Valori in km/h per autostrade / extraurbane principali.", "fa": "مقادیر به کیلومتر بر ساعت برای آزادراه / برون‌شهری اصلی.", "en": "Values in km/h for motorways / main rural roads." },
       "alt": { "it": "Tabella con tre righe: neopatentati 100 e 90; auto con rimorchio 80 e 70; autocarri oltre 3,5 t 100 e 80.", "fa": "جدول با سه ردیف: رانندگان تازه‌کار ۱۰۰ و ۹۰؛ خودرو با تریلر ۸۰ و ۷۰؛ کامیون بیش از ۳٫۵ تن ۱۰۰ و ۸۰.", "en": "Table with three rows: new drivers 100 and 90; cars with a trailer 80 and 70; lorries over 3.5 t 100 and 80." }
+    },
+    {
+      "id": "fig-spazio-arresto", "img": "img/patente/fig-spazio-arresto.svg", "category": "figura", "season": 12,
+      "name": { "it": "Spazio totale di arresto", "fa": "مسافت کل توقف", "en": "Total stopping distance" },
+      "meaning": { "it": "Lo spazio di arresto è la somma dello spazio di reazione e dello spazio di frenata.", "fa": "مسافت توقف مجموع مسافت واکنش و مسافت ترمز است.", "en": "Stopping distance is reaction distance plus braking distance." },
+      "applies": { "it": "Durante la reazione l'auto continua alla stessa velocità; poi frena fino a fermarsi.", "fa": "در زمان واکنش خودرو با همان سرعت ادامه می‌دهد؛ سپس ترمز می‌کند تا بایستد.", "en": "During reaction the car carries on at the same speed; then it brakes to a stop." },
+      "alt": { "it": "Auto vista di lato con, davanti, una barra arancione (reazione) seguita da una barra rossa (frenata); sotto una quota indica il totale.", "fa": "خودرو از پهلو و جلوی آن یک نوار نارنجی (واکنش) و بعد یک نوار قرمز (ترمز)؛ زیر آن یک خط اندازه کل را نشان می‌دهد.", "en": "Car seen from the side with, in front, an orange bar (reaction) followed by a red bar (braking); below, a dimension line shows the total." }
+    },
+    {
+      "id": "fig-frenata-velocita", "img": "img/patente/fig-frenata-velocita.svg", "category": "figura", "season": 12,
+      "name": { "it": "Lo spazio di frenata cresce con il quadrato della velocità", "fa": "مسافت ترمز با مجذور سرعت زیاد می‌شود", "en": "Braking distance grows with the square of speed" },
+      "meaning": { "it": "Se la velocità raddoppia, lo spazio di frenata diventa circa quattro volte più lungo.", "fa": "اگر سرعت دو برابر شود، مسافت ترمز حدود چهار برابر می‌شود.", "en": "If speed doubles, braking distance becomes about four times longer." },
+      "applies": { "it": "Anche la strada bagnata o ghiacciata e le gomme consumate lo allungano.", "fa": "جاده خیس یا یخ‌زده و لاستیک ساییده هم آن را طولانی‌تر می‌کند.", "en": "Wet or icy roads and worn tyres also make it longer." },
+      "alt": { "it": "Due barre rosse: a 50 km/h una barra corta, a 100 km/h una barra quattro volte più lunga.", "fa": "دو نوار قرمز: در ۵۰ کیلومتر یک نوار کوتاه، در ۱۰۰ کیلومتر نواری چهار برابر بلندتر.", "en": "Two red bars: at 50 km/h a short bar, at 100 km/h a bar four times longer." }
+    },
+    {
+      "id": "fig-distanza-sicurezza", "img": "img/patente/fig-distanza-sicurezza.svg", "category": "figura", "season": 12,
+      "name": { "it": "Distanza di sicurezza", "fa": "فاصله ایمنی", "en": "Safe following distance" },
+      "meaning": { "it": "Bisogna stare abbastanza lontani dal veicolo davanti per potersi fermare se frena all'improvviso.", "fa": "باید آن‌قدر از وسیله جلویی فاصله داشت که اگر ناگهان ترمز کرد بتوان ایستاد.", "en": "Keep far enough from the vehicle in front to be able to stop if it brakes suddenly." },
+      "applies": { "it": "Un modo pratico: almeno due secondi tra il passaggio del veicolo davanti e il proprio in un punto fisso; di più con pioggia o di notte.", "fa": "یک روش عملی: دست کم دو ثانیه بین عبور وسیله جلویی و خودتان از یک نقطه ثابت؛ با باران یا در شب بیشتر.", "en": "A practical way: at least two seconds between the vehicle in front and you passing a fixed point; more in rain or at night." },
+      "alt": { "it": "Due auto sulla stessa corsia viste dall'alto, con un palo come punto di riferimento e la scritta 2 s tra di loro.", "fa": "دو خودرو در یک خط از بالا، با یک تیر به عنوان نقطه مرجع و نوشته ۲ ثانیه بینشان.", "en": "Two cars in the same lane seen from above, with a post as reference point and 2 s written between them." }
+    },
+    {
+      "id": "fig-distrazione", "img": "img/patente/fig-distrazione.svg", "category": "figura", "season": 12,
+      "name": { "it": "Distrazione alla guida", "fa": "حواس‌پرتی هنگام رانندگی", "en": "Distraction while driving" },
+      "meaning": { "it": "Guardare il telefono anche per due secondi significa percorrere decine di metri senza guardare la strada.", "fa": "نگاه کردن به تلفن حتی برای دو ثانیه یعنی ده‌ها متر بدون نگاه به جاده رانندگی کردن.", "en": "Looking at the phone even for two seconds means travelling tens of metres without watching the road." },
+      "applies": { "it": "È vietato usare il telefono in mano mentre si guida; si può usare solo con vivavoce o auricolare.", "fa": "استفاده از تلفن در دست هنگام رانندگی ممنوع است؛ فقط با بلندگو یا هدفون می‌توان از آن استفاده کرد.", "en": "Using a hand-held phone while driving is forbidden; it may be used only hands-free or with an earpiece." },
+      "alt": { "it": "Uno smartphone barrato in rosso e sotto la scritta 50 km/h = 28 m in 2 s.", "fa": "یک تلفن هوشمند با ضربدر قرمز و زیر آن نوشته ۵۰ کیلومتر = ۲۸ متر در ۲ ثانیه.", "en": "A smartphone crossed out in red and below it 50 km/h = 28 m in 2 s." }
     }
   ]
 }
