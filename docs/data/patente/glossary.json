@@ -286,6 +286,16 @@
     { "id": "ghiaccio", "it": "ghiaccio", "fa": "یخ", "en": "ice", "lesson": "s09-l03" },
     { "id": "rimozione-coatta", "it": "rimozione coatta", "fa": "حمل اجباری خودرو", "en": "towing away", "lesson": "s09-l03" },
     { "id": "carro-attrezzi", "it": "carro attrezzi", "fa": "جرثقیل خودروبر", "en": "tow truck", "lesson": "s09-l03" },
-    { "id": "andamento", "it": "andamento", "fa": "مسیر، شکل جاده", "en": "course (of a road)", "lesson": "s09-l03" }
+    { "id": "andamento", "it": "andamento", "fa": "مسیر، شکل جاده", "en": "course (of a road)", "lesson": "s09-l03" },
+    { "id": "segnali-complementari", "it": "segnali complementari", "fa": "علائم تکمیلی", "en": "complementary signs", "lesson": "s10-l01" },
+    { "id": "delineatore", "it": "delineatori", "alt": ["delineatore"], "fa": "نشانگر لبه جاده", "en": "delineator (edge post)", "lesson": "s10-l01" },
+    { "id": "catadiottro", "it": "catadiottro", "alt": ["catadiottri"], "fa": "بازتابنده (شب‌نما)", "en": "reflector", "lesson": "s10-l01" },
+    { "id": "punte-freccia", "it": "punte di freccia", "alt": ["punta di freccia"], "fa": "نوک فلش", "en": "arrowheads", "lesson": "s10-l02" },
+    { "id": "cantiere", "it": "cantiere", "alt": ["cantieri"], "fa": "کارگاه جاده‌ای", "en": "roadworks site", "lesson": "s10-l02" },
+    { "id": "segnaletica-temporanea", "it": "segnaletica temporanea", "fa": "علائم موقت", "en": "temporary signs", "lesson": "s10-l02" },
+    { "id": "cono", "it": "coni", "alt": ["cono"], "fa": "مخروط ترافیکی", "en": "traffic cone", "lesson": "s10-l03" },
+    { "id": "corsia-chiusa", "it": "corsia chiusa", "fa": "خط بسته", "en": "closed lane", "lesson": "s10-l03" },
+    { "id": "cantiere-mobile", "it": "cantiere mobile", "fa": "کارگاه متحرک", "en": "mobile roadworks", "lesson": "s10-l03" },
+    { "id": "massa", "it": "massa", "fa": "جرم (وزن) خودرو", "en": "mass (weight)", "lesson": "s10-l03" }
   ]
 }

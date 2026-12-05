@@ -1757,6 +1757,146 @@
       "meaning": { "it": "Mostra con una linea spessa da dove viene e dove va la strada con diritto di precedenza.", "fa": "با یک خط ضخیم نشان می‌دهد جاده دارای حق تقدم از کجا می‌آید و به کجا می‌رود.", "en": "It shows with a thick line where the priority road comes from and goes to." },
       "applies": { "it": "Si usa sotto i segnali di precedenza: chi è sulla linea spessa ha la precedenza.", "fa": "زیر تابلوهای حق تقدم به کار می‌رود: کسی که روی خط ضخیم است حق تقدم دارد.", "en": "It is used under priority signs: whoever is on the thick line has priority." },
       "alt": { "it": "Pannello bianco con una linea nera spessa che sale e piega a sinistra, e linee sottili per le altre strade.", "fa": "صفحه سفید با یک خط سیاه ضخیم که بالا می‌رود و به چپ خم می‌شود، و خط‌های نازک برای جاده‌های دیگر.", "en": "White panel with a thick black line that goes up and bends left, and thin lines for the other roads." }
+    },
+    {
+      "id": "comp-numero-tornante", "img": "img/patente/comp-numero-tornante.svg", "category": "segnali complementari", "season": 10,
+      "name": { "it": "Numero del tornante", "fa": "شماره پیچ تند", "en": "Hairpin number" },
+      "meaning": { "it": "Indica il numero progressivo del tornante su una strada di montagna.", "fa": "شماره ترتیبی پیچ تند را در یک جاده کوهستانی نشان می‌دهد.", "en": "It shows the number of the hairpin bend on a mountain road." },
+      "applies": { "it": "Aiuta a orientarsi e a dire dove ci si trova.", "fa": "به جهت‌یابی و گفتن محل کمک می‌کند.", "en": "It helps you find your way and say where you are." },
+      "alt": { "it": "Pannello bianco con la scritta TORNANTE e il numero 5.", "fa": "تابلوی سفید با نوشته TORNANTE و عدد ۵.", "en": "White panel with the word TORNANTE and the number 5." }
+    },
+    {
+      "id": "comp-delineatori-doppio-senso", "img": "img/patente/comp-delineatori-doppio-senso.svg", "category": "segnali complementari", "season": 10,
+      "name": { "it": "Delineatori di margine su strada a doppio senso", "fa": "نشانگرهای کنار جاده در جاده دوطرفه", "en": "Edge delineators on a two-way road" },
+      "meaning": { "it": "Paletti bianchi con una fascia nera che mostrano il margine della strada, soprattutto di notte e con la nebbia.", "fa": "میله‌های سفید با نوار سیاه که لبه جاده را به‌ویژه در شب و مه نشان می‌دهند.", "en": "White posts with a black band that show the edge of the road, especially at night and in fog." },
+      "applies": { "it": "Sul lato destro hanno il catadiottro rosso.", "fa": "در سمت راست بازتابنده قرمز دارند.", "en": "On the right-hand side they have a red reflector." },
+      "alt": { "it": "Strada in prospettiva con paletti bianchi lungo il margine destro, ciascuno con una fascia nera e un catadiottro rosso.", "fa": "جاده در پرسپکتیو با میله‌های سفید در لبه راست، هر کدام با نوار سیاه و بازتابنده قرمز.", "en": "Road in perspective with white posts along the right edge, each with a black band and a red reflector." }
+    },
+    {
+      "id": "comp-delineatori-senso-unico", "img": "img/patente/comp-delineatori-senso-unico.svg", "category": "segnali complementari", "season": 10,
+      "name": { "it": "Delineatori di margine su strada a senso unico", "fa": "نشانگرهای کنار جاده در جاده یک‌طرفه", "en": "Edge delineators on a one-way road" },
+      "meaning": { "it": "Sulle strade a senso unico i delineatori sono su entrambi i lati.", "fa": "در جاده‌های یک‌طرفه نشانگرها در هر دو طرف هستند.", "en": "On one-way roads the delineators are on both sides." },
+      "applies": { "it": "A destra il catadiottro è rosso, a sinistra bianco.", "fa": "در راست بازتابنده قرمز و در چپ سفید است.", "en": "On the right the reflector is red, on the left white." },
+      "alt": { "it": "Strada in prospettiva con paletti su entrambi i lati: a destra con catadiottro rosso, a sinistra con catadiottro bianco.", "fa": "جاده در پرسپکتیو با میله در هر دو طرف: در راست با بازتابنده قرمز، در چپ با بازتابنده سفید.", "en": "Road in perspective with posts on both sides: red reflectors on the right, white on the left." }
+    },
+    {
+      "id": "comp-delineatori-galleria", "img": "img/patente/comp-delineatori-galleria.svg", "category": "segnali complementari", "season": 10,
+      "name": { "it": "Delineatori per gallerie", "fa": "نشانگرهای تونل", "en": "Tunnel delineators" },
+      "meaning": { "it": "Elementi riflettenti sulle pareti della galleria che mostrano i suoi bordi.", "fa": "قطعه‌های بازتابنده روی دیوار تونل که لبه‌های آن را نشان می‌دهند.", "en": "Reflective elements on the tunnel walls that show its edges." },
+      "applies": { "it": "In galleria si tengono accesi gli anabbaglianti.", "fa": "در تونل چراغ نور پایین روشن می‌ماند.", "en": "In a tunnel keep the dipped headlights on." },
+      "alt": { "it": "Imbocco di galleria con una fila di piccoli catadiottri su ciascuna parete.", "fa": "دهانه تونل با یک ردیف بازتابنده کوچک روی هر دیوار.", "en": "Tunnel mouth with a row of small reflectors on each wall." }
+    },
+    {
+      "id": "comp-delineatori-montagna", "img": "img/patente/comp-delineatori-montagna.svg", "category": "segnali complementari", "season": 10,
+      "name": { "it": "Delineatori per strade di montagna", "fa": "نشانگرهای جاده کوهستانی", "en": "Mountain road delineators" },
+      "meaning": { "it": "Paletti alti che mostrano il margine della strada anche quando la neve lo copre.", "fa": "میله‌های بلندی که لبه جاده را حتی وقتی برف آن را پوشانده نشان می‌دهند.", "en": "Tall poles that show the edge of the road even when snow covers it." },
+      "applies": { "it": "Si trovano sulle strade di montagna.", "fa": "در جاده‌های کوهستانی دیده می‌شوند.", "en": "They are found on mountain roads." },
+      "alt": { "it": "Strada innevata con paletti alti a strisce lungo il margine.", "fa": "جاده برفی با میله‌های بلند راه‌راه در لبه.", "en": "Snowy road with tall striped poles along the edge." }
+    },
+    {
+      "id": "comp-delineatore-curva", "img": "img/patente/comp-delineatore-curva.svg", "category": "segnali complementari", "season": 10,
+      "name": { "it": "Delineatore di curva o tornante", "fa": "نشانگر پیچ یا پیچ تند", "en": "Bend or hairpin delineator" },
+      "meaning": { "it": "Pannello con punte di freccia che indica il verso di una curva stretta, di una strettoia o di un tornante.", "fa": "تابلویی با نوک فلش که جهت یک پیچ تند، تنگی جاده یا پیچ U را نشان می‌دهد.", "en": "Panel with arrowheads that shows the direction of a sharp bend, narrowing or hairpin." },
+      "applies": { "it": "Si mette sul lato esterno della curva, di fronte a chi arriva.", "fa": "در سمت بیرونی پیچ، روبه‌روی کسی که می‌آید، نصب می‌شود.", "en": "It is placed on the outside of the bend, facing approaching drivers." },
+      "alt": { "it": "Pannello rettangolare rosso con tre punte di freccia bianche verso destra.", "fa": "تابلوی مستطیل قرمز با سه نوک فلش سفید به سمت راست.", "en": "Red rectangular panel with three white arrowheads pointing right." }
+    },
+    {
+      "id": "comp-delineatore-modulare", "img": "img/patente/comp-delineatore-modulare.svg", "category": "segnali complementari", "season": 10,
+      "name": { "it": "Delineatore modulare di curva", "fa": "نشانگر پیمانه‌ای پیچ", "en": "Modular bend delineator" },
+      "meaning": { "it": "Una serie di pannelli con una punta di freccia ciascuno, posti lungo tutta la curva.", "fa": "یک سری تابلو که هر کدام یک نوک فلش دارد و در طول پیچ نصب می‌شوند.", "en": "A series of panels, each with one arrowhead, placed all along the bend." },
+      "applies": { "it": "Mostrano l'andamento della curva anche di notte.", "fa": "شکل پیچ را حتی در شب نشان می‌دهند.", "en": "They show the course of the bend even at night." },
+      "alt": { "it": "Strada che curva a sinistra vista in prospettiva, con quattro pannelli rossi con freccia bianca lungo il bordo esterno.", "fa": "جاده‌ای که در پرسپکتیو به چپ می‌پیچد، با چهار تابلوی قرمز با فلش سفید در لبه بیرونی.", "en": "Road bending left in perspective, with four red panels with a white arrowhead along the outer edge." }
+    },
+    {
+      "id": "comp-delineatore-t", "img": "img/patente/comp-delineatore-t.svg", "category": "segnali complementari", "season": 10,
+      "name": { "it": "Delineatore per intersezione a T", "fa": "نشانگر تقاطع T شکل", "en": "T-junction delineator" },
+      "meaning": { "it": "Posto di fronte alla fine della strada, indica che si deve svoltare a destra o a sinistra.", "fa": "روبه‌روی انتهای جاده نصب می‌شود و نشان می‌دهد باید به راست یا چپ پیچید.", "en": "Placed facing the end of the road, it shows that you must turn right or left." },
+      "applies": { "it": "Non si può proseguire diritto.", "fa": "نمی‌توان مستقیم ادامه داد.", "en": "You cannot go straight on." },
+      "alt": { "it": "Pannello rettangolare rosso con punte di freccia bianche: a sinistra rivolte a sinistra, a destra rivolte a destra.", "fa": "تابلوی مستطیل قرمز با نوک فلش‌های سفید: در چپ رو به چپ، در راست رو به راست.", "en": "Red rectangular panel with white arrowheads: those on the left point left, those on the right point right." }
+    },
+    {
+      "id": "comp-delineatore-ostacolo", "img": "img/patente/comp-delineatore-ostacolo.svg", "category": "segnali complementari", "season": 10,
+      "name": { "it": "Delineatore di ostacolo", "fa": "نشانگر مانع", "en": "Obstacle delineator" },
+      "meaning": { "it": "Posto su un ostacolo, come un'isola di traffico, indica da quale lato si può passare.", "fa": "روی یک مانع، مثل جزیره ترافیکی، نصب می‌شود و نشان می‌دهد از کدام طرف می‌توان عبور کرد.", "en": "Placed on an obstacle, such as a traffic island, it shows on which side you may pass." },
+      "applies": { "it": "Le frecce indicano i passaggi consentiti.", "fa": "فلش‌ها مسیرهای مجاز عبور را نشان می‌دهند.", "en": "The arrows show the permitted passages." },
+      "alt": { "it": "Pannello verticale rosso con due frecce bianche oblique verso il basso, una a sinistra e una a destra.", "fa": "تابلوی عمودی قرمز با دو فلش سفید مورب رو به پایین، یکی به چپ و یکی به راست.", "en": "Upright red panel with two slanting white arrows pointing down, one to the left and one to the right." }
+    },
+    {
+      "id": "cant-lavori", "img": "img/patente/cant-lavori.svg", "category": "segnali di cantiere", "season": 10,
+      "name": { "it": "Lavori", "fa": "کار در جاده", "en": "Roadworks" },
+      "meaning": { "it": "Avverte di un cantiere stradale: operai, mezzi e materiali sulla strada.", "fa": "هشدار یک کارگاه جاده‌ای: کارگر، ماشین‌آلات و مصالح روی جاده.", "en": "It warns of roadworks: workers, machines and materials on the road." },
+      "applies": { "it": "Fondo giallo perché è temporaneo. Si rallenta e si seguono i segnali del cantiere.", "fa": "زمینه زرد چون موقت است. سرعت را کم کنید و تابلوهای کارگاه را دنبال کنید.", "en": "Yellow background because it is temporary. Slow down and follow the works signs." },
+      "alt": { "it": "Triangolo giallo bordato di rosso con un operaio che spala un mucchio di terra.", "fa": "مثلث زرد با حاشیه قرمز با کارگری که توده خاک را بیل می‌زند.", "en": "Yellow triangle with a red border showing a worker shovelling a pile of earth." }
+    },
+    {
+      "id": "cant-semaforo-temporaneo", "img": "img/patente/cant-semaforo-temporaneo.svg", "category": "segnali di cantiere", "season": 10,
+      "name": { "it": "Preavviso di semaforo temporaneo", "fa": "پیش‌آگاهی چراغ موقت", "en": "Temporary traffic light ahead" },
+      "meaning": { "it": "Avverte che più avanti un semaforo temporaneo regola il traffico, di solito a senso unico alternato.", "fa": "هشدار می‌دهد که جلوتر یک چراغ موقت ترافیک را کنترل می‌کند، معمولاً یک‌طرفه نوبتی.", "en": "It warns that a temporary traffic light controls traffic ahead, usually with alternate one-way flow." },
+      "applies": { "it": "Bisogna rispettarlo come un semaforo normale.", "fa": "باید مثل چراغ معمولی از آن پیروی کرد.", "en": "Obey it like a normal traffic light." },
+      "alt": { "it": "Triangolo giallo bordato di rosso con un semaforo.", "fa": "مثلث زرد با حاشیه قرمز با یک چراغ راهنمایی.", "en": "Yellow triangle with a red border showing a traffic light." }
+    },
+    {
+      "id": "cant-barriera", "img": "img/patente/cant-barriera.svg", "category": "segnali di cantiere", "season": 10,
+      "name": { "it": "Barriera normale", "fa": "مانع معمولی", "en": "Standard barrier" },
+      "meaning": { "it": "Barriera a strisce bianche e rosse che chiude una strada o delimita un cantiere.", "fa": "مانع با نوارهای سفید و قرمز که جاده را می‌بندد یا محدوده کارگاه را مشخص می‌کند.", "en": "Barrier with red and white stripes that closes a road or marks off a works area." },
+      "applies": { "it": "Non si oltrepassa.", "fa": "نباید از آن عبور کرد.", "en": "Do not go past it." },
+      "alt": { "it": "Barriera orizzontale su due supporti con strisce oblique rosse e bianche.", "fa": "مانع افقی روی دو پایه با نوارهای مورب قرمز و سفید.", "en": "Horizontal barrier on two stands with slanting red and white stripes." }
+    },
+    {
+      "id": "cant-cono", "img": "img/patente/cant-cono.svg", "category": "segnali di cantiere", "season": 10,
+      "name": { "it": "Cono", "fa": "مخروط", "en": "Traffic cone" },
+      "meaning": { "it": "Coni a strisce bianche e rosse delimitano il cantiere o le corsie temporanee.", "fa": "مخروط‌های راه‌راه سفید و قرمز محدوده کارگاه یا خط‌های موقت را مشخص می‌کنند.", "en": "Cones with red and white stripes mark off the works area or temporary lanes." },
+      "applies": { "it": "Non si passa tra un cono e l'altro.", "fa": "نباید از بین مخروط‌ها عبور کرد.", "en": "Do not drive between the cones." },
+      "alt": { "it": "Strada con una fila di coni arancioni e bianchi che chiude la corsia di destra.", "fa": "جاده با یک ردیف مخروط نارنجی و سفید که خط راست را می‌بندد.", "en": "Road with a row of orange and white cones closing the right lane." }
+    },
+    {
+      "id": "cant-direzione-autocarri", "img": "img/patente/cant-direzione-autocarri.svg", "category": "segnali di cantiere", "season": 10,
+      "name": { "it": "Direzione consigliata per autocarri", "fa": "جهت پیشنهادی برای کامیون‌ها", "en": "Advised route for lorries" },
+      "meaning": { "it": "Consiglia agli autocarri un percorso, per esempio per evitare il cantiere.", "fa": "به کامیون‌ها مسیری را پیشنهاد می‌کند، مثلاً برای دوری از کارگاه.", "en": "It advises lorries to take a route, for example to avoid the works." },
+      "applies": { "it": "È un consiglio, non un obbligo.", "fa": "توصیه است، نه الزام.", "en": "It is advice, not an obligation." },
+      "alt": { "it": "Pannello giallo con un autocarro nero e una freccia verso destra.", "fa": "تابلوی زرد با یک کامیون سیاه و یک فلش به راست.", "en": "Yellow panel with a black lorry and an arrow to the right." }
+    },
+    {
+      "id": "cant-direzione-autotreni", "img": "img/patente/cant-direzione-autotreni.svg", "category": "segnali di cantiere", "season": 10,
+      "name": { "it": "Direzione obbligatoria per autotreni e autoarticolati", "fa": "جهت اجباری برای کامیون‌های تریلی‌دار", "en": "Compulsory route for lorries with trailers" },
+      "meaning": { "it": "In presenza di un cantiere, obbliga autotreni e autoarticolati a seguire la direzione indicata.", "fa": "در محل کارگاه، کامیون‌های تریلی‌دار و نیم‌تریلی را به رفتن در جهت نشان‌داده‌شده ملزم می‌کند.", "en": "At roadworks, it requires lorries with trailers and articulated lorries to follow the direction shown." },
+      "applies": { "it": "Gli altri veicoli possono proseguire.", "fa": "دیگر وسایل می‌توانند ادامه دهند.", "en": "Other vehicles may carry on." },
+      "alt": { "it": "Pannello giallo con un autocarro con rimorchio e una freccia verso sinistra.", "fa": "تابلوی زرد با کامیون تریلی‌دار و یک فلش به چپ.", "en": "Yellow panel with a lorry and trailer and an arrow to the left." }
+    },
+    {
+      "id": "cant-deviazione-7t", "img": "img/patente/cant-deviazione-7t.svg", "category": "segnali di cantiere", "season": 10,
+      "name": { "it": "Preavviso di deviazione per veicoli oltre 7 t", "fa": "پیش‌آگاهی انحراف برای وسایل بیش از ۷ تن", "en": "Diversion ahead for vehicles over 7 t" },
+      "meaning": { "it": "Indica il percorso che devono seguire i veicoli con massa superiore a 7 tonnellate.", "fa": "مسیری را نشان می‌دهد که وسایل با جرم بیش از ۷ تن باید بروند.", "en": "It shows the route that vehicles over 7 tonnes must take." },
+      "applies": { "it": "I veicoli più leggeri possono proseguire.", "fa": "وسایل سبک‌تر می‌توانند ادامه دهند.", "en": "Lighter vehicles may carry on." },
+      "alt": { "it": "Pannello giallo con schema di incrocio, un autocarro con la scritta 7 t e una freccia che svolta a destra.", "fa": "تابلوی زرد با طرح تقاطع، یک کامیون با نوشته ۷ تن و فلشی که به راست می‌پیچد.", "en": "Yellow panel with a junction diagram, a lorry marked 7 t and an arrow turning right." }
+    },
+    {
+      "id": "cant-corsia-chiusa", "img": "img/patente/cant-corsia-chiusa.svg", "category": "segnali di cantiere", "season": 10,
+      "name": { "it": "Segnale di corsia chiusa", "fa": "تابلوی بسته بودن خط", "en": "Lane closed sign" },
+      "meaning": { "it": "Indica quale corsia è chiusa più avanti a causa del cantiere.", "fa": "نشان می‌دهد کدام خط به دلیل کارگاه جلوتر بسته است.", "en": "It shows which lane is closed ahead because of roadworks." },
+      "applies": { "it": "Chi è nella corsia chiusa deve spostarsi per tempo.", "fa": "کسی که در خط بسته است باید به موقع جابه‌جا شود.", "en": "Anyone in the closed lane must move over in time." },
+      "alt": { "it": "Pannello giallo con due frecce nere verso l'alto e, a destra, una corsia sbarrata da un segnale rosso.", "fa": "تابلوی زرد با دو فلش سیاه رو به بالا و در راست، خطی که با تابلوی قرمز بسته شده است.", "en": "Yellow panel with two black arrows pointing up and, on the right, a lane blocked by a red sign." }
+    },
+    {
+      "id": "cant-uso-corsie", "img": "img/patente/cant-uso-corsie.svg", "category": "segnali di cantiere", "season": 10,
+      "name": { "it": "Uso delle corsie disponibili", "fa": "استفاده از خط‌های موجود", "en": "Use of available lanes" },
+      "meaning": { "it": "Mostra come le corsie si spostano o si restringono nel tratto del cantiere.", "fa": "نشان می‌دهد خط‌ها در محدوده کارگاه چگونه جابه‌جا یا باریک می‌شوند.", "en": "It shows how the lanes shift or narrow through the works." },
+      "applies": { "it": "Bisogna seguire le frecce e le strisce gialle.", "fa": "باید فلش‌ها و خط‌های زرد را دنبال کرد.", "en": "Follow the arrows and the yellow lines." },
+      "alt": { "it": "Pannello giallo con due frecce nere che piegano verso sinistra e poi proseguono diritte.", "fa": "تابلوی زرد با دو فلش سیاه که به چپ خم می‌شوند و سپس مستقیم ادامه می‌دهند.", "en": "Yellow panel with two black arrows that bend to the left and then carry on straight." }
+    },
+    {
+      "id": "cant-cantiere-mobile", "img": "img/patente/cant-cantiere-mobile.svg", "category": "segnali di cantiere", "season": 10,
+      "name": { "it": "Preavviso di cantiere mobile", "fa": "پیش‌آگاهی کارگاه متحرک", "en": "Mobile works ahead" },
+      "meaning": { "it": "Avverte che più avanti ci sono veicoli che lavorano in movimento lento sulla strada.", "fa": "هشدار می‌دهد که جلوتر وسایلی هستند که آهسته در حال حرکت روی جاده کار می‌کنند.", "en": "It warns that vehicles are working ahead while moving slowly on the road." },
+      "applies": { "it": "La freccia indica da che parte sorpassarli.", "fa": "فلش نشان می‌دهد از کدام طرف از آن‌ها سبقت بگیرید.", "en": "The arrow shows which side to pass them on." },
+      "alt": { "it": "Pannello giallo con il triangolo dei lavori in alto e sotto una freccia obliqua verso sinistra, con due luci gialle lampeggianti.", "fa": "تابلوی زرد با مثلث کارگاه در بالا و زیر آن یک فلش مورب به چپ، با دو چراغ زرد چشمک‌زن.", "en": "Yellow panel with the roadworks triangle at the top and below it a slanting arrow to the left, with two flashing yellow lights." }
+    },
+    {
+      "id": "cant-pannello-veicoli", "img": "img/patente/cant-pannello-veicoli.svg", "category": "segnali di cantiere", "season": 10,
+      "name": { "it": "Pannello sui veicoli per lavori stradali", "fa": "تابلوی نصب‌شده روی وسایل راهسازی", "en": "Panel on road works vehicles" },
+      "meaning": { "it": "Montato sul retro dei veicoli che lavorano, indica il lato da cui si può passare.", "fa": "پشت وسایلی که کار می‌کنند نصب می‌شود و طرفی را که می‌توان از آن عبور کرد نشان می‌دهد.", "en": "Fitted on the back of working vehicles, it shows the side on which you may pass." },
+      "applies": { "it": "Ha strisce bianche e rosse e luci lampeggianti.", "fa": "نوارهای سفید و قرمز و چراغ‌های چشمک‌زن دارد.", "en": "It has red and white stripes and flashing lights." },
+      "alt": { "it": "Pannello a strisce oblique bianche e rosse con al centro un riquadro blu con una freccia bianca verso sinistra in basso, e due luci arancioni in alto.", "fa": "تابلو با نوارهای مورب سفید و قرمز که در وسطش یک کادر آبی با فلش سفید رو به پایین چپ است، و دو چراغ نارنجی در بالا.", "en": "Panel with slanting red and white stripes and, in the middle, a blue disc with a white arrow pointing down-left, plus two orange lights at the top." }
     }
   ]
 }

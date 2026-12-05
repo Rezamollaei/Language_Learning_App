@@ -249,7 +249,11 @@
     "fa": "علائم تکمیلی، موقت و کارگاهی",
     "en": "Additional, temporary and roadworks signs"
    },
-   "lessons": [],
+   "lessons": [
+    "s10-l01",
+    "s10-l02",
+    "s10-l03"
+   ],
    "test": {
     "questions": 20,
     "seconds": 900,

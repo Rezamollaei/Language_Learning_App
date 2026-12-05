@@ -1,0 +1,542 @@
+{
+ "topic": 9,
+ "questions": [
+  {
+   "id": "s10-001",
+   "topic": 9,
+   "season": 10,
+   "lesson": "s10-l01",
+   "answer": true,
+   "it": "I segnali complementari aiutano a vedere l'andamento della strada e gli ostacoli.",
+   "fa": "علائم تکمیلی به دیدن مسیر جاده و موانع کمک می‌کنند.",
+   "en": "Complementary signs help you see the course of the road and obstacles.",
+   "why": {
+    "it": "Soprattutto di notte e con la nebbia.",
+    "fa": "به‌ویژه در شب و مه.",
+    "en": "Especially at night and in fog."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s10-002",
+   "topic": 9,
+   "season": 10,
+   "lesson": "s10-l01",
+   "answer": false,
+   "it": "Il numero del tornante indica la velocità consigliata in quel tornante.",
+   "fa": "شماره پیچ تند سرعت پیشنهادی در آن پیچ را نشان می‌دهد.",
+   "en": "The hairpin number shows the advised speed on that hairpin.",
+   "why": {
+    "it": "È solo il numero progressivo del tornante.",
+    "fa": "فقط شماره ترتیبی پیچ است.",
+    "en": "It is just the hairpin's sequence number."
+   },
+   "fig": "comp-numero-tornante",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s10-003",
+   "topic": 9,
+   "season": 10,
+   "lesson": "s10-l01",
+   "answer": true,
+   "it": "I delineatori normali di margine indicano il bordo della carreggiata.",
+   "fa": "نشانگرهای معمولی لبه جاده لبه سواره‌رو را نشان می‌دهند.",
+   "en": "Normal edge delineators show the edge of the carriageway.",
+   "why": {
+    "it": "Hanno un catadiottro che riflette la luce dei fari.",
+    "fa": "بازتابنده‌ای دارند که نور چراغ‌ها را بازمی‌تاباند.",
+    "en": "They have a reflector that reflects the headlights."
+   },
+   "fig": "comp-delineatori-doppio-senso",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s10-004",
+   "topic": 9,
+   "season": 10,
+   "lesson": "s10-l01",
+   "answer": false,
+   "it": "Sulle strade a doppio senso i delineatori di destra hanno il catadiottro bianco.",
+   "fa": "در جاده‌های دوطرفه نشانگرهای سمت راست بازتابنده سفید دارند.",
+   "en": "On two-way roads the right-hand delineators have a white reflector.",
+   "why": {
+    "it": "A destra il catadiottro è rosso.",
+    "fa": "در راست بازتابنده قرمز است.",
+    "en": "On the right the reflector is red."
+   },
+   "fig": "comp-delineatori-doppio-senso",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s10-005",
+   "topic": 9,
+   "season": 10,
+   "lesson": "s10-l01",
+   "answer": true,
+   "it": "Sulle strade a senso unico i delineatori possono essere su entrambi i lati.",
+   "fa": "در جاده‌های یک‌طرفه نشانگرها ممکن است در هر دو طرف باشند.",
+   "en": "On one-way roads the delineators can be on both sides.",
+   "why": {
+    "it": "A sinistra con catadiottro bianco.",
+    "fa": "در چپ با بازتابنده سفید.",
+    "en": "On the left with a white reflector."
+   },
+   "fig": "comp-delineatori-senso-unico",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s10-006",
+   "topic": 9,
+   "season": 10,
+   "lesson": "s10-l01",
+   "answer": false,
+   "it": "I delineatori di margine indicano dove è consentita la sosta.",
+   "fa": "نشانگرهای لبه جاده جای مجاز پارک را نشان می‌دهند.",
+   "en": "Edge delineators show where parking is allowed.",
+   "why": {
+    "it": "Indicano il bordo della carreggiata.",
+    "fa": "لبه سواره‌رو را نشان می‌دهند.",
+    "en": "They show the edge of the carriageway."
+   },
+   "fig": "comp-delineatori-doppio-senso",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s10-007",
+   "topic": 9,
+   "season": 10,
+   "lesson": "s10-l01",
+   "answer": true,
+   "it": "I delineatori per strade di montagna restano visibili anche quando la neve copre il margine.",
+   "fa": "نشانگرهای جاده کوهستانی حتی وقتی برف لبه را پوشانده دیده می‌شوند.",
+   "en": "Mountain road delineators stay visible even when snow covers the edge.",
+   "why": {
+    "it": "Sono paletti alti.",
+    "fa": "میله‌های بلندی هستند.",
+    "en": "They are tall poles."
+   },
+   "fig": "comp-delineatori-montagna",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s10-008",
+   "topic": 9,
+   "season": 10,
+   "lesson": "s10-l01",
+   "answer": true,
+   "it": "Il delineatore di curva si trova sul lato esterno della curva.",
+   "fa": "نشانگر پیچ در سمت بیرونی پیچ قرار دارد.",
+   "en": "The bend delineator is on the outside of the bend.",
+   "why": {
+    "it": "Di fronte a chi arriva.",
+    "fa": "روبه‌روی کسی که می‌آید.",
+    "en": "Facing approaching drivers."
+   },
+   "fig": "comp-delineatore-curva",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s10-009",
+   "topic": 9,
+   "season": 10,
+   "lesson": "s10-l01",
+   "answer": false,
+   "it": "Le punte di freccia del delineatore di curva indicano la direzione opposta alla curva.",
+   "fa": "نوک فلش‌های نشانگر پیچ جهت مخالف پیچ را نشان می‌دهند.",
+   "en": "The arrowheads of the bend delineator point the opposite way to the bend.",
+   "why": {
+    "it": "Indicano il verso della curva.",
+    "fa": "جهت پیچ را نشان می‌دهند.",
+    "en": "They show the direction of the bend."
+   },
+   "fig": "comp-delineatore-curva",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s10-010",
+   "topic": 9,
+   "season": 10,
+   "lesson": "s10-l02",
+   "answer": true,
+   "it": "Il delineatore modulare di curva è formato da più pannelli posti lungo la curva.",
+   "fa": "نشانگر پیمانه‌ای پیچ از چند تابلو در طول پیچ تشکیل شده است.",
+   "en": "The modular bend delineator is made of several panels along the bend.",
+   "why": {
+    "it": "Ognuno ha una punta di freccia.",
+    "fa": "هر کدام یک نوک فلش دارد.",
+    "en": "Each has one arrowhead."
+   },
+   "fig": "comp-delineatore-modulare",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s10-011",
+   "topic": 9,
+   "season": 10,
+   "lesson": "s10-l02",
+   "answer": true,
+   "it": "Il delineatore per intersezione a T indica che si deve svoltare a destra o a sinistra.",
+   "fa": "نشانگر تقاطع T نشان می‌دهد باید به راست یا چپ پیچید.",
+   "en": "The T-junction delineator shows that you must turn right or left.",
+   "why": {
+    "it": "Non si può andare diritto.",
+    "fa": "نمی‌توان مستقیم رفت.",
+    "en": "You cannot go straight on."
+   },
+   "fig": "comp-delineatore-t",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s10-012",
+   "topic": 9,
+   "season": 10,
+   "lesson": "s10-l02",
+   "answer": false,
+   "it": "Il delineatore per intersezione a T permette di proseguire diritto.",
+   "fa": "نشانگر تقاطع T اجازه ادامه مستقیم را می‌دهد.",
+   "en": "The T-junction delineator lets you go straight on.",
+   "why": {
+    "it": "La strada finisce: si svolta.",
+    "fa": "جاده تمام می‌شود: باید پیچید.",
+    "en": "The road ends: you turn."
+   },
+   "fig": "comp-delineatore-t",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s10-013",
+   "topic": 9,
+   "season": 10,
+   "lesson": "s10-l02",
+   "answer": true,
+   "it": "Il delineatore di ostacolo indica da quale lato si può passare.",
+   "fa": "نشانگر مانع نشان می‌دهد از کدام طرف می‌توان عبور کرد.",
+   "en": "The obstacle delineator shows on which side you may pass.",
+   "why": {
+    "it": "Si mette su isole di traffico o ostacoli.",
+    "fa": "روی جزیره ترافیکی یا مانع نصب می‌شود.",
+    "en": "It is placed on traffic islands or obstacles."
+   },
+   "fig": "comp-delineatore-ostacolo",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s10-014",
+   "topic": 9,
+   "season": 10,
+   "lesson": "s10-l02",
+   "answer": true,
+   "it": "I segnali di cantiere hanno il fondo giallo.",
+   "fa": "تابلوهای کارگاه زمینه زرد دارند.",
+   "en": "Roadworks signs have a yellow background.",
+   "why": {
+    "it": "Sono temporanei.",
+    "fa": "موقت هستند.",
+    "en": "They are temporary."
+   },
+   "fig": "cant-lavori",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s10-015",
+   "topic": 9,
+   "season": 10,
+   "lesson": "s10-l02",
+   "answer": true,
+   "it": "La segnaletica di cantiere prevale su quella normale.",
+   "fa": "علائم کارگاه بر علائم معمولی مقدم است.",
+   "en": "Roadworks signs prevail over normal signs.",
+   "why": {
+    "it": "Le strisce gialle valgono al posto delle bianche.",
+    "fa": "خط‌های زرد به جای سفید معتبرند.",
+    "en": "Yellow lines apply instead of white ones."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s10-016",
+   "topic": 9,
+   "season": 10,
+   "lesson": "s10-l02",
+   "answer": false,
+   "it": "Se un segnale di cantiere contrasta con uno normale, vale quello normale.",
+   "fa": "اگر تابلوی کارگاه با تابلوی معمولی تناقض داشته باشد، تابلوی معمولی معتبر است.",
+   "en": "If a works sign conflicts with a normal sign, the normal one applies.",
+   "why": {
+    "it": "Vale quello di cantiere.",
+    "fa": "تابلوی کارگاه معتبر است.",
+    "en": "The works sign applies."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s10-017",
+   "topic": 9,
+   "season": 10,
+   "lesson": "s10-l02",
+   "answer": true,
+   "it": "Con il segnale lavori bisogna rallentare e fare attenzione agli operai.",
+   "fa": "با تابلوی کار در جاده باید سرعت را کم کرد و مراقب کارگران بود.",
+   "en": "With the roadworks sign you must slow down and watch for workers.",
+   "why": {
+    "it": "Ci possono essere anche mezzi e materiali.",
+    "fa": "ممکن است ماشین‌آلات و مصالح هم باشد.",
+    "en": "There may also be machines and materials."
+   },
+   "fig": "cant-lavori",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s10-018",
+   "topic": 9,
+   "season": 10,
+   "lesson": "s10-l02",
+   "answer": true,
+   "it": "Il preavviso di semaforo temporaneo annuncia spesso un tratto a senso unico alternato.",
+   "fa": "پیش‌آگاهی چراغ موقت اغلب یک بخش یک‌طرفه نوبتی را اعلام می‌کند.",
+   "en": "The temporary traffic light sign often announces an alternate one-way stretch.",
+   "why": {
+    "it": "Il semaforo va rispettato.",
+    "fa": "باید از چراغ پیروی کرد.",
+    "en": "The light must be obeyed."
+   },
+   "fig": "cant-semaforo-temporaneo",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s10-019",
+   "topic": 9,
+   "season": 10,
+   "lesson": "s10-l02",
+   "answer": false,
+   "it": "Il semaforo temporaneo di cantiere si può ignorare se non arriva nessuno.",
+   "fa": "اگر کسی نمی‌آید می‌توان چراغ موقت کارگاه را نادیده گرفت.",
+   "en": "The temporary works light may be ignored if nobody is coming.",
+   "why": {
+    "it": "Si rispetta come un semaforo normale.",
+    "fa": "مثل چراغ معمولی رعایت می‌شود.",
+    "en": "It is obeyed like a normal light."
+   },
+   "fig": "cant-semaforo-temporaneo",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s10-020",
+   "topic": 9,
+   "season": 10,
+   "lesson": "s10-l02",
+   "answer": true,
+   "it": "Le barriere a strisce bianche e rosse non si devono oltrepassare.",
+   "fa": "نباید از موانع راه‌راه سفید و قرمز عبور کرد.",
+   "en": "Barriers with red and white stripes must not be passed.",
+   "why": {
+    "it": "Chiudono la strada o il cantiere.",
+    "fa": "جاده یا کارگاه را می‌بندند.",
+    "en": "They close the road or the works."
+   },
+   "fig": "cant-barriera",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s10-021",
+   "topic": 9,
+   "season": 10,
+   "lesson": "s10-l03",
+   "answer": true,
+   "it": "I coni delimitano il cantiere o le corsie temporanee.",
+   "fa": "مخروط‌ها محدوده کارگاه یا خط‌های موقت را مشخص می‌کنند.",
+   "en": "Cones mark off the works or temporary lanes.",
+   "why": {
+    "it": "Non si passa tra un cono e l'altro.",
+    "fa": "از بین مخروط‌ها عبور نمی‌شود.",
+    "en": "Do not pass between cones."
+   },
+   "fig": "cant-cono",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s10-022",
+   "topic": 9,
+   "season": 10,
+   "lesson": "s10-l03",
+   "answer": false,
+   "it": "Tra un cono e l'altro si può passare se lo spazio è sufficiente.",
+   "fa": "اگر فضا کافی باشد می‌توان از بین مخروط‌ها عبور کرد.",
+   "en": "You may pass between cones if there is enough space.",
+   "why": {
+    "it": "Non si passa in mezzo.",
+    "fa": "از وسط عبور نمی‌شود.",
+    "en": "Do not pass between them."
+   },
+   "fig": "cant-cono",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s10-023",
+   "topic": 9,
+   "season": 10,
+   "lesson": "s10-l03",
+   "answer": true,
+   "it": "La direzione consigliata per autocarri è un consiglio e non un obbligo.",
+   "fa": "جهت پیشنهادی برای کامیون‌ها توصیه است نه الزام.",
+   "en": "The advised route for lorries is advice, not an obligation.",
+   "why": {
+    "it": "Per evitare il cantiere.",
+    "fa": "برای دوری از کارگاه.",
+    "en": "To avoid the works."
+   },
+   "fig": "cant-direzione-autocarri",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s10-024",
+   "topic": 9,
+   "season": 10,
+   "lesson": "s10-l03",
+   "answer": true,
+   "it": "La direzione obbligatoria per autotreni e autoarticolati obbliga quei veicoli a seguire la freccia.",
+   "fa": "جهت اجباری برای کامیون‌های تریلی‌دار آن وسایل را به رفتن طبق فلش ملزم می‌کند.",
+   "en": "The compulsory route for lorries with trailers requires those vehicles to follow the arrow.",
+   "why": {
+    "it": "Gli altri veicoli proseguono.",
+    "fa": "بقیه وسایل ادامه می‌دهند.",
+    "en": "Other vehicles carry on."
+   },
+   "fig": "cant-direzione-autotreni",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s10-025",
+   "topic": 9,
+   "season": 10,
+   "lesson": "s10-l03",
+   "answer": false,
+   "it": "Il preavviso di deviazione per veicoli oltre 7 t vale per tutti i veicoli.",
+   "fa": "پیش‌آگاهی انحراف برای وسایل بیش از ۷ تن برای همه وسایل است.",
+   "en": "The diversion sign for vehicles over 7 t applies to all vehicles.",
+   "why": {
+    "it": "Vale solo per i veicoli con massa superiore a 7 t.",
+    "fa": "فقط برای وسایل با جرم بیش از ۷ تن است.",
+    "en": "It applies only to vehicles over 7 t."
+   },
+   "fig": "cant-deviazione-7t",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s10-026",
+   "topic": 9,
+   "season": 10,
+   "lesson": "s10-l03",
+   "answer": true,
+   "it": "Con il segnale di corsia chiusa chi occupa quella corsia deve spostarsi per tempo.",
+   "fa": "با تابلوی خط بسته کسی که در آن خط است باید به موقع جابه‌جا شود.",
+   "en": "With the lane closed sign, anyone in that lane must move over in time.",
+   "why": {
+    "it": "La corsia più avanti è chiusa.",
+    "fa": "خط جلوتر بسته است.",
+    "en": "The lane ahead is closed."
+   },
+   "fig": "cant-corsia-chiusa",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s10-027",
+   "topic": 9,
+   "season": 10,
+   "lesson": "s10-l03",
+   "answer": false,
+   "it": "Nel cantiere, se ci sono strisce gialle e bianche, si seguono quelle bianche.",
+   "fa": "در کارگاه، اگر خط زرد و سفید هر دو باشد، از خط سفید پیروی می‌شود.",
+   "en": "At roadworks, if there are both yellow and white lines, you follow the white ones.",
+   "why": {
+    "it": "Le strisce gialle prevalgono.",
+    "fa": "خط‌های زرد مقدم‌اند.",
+    "en": "The yellow lines prevail."
+   },
+   "fig": "cant-uso-corsie",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s10-028",
+   "topic": 9,
+   "season": 10,
+   "lesson": "s10-l03",
+   "answer": true,
+   "it": "Il cantiere mobile è formato da veicoli che lavorano muovendosi lentamente.",
+   "fa": "کارگاه متحرک از وسایلی تشکیل شده که در حال حرکت آهسته کار می‌کنند.",
+   "en": "Mobile works are vehicles working while moving slowly.",
+   "why": {
+    "it": "Per esempio per dipingere le strisce.",
+    "fa": "مثلاً برای رنگ کردن خط‌ها.",
+    "en": "For example to paint lines."
+   },
+   "fig": "cant-cantiere-mobile",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s10-029",
+   "topic": 9,
+   "season": 10,
+   "lesson": "s10-l03",
+   "answer": false,
+   "it": "La freccia sul pannello dei veicoli per lavori indica la direzione in cui il veicolo sta per svoltare.",
+   "fa": "فلش روی تابلوی وسایل راهسازی جهتی را که وسیله می‌خواهد بپیچد نشان می‌دهد.",
+   "en": "The arrow on the works vehicle panel shows the direction the vehicle is about to turn.",
+   "why": {
+    "it": "Indica da che parte passare.",
+    "fa": "نشان می‌دهد از کدام طرف عبور کنید.",
+    "en": "It shows which side to pass on."
+   },
+   "fig": "cant-pannello-veicoli",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s10-030",
+   "topic": 9,
+   "season": 10,
+   "lesson": "s10-l03",
+   "answer": false,
+   "it": "Il pannello sui veicoli per lavori stradali ha strisce gialle e nere.",
+   "fa": "تابلوی روی وسایل راهسازی نوارهای زرد و سیاه دارد.",
+   "en": "The panel on road works vehicles has yellow and black stripes.",
+   "why": {
+    "it": "Ha strisce bianche e rosse.",
+    "fa": "نوارهای سفید و قرمز دارد.",
+    "en": "It has red and white stripes."
+   },
+   "fig": "cant-pannello-veicoli",
+   "source": "original",
+   "status": "active"
+  }
+ ]
+}

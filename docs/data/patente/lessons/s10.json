@@ -1,0 +1,90 @@
+{
+  "season": 10,
+  "lessons": [
+    {
+      "id": "s10-l01",
+      "sections": ["10.1", "10.2", "10.3", "10.4", "10.5", "10.6", "10.7"],
+      "minutes": 10,
+      "title": { "it": "Segnali complementari e delineatori", "fa": "علائم تکمیلی و نشانگرهای لبه جاده", "en": "Complementary signs and delineators" },
+      "blocks": [
+        { "type": "text", "it": "I segnali complementari aiutano a vedere il percorso della strada e gli ostacoli, soprattutto di notte, con la pioggia o con la nebbia. Sono, per esempio, i delineatori, i pannelli con punte di freccia e i segni sugli ostacoli.", "fa": "علائم تکمیلی به دیدن مسیر جاده و موانع کمک می‌کنند، به‌ویژه در شب، باران یا مه. نمونه آن‌ها نشانگرهای لبه جاده، تابلوهای نوک فلش‌دار و علامت‌های روی موانع هستند.", "en": "Complementary signs help you see the course of the road and obstacles, especially at night, in rain or in fog. They include delineators, arrowhead panels and markings on obstacles." },
+        { "type": "figure", "sign": "comp-numero-tornante" },
+        { "type": "text", "it": "Sulle strade di montagna i tornanti possono essere numerati: il numero aiuta a orientarsi e a dire dove ci si trova.", "fa": "در جاده‌های کوهستانی پیچ‌های تند ممکن است شماره داشته باشند: شماره به جهت‌یابی و گفتن محل کمک می‌کند.", "en": "On mountain roads the hairpins may be numbered: the number helps you find your way and say where you are." },
+        { "type": "figure", "sign": "comp-delineatori-doppio-senso" },
+        { "type": "text", "it": "I delineatori normali di margine sono paletti bianchi con una fascia nera e un catadiottro che riflette la luce dei fari. Mostrano dove finisce la carreggiata. Sulle strade a doppio senso stanno sul lato destro, con il catadiottro rosso.", "fa": "نشانگرهای معمولی لبه جاده میله‌های سفیدی با یک نوار سیاه و یک بازتابنده هستند که نور چراغ‌ها را بازمی‌تابانند. نشان می‌دهند سواره‌رو کجا تمام می‌شود. در جاده‌های دوطرفه در سمت راست با بازتابنده قرمز قرار دارند.", "en": "Normal edge delineators are white posts with a black band and a reflector that reflects headlights. They show where the carriageway ends. On two-way roads they are on the right with a red reflector." },
+        { "type": "figure", "sign": "comp-delineatori-senso-unico" },
+        { "type": "text", "it": "Sulle strade a senso unico i delineatori stanno su entrambi i lati: a destra con catadiottro rosso, a sinistra con catadiottro bianco.", "fa": "در جاده‌های یک‌طرفه نشانگرها در هر دو طرف هستند: در راست با بازتابنده قرمز، در چپ با بازتابنده سفید.", "en": "On one-way roads the delineators are on both sides: red reflectors on the right, white on the left." },
+        { "type": "note", "kind": "tip", "it": "Di notte: luci rosse a destra = il margine destro della tua strada.", "fa": "در شب: نورهای قرمز در راست = لبه راست جاده شما.", "en": "At night: red lights on the right = the right edge of your road." },
+        { "type": "figure", "sign": "comp-delineatori-galleria" },
+        { "type": "text", "it": "Nelle gallerie i delineatori sono fissati alle pareti e mostrano i bordi della carreggiata.", "fa": "در تونل‌ها نشانگرها به دیوارها نصب‌اند و لبه‌های سواره‌رو را نشان می‌دهند.", "en": "In tunnels the delineators are fixed to the walls and show the edges of the carriageway." },
+        { "type": "figure", "sign": "comp-delineatori-montagna" },
+        { "type": "text", "it": "Sulle strade di montagna si usano paletti alti che restano visibili anche quando la neve copre il margine.", "fa": "در جاده‌های کوهستانی از میله‌های بلندی استفاده می‌شود که حتی وقتی برف لبه را می‌پوشاند دیده می‌شوند.", "en": "On mountain roads tall poles are used that stay visible even when snow covers the edge." },
+        { "type": "figure", "sign": "comp-delineatore-curva" },
+        { "type": "text", "it": "Il delineatore di curva, strettoia o tornante è un pannello con punte di freccia che indicano il verso della curva. Si trova sul lato esterno, di fronte a chi arriva.", "fa": "نشانگر پیچ، تنگی جاده یا پیچ تند تابلویی با نوک فلش است که جهت پیچ را نشان می‌دهد. در سمت بیرونی و روبه‌روی کسی که می‌آید قرار دارد.", "en": "The bend, narrowing or hairpin delineator is a panel with arrowheads that show the direction of the bend. It is on the outside, facing approaching drivers." }
+      ],
+      "keyPoints": [
+        { "it": "I segnali complementari mostrano il percorso della strada e gli ostacoli.", "fa": "علائم تکمیلی مسیر جاده و موانع را نشان می‌دهند.", "en": "Complementary signs show the course of the road and obstacles." },
+        { "it": "Delineatori: paletti bianchi con fascia nera e catadiottro.", "fa": "نشانگرها: میله سفید با نوار سیاه و بازتابنده.", "en": "Delineators: white posts with a black band and reflector." },
+        { "it": "Catadiottro rosso a destra, bianco a sinistra.", "fa": "بازتابنده قرمز در راست، سفید در چپ.", "en": "Red reflector on the right, white on the left." },
+        { "it": "Punte di freccia = verso della curva.", "fa": "نوک فلش = جهت پیچ.", "en": "Arrowheads = direction of the bend." }
+      ]
+    },
+    {
+      "id": "s10-l02",
+      "sections": ["10.8", "10.9", "10.10", "10.11", "10.12", "10.13", "10.14"],
+      "minutes": 11,
+      "title": { "it": "Delineatori di curva, ostacoli e segnali di cantiere", "fa": "نشانگرهای پیچ، موانع و تابلوهای کارگاه", "en": "Bend and obstacle delineators, roadworks signs" },
+      "blocks": [
+        { "type": "figure", "sign": "comp-delineatore-modulare" },
+        { "type": "text", "it": "Il delineatore modulare di curva è formato da più pannelli, ognuno con una punta di freccia, messi uno dopo l'altro lungo la curva. Così se ne vede tutto l'andamento.", "fa": "نشانگر پیمانه‌ای پیچ از چند تابلو تشکیل شده که هر کدام یک نوک فلش دارد و پشت سر هم در طول پیچ نصب می‌شوند. این‌طور شکل کامل پیچ دیده می‌شود.", "en": "The modular bend delineator is made of several panels, each with one arrowhead, placed one after another along the bend. So you can see its whole course." },
+        { "type": "figure", "sign": "comp-delineatore-t" },
+        { "type": "text", "it": "Il delineatore per intersezione a T si trova di fronte alla fine della strada: le frecce verso sinistra e verso destra dicono che non si può andare diritto.", "fa": "نشانگر تقاطع T شکل روبه‌روی انتهای جاده قرار دارد: فلش‌های رو به چپ و راست می‌گویند نمی‌توان مستقیم رفت.", "en": "The T-junction delineator stands facing the end of the road: the arrows to the left and right say you cannot go straight on." },
+        { "type": "figure", "sign": "comp-delineatore-ostacolo" },
+        { "type": "text", "it": "Il delineatore di ostacolo si mette su un'isola di traffico o un altro ostacolo e indica da quale lato si può passare.", "fa": "نشانگر مانع روی جزیره ترافیکی یا مانع دیگر نصب می‌شود و نشان می‌دهد از کدام طرف می‌توان عبور کرد.", "en": "The obstacle delineator is placed on a traffic island or other obstacle and shows on which side you may pass." },
+        { "type": "text", "it": "La segnaletica temporanea e di cantiere ha il fondo giallo. Quando c'è, prevale sulla segnaletica normale: per esempio le strisce gialle valgono al posto di quelle bianche.", "fa": "علائم موقت و کارگاهی زمینه زرد دارند. وقتی باشند، بر علائم معمولی مقدم‌اند: مثلاً خط‌های زرد به جای خط‌های سفید معتبرند.", "en": "Temporary and roadworks signs have a yellow background. When present, they prevail over normal signs: for example yellow lines apply instead of white ones." },
+        { "type": "figure", "sign": "cant-lavori" },
+        { "type": "text", "it": "Il segnale lavori avverte di un cantiere: possono esserci operai, mezzi, materiali e fondo irregolare. Bisogna rallentare e seguire i segnali del cantiere.", "fa": "تابلوی کار در جاده هشدار یک کارگاه است: ممکن است کارگر، ماشین‌آلات، مصالح و سطح ناهموار باشد. باید سرعت را کم کرد و تابلوهای کارگاه را دنبال کرد.", "en": "The roadworks sign warns of a works site: there may be workers, machines, materials and an uneven surface. Slow down and follow the works signs." },
+        { "type": "figure", "sign": "cant-semaforo-temporaneo" },
+        { "type": "text", "it": "Il preavviso di semaforo temporaneo annuncia un semaforo di cantiere, di solito per il senso unico alternato. Va rispettato come un semaforo normale.", "fa": "پیش‌آگاهی چراغ موقت یک چراغ کارگاهی را اعلام می‌کند، معمولاً برای عبور یک‌طرفه نوبتی. باید مثل چراغ معمولی رعایت شود.", "en": "The temporary traffic light sign announces a works traffic light, usually for alternate one-way flow. Obey it like a normal light." },
+        { "type": "figure", "sign": "cant-barriera" },
+        { "type": "text", "it": "Le barriere a strisce bianche e rosse chiudono una strada o delimitano il cantiere: non si oltrepassano.", "fa": "موانع با نوارهای سفید و قرمز یک جاده را می‌بندند یا محدوده کارگاه را مشخص می‌کنند: نباید از آن‌ها عبور کرد.", "en": "Barriers with red and white stripes close a road or mark off the works: do not go past them." },
+        { "type": "note", "kind": "trap", "it": "Se un segnale giallo di cantiere contrasta con un segnale normale, vale quello giallo.", "fa": "اگر تابلوی زرد کارگاه با تابلوی معمولی تناقض داشته باشد، تابلوی زرد معتبر است.", "en": "If a yellow works sign conflicts with a normal sign, the yellow one applies." }
+      ],
+      "keyPoints": [
+        { "it": "Delineatore modulare: più pannelli lungo la curva.", "fa": "نشانگر پیمانه‌ای: چند تابلو در طول پیچ.", "en": "Modular delineator: several panels along the bend." },
+        { "it": "Delineatore a T: si svolta a destra o a sinistra.", "fa": "نشانگر T: به راست یا چپ می‌پیچید.", "en": "T delineator: turn right or left." },
+        { "it": "Segnali di cantiere gialli: prevalgono su quelli normali.", "fa": "تابلوهای زرد کارگاه: بر تابلوهای معمولی مقدم‌اند.", "en": "Yellow works signs: prevail over normal ones." },
+        { "it": "Barriere bianche e rosse: non si oltrepassano.", "fa": "موانع سفید و قرمز: عبور نکنید.", "en": "Red and white barriers: do not go past." }
+      ]
+    },
+    {
+      "id": "s10-l03",
+      "sections": ["10.15", "10.16", "10.17", "10.18", "10.19", "10.20", "10.21", "10.22", "10.23"],
+      "minutes": 12,
+      "title": { "it": "Coni, deviazioni, corsie chiuse e cantieri mobili", "fa": "مخروط‌ها، انحراف‌ها، خط‌های بسته و کارگاه متحرک", "en": "Cones, diversions, closed lanes and mobile works" },
+      "blocks": [
+        { "type": "figure", "sign": "cant-cono" },
+        { "type": "text", "it": "I coni a strisce bianche e rosse delimitano il cantiere o le corsie temporanee. Non si passa tra un cono e l'altro.", "fa": "مخروط‌های راه‌راه سفید و قرمز محدوده کارگاه یا خط‌های موقت را مشخص می‌کنند. نباید از بین مخروط‌ها عبور کرد.", "en": "Cones with red and white stripes mark off the works or temporary lanes. Do not drive between the cones." },
+        { "type": "figure", "sign": "cant-direzione-autocarri" },
+        { "type": "text", "it": "Nei cantieri alcuni pannelli gialli riguardano i veicoli pesanti: la direzione consigliata per autocarri è un consiglio; la direzione obbligatoria per autotreni e autoarticolati è un obbligo per quei veicoli.", "fa": "در کارگاه‌ها برخی تابلوهای زرد مربوط به وسایل سنگین‌اند: جهت پیشنهادی برای کامیون‌ها یک توصیه است؛ جهت اجباری برای کامیون‌های تریلی‌دار و نیم‌تریلی برای آن وسایل الزامی است.", "en": "At roadworks some yellow panels concern heavy vehicles: the advised route for lorries is advice; the compulsory route for lorries with trailers and articulated lorries is an obligation for those vehicles." },
+        { "type": "figure", "sign": "cant-direzione-autotreni" },
+        { "type": "figure", "sign": "cant-deviazione-7t" },
+        { "type": "text", "it": "Il preavviso di deviazione per veicoli di massa superiore a 7 t indica il percorso per i veicoli pesanti; i veicoli più leggeri proseguono. Il preavviso di deviazione temporanea mostra invece il percorso per tutti quando la strada è chiusa.", "fa": "پیش‌آگاهی انحراف برای وسایل با جرم بیش از ۷ تن مسیر وسایل سنگین را نشان می‌دهد؛ وسایل سبک‌تر ادامه می‌دهند. اما پیش‌آگاهی انحراف موقت مسیر همه را وقتی جاده بسته است نشان می‌دهد.", "en": "The diversion sign for vehicles with a mass over 7 t shows the route for heavy vehicles; lighter vehicles carry on. The temporary diversion sign instead shows the route for everyone when the road is closed." },
+        { "type": "figure", "sign": "ind-deviazione-temporanea" },
+        { "type": "figure", "sign": "cant-corsia-chiusa" },
+        { "type": "text", "it": "Il segnale di corsia chiusa indica quale corsia è chiusa più avanti: chi la occupa deve spostarsi per tempo. Il segnale di uso delle corsie disponibili mostra come le corsie si spostano nel cantiere.", "fa": "تابلوی خط بسته نشان می‌دهد کدام خط جلوتر بسته است: کسی که در آن است باید به موقع جابه‌جا شود. تابلوی استفاده از خط‌های موجود نشان می‌دهد خط‌ها در کارگاه چگونه جابه‌جا می‌شوند.", "en": "The lane closed sign shows which lane is closed ahead: anyone in it must move over in time. The available lanes sign shows how the lanes shift through the works." },
+        { "type": "figure", "sign": "cant-uso-corsie" },
+        { "type": "figure", "sign": "cant-cantiere-mobile" },
+        { "type": "text", "it": "Il cantiere mobile è formato da veicoli che lavorano muovendosi lentamente, per esempio per tagliare l'erba o dipingere le strisce. Un preavviso annuncia il cantiere; sul retro dei veicoli un pannello a strisce bianche e rosse con una freccia indica da che parte passare.", "fa": "کارگاه متحرک از وسایلی تشکیل شده که در حال حرکت آهسته کار می‌کنند، مثلاً برای چیدن چمن یا رنگ کردن خط‌ها. یک پیش‌آگاهی کارگاه را اعلام می‌کند؛ پشت وسایل یک تابلوی راه‌راه سفید و قرمز با فلش نشان می‌دهد از کدام طرف عبور کنید.", "en": "Mobile works are vehicles working while moving slowly, for example cutting grass or painting lines. An advance sign announces them; on the back of the vehicles a red and white striped panel with an arrow shows which side to pass." },
+        { "type": "figure", "sign": "cant-pannello-veicoli" },
+        { "type": "note", "kind": "tip", "it": "Vicino ai cantieri rallenta: gli operai lavorano a pochi metri dai veicoli.", "fa": "نزدیک کارگاه سرعت را کم کنید: کارگران در چند متری وسایل کار می‌کنند.", "en": "Slow down near roadworks: workers are a few metres from the traffic." }
+      ],
+      "keyPoints": [
+        { "it": "Coni: delimitano il cantiere, non si passa in mezzo.", "fa": "مخروط‌ها: محدوده کارگاه را مشخص می‌کنند، از بینشان عبور نکنید.", "en": "Cones: mark off the works, do not pass between them." },
+        { "it": "Deviazione oltre 7 t: solo per i veicoli pesanti.", "fa": "انحراف بیش از ۷ تن: فقط برای وسایل سنگین.", "en": "Diversion over 7 t: only for heavy vehicles." },
+        { "it": "Corsia chiusa: spostarsi per tempo.", "fa": "خط بسته: به موقع جابه‌جا شوید.", "en": "Lane closed: move over in time." },
+        { "it": "Cantiere mobile: la freccia sul veicolo indica il lato di passaggio.", "fa": "کارگاه متحرک: فلش روی وسیله طرف عبور را نشان می‌دهد.", "en": "Mobile works: the arrow on the vehicle shows the side to pass." }
+      ]
+    }
+  ]
+}
