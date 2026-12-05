@@ -1967,6 +1967,104 @@
       "meaning": { "it": "Guardare il telefono anche per due secondi significa percorrere decine di metri senza guardare la strada.", "fa": "نگاه کردن به تلفن حتی برای دو ثانیه یعنی ده‌ها متر بدون نگاه به جاده رانندگی کردن.", "en": "Looking at the phone even for two seconds means travelling tens of metres without watching the road." },
       "applies": { "it": "È vietato usare il telefono in mano mentre si guida; si può usare solo con vivavoce o auricolare.", "fa": "استفاده از تلفن در دست هنگام رانندگی ممنوع است؛ فقط با بلندگو یا هدفون می‌توان از آن استفاده کرد.", "en": "Using a hand-held phone while driving is forbidden; it may be used only hands-free or with an earpiece." },
       "alt": { "it": "Uno smartphone barrato in rosso e sotto la scritta 50 km/h = 28 m in 2 s.", "fa": "یک تلفن هوشمند با ضربدر قرمز و زیر آن نوشته ۵۰ کیلومتر = ۲۸ متر در ۲ ثانیه.", "en": "A smartphone crossed out in red and below it 50 km/h = 28 m in 2 s." }
+    },
+    {
+      "id": "fig-mano-destra", "img": "img/patente/fig-mano-destra.svg", "category": "figura", "season": 13,
+      "name": { "it": "Circolare sulla destra", "fa": "حرکت در سمت راست", "en": "Keeping to the right" },
+      "meaning": { "it": "Si circola sulla parte destra della carreggiata, vicino al margine destro.", "fa": "در بخش راست سواره‌رو و نزدیک لبه راست حرکت می‌شود.", "en": "You drive on the right-hand side of the carriageway, close to the right edge." },
+      "applies": { "it": "La parte sinistra serve a chi viene in senso opposto e, quando è libera, per sorpassare.", "fa": "بخش چپ برای کسانی است که از روبه‌رو می‌آیند و وقتی خالی است برای سبقت.", "en": "The left side is for oncoming traffic and, when clear, for overtaking." },
+      "alt": { "it": "Strada a doppio senso vista dall'alto: un'auto blu sale sul lato destro, un'auto rossa scende sul suo lato destro.", "fa": "جاده دوطرفه از بالا: خودروی آبی در سمت راست بالا می‌رود، خودروی قرمز در سمت راست خودش پایین می‌آید.", "en": "Two-way road seen from above: a blue car goes up on the right, a red car comes down on its own right." }
+    },
+    {
+      "id": "fig-tre-corsie-doppio-senso", "img": "img/patente/fig-tre-corsie-doppio-senso.svg", "category": "figura", "season": 13,
+      "name": { "it": "Strada a tre corsie, doppio senso", "fa": "جاده سه‌خطه دوطرفه", "en": "Three-lane two-way road" },
+      "meaning": { "it": "La corsia centrale serve solo per sorpassare o per svoltare a sinistra, in entrambi i sensi.", "fa": "خط وسط فقط برای سبقت یا گردش به چپ، در هر دو جهت، است.", "en": "The centre lane is only for overtaking or turning left, in both directions." },
+      "applies": { "it": "La corsia di sinistra, rispetto al proprio senso, è riservata a chi viene di fronte.", "fa": "خط سمت چپ، نسبت به جهت شما، مخصوص کسانی است که از روبه‌رو می‌آیند.", "en": "The left lane, relative to your direction, belongs to oncoming traffic." },
+      "alt": { "it": "Tre corsie: a destra un'auto che sale, a sinistra una che scende, al centro un'auto che sorpassa con una freccia.", "fa": "سه خط: در راست خودرویی که بالا می‌رود، در چپ خودرویی که پایین می‌آید، در وسط خودرویی که با فلش سبقت می‌گیرد.", "en": "Three lanes: on the right a car going up, on the left one coming down, in the centre a car overtaking with an arrow." }
+    },
+    {
+      "id": "fig-file-parallele", "img": "img/patente/fig-file-parallele.svg", "category": "figura", "season": 13,
+      "name": { "it": "Marcia per file parallele", "fa": "حرکت در صف‌های موازی", "en": "Driving in parallel queues" },
+      "meaning": { "it": "Con traffico intenso, sulle strade a più corsie per senso, i veicoli formano file parallele.", "fa": "با ترافیک سنگین، در جاده‌های چندخطه در هر جهت، وسایل صف‌های موازی تشکیل می‌دهند.", "en": "In heavy traffic, on roads with several lanes per direction, vehicles form parallel queues." },
+      "applies": { "it": "Se una fila va più veloce dell'altra, anche a destra, non è sorpasso; si resta nella propria fila.", "fa": "اگر یک صف سریع‌تر از دیگری برود، حتی در راست، سبقت حساب نمی‌شود؛ در صف خودتان می‌مانید.", "en": "If one queue moves faster than the other, even on the right, it is not overtaking; stay in your own queue." },
+      "alt": { "it": "Due file di auto sulle corsie dello stesso senso; la fila di destra ha una freccia più lunga.", "fa": "دو صف خودرو در خط‌های یک جهت؛ صف راست فلش بلندتری دارد.", "en": "Two queues of cars in lanes of the same direction; the right queue has a longer arrow." }
+    },
+    {
+      "id": "fig-cambio-corsia", "img": "img/patente/fig-cambio-corsia.svg", "category": "figura", "season": 13,
+      "name": { "it": "Cambio di corsia", "fa": "تغییر خط", "en": "Changing lanes" },
+      "meaning": { "it": "Prima di cambiare corsia si guarda negli specchi, si mette la freccia e si controlla l'angolo cieco.", "fa": "قبل از تغییر خط به آینه‌ها نگاه کنید، راهنما بزنید و نقطه کور را بررسی کنید.", "en": "Before changing lanes check the mirrors, signal and check the blind spot." },
+      "applies": { "it": "Non si oltrepassa una striscia continua; vicino agli incroci la corsia si sceglie per tempo.", "fa": "از خط ممتد عبور نمی‌کنید؛ نزدیک تقاطع خط را به موقع انتخاب کنید.", "en": "Do not cross a continuous line; near junctions choose your lane in good time." },
+      "alt": { "it": "Auto che passa dalla corsia di destra a quella di sinistra con la freccia accesa, mentre un'altra auto arriva dietro.", "fa": "خودرویی با راهنمای روشن از خط راست به خط چپ می‌رود، در حالی که خودروی دیگری از پشت می‌آید.", "en": "Car moving from the right lane to the left lane with its indicator on, while another car comes up behind." }
+    },
+    {
+      "id": "fig-svolta-destra", "img": "img/patente/fig-svolta-destra.svg", "category": "figura", "season": 13,
+      "name": { "it": "Svolta a destra", "fa": "گردش به راست", "en": "Turning right" },
+      "meaning": { "it": "Per svoltare a destra si tiene il margine destro e si fa una curva stretta.", "fa": "برای گردش به راست کنار لبه راست می‌مانید و گردش تنگ انجام می‌دهید.", "en": "To turn right keep to the right edge and make a tight turn." },
+      "applies": { "it": "Si dà precedenza a pedoni e ciclisti che attraversano o procedono a destra.", "fa": "به عابران و دوچرخه‌سوارانی که عبور می‌کنند یا در راست حرکت می‌کنند حق تقدم بدهید.", "en": "Give way to pedestrians and cyclists crossing or riding on your right." },
+      "alt": { "it": "Incrocio visto dall'alto: un'auto da sud vicina al margine destro svolta stretta verso est.", "fa": "تقاطع از بالا: خودرویی از جنوب نزدیک لبه راست، تنگ به سمت شرق می‌پیچد.", "en": "Junction seen from above: a car from the south close to the right edge turns tightly to the east." }
+    },
+    {
+      "id": "fig-svolta-sinistra", "img": "img/patente/fig-svolta-sinistra.svg", "category": "figura", "season": 13,
+      "name": { "it": "Svolta a sinistra in un incrocio senza rotatoria", "fa": "گردش به چپ در تقاطع بدون علامت میدان", "en": "Left turn at a junction without a roundabout sign" },
+      "meaning": { "it": "Ci si porta vicino al centro della strada e si svolta lasciando il centro dell'incrocio alla propria destra.", "fa": "به وسط جاده نزدیک می‌شوید و طوری می‌پیچید که مرکز تقاطع در سمت راست شما بماند.", "en": "Move close to the centre of the road and turn keeping the centre of the junction on your right." },
+      "applies": { "it": "Si dà la precedenza ai veicoli che arrivano di fronte e vanno diritto o a destra.", "fa": "به وسایلی که از روبه‌رو می‌آیند و مستقیم یا به راست می‌روند حق تقدم بدهید.", "en": "Give way to oncoming vehicles going straight on or turning right." },
+      "alt": { "it": "Incrocio visto dall'alto: un'auto da sud, vicina alla mezzeria, svolta a sinistra passando prima del centro, segnato da un punto.", "fa": "تقاطع از بالا: خودرویی از جنوب، نزدیک خط وسط، قبل از مرکز (که با یک نقطه مشخص شده) به چپ می‌پیچد.", "en": "Junction seen from above: a car from the south, close to the centre line, turns left passing before the centre, marked with a dot." }
+    },
+    {
+      "id": "fig-svolta-sinistra-rotatoria", "img": "img/patente/fig-svolta-sinistra-rotatoria.svg", "category": "figura", "season": 13,
+      "name": { "it": "Svolta a sinistra con segnale di rotatoria", "fa": "گردش به چپ با تابلوی میدان", "en": "Left turn with a roundabout sign" },
+      "meaning": { "it": "Se all'incrocio c'è il segnale di rotatoria, per svoltare a sinistra si gira intorno al centro dell'incrocio.", "fa": "اگر در تقاطع تابلوی میدان باشد، برای گردش به چپ دور مرکز تقاطع می‌چرخید.", "en": "If the junction has a roundabout sign, to turn left you go round the centre of the junction." },
+      "applies": { "it": "Il centro resta alla propria sinistra.", "fa": "مرکز در سمت چپ شما می‌ماند.", "en": "The centre stays on your left." },
+      "alt": { "it": "Incrocio visto dall'alto con un segnale blu di rotatoria: l'auto da sud gira intorno al centro e esce verso ovest.", "fa": "تقاطع از بالا با تابلوی آبی میدان: خودرو از جنوب دور مرکز می‌چرخد و به غرب خارج می‌شود.", "en": "Junction seen from above with a blue roundabout sign: the car from the south goes round the centre and leaves to the west." }
+    },
+    {
+      "id": "fig-immissione", "img": "img/patente/fig-immissione.svg", "category": "figura", "season": 13,
+      "name": { "it": "Immissione nel flusso della circolazione", "fa": "ورود به جریان ترافیک", "en": "Joining the flow of traffic" },
+      "meaning": { "it": "Chi parte dal margine o esce da un parcheggio deve dare la precedenza ai veicoli in marcia.", "fa": "کسی که از کنار جاده حرکت می‌کند یا از پارکینگ خارج می‌شود باید به وسایل در حال حرکت حق تقدم بدهد.", "en": "Anyone moving off from the side or leaving a parking space must give way to moving traffic." },
+      "applies": { "it": "Si segnala con la freccia e si parte solo quando c'è spazio sufficiente.", "fa": "با راهنما علامت بدهید و فقط وقتی فضای کافی هست حرکت کنید.", "en": "Signal with the indicator and move off only when there is enough space." },
+      "alt": { "it": "Auto ferma sul margine destro con la freccia sinistra accesa, che aspetta il passaggio di un'auto che arriva da dietro.", "fa": "خودروی ایستاده در لبه راست با راهنمای چپ روشن که منتظر عبور خودرویی است که از پشت می‌آید.", "en": "Car parked at the right edge with its left indicator on, waiting for a car coming from behind to pass." }
+    },
+    {
+      "id": "fig-rotatoria-circolazione", "img": "img/patente/fig-rotatoria-circolazione.svg", "category": "figura", "season": 13,
+      "name": { "it": "Circolare in rotatoria", "fa": "حرکت در میدان", "en": "Driving round a roundabout" },
+      "meaning": { "it": "Nella rotatoria si gira in senso antiorario; di solito chi entra dà precedenza a chi circola nell'anello.", "fa": "در میدان خلاف جهت عقربه‌های ساعت می‌چرخید؛ معمولاً کسی که وارد می‌شود به کسی که در حلقه است حق تقدم می‌دهد.", "en": "In a roundabout you go anticlockwise; usually those entering give way to those already on the ring." },
+      "applies": { "it": "Si mette la freccia a destra prima di uscire.", "fa": "قبل از خروج راهنمای راست را می‌زنید.", "en": "Signal right before leaving." },
+      "alt": { "it": "Rotatoria vista dall'alto con un'isola verde al centro; un'auto aspetta all'ingresso dietro un triangolo di dare precedenza mentre un'altra gira nell'anello.", "fa": "میدان از بالا با جزیره سبز در وسط؛ یک خودرو در ورودی پشت مثلث حق تقدم منتظر است در حالی که دیگری در حلقه می‌چرخد.", "en": "Roundabout seen from above with a green island; a car waits at the entry behind a give-way triangle while another goes round the ring." }
+    },
+    {
+      "id": "fig-strada-pendenza", "img": "img/patente/fig-strada-pendenza.svg", "category": "figura", "season": 13,
+      "name": { "it": "Strada stretta in forte pendenza", "fa": "جاده باریک با شیب تند", "en": "Narrow steep road" },
+      "meaning": { "it": "Se due veicoli non possono incrociarsi, chi scende deve fermarsi e dare la precedenza a chi sale.", "fa": "اگر دو وسیله نتوانند از کنار هم بگذرند، کسی که پایین می‌آید باید بایستد و به کسی که بالا می‌رود حق تقدم بدهد.", "en": "If two vehicles cannot pass each other, the one going downhill must stop and give way to the one going uphill." },
+      "applies": { "it": "Se serve, chi è più vicino a una piazzola la usa per lasciar passare l'altro.", "fa": "در صورت نیاز، کسی که به محل توقف کناری نزدیک‌تر است از آن برای دادن راه به دیگری استفاده می‌کند.", "en": "If needed, whoever is nearer a passing place uses it to let the other through." },
+      "alt": { "it": "Strada stretta in salita vista di lato: un'auto rossa in discesa ferma, un'auto blu in salita che passa.", "fa": "جاده باریک سربالایی از پهلو: خودروی قرمز در سرازیری ایستاده، خودروی آبی در سربالایی عبور می‌کند.", "en": "Narrow uphill road seen from the side: a red car going downhill has stopped, a blue car going uphill passes." }
+    },
+    {
+      "id": "fig-abbaglianti-incrocio", "img": "img/patente/fig-abbaglianti-incrocio.svg", "category": "figura", "season": 13,
+      "name": { "it": "Abbagliati di notte da chi viene di fronte", "fa": "خیره شدن از نور بالای خودروی روبه‌رو در شب", "en": "Dazzled at night by oncoming headlights" },
+      "meaning": { "it": "Non si guardano i fari: si guarda il margine destro della strada e si rallenta.", "fa": "به چراغ‌ها نگاه نمی‌کنید: به لبه راست جاده نگاه کنید و سرعت را کم کنید.", "en": "Do not look at the headlights: look at the right edge of the road and slow down." },
+      "applies": { "it": "Non si risponde accendendo gli abbaglianti.", "fa": "با روشن کردن نور بالا پاسخ نمی‌دهید.", "en": "Do not retaliate by switching on your high beams." },
+      "alt": { "it": "Strada di notte: un'auto di fronte con fasci di luce forti; una freccia indica di guardare verso il margine destro.", "fa": "جاده در شب: خودروی روبه‌رو با پرتوهای نور قوی؛ یک فلش نشان می‌دهد به لبه راست نگاه کنید.", "en": "Road at night: an oncoming car with strong light beams; an arrow shows to look at the right edge." }
+    },
+    {
+      "id": "fig-polizia-sirena", "img": "img/patente/fig-polizia-sirena.svg", "category": "figura", "season": 13,
+      "name": { "it": "Veicolo di soccorso o polizia con sirena", "fa": "خودروی امداد یا پلیس با آژیر", "en": "Emergency or police vehicle with siren" },
+      "meaning": { "it": "Ai veicoli con lampeggiante blu e sirena accesi bisogna lasciare libero il passo.", "fa": "به خودروهایی که چراغ گردان آبی و آژیر روشن دارند باید راه داد.", "en": "Vehicles with blue flashing lights and siren on must be given way." },
+      "applies": { "it": "Ci si sposta a destra e, se necessario, ci si ferma.", "fa": "به راست بروید و در صورت لزوم بایستید.", "en": "Move to the right and stop if necessary." },
+      "alt": { "it": "Strada vista dall'alto: un'auto si sposta sul margine destro mentre arriva da dietro un veicolo con luce blu.", "fa": "جاده از بالا: یک خودرو به لبه راست می‌رود در حالی که وسیله‌ای با چراغ آبی از پشت می‌آید.", "en": "Road seen from above: a car moves to the right edge while a vehicle with a blue light comes up behind." }
+    },
+    {
+      "id": "fig-angolo-cieco", "img": "img/patente/fig-angolo-cieco.svg", "category": "figura", "season": 13,
+      "name": { "it": "Specchi retrovisori e angolo cieco", "fa": "آینه‌ها و نقطه کور", "en": "Mirrors and the blind spot" },
+      "meaning": { "it": "Gli specchi non mostrano tutto: c'è una zona, l'angolo cieco, che si vede solo girando la testa.", "fa": "آینه‌ها همه چیز را نشان نمی‌دهند: منطقه‌ای به نام نقطه کور هست که فقط با چرخاندن سر دیده می‌شود.", "en": "Mirrors do not show everything: there is an area, the blind spot, that you only see by turning your head." },
+      "applies": { "it": "Prima di cambiare corsia o partire si controlla anche l'angolo cieco.", "fa": "قبل از تغییر خط یا حرکت، نقطه کور را هم بررسی کنید.", "en": "Before changing lanes or moving off, also check the blind spot." },
+      "alt": { "it": "Auto vista dall'alto con i campi visivi degli specchi in azzurro e, accanto, una zona gialla non coperta dove c'è una moto.", "fa": "خودرو از بالا با میدان دید آینه‌ها به رنگ آبی روشن و در کنار آن منطقه زرد پوشش‌داده‌نشده‌ای که یک موتور در آن است.", "en": "Car seen from above with the mirror views in light blue and, beside it, an uncovered yellow zone with a motorcycle in it." }
+    },
+    {
+      "id": "fig-retromarcia", "img": "img/patente/fig-retromarcia.svg", "category": "figura", "season": 13,
+      "name": { "it": "Retromarcia", "fa": "دنده عقب", "en": "Reversing" },
+      "meaning": { "it": "La retromarcia si fa per brevi tratti, lentamente, dando la precedenza a tutti.", "fa": "دنده عقب برای مسافت کوتاه، آهسته و با حق تقدم دادن به همه انجام می‌شود.", "en": "Reverse only for short distances, slowly, giving way to everyone." },
+      "applies": { "it": "È vietata in autostrada, nelle gallerie e negli incroci.", "fa": "در آزادراه، تونل و تقاطع ممنوع است.", "en": "It is forbidden on motorways, in tunnels and at junctions." },
+      "alt": { "it": "Auto vista dall'alto che arretra con una freccia verso il basso; dietro, un pedone e una zona gialla da controllare.", "fa": "خودرو از بالا که با فلشی رو به پایین عقب می‌رود؛ پشت آن یک عابر و منطقه زردی که باید بررسی شود.", "en": "Car seen from above reversing with a downward arrow; behind it a pedestrian and a yellow zone to check." }
     }
   ]
 }

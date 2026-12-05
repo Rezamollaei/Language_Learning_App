@@ -314,7 +314,19 @@
     "fa": "قوانین تردد وسایل نقلیه",
     "en": "Rules for vehicle traffic"
    },
-   "lessons": [],
+   "lessons": [
+    "s13-l01",
+    "s13-l02",
+    "s13-l03",
+    "s13-l04",
+    "s13-l05",
+    "s13-l06",
+    "s13-l07",
+    "s13-l08",
+    "s13-l09",
+    "s13-l10",
+    "s13-l11"
+   ],
    "test": {
     "questions": 20,
     "seconds": 900,

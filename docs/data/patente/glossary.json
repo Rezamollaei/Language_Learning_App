@@ -313,6 +313,20 @@
     { "id": "raddoppiare", "it": "raddoppia", "alt": ["raddoppiare"], "fa": "دو برابر شدن", "en": "to double", "lesson": "s12-l01" },
     { "id": "distrazione", "it": "distrazione", "fa": "حواس‌پرتی", "en": "distraction", "lesson": "s12-l02" },
     { "id": "vivavoce", "it": "vivavoce", "fa": "بلندگو (تلفن بدون دست)", "en": "hands-free (speaker)", "lesson": "s12-l02" },
-    { "id": "tamponare", "it": "tamponare", "alt": ["tamponamento"], "fa": "از پشت زدن (به خودرو)", "en": "to run into the back of", "lesson": "s12-l02" }
+    { "id": "tamponare", "it": "tamponare", "alt": ["tamponamento"], "fa": "از پشت زدن (به خودرو)", "en": "to run into the back of", "lesson": "s12-l02" },
+    { "id": "mano-destra", "it": "destra della carreggiata", "alt": ["parte destra"], "fa": "سمت راست سواره‌رو", "en": "right-hand side of the road", "lesson": "s13-l01" },
+    { "id": "corsia-centrale", "it": "corsia centrale", "fa": "خط وسط", "en": "centre lane", "lesson": "s13-l02" },
+    { "id": "corsia-marcia-normale", "it": "corsia di destra", "fa": "خط راست", "en": "right-hand lane", "lesson": "s13-l02" },
+    { "id": "carreggiate-separate", "it": "carreggiate separate", "fa": "سواره‌روهای جدا", "en": "separate carriageways", "lesson": "s13-l03" },
+    { "id": "cambio-corsia", "it": "cambiare corsia", "alt": ["cambio di corsia"], "fa": "تغییر خط", "en": "changing lanes", "lesson": "s13-l04" },
+    { "id": "angolo-cieco", "it": "angolo cieco", "fa": "نقطه کور", "en": "blind spot", "lesson": "s13-l04" },
+    { "id": "centro-incrocio", "it": "centro dell'incrocio", "fa": "مرکز تقاطع", "en": "centre of the junction", "lesson": "s13-l05" },
+    { "id": "immissione", "it": "immettersi", "alt": ["immissione"], "fa": "ورود (به جریان ترافیک)", "en": "joining (traffic)", "lesson": "s13-l06" },
+    { "id": "margine-carreggiata", "it": "margine destro", "fa": "لبه راست", "en": "right edge", "lesson": "s13-l06" },
+    { "id": "proprieta-privata", "it": "proprietà privata", "fa": "ملک خصوصی", "en": "private property", "lesson": "s13-l08" },
+    { "id": "corteo", "it": "corteo", "fa": "دسته راهپیمایی", "en": "procession", "lesson": "s13-l09" },
+    { "id": "sirena", "it": "sirena", "fa": "آژیر", "en": "siren", "lesson": "s13-l09" },
+    { "id": "precedenza-destra", "it": "precedenza a destra", "fa": "حق تقدم با راست", "en": "priority to the right", "lesson": "s13-l10" },
+    { "id": "specchio-retrovisore", "it": "specchi retrovisori", "alt": ["specchio retrovisore"], "fa": "آینه‌های عقب‌نما", "en": "rear-view mirrors", "lesson": "s13-l11" }
   ]
 }

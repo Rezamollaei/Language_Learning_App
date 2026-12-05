@@ -1,0 +1,226 @@
+{
+  "season": 13,
+  "lessons": [
+    {
+      "id": "s13-l01",
+      "sections": ["13.1"],
+      "minutes": 6,
+      "title": { "it": "Su una strada: circolare a destra", "fa": "در جاده: حرکت در سمت راست", "en": "On the road: keeping to the right" },
+      "blocks": [
+        { "type": "figure", "sign": "fig-mano-destra" },
+        { "type": "text", "it": "In Italia i veicoli circolano sulla parte destra della carreggiata, vicino al margine destro, anche quando la strada è libera. La parte sinistra serve a chi viene in senso opposto e si usa solo per sorpassare o per svoltare a sinistra, quando è libera e consentito.", "fa": "در ایتالیا وسایل نقلیه در بخش راست سواره‌رو و نزدیک لبه راست حرکت می‌کنند، حتی وقتی جاده خالی است. بخش چپ برای کسانی است که از روبه‌رو می‌آیند و فقط برای سبقت یا گردش به چپ، وقتی خالی و مجاز است، استفاده می‌شود.", "en": "In Italy vehicles drive on the right-hand side of the carriageway, close to the right edge, even when the road is clear. The left side is for oncoming traffic and is used only to overtake or turn left, when it is clear and allowed." },
+        { "type": "text", "it": "Bisogna stare vicini al margine destro soprattutto in curva, sui dossi, con poca visibilità e quando si incrocia un altro veicolo.", "fa": "به‌ویژه در پیچ، روی برآمدگی، با دید کم و هنگام عبور از کنار وسیله روبه‌رو باید نزدیک لبه راست ماند.", "en": "Keep close to the right edge especially on bends, on hill crests, with poor visibility and when meeting another vehicle." },
+        { "type": "note", "kind": "trap", "it": "Circolare sulla destra non vuol dire viaggiare sulla banchina: la banchina non fa parte della carreggiata.", "fa": "حرکت در سمت راست یعنی رانندگی روی شانه جاده نیست: شانه بخشی از سواره‌رو نیست.", "en": "Keeping right does not mean driving on the verge: the verge is not part of the carriageway." }
+      ],
+      "keyPoints": [
+        { "it": "Si circola sulla destra, vicino al margine destro.", "fa": "در سمت راست و نزدیک لبه راست حرکت می‌شود.", "en": "Drive on the right, close to the right edge." },
+        { "it": "La sinistra si usa solo per sorpassare o svoltare a sinistra.", "fa": "چپ فقط برای سبقت یا گردش به چپ است.", "en": "The left is only for overtaking or turning left." },
+        { "it": "Ancora più a destra in curva, sui dossi e con poca visibilità.", "fa": "در پیچ، برآمدگی و با دید کم بیشتر به راست.", "en": "Even further right on bends, crests and in poor visibility." }
+      ]
+    },
+    {
+      "id": "s13-l02",
+      "sections": ["13.2", "13.3", "13.4"],
+      "minutes": 9,
+      "title": { "it": "Uso corretto della strada a due e tre corsie", "fa": "استفاده درست از جاده دو و سه خطه", "en": "Using two- and three-lane roads correctly" },
+      "blocks": [
+        { "type": "text", "it": "Usare bene la strada significa non intralciare gli altri, non creare pericoli e scegliere la corsia giusta. Sulla strada a due corsie a doppio senso si circola sempre sulla corsia di destra; quella di sinistra si occupa solo per sorpassare.", "fa": "استفاده درست از جاده یعنی مانع دیگران نشدن، خطر نساختن و انتخاب خط درست. در جاده دوخطه دوطرفه همیشه در خط راست حرکت می‌شود؛ خط چپ فقط برای سبقت اشغال می‌شود.", "en": "Using the road properly means not obstructing others, not creating danger and choosing the right lane. On a two-lane two-way road you always drive in the right-hand lane; the left lane is used only to overtake." },
+        { "type": "figure", "sign": "fig-tre-corsie-doppio-senso" },
+        { "type": "text", "it": "Sulla strada a tre corsie a doppio senso, la corsia di destra è per la marcia normale. La corsia centrale serve solo per sorpassare o per prepararsi a svoltare a sinistra, ed è usata da entrambi i sensi: attenzione a chi arriva di fronte. La corsia più a sinistra non si usa mai: è di chi viene in senso opposto.", "fa": "در جاده سه‌خطه دوطرفه، خط راست برای حرکت عادی است. خط وسط فقط برای سبقت یا آماده شدن برای گردش به چپ است و هر دو جهت از آن استفاده می‌کنند: مراقب کسانی باشید که از روبه‌رو می‌آیند. خط منتهی‌الیه چپ هرگز استفاده نمی‌شود: مال کسانی است که از جهت مخالف می‌آیند.", "en": "On a three-lane two-way road the right lane is for normal driving. The centre lane is only for overtaking or preparing to turn left, and it is used by both directions: watch out for oncoming traffic. The far-left lane is never used: it belongs to oncoming traffic." },
+        { "type": "note", "kind": "trap", "it": "La corsia centrale di una strada a tre corsie non è una corsia di marcia: dopo il sorpasso si rientra a destra.", "fa": "خط وسط جاده سه‌خطه خط حرکت عادی نیست: بعد از سبقت به راست برمی‌گردید.", "en": "The centre lane of a three-lane road is not a driving lane: after overtaking move back to the right." }
+      ],
+      "keyPoints": [
+        { "it": "Due corsie: si sta a destra, la sinistra solo per sorpassare.", "fa": "دو خط: در راست بمانید، چپ فقط برای سبقت.", "en": "Two lanes: stay right, the left only to overtake." },
+        { "it": "Tre corsie a doppio senso: centrale per sorpassare o svoltare, da entrambi i sensi.", "fa": "سه خط دوطرفه: وسط برای سبقت یا گردش، از هر دو جهت.", "en": "Three lanes two-way: centre for overtaking or turning, from both directions." },
+        { "it": "Mai la corsia più a sinistra.", "fa": "هرگز خط منتهی‌الیه چپ.", "en": "Never the far-left lane." }
+      ]
+    },
+    {
+      "id": "s13-l03",
+      "sections": ["13.5", "13.6", "13.7", "13.8", "13.9", "13.10", "13.11"],
+      "minutes": 10,
+      "title": { "it": "Strade a più corsie, carreggiate separate e file parallele", "fa": "جاده‌های چندخطه، سواره‌روهای جدا و صف‌های موازی", "en": "Multi-lane roads, separate carriageways and parallel queues" },
+      "blocks": [
+        { "type": "figure", "sign": "fig-4-corsie" },
+        { "type": "text", "it": "Sulle strade a quattro o sei corsie a doppio senso, metà corsie sono per ciascun senso. Si usa la corsia libera più a destra; le altre servono per sorpassare. Le corsie dell'altro senso non si usano mai.", "fa": "در جاده‌های چهار یا شش‌خطه دوطرفه، نیمی از خط‌ها برای هر جهت است. از آزادترین خط سمت راست استفاده کنید؛ بقیه برای سبقت است. هرگز از خط‌های جهت مقابل استفاده نمی‌شود.", "en": "On four- or six-lane two-way roads, half of the lanes are for each direction. Use the free lane furthest to the right; the others are for overtaking. The other direction's lanes are never used." },
+        { "type": "figure", "sign": "fig-6-corsie" },
+        { "type": "text", "it": "Quando la strada è divisa in due carreggiate separate da uno spartitraffico, ciascuna carreggiata è a senso unico. Si percorre sempre quella di destra.", "fa": "وقتی جاده با جداکننده به دو سواره‌روی جدا تقسیم شده، هر سواره‌رو یک‌طرفه است. همیشه از سواره‌روی سمت راست استفاده می‌شود.", "en": "When the road is divided into two carriageways by a central reservation, each carriageway is one way. You always use the right-hand one." },
+        { "type": "figure", "sign": "fig-3-carreggiate" },
+        { "type": "text", "it": "Con tre carreggiate, quella centrale di solito è per il traffico veloce o di attraversamento e quelle laterali per il traffico locale. Con quattro carreggiate ci sono due carreggiate per ciascun senso.", "fa": "با سه سواره‌رو، سواره‌روی وسط معمولاً برای ترافیک سریع یا عبوری و سواره‌روهای کناری برای ترافیک محلی است. با چهار سواره‌رو، برای هر جهت دو سواره‌رو هست.", "en": "With three carriageways, the central one is usually for fast or through traffic and the side ones for local traffic. With four carriageways there are two carriageways for each direction." },
+        { "type": "figure", "sign": "fig-file-parallele" },
+        { "type": "text", "it": "Con traffico intenso, sulle carreggiate con più corsie per senso, i veicoli procedono per file parallele. Se una fila va più veloce di un'altra, anche quella di destra, non si tratta di sorpasso. Non si passa continuamente da una fila all'altra.", "fa": "با ترافیک سنگین، در سواره‌روهای با چند خط در هر جهت، وسایل در صف‌های موازی حرکت می‌کنند. اگر یک صف از دیگری سریع‌تر برود، حتی صف راست، سبقت حساب نمی‌شود. مدام از یک صف به صف دیگر نروید.", "en": "In heavy traffic, on carriageways with several lanes per direction, vehicles move in parallel queues. If one queue moves faster than another, even the right one, it is not overtaking. Do not keep switching from queue to queue." }
+      ],
+      "keyPoints": [
+        { "it": "Più corsie per senso: la più libera a destra; le altre per sorpassare.", "fa": "چند خط در هر جهت: آزادترین خط راست؛ بقیه برای سبقت.", "en": "Several lanes per direction: the freest right lane; the others for overtaking." },
+        { "it": "Carreggiate separate: ognuna a senso unico, si usa quella di destra.", "fa": "سواره‌روهای جدا: هر کدام یک‌طرفه، از راستی استفاده کنید.", "en": "Separate carriageways: each one way, use the right one." },
+        { "it": "File parallele: andare più veloci a destra non è sorpasso.", "fa": "صف‌های موازی: سریع‌تر رفتن در راست سبقت نیست.", "en": "Parallel queues: going faster on the right is not overtaking." }
+      ]
+    },
+    {
+      "id": "s13-l04",
+      "sections": ["13.12", "13.13", "13.14", "13.15"],
+      "minutes": 10,
+      "title": { "it": "Cambiare corsia, cambiare direzione, svoltare a destra", "fa": "تغییر خط، تغییر جهت، گردش به راست", "en": "Changing lanes, changing direction, turning right" },
+      "blocks": [
+        { "type": "figure", "sign": "fig-cambio-corsia" },
+        { "type": "text", "it": "Per cambiare corsia bisogna controllare negli specchi, mettere la freccia per tempo, guardare nell'angolo cieco e spostarsi gradualmente, senza tagliare la strada a chi arriva. Non si oltrepassano le strisce continue.", "fa": "برای تغییر خط باید آینه‌ها را نگاه کرد، به موقع راهنما زد، نقطه کور را بررسی کرد و تدریجی جابه‌جا شد، بدون بریدن راه کسی که می‌آید. از خط‌های ممتد عبور نمی‌شود.", "en": "To change lanes check the mirrors, signal in good time, look into the blind spot and move over gradually, without cutting in front of anyone. Do not cross continuous lines." },
+        { "type": "text", "it": "Vicino agli incroci la corsia si sceglie prima, seguendo le frecce sull'asfalto e i segnali di preselezione. Nell'ultimo tratto, dove le strisce sono continue, non si cambia più corsia.", "fa": "نزدیک تقاطع‌ها خط را از قبل و طبق فلش‌های روی آسفالت و تابلوهای پیش‌انتخاب انتخاب کنید. در بخش آخر، جایی که خط‌ها ممتدند، دیگر خط عوض نمی‌شود.", "en": "Near junctions choose your lane beforehand, following the arrows on the road and the lane selection signs. In the last stretch, where the lines are continuous, you no longer change lanes." },
+        { "type": "text", "it": "Ogni cambio di direzione, di corsia o di posizione va segnalato in anticipo con l'indicatore di direzione, che si spegne dopo la manovra.", "fa": "هر تغییر جهت، خط یا موقعیت باید از قبل با راهنما اعلام شود و راهنما بعد از حرکت خاموش شود.", "en": "Every change of direction, lane or position must be signalled in advance with the indicator, which is switched off after the manoeuvre." },
+        { "type": "figure", "sign": "fig-svolta-destra" },
+        { "type": "text", "it": "Per svoltare a destra ci si avvicina il più possibile al margine destro e si fa una curva stretta. Si dà la precedenza ai pedoni che attraversano la strada in cui si entra e ai ciclisti che procedono a destra.", "fa": "برای گردش به راست تا حد ممکن به لبه راست نزدیک شوید و گردش تنگ انجام دهید. به عابرانی که از خیابان مقصد عبور می‌کنند و دوچرخه‌سوارانی که در راست حرکت می‌کنند حق تقدم بدهید.", "en": "To turn right move as close as possible to the right edge and make a tight turn. Give way to pedestrians crossing the road you enter and to cyclists riding on your right." },
+        { "type": "note", "kind": "tip", "it": "Prima di svoltare a destra guarda lo specchio destro: biciclette e moto possono essere nel tuo angolo cieco.", "fa": "قبل از گردش به راست آینه راست را نگاه کنید: دوچرخه و موتور ممکن است در نقطه کور شما باشند.", "en": "Before turning right check the right mirror: bicycles and motorcycles may be in your blind spot." }
+      ],
+      "keyPoints": [
+        { "it": "Cambio di corsia: specchi, freccia, angolo cieco, gradualmente.", "fa": "تغییر خط: آینه، راهنما، نقطه کور، تدریجی.", "en": "Lane change: mirrors, signal, blind spot, gradually." },
+        { "it": "Vicino agli incroci la corsia si sceglie per tempo.", "fa": "نزدیک تقاطع خط را به موقع انتخاب کنید.", "en": "Near junctions choose your lane in good time." },
+        { "it": "Svolta a destra: vicino al margine destro, curva stretta.", "fa": "گردش به راست: نزدیک لبه راست، گردش تنگ.", "en": "Right turn: close to the right edge, tight turn." }
+      ]
+    },
+    {
+      "id": "s13-l05",
+      "sections": ["13.16", "13.17", "13.18"],
+      "minutes": 10,
+      "title": { "it": "Svoltare a sinistra", "fa": "گردش به چپ", "en": "Turning left" },
+      "blocks": [
+        { "type": "text", "it": "Per svoltare a sinistra su una strada a doppio senso ci si porta vicino alla mezzeria; su una strada a senso unico ci si porta vicino al margine sinistro. Si mette la freccia a sinistra per tempo.", "fa": "برای گردش به چپ در جاده دوطرفه به خط وسط نزدیک شوید؛ در جاده یک‌طرفه به لبه چپ نزدیک شوید. به موقع راهنمای چپ بزنید.", "en": "To turn left on a two-way road move close to the centre line; on a one-way road move close to the left edge. Signal left in good time." },
+        { "type": "figure", "sign": "fig-svolta-sinistra" },
+        { "type": "text", "it": "In un incrocio senza segnale di rotatoria si svolta vicino al centro dell'incrocio, lasciandolo alla propria destra: la svolta è stretta. Si dà la precedenza ai veicoli che arrivano di fronte e vanno diritto o a destra, e ai pedoni.", "fa": "در تقاطع بدون تابلوی میدان، نزدیک مرکز تقاطع طوری می‌پیچید که مرکز در سمت راست شما بماند: گردش تنگ است. به وسایلی که از روبه‌رو می‌آیند و مستقیم یا به راست می‌روند و به عابران حق تقدم بدهید.", "en": "At a junction without a roundabout sign, turn near the centre of the junction, keeping it on your right: the turn is tight. Give way to oncoming vehicles going straight or right, and to pedestrians." },
+        { "type": "figure", "sign": "fig-svolta-sinistra-rotatoria" },
+        { "type": "text", "it": "Se all'incrocio c'è il segnale di rotatoria, per svoltare a sinistra si gira intorno al centro dell'incrocio, lasciandolo alla propria sinistra, come in una rotatoria.", "fa": "اگر در تقاطع تابلوی میدان باشد، برای گردش به چپ دور مرکز تقاطع می‌چرخید و آن را در سمت چپ خود نگه می‌دارید، مثل یک میدان.", "en": "If the junction has a roundabout sign, to turn left you go round the centre of the junction, keeping it on your left, as in a roundabout." },
+        { "type": "note", "kind": "trap", "it": "Senza segnale di rotatoria: centro a destra. Con il segnale di rotatoria: centro a sinistra, si gira intorno.", "fa": "بدون تابلوی میدان: مرکز در راست. با تابلوی میدان: مرکز در چپ، دور آن می‌چرخید.", "en": "No roundabout sign: centre on your right. With the roundabout sign: centre on your left, you go round it." }
+      ],
+      "keyPoints": [
+        { "it": "Doppio senso: vicino alla mezzeria; senso unico: vicino al margine sinistro.", "fa": "دوطرفه: نزدیک خط وسط؛ یک‌طرفه: نزدیک لبه چپ.", "en": "Two-way: near the centre line; one-way: near the left edge." },
+        { "it": "Senza rotatoria: si lascia il centro dell'incrocio a destra.", "fa": "بدون میدان: مرکز تقاطع را در راست بگذارید.", "en": "No roundabout: keep the centre of the junction on your right." },
+        { "it": "Con segnale di rotatoria: si gira intorno al centro.", "fa": "با تابلوی میدان: دور مرکز بچرخید.", "en": "With a roundabout sign: go round the centre." },
+        { "it": "Precedenza a chi arriva di fronte e va diritto o a destra.", "fa": "حق تقدم با کسی که از روبه‌رو مستقیم یا به راست می‌رود.", "en": "Give way to oncoming traffic going straight or right." }
+      ]
+    },
+    {
+      "id": "s13-l06",
+      "sections": ["13.19", "13.20", "13.21"],
+      "minutes": 10,
+      "title": { "it": "Immettersi nel traffico e fermarsi a destra", "fa": "ورود به ترافیک و توقف در راست", "en": "Joining traffic and stopping on the right" },
+      "blocks": [
+        { "type": "figure", "sign": "fig-immissione" },
+        { "type": "text", "it": "Chi vuole immettersi nel flusso della circolazione, per esempio partendo dal margine o uscendo da un parcheggio, deve dare la precedenza ai veicoli in marcia. Si guarda negli specchi e nell'angolo cieco, si mette la freccia e si parte solo con spazio sufficiente.", "fa": "کسی که می‌خواهد وارد جریان ترافیک شود، مثلاً با حرکت از کنار جاده یا خروج از پارکینگ، باید به وسایل در حال حرکت حق تقدم بدهد. آینه‌ها و نقطه کور را نگاه کنید، راهنما بزنید و فقط با فضای کافی حرکت کنید.", "en": "Anyone joining the flow of traffic, for example moving off from the side or leaving a parking space, must give way to moving vehicles. Check the mirrors and blind spot, signal and move off only with enough space." },
+        { "type": "text", "it": "Immettersi nel traffico in retromarcia è particolarmente pericoloso: si fa solo se necessario, lentamente, dando la precedenza a tutti e, se serve, facendosi aiutare da qualcuno a terra.", "fa": "ورود به ترافیک با دنده عقب به‌ویژه خطرناک است: فقط در صورت لزوم، آهسته، با حق تقدم دادن به همه و در صورت نیاز با کمک کسی که بیرون ایستاده انجام می‌شود.", "en": "Joining traffic in reverse is especially dangerous: do it only if necessary, slowly, giving way to everyone and, if needed, with someone outside to guide you." },
+        { "type": "text", "it": "Per fermarsi sul margine destro della carreggiata si guarda nello specchio, si mette la freccia a destra, si rallenta gradualmente e ci si accosta. Sulle strade a senso unico ci si può fermare anche sul margine sinistro.", "fa": "برای توقف در لبه راست سواره‌رو آینه را نگاه کنید، راهنمای راست بزنید، تدریجی سرعت را کم کنید و کنار بروید. در خیابان‌های یک‌طرفه می‌توان در لبه چپ هم توقف کرد.", "en": "To stop at the right edge of the carriageway check the mirror, signal right, slow down gradually and pull in. On one-way roads you may also stop on the left edge." },
+        { "type": "note", "kind": "trap", "it": "Chi parte dal margine non ha la precedenza solo perché ha messo la freccia.", "fa": "کسی که از کنار جاده حرکت می‌کند فقط به خاطر زدن راهنما حق تقدم ندارد.", "en": "Moving off from the side does not give you priority just because you signalled." }
+      ],
+      "keyPoints": [
+        { "it": "Immettendosi si dà la precedenza a chi è già in marcia.", "fa": "هنگام ورود به کسی که در حال حرکت است حق تقدم بدهید.", "en": "When joining, give way to traffic already moving." },
+        { "it": "In retromarcia: solo se necessario, piano, precedenza a tutti.", "fa": "دنده عقب: فقط در صورت لزوم، آهسته، حق تقدم به همه.", "en": "In reverse: only if necessary, slowly, give way to all." },
+        { "it": "Fermarsi: specchio, freccia, rallentare, accostare.", "fa": "توقف: آینه، راهنما، کم کردن سرعت، کنار رفتن.", "en": "Stopping: mirror, signal, slow down, pull in." }
+      ]
+    },
+    {
+      "id": "s13-l07",
+      "sections": ["13.22"],
+      "minutes": 8,
+      "title": { "it": "Vicino e dentro gli incroci", "fa": "نزدیک و داخل تقاطع‌ها", "en": "Near and at junctions" },
+      "blocks": [
+        { "type": "figure", "sign": "fig-incrocio-raso" },
+        { "type": "text", "it": "Avvicinandosi a un incrocio si rallenta, si sceglie per tempo la corsia giusta e si osservano i segnali e gli altri utenti. Si deve poter dare la precedenza quando è dovuta.", "fa": "هنگام نزدیک شدن به تقاطع سرعت را کم کنید، به موقع خط درست را انتخاب کنید و تابلوها و دیگر کاربران را زیر نظر بگیرید. باید بتوانید وقتی لازم است حق تقدم بدهید.", "en": "Approaching a junction slow down, choose the right lane in good time and watch the signs and other road users. You must be able to give way when required." },
+        { "type": "list", "it": "In corrispondenza degli incroci, e vicino ad essi:", "fa": "در تقاطع‌ها و نزدیک آن‌ها:", "en": "At and near junctions:", "items": [
+          { "it": "è vietato sostare e fermarsi;", "fa": "پارک و توقف ممنوع است؛", "en": "parking and stopping are forbidden;" },
+          { "it": "è vietato fare inversione di marcia;", "fa": "دور زدن ممنوع است؛", "en": "U-turns are forbidden;" },
+          { "it": "di regola è vietato sorpassare, salvo i casi consentiti;", "fa": "به طور کلی سبقت ممنوع است، جز موارد مجاز؛", "en": "as a rule overtaking is forbidden, except where allowed;" },
+          { "it": "non si entra se non si riesce a uscire, per non bloccare l'incrocio.", "fa": "اگر نمی‌توانید خارج شوید وارد نشوید تا تقاطع بسته نشود.", "en": "do not enter if you cannot get out, so as not to block the junction." }
+        ] },
+        { "type": "note", "kind": "tip", "it": "Arrivando a un incrocio guarda prima a destra: senza segnali, chi viene da destra ha la precedenza.", "fa": "هنگام رسیدن به تقاطع اول به راست نگاه کنید: بدون تابلو، کسی که از راست می‌آید حق تقدم دارد.", "en": "Approaching a junction look right first: with no signs, traffic from the right has priority." }
+      ],
+      "keyPoints": [
+        { "it": "Vicino agli incroci si rallenta e si sceglie la corsia per tempo.", "fa": "نزدیک تقاطع سرعت را کم کنید و خط را به موقع انتخاب کنید.", "en": "Near junctions slow down and choose your lane in time." },
+        { "it": "Negli incroci: vietati sosta, fermata e inversione.", "fa": "در تقاطع: پارک، توقف و دور زدن ممنوع.", "en": "At junctions: no parking, stopping or U-turns." },
+        { "it": "Non entrare nell'incrocio se non si può uscire.", "fa": "اگر نمی‌توانید خارج شوید وارد تقاطع نشوید.", "en": "Do not enter the junction if you cannot get out." }
+      ]
+    },
+    {
+      "id": "s13-l08",
+      "sections": ["13.23", "13.24", "13.25", "13.26", "13.27"],
+      "minutes": 12,
+      "title": { "it": "Rotatorie, uscite private, strade di montagna, notte e traffico intenso", "fa": "میدان‌ها، خروج از ملک خصوصی، جاده کوهستانی، شب و ترافیک سنگین", "en": "Roundabouts, private exits, mountain roads, night and heavy traffic" },
+      "blocks": [
+        { "type": "figure", "sign": "fig-rotatoria-circolazione" },
+        { "type": "text", "it": "Nella rotatoria si circola in senso antiorario, intorno all'isola centrale. Di solito all'ingresso c'è il segnale di dare precedenza: chi entra lascia passare chi circola già nell'anello. Prima di uscire si mette la freccia a destra.", "fa": "در میدان خلاف جهت عقربه‌های ساعت دور جزیره مرکزی حرکت می‌کنید. معمولاً در ورودی تابلوی حق تقدم هست: کسی که وارد می‌شود اجازه می‌دهد کسی که در حلقه است عبور کند. قبل از خروج راهنمای راست بزنید.", "en": "In a roundabout you drive anticlockwise round the central island. There is usually a give-way sign at the entry: those entering let those already on the ring go first. Signal right before leaving." },
+        { "type": "text", "it": "Chi esce da una proprietà privata, come un cortile o un parcheggio privato, deve dare la precedenza a tutti i veicoli e ai pedoni sulla strada.", "fa": "کسی که از ملک خصوصی، مثل حیاط یا پارکینگ خصوصی، خارج می‌شود باید به همه وسایل و عابران خیابان حق تقدم بدهد.", "en": "Anyone coming out of private property, such as a courtyard or private car park, must give way to all vehicles and pedestrians on the road." },
+        { "type": "figure", "sign": "fig-strada-pendenza" },
+        { "type": "text", "it": "Su una strada di montagna stretta e in forte pendenza, se due veicoli non possono incrociarsi, chi scende deve dare la precedenza a chi sale. Se è necessario fare retromarcia, la fa di regola il veicolo in discesa, oppure quello più vicino a una piazzola.", "fa": "در جاده کوهستانی باریک و پرشیب، اگر دو وسیله نتوانند از کنار هم بگذرند، کسی که پایین می‌آید باید به کسی که بالا می‌رود حق تقدم بدهد. اگر دنده عقب لازم باشد، معمولاً وسیله در سرازیری یا وسیله نزدیک‌تر به محل توقف کناری آن را انجام می‌دهد.", "en": "On a narrow, steep mountain road, if two vehicles cannot pass, the one going downhill must give way to the one going uphill. If reversing is needed, it is normally done by the vehicle going downhill, or by the one nearer a passing place." },
+        { "type": "figure", "sign": "fig-abbaglianti-incrocio" },
+        { "type": "text", "it": "Se di notte si incrocia un veicolo con gli abbaglianti accesi, non si guardano i suoi fari: si guarda il margine destro, si rallenta e, se serve, ci si ferma. Non si risponde accendendo i propri abbaglianti.", "fa": "اگر در شب با وسیله‌ای با نور بالای روشن روبه‌رو شوید، به چراغ‌هایش نگاه نکنید: به لبه راست نگاه کنید، سرعت را کم کنید و در صورت لزوم بایستید. با روشن کردن نور بالای خودتان پاسخ ندهید.", "en": "If at night you meet a vehicle with high beams on, do not look at its headlights: look at the right edge, slow down and stop if necessary. Do not retaliate with your own high beams." },
+        { "type": "text", "it": "Con traffico intenso si mantiene la distanza di sicurezza, si resta nella propria corsia e non si entra negli incroci se non si può uscire.", "fa": "در ترافیک سنگین فاصله ایمنی را حفظ کنید، در خط خود بمانید و اگر نمی‌توانید از تقاطع خارج شوید وارد آن نشوید.", "en": "In heavy traffic keep a safe distance, stay in your lane and do not enter junctions you cannot get out of." }
+      ],
+      "keyPoints": [
+        { "it": "Rotatoria: senso antiorario, di solito precedenza a chi è nell'anello.", "fa": "میدان: خلاف عقربه، معمولاً حق تقدم با کسی که در حلقه است.", "en": "Roundabout: anticlockwise, usually give way to those on the ring." },
+        { "it": "Uscendo da una proprietà privata si dà precedenza a tutti.", "fa": "هنگام خروج از ملک خصوصی به همه حق تقدم بدهید.", "en": "Leaving private property, give way to everyone." },
+        { "it": "Strada stretta in pendenza: chi scende dà precedenza a chi sale.", "fa": "جاده باریک شیب‌دار: کسی که پایین می‌آید به بالارونده حق تقدم می‌دهد.", "en": "Narrow steep road: downhill gives way to uphill." },
+        { "it": "Abbagliati di notte: guardare a destra e rallentare.", "fa": "خیره شدن در شب: به راست نگاه کنید و سرعت را کم کنید.", "en": "Dazzled at night: look right and slow down." }
+      ]
+    },
+    {
+      "id": "s13-l09",
+      "sections": ["13.28", "13.29", "13.30", "13.31"],
+      "minutes": 10,
+      "title": { "it": "Cortei, pedoni, veicoli di soccorso e carico", "fa": "دسته‌ها، عابران، خودروهای امداد و بار", "en": "Processions, pedestrians, emergency vehicles and loads" },
+      "blocks": [
+        { "type": "text", "it": "Un corteo, come una processione, una sfilata o una colonna militare, non si interrompe: si aspetta che passi, dando la precedenza.", "fa": "یک دسته، مثل مراسم مذهبی، رژه یا ستون نظامی، را نباید قطع کرد: صبر کنید تا عبور کند و حق تقدم بدهید.", "en": "A procession, such as a religious procession, a parade or a military column, must not be cut through: wait for it to pass, giving way." },
+        { "type": "text", "it": "Fuori dalle strisce i pedoni devono dare la precedenza ai veicoli. Se però un pedone attraversa lo stesso, il conducente deve fare di tutto per evitarlo: rallentare, fermarsi, non suonare in modo aggressivo.", "fa": "خارج از خط‌کشی عابران باید به وسایل حق تقدم بدهند. اما اگر عابری با این حال عبور کند، راننده باید هر کاری برای جلوگیری از برخورد بکند: کم کردن سرعت، توقف، بدون بوق تهاجمی.", "en": "Away from crossings pedestrians must give way to vehicles. But if a pedestrian crosses anyway, the driver must do everything to avoid them: slow down, stop, no aggressive horn." },
+        { "type": "figure", "sign": "fig-polizia-sirena" },
+        { "type": "text", "it": "Ai veicoli di polizia, ambulanze e vigili del fuoco con il lampeggiante blu e la sirena accesi bisogna lasciare libero il passo: ci si sposta a destra e, se necessario, ci si ferma. Non li si segue per sfruttare la strada libera.", "fa": "به خودروهای پلیس، آمبولانس و آتش‌نشانی که چراغ گردان آبی و آژیر روشن دارند باید راه داد: به راست بروید و در صورت لزوم بایستید. برای استفاده از راه باز به دنبال آن‌ها نروید.", "en": "Police cars, ambulances and fire engines with blue lights and siren on must be given way: move to the right and stop if necessary. Do not follow them to take advantage of the clear road." },
+        { "type": "figure", "sign": "pan-carichi-sporgenti" },
+        { "type": "text", "it": "Il carico del veicolo deve essere ben sistemato e fissato, non deve superare la portata, non deve coprire luci, targa e visuale del conducente e non deve sporgere oltre i limiti. Se sporge posteriormente si segnala con il pannello a strisce bianche e rosse.", "fa": "بار خودرو باید خوب چیده و محکم شده باشد، از ظرفیت بیشتر نباشد، چراغ‌ها، پلاک و دید راننده را نپوشاند و از حدود مجاز بیرون نزند. اگر از عقب بیرون بزند با تابلوی راه‌راه سفید و قرمز علامت‌گذاری می‌شود.", "en": "The load must be well placed and secured, must not exceed the carrying capacity, must not cover lights, number plate or the driver's view and must not stick out beyond the limits. If it sticks out at the back it is marked with the red and white striped panel." }
+      ],
+      "keyPoints": [
+        { "it": "I cortei non si interrompono.", "fa": "دسته‌ها را قطع نکنید.", "en": "Do not cut through processions." },
+        { "it": "Anche se il pedone sbaglia, il conducente deve evitarlo.", "fa": "حتی اگر عابر اشتباه کند، راننده باید از برخورد جلوگیری کند.", "en": "Even if the pedestrian is wrong, the driver must avoid them." },
+        { "it": "Lampeggiante blu e sirena: spostarsi a destra, fermarsi se serve.", "fa": "چراغ آبی و آژیر: به راست بروید، در صورت لزوم بایستید.", "en": "Blue light and siren: move right, stop if needed." },
+        { "it": "Carico fissato, entro la portata, senza coprire luci e targa.", "fa": "بار محکم، در حد ظرفیت، بدون پوشاندن چراغ و پلاک.", "en": "Load secured, within capacity, not covering lights or plate." }
+      ]
+    },
+    {
+      "id": "s13-l10",
+      "sections": ["13.32"],
+      "minutes": 6,
+      "title": { "it": "Le regole di precedenza", "fa": "قانون‌های حق تقدم", "en": "The right-of-way rules" },
+      "blocks": [
+        { "type": "text", "it": "Agli incroci senza segnali e senza semaforo vale la regola della precedenza a destra: si lascia passare chi arriva dalla propria destra.", "fa": "در تقاطع‌های بدون تابلو و چراغ، قانون حق تقدم با راست معتبر است: به کسی که از راست شما می‌آید اجازه عبور بدهید.", "en": "At junctions without signs or lights the priority to the right rule applies: let traffic coming from your right go first." },
+        { "type": "list", "it": "Hanno sempre la precedenza o vanno lasciati passare:", "fa": "همیشه حق تقدم دارند یا باید به آن‌ها راه داد:", "en": "Always have priority or must be let through:", "items": [
+          { "it": "i veicoli su rotaia, come i tram, salvo diversa segnalazione;", "fa": "وسایل ریلی مثل تراموا، مگر تابلو چیز دیگری بگوید؛", "en": "rail vehicles such as trams, unless signs say otherwise;" },
+          { "it": "i veicoli di soccorso e di polizia con lampeggiante blu e sirena;", "fa": "خودروهای امداد و پلیس با چراغ آبی و آژیر؛", "en": "emergency and police vehicles with blue lights and siren;" },
+          { "it": "chi arriva da una strada con diritto di precedenza, quando si ha il segnale di dare precedenza o stop.", "fa": "کسی که از جاده دارای حق تقدم می‌آید، وقتی شما تابلوی حق تقدم یا ایست دارید.", "en": "traffic on a priority road, when you have a give-way or stop sign." }
+        ] },
+        { "type": "text", "it": "L'ordine da seguire è: prima gli agenti del traffico, poi i semafori, poi i segnali e infine le regole generali come la precedenza a destra.", "fa": "ترتیب پیروی چنین است: اول مأموران راهنمایی، بعد چراغ‌ها، بعد تابلوها و در آخر قانون‌های عمومی مثل حق تقدم با راست.", "en": "The order to follow is: first traffic officers, then traffic lights, then signs and finally the general rules such as priority to the right." }
+      ],
+      "keyPoints": [
+        { "it": "Senza segnali: precedenza a destra.", "fa": "بدون تابلو: حق تقدم با راست.", "en": "No signs: priority to the right." },
+        { "it": "Tram e veicoli di soccorso con sirena vanno lasciati passare.", "fa": "به تراموا و خودروهای امداد با آژیر راه بدهید.", "en": "Let trams and emergency vehicles with sirens through." },
+        { "it": "Agenti, poi semafori, poi segnali, poi regole.", "fa": "مأموران، بعد چراغ، بعد تابلو، بعد قانون.", "en": "Officers, then lights, then signs, then rules." }
+      ]
+    },
+    {
+      "id": "s13-l11",
+      "sections": ["13.33", "13.34"],
+      "minutes": 10,
+      "title": { "it": "Specchi retrovisori e retromarcia", "fa": "آینه‌های عقب‌نما و دنده عقب", "en": "Rear-view mirrors and reversing" },
+      "blocks": [
+        { "type": "figure", "sign": "fig-angolo-cieco" },
+        { "type": "text", "it": "Gli specchi retrovisori vanno regolati prima di partire e controllati spesso, soprattutto prima di frenare, cambiare corsia, sorpassare, svoltare e aprire la portiera. Gli specchi non mostrano tutto: resta l'angolo cieco, che si controlla girando brevemente la testa.", "fa": "آینه‌های عقب‌نما باید قبل از حرکت تنظیم و مرتب بررسی شوند، به‌ویژه قبل از ترمز، تغییر خط، سبقت، گردش و باز کردن در. آینه‌ها همه چیز را نشان نمی‌دهند: نقطه کور می‌ماند که با چرخاندن کوتاه سر بررسی می‌شود.", "en": "Rear-view mirrors must be adjusted before setting off and checked often, especially before braking, changing lanes, overtaking, turning and opening the door. Mirrors do not show everything: there is still the blind spot, checked by briefly turning your head." },
+        { "type": "figure", "sign": "fig-retromarcia" },
+        { "type": "text", "it": "Il veicolo che si muove in retromarcia deve procedere lentamente, per brevi tratti, dando la precedenza a tutti gli altri utenti. Se la visuale è scarsa ci si fa aiutare da una persona a terra.", "fa": "وسیله‌ای که با دنده عقب حرکت می‌کند باید آهسته، برای مسافت کوتاه و با حق تقدم دادن به همه کاربران دیگر حرکت کند. اگر دید کم است از کسی که بیرون ایستاده کمک بگیرید.", "en": "A vehicle moving in reverse must go slowly, for short distances, giving way to all other road users. If the view is poor get help from someone outside." },
+        { "type": "list", "it": "La retromarcia è vietata:", "fa": "دنده عقب ممنوع است:", "en": "Reversing is forbidden:", "items": [
+          { "it": "in autostrada e sulle strade extraurbane principali;", "fa": "در آزادراه و جاده‌های برون‌شهری اصلی؛", "en": "on motorways and main rural roads;" },
+          { "it": "nelle gallerie;", "fa": "در تونل‌ها؛", "en": "in tunnels;" },
+          { "it": "negli incroci e in prossimità di curve e dossi.", "fa": "در تقاطع‌ها و نزدیک پیچ‌ها و برآمدگی‌ها.", "en": "at junctions and near bends and hill crests." }
+        ] },
+        { "type": "note", "kind": "trap", "it": "Se hai sbagliato uscita in autostrada non puoi tornare indietro in retromarcia: prosegui fino all'uscita successiva.", "fa": "اگر خروجی آزادراه را اشتباه رفتید نمی‌توانید با دنده عقب برگردید: تا خروجی بعدی ادامه دهید.", "en": "If you miss your motorway exit you may not reverse back: carry on to the next exit." }
+      ],
+      "keyPoints": [
+        { "it": "Specchi regolati prima di partire e controllati spesso.", "fa": "آینه‌ها قبل از حرکت تنظیم و مرتب بررسی شوند.", "en": "Adjust mirrors before setting off and check them often." },
+        { "it": "L'angolo cieco si controlla girando la testa.", "fa": "نقطه کور با چرخاندن سر بررسی می‌شود.", "en": "Check the blind spot by turning your head." },
+        { "it": "Retromarcia: piano, brevi tratti, precedenza a tutti.", "fa": "دنده عقب: آهسته، مسافت کوتاه، حق تقدم به همه.", "en": "Reversing: slowly, short distances, give way to all." },
+        { "it": "Vietata in autostrada, gallerie e incroci.", "fa": "در آزادراه، تونل و تقاطع ممنوع.", "en": "Forbidden on motorways, in tunnels and at junctions." }
+      ]
+    }
+  ]
+}
