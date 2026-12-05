@@ -1,0 +1,165 @@
+{
+  "season": 14,
+  "lessons": [
+    {
+      "id": "s14-l01",
+      "sections": ["14.1", "14.2", "14.3", "14.4"],
+      "minutes": 10,
+      "title": { "it": "Come si risolvono le precedenze agli incroci", "fa": "حل کردن حق تقدم در تقاطع‌ها", "en": "How to work out priority at junctions" },
+      "blocks": [
+        { "type": "text", "it": "Nei quiz sulla precedenza si deve dire in che ordine passano i veicoli. Si applicano le regole sempre nello stesso ordine.", "fa": "در پرسش‌های حق تقدم باید گفت وسایل به چه ترتیبی عبور می‌کنند. قانون‌ها همیشه به همین ترتیب به کار می‌روند.", "en": "In priority questions you must say in what order the vehicles go. Apply the rules always in the same order." },
+        { "type": "list", "it": "L'ordine di precedenza si trova così:", "fa": "ترتیب حق تقدم این‌طور به دست می‌آید:", "en": "The order of priority is found like this:", "items": [
+          { "it": "prima i veicoli di soccorso con sirena e lampeggiante blu;", "fa": "اول خودروهای امدادی با آژیر و چراغ آبی؛", "en": "first emergency vehicles with siren and blue light;" },
+          { "it": "poi i veicoli su rotaia, come il tram, se non hanno segnali contrari;", "fa": "سپس وسایل ریلی مثل تراموا، اگر تابلوی مخالف نداشته باشند؛", "en": "then rail vehicles such as trams, unless signs say otherwise;" },
+          { "it": "poi chi è sulla strada senza dare precedenza o stop;", "fa": "سپس کسی که در جاده بدون تابلوی حق تقدم یا ایست است؛", "en": "then those on the road without give-way or stop signs;" },
+          { "it": "tra veicoli dello stesso livello, chi ha la destra libera;", "fa": "بین وسایل هم‌سطح، کسی که راستش خالی است؛", "en": "among vehicles of the same level, whoever has a clear right;" },
+          { "it": "tra veicoli di fronte, chi svolta a sinistra aspetta chi va diritto o a destra.", "fa": "بین وسایل روبه‌رو، کسی که به چپ می‌پیچد منتظر کسی می‌ماند که مستقیم یا به راست می‌رود.", "en": "between oncoming vehicles, whoever turns left waits for those going straight or right." }
+        ] },
+        { "type": "note", "kind": "tip", "it": "Per ogni veicolo chiediti: chi c'è alla mia destra? Chi ha la destra libera parte.", "fa": "برای هر وسیله بپرسید: چه کسی در راست من است؟ کسی که راستش خالی است حرکت می‌کند.", "en": "For each vehicle ask: who is on my right? Whoever has a clear right goes." },
+        { "type": "figure", "sign": "prec-es-01" },
+        { "type": "text", "it": "B arriva dalla destra di A: passa per primo B, poi A.", "fa": "B از سمت راست A می‌آید: اول B و بعد A عبور می‌کند.", "en": "B comes from A's right: B goes first, then A." },
+        { "type": "figure", "sign": "prec-es-02" },
+        { "type": "text", "it": "C non ha nessuno alla sua destra e passa per primo. Poi A, che ora ha la destra libera; infine B, che doveva aspettare A.", "fa": "C کسی را در سمت راست خود ندارد و اول عبور می‌کند. سپس A که حالا راستش خالی است؛ در آخر B که باید منتظر A می‌ماند.", "en": "C has nobody on its right and goes first. Then A, whose right is now clear; finally B, which had to wait for A." },
+        { "type": "figure", "sign": "prec-es-03" },
+        { "type": "text", "it": "A e B arrivano di fronte. Chi svolta a sinistra dà la precedenza a chi va diritto: passa B, poi A.", "fa": "A و B روبه‌روی هم می‌آیند. کسی که به چپ می‌پیچد به کسی که مستقیم می‌رود حق تقدم می‌دهد: B و سپس A.", "en": "A and B approach head-on. The driver turning left gives way to the one going straight: B goes, then A." }
+      ],
+      "keyPoints": [
+        { "it": "Ordine: soccorso, tram, strada principale, destra libera.", "fa": "ترتیب: امداد، تراموا، جاده اصلی، راست خالی.", "en": "Order: emergency, tram, main road, clear right." },
+        { "it": "Chi svolta a sinistra aspetta chi arriva di fronte.", "fa": "کسی که به چپ می‌پیچد منتظر روبه‌رو می‌ماند.", "en": "Left-turners wait for oncoming traffic." }
+      ]
+    },
+    {
+      "id": "s14-l02",
+      "sections": ["14.5", "14.6", "14.7", "14.8", "14.9", "14.10"],
+      "minutes": 10,
+      "title": { "it": "Segnali e tram", "fa": "تابلوها و تراموا", "en": "Signs and trams" },
+      "blocks": [
+        { "type": "text", "it": "I segnali di dare precedenza e di stop valgono più della regola della destra: chi li ha aspetta tutti quelli che arrivano dalla strada principale.", "fa": "تابلوهای حق تقدم و ایست از قانون راست مهم‌ترند: کسی که آن‌ها را دارد منتظر همه کسانی می‌ماند که از جاده اصلی می‌آیند.", "en": "Give-way and stop signs count more than the right-hand rule: whoever has them waits for everyone coming along the main road." },
+        { "type": "figure", "sign": "prec-es-04" },
+        { "type": "text", "it": "A è alla destra di B, ma ha il segnale di dare precedenza: il segnale vale più della regola della destra. Passa B, poi A.", "fa": "A در سمت راست B است، اما تابلوی حق تقدم دارد: تابلو از قانون راست مهم‌تر است. اول B و بعد A.", "en": "A is on B's right, but has a give-way sign: the sign counts more than the right-hand rule. B goes, then A." },
+        { "type": "figure", "sign": "prec-es-05" },
+        { "type": "text", "it": "B e C sono sulla strada senza segnali e passano prima di A, che ha lo stop. Tra loro, C svolta a sinistra e lascia passare B che va diritto. Ordine: B, C, A.", "fa": "B و C در جاده بدون تابلو هستند و پیش از A که ایست دارد عبور می‌کنند. بین آن‌ها C به چپ می‌پیچد و به B که مستقیم می‌رود راه می‌دهد. ترتیب: B، C، A.", "en": "B and C are on the road without signs and go before A, which has the stop sign. Between them, C is turning left and lets B, going straight, go first. Order: B, C, A." },
+        { "type": "figure", "sign": "prec-es-06" },
+        { "type": "text", "it": "A è alla destra del tram, ma i veicoli su rotaia hanno la precedenza se non ci sono segnali diversi. Passa T, poi A.", "fa": "A در سمت راست تراموا است، اما وسایل ریلی اگر تابلوی دیگری نباشد حق تقدم دارند. اول T و بعد A.", "en": "A is on the tram's right, but rail vehicles have priority unless signs say otherwise. T goes, then A." }
+      ],
+      "keyPoints": [
+        { "it": "Il segnale vale più della destra.", "fa": "تابلو از قانون راست مهم‌تر است.", "en": "The sign counts more than the right-hand rule." },
+        { "it": "Il tram passa prima, salvo segnali contrari.", "fa": "تراموا اول عبور می‌کند، مگر تابلوی مخالف باشد.", "en": "The tram goes first, unless signs say otherwise." }
+      ]
+    },
+    {
+      "id": "s14-l03",
+      "sections": ["14.11", "14.12", "14.13", "14.14", "14.15"],
+      "minutes": 10,
+      "title": { "it": "Tre veicoli e passaggi insieme", "fa": "سه وسیله و عبور هم‌زمان", "en": "Three vehicles and going together" },
+      "blocks": [
+        { "type": "text", "it": "Due veicoli possono passare insieme quando le loro traiettorie non si incrociano, per esempio uno svolta a destra e l'altro, di fronte, va diritto.", "fa": "دو وسیله وقتی مسیرشان قطع نمی‌شود می‌توانند با هم عبور کنند، مثلاً یکی به راست می‌پیچد و دیگری روبه‌رو مستقیم می‌رود.", "en": "Two vehicles can go together when their paths do not cross, for example one turns right and the other, opposite, goes straight." },
+        { "type": "figure", "sign": "prec-es-07" },
+        { "type": "text", "it": "A ha la destra libera e va diritto: passa per primo. C aspettava A, che era alla sua destra; poi passa C. B svolta a sinistra e deve lasciar passare sia A, che arriva di fronte, sia C, che è alla sua destra: passa per ultimo.", "fa": "راست A خالی است و مستقیم می‌رود: اول عبور می‌کند. C منتظر A بود که در راستش بود؛ سپس C. B به چپ می‌پیچد و باید هم به A که از روبه‌رو می‌آید و هم به C که در راستش است راه بدهد: آخر عبور می‌کند.", "en": "A has a clear right and goes straight: it goes first. C was waiting for A, on its right; then C goes. B is turning left and must let both A, oncoming, and C, on its right, go: it goes last." },
+        { "type": "figure", "sign": "prec-es-08" },
+        { "type": "text", "it": "C è sulla strada principale e passa per primo. A e B hanno entrambi il dare precedenza e sono uno di fronte all'altro: B va diritto, A svolta a sinistra, quindi passa B e poi A.", "fa": "C در جاده اصلی است و اول عبور می‌کند. A و B هر دو تابلوی حق تقدم دارند و روبه‌روی هم‌اند: B مستقیم می‌رود و A به چپ می‌پیچد، پس اول B و بعد A.", "en": "C is on the main road and goes first. A and B both have give-way signs and face each other: B goes straight, A turns left, so B goes and then A." },
+        { "type": "figure", "sign": "prec-es-09" },
+        { "type": "text", "it": "Di solito il tram ha la precedenza, ma qui ha il segnale di dare precedenza: deve rispettarlo. Passa A, poi il tram.", "fa": "معمولاً تراموا حق تقدم دارد، اما این‌جا تابلوی حق تقدم دارد و باید رعایتش کند. اول A و بعد تراموا.", "en": "Usually the tram has priority, but here it has a give-way sign and must obey it. A goes, then the tram." }
+      ],
+      "keyPoints": [
+        { "it": "Traiettorie che non si incrociano: si passa insieme.", "fa": "مسیرهایی که قطع نمی‌شوند: با هم عبور.", "en": "Paths that do not cross: go together." },
+        { "it": "Anche il tram rispetta il dare precedenza.", "fa": "تراموا هم تابلوی حق تقدم را رعایت می‌کند.", "en": "Trams also obey give-way signs." }
+      ]
+    },
+    {
+      "id": "s14-l04",
+      "sections": ["14.16", "14.17", "14.18", "14.19"],
+      "minutes": 11,
+      "title": { "it": "Soccorso, stop e veicoli già nell'incrocio", "fa": "امداد، ایست و وسایلی که داخل تقاطع‌اند", "en": "Emergency vehicles, stop signs and vehicles already in the junction" },
+      "blocks": [
+        { "type": "text", "it": "Chi è già dentro l'incrocio, per esempio fermo al centro per svoltare a sinistra, deve completare la manovra e liberarlo prima degli altri.", "fa": "کسی که داخل تقاطع است، مثلاً در وسط برای گردش به چپ ایستاده، باید حرکت را کامل کند و پیش از دیگران تقاطع را خالی کند.", "en": "Anyone already inside the junction, for example waiting in the middle to turn left, must complete the manoeuvre and clear it before the others." },
+        { "type": "figure", "sign": "prec-es-10" },
+        { "type": "text", "it": "L'ambulanza M con lampeggiante blu e sirena passa per prima. Poi vale la destra: B non ha nessuno alla sua destra e passa, infine A.", "fa": "آمبولانس M با چراغ آبی و آژیر اول عبور می‌کند. سپس قانون راست: راست B خالی است و عبور می‌کند و در آخر A.", "en": "Ambulance M with blue light and siren goes first. Then the right-hand rule applies: B has nobody on its right and goes, finally A." },
+        { "type": "figure", "sign": "prec-es-11" },
+        { "type": "text", "it": "C e D sono sulla strada senza segnali; le loro traiettorie non si incrociano e passano insieme. Poi A e B, che hanno lo stop e sono di fronte: A va diritto, B svolta a sinistra. Ordine: C e D, A, B.", "fa": "C و D در جاده بدون تابلو هستند؛ مسیرشان قطع نمی‌شود و با هم عبور می‌کنند. سپس A و B که ایست دارند و روبه‌روی هم‌اند: A مستقیم، B به چپ. ترتیب: C و D، A، B.", "en": "C and D are on the road without signs; their paths do not cross and they go together. Then A and B, which have stop signs and face each other: A goes straight, B turns left. Order: C and D, A, B." },
+        { "type": "figure", "sign": "prec-es-12" },
+        { "type": "text", "it": "A era entrato nell'incrocio con il verde e aspettava al centro per svoltare a sinistra. Quando il semaforo cambia, A completa la svolta e libera l'incrocio prima che parta C.", "fa": "A با چراغ سبز وارد تقاطع شده بود و در وسط برای گردش به چپ منتظر بود. وقتی چراغ عوض می‌شود، A گردش را کامل می‌کند و تقاطع را خالی می‌کند پیش از آنکه C حرکت کند.", "en": "A had entered the junction on green and was waiting in the middle to turn left. When the light changes, A completes the turn and clears the junction before C moves off." }
+      ],
+      "keyPoints": [
+        { "it": "Il veicolo di soccorso con sirena passa sempre per primo.", "fa": "خودروی امداد با آژیر همیشه اول عبور می‌کند.", "en": "The emergency vehicle with siren always goes first." },
+        { "it": "Chi è al centro dell'incrocio completa la svolta.", "fa": "کسی که وسط تقاطع است گردش را کامل می‌کند.", "en": "Whoever is in the middle of the junction completes the turn." }
+      ]
+    },
+    {
+      "id": "s14-l05",
+      "sections": ["14.20", "14.21", "14.22", "14.23", "14.24", "14.25", "14.26"],
+      "minutes": 12,
+      "title": { "it": "Incroci a T e svolte a sinistra di fronte", "fa": "تقاطع T و گردش‌های چپ روبه‌رو", "en": "T-junctions and opposite left turns" },
+      "blocks": [
+        { "type": "text", "it": "Negli incroci a T si usano le stesse regole: segnali prima, poi la destra. Due veicoli di fronte che svoltano entrambi a sinistra passano insieme, girando uno davanti all'altro.", "fa": "در تقاطع T همان قانون‌ها به کار می‌روند: اول تابلوها، سپس راست. دو وسیله روبه‌رو که هر دو به چپ می‌پیچند با هم عبور می‌کنند و جلوی هم می‌پیچند.", "en": "At T-junctions the same rules apply: signs first, then the right. Two opposite vehicles both turning left go together, turning in front of each other." },
+        { "type": "figure", "sign": "prec-es-13" },
+        { "type": "text", "it": "Anche negli incroci a T senza segnali vale la destra. B non ha nessuno alla sua destra e passa per primo; poi A, che aspettava B; infine C, che aveva A alla sua destra.", "fa": "در تقاطع T بدون تابلو هم قانون راست معتبر است. راست B خالی است و اول عبور می‌کند؛ سپس A که منتظر B بود؛ در آخر C که A در راستش بود.", "en": "At T-junctions without signs the right-hand rule also applies. B has nobody on its right and goes first; then A, which was waiting for B; finally C, which had A on its right." },
+        { "type": "figure", "sign": "prec-es-14" },
+        { "type": "text", "it": "A ha lo stop e passa per ultimo. Sulla strada principale C svolta a sinistra e deve lasciar passare B, che arriva di fronte e va diritto. Ordine: B, C, A.", "fa": "A ایست دارد و آخر عبور می‌کند. در جاده اصلی C به چپ می‌پیچد و باید به B که از روبه‌رو مستقیم می‌آید راه بدهد. ترتیب: B، C، A.", "en": "A has the stop sign and goes last. On the main road C is turning left and must let B, oncoming and going straight, go first. Order: B, C, A." },
+        { "type": "figure", "sign": "prec-es-15" },
+        { "type": "text", "it": "A e B svoltano entrambi a sinistra lasciando il centro dell'incrocio alla propria destra: le traiettorie non si incrociano e passano insieme.", "fa": "A و B هر دو به چپ می‌پیچند و مرکز تقاطع را در راست خود نگه می‌دارند: مسیرها قطع نمی‌شوند و با هم عبور می‌کنند.", "en": "A and B both turn left keeping the centre of the junction on their right: the paths do not cross and they go together." }
+      ],
+      "keyPoints": [
+        { "it": "Incrocio a T senza segnali: vale la destra.", "fa": "تقاطع T بدون تابلو: قانون راست.", "en": "T-junction without signs: right-hand rule." },
+        { "it": "Due svolte a sinistra di fronte: insieme.", "fa": "دو گردش به چپ روبه‌رو: با هم.", "en": "Two opposite left turns: together." }
+      ]
+    },
+    {
+      "id": "s14-l06",
+      "sections": ["14.27", "14.28", "14.29", "14.30", "14.31", "14.32", "14.33"],
+      "minutes": 10,
+      "title": { "it": "Quattro veicoli e strade con diritto di precedenza", "fa": "چهار وسیله و جاده‌های دارای حق تقدم", "en": "Four vehicles and priority roads" },
+      "blocks": [
+        { "type": "text", "it": "Con quattro veicoli si procede per gradi: prima si fanno passare quelli che hanno una precedenza speciale, poi la strada principale, poi si applica la destra a quelli che restano.", "fa": "با چهار وسیله مرحله به مرحله پیش بروید: اول کسانی که حق تقدم ویژه دارند، سپس جاده اصلی، سپس قانون راست برای بقیه.", "en": "With four vehicles go step by step: first those with special priority, then the main road, then apply the right-hand rule to those left." },
+        { "type": "figure", "sign": "prec-es-16" },
+        { "type": "text", "it": "Il tram passa per primo. Poi A, che ha la destra libera; poi B, che aspettava A; infine C, che aspettava B.", "fa": "تراموا اول عبور می‌کند. سپس A که راستش خالی است؛ سپس B که منتظر A بود؛ در آخر C که منتظر B بود.", "en": "The tram goes first. Then A, whose right is clear; then B, which was waiting for A; finally C, which was waiting for B." },
+        { "type": "figure", "sign": "prec-es-17" },
+        { "type": "text", "it": "Prima la strada principale: D va diritto e passa prima di C, che svolta a sinistra. Poi A e B, che hanno il dare precedenza: A svolta a destra e B va diritto, le traiettorie non si incrociano e passano insieme.", "fa": "اول جاده اصلی: D مستقیم می‌رود و پیش از C که به چپ می‌پیچد عبور می‌کند. سپس A و B که تابلوی حق تقدم دارند: A به راست و B مستقیم می‌رود، مسیرها قطع نمی‌شوند و با هم عبور می‌کنند.", "en": "The main road first: D goes straight and goes before C, which turns left. Then A and B, which have give-way signs: A turns right and B goes straight; the paths do not cross and they go together." },
+        { "type": "figure", "sign": "prec-es-18" },
+        { "type": "text", "it": "B e C sono sulla strada con diritto di precedenza. Entrambi vanno verso nord: C svolta a destra e B svolta a sinistra, quindi B lascia passare C. A, con il dare precedenza, passa per ultimo.", "fa": "B و C در جاده دارای حق تقدم هستند. هر دو به سمت شمال می‌روند: C به راست و B به چپ می‌پیچد، پس B به C راه می‌دهد. A با تابلوی حق تقدم آخر عبور می‌کند.", "en": "B and C are on the priority road. Both are heading north: C turns right and B turns left, so B lets C go first. A, with the give-way sign, goes last." }
+      ],
+      "keyPoints": [
+        { "it": "Si risolve un gruppo alla volta.", "fa": "هر بار یک گروه را حل کنید.", "en": "Solve one group at a time." },
+        { "it": "Sulla strada principale chi svolta a sinistra aspetta chi arriva di fronte.", "fa": "در جاده اصلی کسی که به چپ می‌پیچد منتظر روبه‌رو می‌ماند.", "en": "On the main road left-turners wait for oncoming traffic." }
+      ]
+    },
+    {
+      "id": "s14-l07",
+      "sections": ["14.34", "14.35", "14.36", "14.37", "14.38", "14.39"],
+      "minutes": 10,
+      "title": { "it": "Destra, diritto e sinistra insieme", "fa": "راست، مستقیم و چپ با هم", "en": "Right, straight and left together" },
+      "blocks": [
+        { "type": "text", "it": "Quando il semaforo lampeggia giallo o è spento, si ragiona come in un incrocio senza semaforo: segnali e poi la destra.", "fa": "وقتی چراغ زرد چشمک می‌زند یا خاموش است، مثل تقاطع بدون چراغ فکر کنید: تابلوها و سپس راست.", "en": "When the light flashes yellow or is off, reason as at a junction without lights: signs and then the right." },
+        { "type": "figure", "sign": "prec-es-19" },
+        { "type": "text", "it": "C svolta a destra e non ha nessuno alla sua destra: passa per primo. B aveva C alla sua destra; ora passa. A svolta a sinistra e aspetta sia B, alla sua destra, sia C, che arrivava di fronte.", "fa": "C به راست می‌پیچد و کسی در راستش نیست: اول عبور می‌کند. C در راست B بود؛ حالا B عبور می‌کند. A به چپ می‌پیچد و هم منتظر B که در راستش است و هم منتظر C که از روبه‌رو می‌آمد می‌ماند.", "en": "C turns right and has nobody on its right: it goes first. B had C on its right; now B goes. A turns left and waits for both B, on its right, and C, which was oncoming." },
+        { "type": "figure", "sign": "prec-es-20" },
+        { "type": "text", "it": "A ha il dare precedenza e passa per ultimo. Tra B e C, senza segnali, vale la destra: C è alla destra di B e passa per primo, poi B.", "fa": "A تابلوی حق تقدم دارد و آخر عبور می‌کند. بین B و C که تابلو ندارند، قانون راست معتبر است: C در راست B است و اول عبور می‌کند، سپس B.", "en": "A has the give-way sign and goes last. Between B and C, with no signs, the right-hand rule applies: C is on B's right and goes first, then B." },
+        { "type": "figure", "sign": "prec-es-21" },
+        { "type": "text", "it": "Il giallo lampeggiante non regola il traffico: valgono le normali regole. B è alla destra di A e passa per primo.", "fa": "زرد چشمک‌زن ترافیک را کنترل نمی‌کند: قانون‌های معمول معتبر است. B در راست A است و اول عبور می‌کند.", "en": "Flashing yellow does not control traffic: the normal rules apply. B is on A's right and goes first." }
+      ],
+      "keyPoints": [
+        { "it": "Giallo lampeggiante o semaforo spento: regole normali.", "fa": "زرد چشمک‌زن یا چراغ خاموش: قانون‌های معمول.", "en": "Flashing yellow or light off: normal rules." },
+        { "it": "Chi ha la destra libera parte per primo.", "fa": "کسی که راستش خالی است اول حرکت می‌کند.", "en": "Whoever has a clear right goes first." }
+      ]
+    },
+    {
+      "id": "s14-l08",
+      "sections": ["14.40", "14.41", "14.42", "14.43", "14.44"],
+      "minutes": 9,
+      "title": { "it": "Ripasso: casi misti", "fa": "مرور: موارد ترکیبی", "en": "Review: mixed cases" },
+      "blocks": [
+        { "type": "text", "it": "Stop e dare precedenza hanno lo stesso effetto verso la strada principale: chi li ha deve aspettarla. Tra due veicoli con questi segnali si torna alle regole normali.", "fa": "ایست و حق تقدم در برابر جاده اصلی یک اثر دارند: کسی که آن‌ها را دارد باید منتظر بماند. بین دو وسیله با این تابلوها دوباره قانون‌های معمول به کار می‌رود.", "en": "Stop and give way have the same effect towards the main road: whoever has them must wait. Between two vehicles with these signs the normal rules apply again." },
+        { "type": "figure", "sign": "prec-es-22" },
+        { "type": "text", "it": "L'ambulanza M passa per prima. Poi A, che è sulla strada senza segnali. Infine B e C, che hanno il dare precedenza e vanno entrambi diritto: possono passare insieme.", "fa": "آمبولانس M اول عبور می‌کند. سپس A که در جاده بدون تابلو است. در آخر B و C که تابلوی حق تقدم دارند و هر دو مستقیم می‌روند: می‌توانند با هم عبور کنند.", "en": "Ambulance M goes first. Then A, which is on the road without signs. Finally B and C, which have give-way signs and both go straight: they can go together." },
+        { "type": "figure", "sign": "prec-es-23" },
+        { "type": "text", "it": "D è sulla strada principale e passa per primo. A (stop) e B (dare precedenza) devono entrambi aspettare la principale; tra loro, B svolta a sinistra e lascia passare A che va diritto.", "fa": "D در جاده اصلی است و اول عبور می‌کند. A (ایست) و B (حق تقدم) هر دو باید منتظر جاده اصلی بمانند؛ بین آن‌ها B به چپ می‌پیچد و به A که مستقیم می‌رود راه می‌دهد.", "en": "D is on the main road and goes first. A (stop) and B (give way) must both wait for the main road; between them, B turns left and lets A, going straight, go first." },
+        { "type": "figure", "sign": "prec-es-24" },
+        { "type": "text", "it": "A ha la destra libera e svolta a destra: passa per primo. B aveva A alla sua destra; ora passa. C svolta a sinistra: deve aspettare A, che arrivava di fronte, e B, che è alla sua destra.", "fa": "راست A خالی است و به راست می‌پیچد: اول عبور می‌کند. A در راست B بود؛ حالا B عبور می‌کند. C به چپ می‌پیچد: باید منتظر A که از روبه‌رو می‌آمد و B که در راستش است بماند.", "en": "A has a clear right and turns right: it goes first. B had A on its right; now B goes. C turns left: it must wait for A, which was oncoming, and B, which is on its right." }
+      ],
+      "keyPoints": [
+        { "it": "Stop e dare precedenza: aspettare la principale.", "fa": "ایست و حق تقدم: منتظر جاده اصلی بمانید.", "en": "Stop and give way: wait for the main road." },
+        { "it": "Tra veicoli dello stesso livello: destra, poi chi va diritto prima di chi svolta a sinistra.", "fa": "بین وسایل هم‌سطح: راست، سپس مستقیم پیش از گردش به چپ.", "en": "Between vehicles of the same level: the right, then straight before left turns." }
+      ]
+    }
+  ]
+}

@@ -344,7 +344,16 @@
     "fa": "نمونه‌های حق تقدم در تقاطع‌ها",
     "en": "Right-of-way examples at junctions"
    },
-   "lessons": [],
+   "lessons": [
+    "s14-l01",
+    "s14-l02",
+    "s14-l03",
+    "s14-l04",
+    "s14-l05",
+    "s14-l06",
+    "s14-l07",
+    "s14-l08"
+   ],
    "test": {
     "questions": 20,
     "seconds": 900,

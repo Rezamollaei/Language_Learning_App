@@ -327,6 +327,11 @@
     { "id": "corteo", "it": "corteo", "fa": "دسته راهپیمایی", "en": "procession", "lesson": "s13-l09" },
     { "id": "sirena", "it": "sirena", "fa": "آژیر", "en": "siren", "lesson": "s13-l09" },
     { "id": "precedenza-destra", "it": "precedenza a destra", "fa": "حق تقدم با راست", "en": "priority to the right", "lesson": "s13-l10" },
-    { "id": "specchio-retrovisore", "it": "specchi retrovisori", "alt": ["specchio retrovisore"], "fa": "آینه‌های عقب‌نما", "en": "rear-view mirrors", "lesson": "s13-l11" }
+    { "id": "specchio-retrovisore", "it": "specchi retrovisori", "alt": ["specchio retrovisore"], "fa": "آینه‌های عقب‌نما", "en": "rear-view mirrors", "lesson": "s13-l11" },
+    { "id": "ordine-precedenza", "it": "ordine di precedenza", "fa": "ترتیب حق تقدم", "en": "order of priority", "lesson": "s14-l01" },
+    { "id": "traiettoria", "it": "traiettorie", "alt": ["traiettoria"], "fa": "مسیر حرکت", "en": "path (of a vehicle)", "lesson": "s14-l03" },
+    { "id": "veicolo-su-rotaia", "it": "veicoli su rotaia", "fa": "وسایل ریلی", "en": "rail vehicles", "lesson": "s14-l01" },
+    { "id": "incrocio-a-t", "it": "incrocio a T", "alt": ["incroci a T"], "fa": "تقاطع T شکل", "en": "T-junction", "lesson": "s14-l05" },
+    { "id": "insieme", "it": "insieme", "fa": "با هم", "en": "together", "lesson": "s14-l03" }
   ]
 }
