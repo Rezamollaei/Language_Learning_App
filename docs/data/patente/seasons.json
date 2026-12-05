@@ -151,7 +151,14 @@
     "fa": "خط‌کشی سطح جاده و علائم روی موانع",
     "en": "Road markings and markings on obstacles"
    },
-   "lessons": [],
+   "lessons": [
+    "s06-l01",
+    "s06-l02",
+    "s06-l03",
+    "s06-l04",
+    "s06-l05",
+    "s06-l06"
+   ],
    "test": {
     "questions": 20,
     "seconds": 900,

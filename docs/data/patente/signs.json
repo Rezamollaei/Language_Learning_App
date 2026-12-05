@@ -959,6 +959,132 @@
       "meaning": { "it": "Nella strettoia hai la precedenza su chi arriva di fronte.", "fa": "در باریک‌شدگی شما بر کسی که از روبه‌رو می‌آید حق تقدم دارید.", "en": "In the narrowing you have priority over oncoming traffic." },
       "applies": { "it": "Si passa comunque con prudenza.", "fa": "با این حال با احتیاط عبور کنید.", "en": "Still, pass with care." },
       "alt": { "it": "Quadrato blu con una freccia bianca verso l'alto e una rossa verso il basso.", "fa": "مربع آبی با یک پیکان سفید رو به بالا و یک پیکان قرمز رو به پایین.", "en": "Blue square with a white arrow pointing up and a red arrow pointing down." }
+    },
+    {
+      "id": "fig-mezzeria-discontinua", "img": "img/patente/fig-mezzeria-discontinua.svg", "category": "segnaletica orizzontale", "season": 6,
+      "name": { "it": "Striscia centrale discontinua", "fa": "خط وسط بریده‌بریده", "en": "Broken centre line" },
+      "meaning": { "it": "Divide i due sensi di marcia; si può oltrepassare per sorpassare o svoltare, se è sicuro.", "fa": "دو جهت حرکت را جدا می‌کند؛ اگر امن باشد، برای سبقت یا گردش می‌توان از آن عبور کرد.", "en": "It divides the two directions; you may cross it to overtake or turn, if it is safe." },
+      "applies": { "it": "Non si viaggia a cavallo della striscia.", "fa": "نباید روی خط رانندگی کرد.", "en": "You must not drive astride the line." },
+      "alt": { "it": "Strada vista dall'alto con una striscia bianca tratteggiata al centro.", "fa": "جاده از بالا با یک خط سفید بریده‌بریده در وسط.", "en": "Road seen from above with a broken white line in the middle." }
+    },
+    {
+      "id": "fig-mezzeria-continua", "img": "img/patente/fig-mezzeria-continua.svg", "category": "segnaletica orizzontale", "season": 6,
+      "name": { "it": "Striscia centrale continua", "fa": "خط وسط ممتد", "en": "Continuous centre line" },
+      "meaning": { "it": "Divide i due sensi di marcia e non si può oltrepassare né calpestare.", "fa": "دو جهت حرکت را جدا می‌کند و نمی‌توان از آن عبور کرد یا روی آن رفت.", "en": "It divides the two directions and may not be crossed or driven on." },
+      "applies": { "it": "Vietato sorpassare invadendo l'altra metà e svoltare a sinistra attraversandola.", "fa": "سبقت با رفتن به نیمه دیگر و گردش به چپ با عبور از آن ممنوع است.", "en": "Overtaking into the other half and turning left across it are forbidden." },
+      "alt": { "it": "Strada vista dall'alto con una striscia bianca continua al centro.", "fa": "جاده از بالا با یک خط سفید ممتد در وسط.", "en": "Road seen from above with a continuous white line in the middle." }
+    },
+    {
+      "id": "fig-doppia-continua", "img": "img/patente/fig-doppia-continua.svg", "category": "segnaletica orizzontale", "season": 6,
+      "name": { "it": "Doppia striscia continua", "fa": "خط ممتد دوبل", "en": "Double continuous line" },
+      "meaning": { "it": "Separa i sensi di marcia; non si può oltrepassare.", "fa": "جهت‌های حرکت را جدا می‌کند؛ نمی‌توان از آن عبور کرد.", "en": "It separates the directions; it may not be crossed." },
+      "applies": { "it": "Si trova spesso sulle strade con quattro o più corsie.", "fa": "اغلب در جاده‌های چهار خطه یا بیشتر دیده می‌شود.", "en": "It is often found on roads with four or more lanes." },
+      "alt": { "it": "Strada vista dall'alto con due strisce bianche continue affiancate al centro.", "fa": "جاده از بالا با دو خط سفید ممتد کنار هم در وسط.", "en": "Road seen from above with two continuous white lines side by side in the middle." }
+    },
+    {
+      "id": "fig-continua-discontinua", "img": "img/patente/fig-continua-discontinua.svg", "category": "segnaletica orizzontale", "season": 6,
+      "name": { "it": "Striscia continua affiancata da una discontinua", "fa": "خط ممتد در کنار خط بریده‌بریده", "en": "Continuous line alongside a broken line" },
+      "meaning": { "it": "Conta la striscia più vicina a te: se è discontinua puoi oltrepassarle, se è continua no.", "fa": "خطی که به شما نزدیک‌تر است مهم است: اگر بریده‌بریده باشد می‌توانید عبور کنید، اگر ممتد باشد نه.", "en": "The line nearest to you counts: if it is broken you may cross them, if it is continuous you may not." },
+      "applies": { "it": "Il veicolo blu ha vicino la discontinua e può sorpassare; il rosso ha vicino la continua e non può.", "fa": "خودروی آبی خط بریده‌بریده را کنار خود دارد و می‌تواند سبقت بگیرد؛ قرمز خط ممتد را کنار دارد و نمی‌تواند.", "en": "The blue car has the broken line next to it and may overtake; the red one has the continuous line and may not." },
+      "alt": { "it": "Strada con una striscia continua e una tratteggiata affiancate al centro, e due auto in sensi opposti.", "fa": "جاده‌ای با یک خط ممتد و یک خط بریده‌بریده کنار هم در وسط و دو خودرو در جهت‌های مخالف.", "en": "Road with a continuous and a broken line side by side in the middle, and two cars going opposite ways." }
+    },
+    {
+      "id": "fig-strisce-margine", "img": "img/patente/fig-strisce-margine.svg", "category": "segnaletica orizzontale", "season": 6,
+      "name": { "it": "Strisce di margine continue", "fa": "خط‌های کناری ممتد", "en": "Continuous edge lines" },
+      "meaning": { "it": "Segnano il bordo della carreggiata; la striscia che separa la corsia di emergenza non si oltrepassa, salvo per emergenza.", "fa": "لبه سواره‌رو را مشخص می‌کنند؛ از خطی که خط اضطراری را جدا می‌کند جز در موارد اضطراری عبور نمی‌شود.", "en": "They mark the edge of the carriageway; the line separating the emergency lane is not crossed except in an emergency." },
+      "applies": { "it": "Aiutano a vedere il bordo della strada, soprattutto di notte.", "fa": "به دیدن لبه جاده کمک می‌کنند، به‌ویژه در شب.", "en": "They help you see the edge of the road, especially at night." },
+      "alt": { "it": "Carreggiata con le strisce bianche continue sui bordi e, a destra, una corsia di emergenza.", "fa": "سواره‌رو با خط‌های سفید ممتد در لبه‌ها و، در سمت راست، یک خط اضطراری.", "en": "Carriageway with continuous white edge lines and, on the right, an emergency lane." }
+    },
+    {
+      "id": "fig-margine-discontinua", "img": "img/patente/fig-margine-discontinua.svg", "category": "segnaletica orizzontale", "season": 6,
+      "name": { "it": "Striscia di margine discontinua", "fa": "خط کناری بریده‌بریده", "en": "Broken edge line" },
+      "meaning": { "it": "Segna i punti dove si può entrare o uscire dalla carreggiata, per esempio una piazzola o un accesso.", "fa": "جاهایی را نشان می‌دهد که می‌توان وارد سواره‌رو شد یا از آن خارج شد، مثلاً یک توقفگاه یا یک ورودی.", "en": "It marks where you may enter or leave the carriageway, for example at a lay-by or an access." },
+      "applies": { "it": "Altrove il margine continuo non si oltrepassa per circolare.", "fa": "در جاهای دیگر، برای رانندگی از خط کناری ممتد عبور نمی‌شود.", "en": "Elsewhere the continuous edge is not crossed to drive." },
+      "alt": { "it": "Strada con il margine destro tratteggiato davanti a una piazzola di sosta.", "fa": "جاده‌ای که لبه راستش جلوی یک توقفگاه بریده‌بریده است.", "en": "Road whose right edge line is broken in front of a lay-by." }
+    },
+    {
+      "id": "fig-strisce-guida", "img": "img/patente/fig-strisce-guida.svg", "category": "segnaletica orizzontale", "season": 6,
+      "name": { "it": "Strisce di guida nelle intersezioni", "fa": "خط‌های راهنما در تقاطع", "en": "Guide lines at junctions" },
+      "meaning": { "it": "Strisce tratteggiate che guidano i veicoli dentro l'incrocio, per esempio durante la svolta a sinistra.", "fa": "خط‌های بریده‌بریده‌ای که وسایل را در داخل تقاطع راهنمایی می‌کنند، مثلاً هنگام گردش به چپ.", "en": "Broken lines that guide vehicles through the junction, for example when turning left." },
+      "applies": { "it": "Si possono oltrepassare, ma indicano la traiettoria corretta.", "fa": "می‌توان از آن‌ها عبور کرد، اما مسیر درست را نشان می‌دهند.", "en": "They may be crossed, but they show the correct path." },
+      "alt": { "it": "Incrocio visto dall'alto con strisce tratteggiate curve che indicano il percorso di svolta.", "fa": "تقاطع از بالا با خط‌های بریده‌بریده منحنی که مسیر گردش را نشان می‌دهند.", "en": "Junction seen from above with curved broken lines showing the turning path." }
+    },
+    {
+      "id": "fig-isola-zebrata", "img": "img/patente/fig-isola-zebrata.svg", "category": "segnaletica orizzontale", "season": 6,
+      "name": { "it": "Isola di traffico e zebrature", "fa": "جزیره ترافیکی و هاشورها", "en": "Traffic island and hatching" },
+      "meaning": { "it": "Area con strisce oblique bianche: non si può circolare né sostare sopra.", "fa": "محوطه‌ای با خط‌های مورب سفید: نمی‌توان روی آن رانندگی یا پارک کرد.", "en": "Area with white diagonal stripes: you may not drive or park on it." },
+      "applies": { "it": "Serve a incanalare il traffico e a proteggere chi svolta.", "fa": "برای هدایت ترافیک و محافظت از کسانی است که گردش می‌کنند.", "en": "It channels traffic and protects those turning." },
+      "alt": { "it": "Strada che si divide in due, con in mezzo un triangolo di strisce bianche oblique.", "fa": "جاده‌ای که دو شاخه می‌شود و در وسط آن مثلثی از خط‌های مورب سفید است.", "en": "Road splitting in two, with a triangle of white diagonal stripes in between." }
+    },
+    {
+      "id": "fig-linea-arresto", "img": "img/patente/fig-linea-arresto.svg", "category": "segnaletica orizzontale", "season": 6,
+      "name": { "it": "Striscia trasversale continua e scritta STOP", "fa": "خط عرضی ممتد و نوشته STOP", "en": "Stop line and STOP lettering" },
+      "meaning": { "it": "La striscia continua di traverso è la linea di arresto: ci si ferma prima di essa allo STOP o con il semaforo rosso.", "fa": "خط ممتد عرضی خط توقف است: در تابلوی ایست یا با چراغ قرمز باید قبل از آن ایستاد.", "en": "The continuous line across the lane is the stop line: you stop before it at a STOP sign or a red light." },
+      "applies": { "it": "La scritta STOP sull'asfalto rinforza l'obbligo di fermarsi.", "fa": "نوشته STOP روی آسفالت الزام توقف را تقویت می‌کند.", "en": "The word STOP on the asphalt reinforces the obligation to stop." },
+      "alt": { "it": "Corsia con una linea bianca continua di traverso e la scritta STOP prima della linea.", "fa": "یک خط عبور با یک خط سفید ممتد عرضی و نوشته STOP قبل از آن.", "en": "Lane with a continuous white line across it and the word STOP before the line." }
+    },
+    {
+      "id": "fig-preselezione", "img": "img/patente/fig-preselezione.svg", "category": "segnaletica orizzontale", "season": 6,
+      "name": { "it": "Corsie di preselezione con frecce", "fa": "خط‌های پیش‌انتخاب با پیکان", "en": "Lanes with direction arrows" },
+      "meaning": { "it": "Prima dell'incrocio ogni corsia ha una freccia: si deve proseguire nella direzione indicata dalla freccia della propria corsia.", "fa": "قبل از تقاطع هر خط یک پیکان دارد: باید در جهتی رفت که پیکان خط خودتان نشان می‌دهد.", "en": "Before the junction each lane has an arrow: you must go the way shown by the arrow in your lane." },
+      "applies": { "it": "Tra le corsie la striscia continua vieta di cambiare corsia.", "fa": "خط ممتد بین خط‌ها تغییر خط را ممنوع می‌کند.", "en": "The continuous line between lanes forbids changing lanes." },
+      "alt": { "it": "Tre corsie con frecce bianche: a sinistra, diritto, diritto e destra.", "fa": "سه خط با پیکان‌های سفید: چپ، مستقیم، مستقیم و راست.", "en": "Three lanes with white arrows: left, straight, straight and right." }
+    },
+    {
+      "id": "fig-attraversamento-pedonale", "img": "img/patente/fig-attraversamento-pedonale.svg", "category": "segnaletica orizzontale", "season": 6,
+      "name": { "it": "Attraversamento pedonale (strisce)", "fa": "گذرگاه عابر پیاده (خط‌کشی)", "en": "Zebra crossing" },
+      "meaning": { "it": "Strisce bianche parallele all'asse della strada: i veicoli devono dare precedenza ai pedoni che attraversano.", "fa": "خط‌های سفید موازی با محور جاده: وسایل باید به عابرانی که عبور می‌کنند حق تقدم بدهند.", "en": "White stripes parallel to the road: vehicles must give way to pedestrians crossing." },
+      "applies": { "it": "Sulle strisce è vietato fermarsi e sostare.", "fa": "روی خط‌کشی توقف و پارک ممنوع است.", "en": "Stopping and parking on the crossing are forbidden." },
+      "alt": { "it": "Strada vista dall'alto con le strisce pedonali bianche di traverso.", "fa": "جاده از بالا با خط‌کشی سفید عابر پیاده در عرض آن.", "en": "Road seen from above with white zebra stripes across it." }
+    },
+    {
+      "id": "fig-attraversamento-ciclabile", "img": "img/patente/fig-attraversamento-ciclabile.svg", "category": "segnaletica orizzontale", "season": 6,
+      "name": { "it": "Attraversamento ciclabile", "fa": "گذرگاه دوچرخه", "en": "Cycle crossing" },
+      "meaning": { "it": "Due file di quadrati bianchi di traverso: lì attraversano i ciclisti, a cui va data precedenza.", "fa": "دو ردیف مربع سفید در عرض جاده: آنجا دوچرخه‌سواران عبور می‌کنند و باید به آن‌ها حق تقدم داد.", "en": "Two rows of white squares across the road: cyclists cross there and must be given way." },
+      "applies": { "it": "Vietato fermarsi e sostare sull'attraversamento.", "fa": "توقف و پارک روی گذرگاه ممنوع است.", "en": "Stopping and parking on the crossing are forbidden." },
+      "alt": { "it": "Strada con due file parallele di quadrati bianchi che la attraversano.", "fa": "جاده‌ای با دو ردیف موازی مربع سفید که از عرض آن می‌گذرند.", "en": "Road with two parallel rows of white squares crossing it." }
+    },
+    {
+      "id": "fig-fermata-bus", "img": "img/patente/fig-fermata-bus.svg", "category": "segnaletica orizzontale", "season": 6,
+      "name": { "it": "Fermata dell'autobus", "fa": "ایستگاه اتوبوس", "en": "Bus stop markings" },
+      "meaning": { "it": "Linea gialla a zig-zag con la scritta BUS: lo spazio è riservato agli autobus.", "fa": "خط زرد زیگزاگ با نوشته BUS: فضا مخصوص اتوبوس است.", "en": "Yellow zigzag line with the word BUS: the space is reserved for buses." },
+      "applies": { "it": "Gli altri veicoli non possono fermarsi né sostare lì.", "fa": "وسایل دیگر نمی‌توانند آنجا توقف یا پارک کنند.", "en": "Other vehicles may not stop or park there." },
+      "alt": { "it": "Bordo destro della strada con una linea gialla a zig-zag e la scritta BUS.", "fa": "لبه راست جاده با یک خط زرد زیگزاگ و نوشته BUS.", "en": "Right edge of the road with a yellow zigzag line and the word BUS." }
+    },
+    {
+      "id": "fig-frecce-rientro", "img": "img/patente/fig-frecce-rientro.svg", "category": "segnaletica orizzontale", "season": 6,
+      "name": { "it": "Frecce di rientro", "fa": "پیکان‌های بازگشت", "en": "Return arrows" },
+      "meaning": { "it": "Frecce curve vicino alla striscia centrale: avvisano che la striscia sta per diventare continua e bisogna rientrare a destra.", "fa": "پیکان‌های منحنی نزدیک خط وسط: هشدار می‌دهند که خط به‌زودی ممتد می‌شود و باید به سمت راست برگشت.", "en": "Curved arrows near the centre line: they warn that the line is about to become continuous and you must move back to the right." },
+      "applies": { "it": "Chi sta sorpassando deve concludere la manovra.", "fa": "کسی که در حال سبقت است باید مانور را تمام کند.", "en": "Anyone overtaking must finish the manoeuvre." },
+      "alt": { "it": "Striscia tratteggiata che diventa continua, con frecce bianche curve verso destra.", "fa": "خط بریده‌بریده‌ای که ممتد می‌شود، با پیکان‌های سفید منحنی به سمت راست.", "en": "Broken line turning continuous, with curved white arrows pointing right." }
+    },
+    {
+      "id": "fig-segni-giallo-nero", "img": "img/patente/fig-segni-giallo-nero.svg", "category": "segnaletica orizzontale", "season": 6,
+      "name": { "it": "Segni gialli e neri sugli ostacoli", "fa": "علامت‌های زرد و سیاه روی مانع‌ها", "en": "Yellow and black markings on obstacles" },
+      "meaning": { "it": "Strisce oblique gialle e nere su ostacoli vicino alla strada, come pali, pile di ponti o spigoli, per renderli ben visibili.", "fa": "خط‌های مورب زرد و سیاه روی مانع‌های کنار جاده، مثل تیر، پایه پل یا لبه‌ها، تا خوب دیده شوند.", "en": "Diagonal yellow and black stripes on obstacles near the road, such as posts, bridge piers or corners, to make them easy to see." },
+      "applies": { "it": "Segnalano un ostacolo da evitare.", "fa": "مانعی را نشان می‌دهند که باید از آن دوری کرد.", "en": "They mark an obstacle to avoid." },
+      "alt": { "it": "Pilastro con strisce oblique gialle e nere.", "fa": "ستونی با خط‌های مورب زرد و سیاه.", "en": "Pillar with diagonal yellow and black stripes." }
+    },
+    {
+      "id": "fig-segni-bianco-nero", "img": "img/patente/fig-segni-bianco-nero.svg", "category": "segnaletica orizzontale", "season": 6,
+      "name": { "it": "Segni a strisce bianche e nere", "fa": "علامت‌های خط‌دار سفید و سیاه", "en": "Black and white striped markings" },
+      "meaning": { "it": "Strisce bianche e nere alternate su cordoli, marciapiedi o ostacoli, per renderli visibili.", "fa": "خط‌های سفید و سیاه یکی‌درمیان روی جدول‌ها، پیاده‌روها یا مانع‌ها، تا دیده شوند.", "en": "Alternating white and black stripes on kerbs, pavements or obstacles, to make them visible." },
+      "applies": { "it": "Si trovano per esempio sui cordoli delle isole di traffico.", "fa": "مثلاً روی جدول جزیره‌های ترافیکی دیده می‌شوند.", "en": "They are found, for example, on the kerbs of traffic islands." },
+      "alt": { "it": "Cordolo dipinto a strisce bianche e nere alternate.", "fa": "جدولی که با خط‌های سفید و سیاه یکی‌درمیان رنگ شده.", "en": "Kerb painted with alternating white and black stripes." }
+    },
+    {
+      "id": "fig-sosta-invalidi-strisce", "img": "img/patente/fig-sosta-invalidi-strisce.svg", "category": "segnaletica orizzontale", "season": 6,
+      "name": { "it": "Stallo di sosta per persone con disabilità", "fa": "جای پارک مخصوص افراد دارای معلولیت", "en": "Disabled parking space" },
+      "meaning": { "it": "Stallo delimitato da strisce gialle con il simbolo della carrozzina: riservato ai veicoli con il contrassegno.", "fa": "جای پارک با خط‌های زرد و نماد صندلی چرخ‌دار: مخصوص وسایل دارای کارت ویژه.", "en": "Space marked with yellow lines and the wheelchair symbol: reserved for vehicles with the permit." },
+      "applies": { "it": "Le strisce gialle indicano gli stalli riservati.", "fa": "خط‌های زرد جاهای پارک اختصاصی را نشان می‌دهند.", "en": "Yellow lines mark reserved spaces." },
+      "alt": { "it": "Rettangolo di sosta con bordo giallo e una carrozzina gialla disegnata.", "fa": "مستطیل پارک با حاشیه زرد و نقاشی یک صندلی چرخ‌دار زرد.", "en": "Parking rectangle with a yellow border and a yellow wheelchair painted in it." }
+    },
+    {
+      "id": "fig-dosso-artificiale", "img": "img/patente/fig-dosso-artificiale.svg", "category": "segnaletica orizzontale", "season": 6,
+      "name": { "it": "Dosso artificiale", "fa": "سرعت‌گیر", "en": "Speed bump" },
+      "meaning": { "it": "Rialzo sulla carreggiata per far rallentare i veicoli, segnato con strisce bianche o gialle e nere.", "fa": "برآمدگی روی سواره‌رو برای کم کردن سرعت وسایل، با خط‌های سفید یا زرد و سیاه.", "en": "A raised strip on the carriageway to slow vehicles down, marked with white or yellow and black stripes." },
+      "applies": { "it": "Si può mettere solo su strade con limite di velocità non superiore a 50 km/h.", "fa": "فقط در جاده‌هایی با حداکثر سرعت ۵۰ کیلومتر در ساعت یا کمتر نصب می‌شود.", "en": "It may only be installed on roads with a speed limit of 50 km/h or less." },
+      "alt": { "it": "Fascia di traverso sulla strada con strisce a punta di freccia gialle e nere.", "fa": "نواری در عرض جاده با خط‌های جناغی زرد و سیاه.", "en": "Band across the road with yellow and black chevron stripes." }
     }
   ]
 }

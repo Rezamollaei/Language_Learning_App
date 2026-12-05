@@ -215,6 +215,23 @@
     { "id": "svolta", "it": "svolta", "alt": ["svolta a sinistra"], "fa": "گردش، پیچیدن", "en": "turn", "lesson": "s05-l05" },
     { "id": "area-privata", "it": "area privata", "fa": "محوطه خصوصی", "en": "private property", "lesson": "s05-l05" },
     { "id": "indicatore-direzione", "it": "indicatore di direzione", "fa": "راهنما (چراغ)", "en": "indicator", "lesson": "s05-l05" },
-    { "id": "veicoli-soccorso", "it": "veicoli di soccorso", "fa": "وسایل امدادی", "en": "emergency vehicles", "lesson": "s05-l05" }
+    { "id": "veicoli-soccorso", "it": "veicoli di soccorso", "fa": "وسایل امدادی", "en": "emergency vehicles", "lesson": "s05-l05" },
+    { "id": "segnaletica-orizzontale", "it": "segnaletica orizzontale", "fa": "خط‌کشی افقی (روی جاده)", "en": "road markings", "lesson": "s06-l01" },
+    { "id": "striscia", "it": "striscia", "alt": ["strisce"], "fa": "خط (روی جاده)", "en": "line (on the road)", "lesson": "s06-l01" },
+    { "id": "discontinua", "it": "discontinua", "alt": ["discontinue"], "fa": "بریده‌بریده", "en": "broken", "lesson": "s06-l01" },
+    { "id": "continua", "it": "continua", "alt": ["continue"], "fa": "ممتد", "en": "continuous", "lesson": "s06-l01" },
+    { "id": "mezzeria", "it": "mezzeria", "fa": "خط وسط جاده", "en": "centre line", "lesson": "s06-l01" },
+    { "id": "oltrepassare", "it": "oltrepassare", "alt": ["oltrepassarla", "oltrepassarle"], "fa": "عبور کردن از (خط)", "en": "to cross (a line)", "lesson": "s06-l01" },
+    { "id": "affiancata", "it": "affiancata", "alt": ["affiancate"], "fa": "کنار هم", "en": "side by side", "lesson": "s06-l02" },
+    { "id": "margine", "it": "margine", "alt": ["strisce di margine"], "fa": "لبه، کناره", "en": "edge", "lesson": "s06-l02" },
+    { "id": "piazzola", "it": "piazzola", "fa": "توقفگاه کنار جاده", "en": "lay-by", "lesson": "s06-l03" },
+    { "id": "strisce-guida", "it": "strisce di guida", "fa": "خط‌های راهنما", "en": "guide lines", "lesson": "s06-l03" },
+    { "id": "trasversale", "it": "trasversale", "fa": "عرضی", "en": "transverse, across", "lesson": "s06-l03" },
+    { "id": "preselezione", "it": "preselezione", "fa": "پیش‌انتخاب (خط)", "en": "lane selection", "lesson": "s06-l04" },
+    { "id": "frecce-direzionali", "it": "frecce direzionali", "fa": "پیکان‌های جهت", "en": "direction arrows", "lesson": "s06-l04" },
+    { "id": "zig-zag", "it": "zig-zag", "fa": "زیگزاگ", "en": "zigzag", "lesson": "s06-l05" },
+    { "id": "frecce-rientro", "it": "frecce di rientro", "fa": "پیکان‌های بازگشت", "en": "return arrows", "lesson": "s06-l06" },
+    { "id": "dosso-artificiale", "it": "dosso artificiale", "fa": "سرعت‌گیر", "en": "speed bump", "lesson": "s06-l06" },
+    { "id": "cordolo", "it": "cordoli", "alt": ["cordolo"], "fa": "جدول (لبه)", "en": "kerb", "lesson": "s06-l06" }
   ]
 }
