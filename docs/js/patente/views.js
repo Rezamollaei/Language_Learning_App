@@ -176,7 +176,8 @@ function figureEl(sign, { compact = false } = {}) {
 // ---------- Onboarding ----------
 export function startPatenteOnboarding() {
   const d = ctx.data();
-  const draft = { uiLang: "fa", mode: "both", examDate: null, ...(d.patente?.settings || {}) };
+  // The app opens in English; the learner picks the interface language on the first screen.
+  const draft = { uiLang: "en", mode: "both", examDate: null, ...(d.patente?.settings || {}) };
   const steps = ["lang", ...(d.profile.name ? [] : ["name"]), "date", "mode"];
 
   const frame = (i, title, sub, body, { canContinue = true, onContinue, continueLabel = T("continue") } = {}) => {
@@ -226,7 +227,7 @@ export function startPatenteOnboarding() {
       value: m, label: T("pt_mode_" + m), hint: m === "both" ? T("pt_mode_both_hint") : null,
       iconEl: h("span", { class: "pt-flags" }, modeFlags(m).map((c) => flag(c, 30)))
     }));
-    frame(i, T("pt_modeQ"), T("pt_modeSub"), grid(opts, draft.mode, (v) => { draft.mode = v; show(i); }), { onContinue: next });
+    frame(i, T("pt_modeQ"), T("pt_modeSub"), grid(opts, draft.mode, (v) => { draft.mode = v; show(i); }, "option tall"), { onContinue: next });
   }
 
   function finish() {
