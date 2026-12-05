@@ -339,6 +339,14 @@
     { "id": "disco-orario", "it": "disco orario", "fa": "دیسک زمان پارک", "en": "parking disc", "lesson": "s16-l03" },
     { "id": "doppia-fila", "it": "doppia fila", "fa": "پارک دوبل", "en": "double parking", "lesson": "s16-l03" },
     { "id": "triangolo", "it": "triangolo", "fa": "مثلث خطر", "en": "warning triangle", "lesson": "s16-l04" },
-    { "id": "giubbotto-alta-visibilita", "it": "giubbotto ad alta visibilità", "fa": "جلیقه شب‌رنگ", "en": "high-visibility vest", "lesson": "s16-l04" }
+    { "id": "giubbotto-alta-visibilita", "it": "giubbotto ad alta visibilità", "fa": "جلیقه شب‌رنگ", "en": "high-visibility vest", "lesson": "s16-l04" },
+    { "id": "pannello-arancione", "it": "pannelli arancioni", "alt": ["pannello arancione"], "fa": "تابلوی نارنجی", "en": "orange plate", "lesson": "s17-l02" },
+    { "id": "carico-sporgente", "it": "carico", "alt": ["carichi sporgenti"], "fa": "بار", "en": "load", "lesson": "s17-l03" },
+    { "id": "massa-rimorchiabile", "it": "massa rimorchiabile", "fa": "حداکثر وزن قابل یدک", "en": "towing capacity", "lesson": "s17-l04" },
+    { "id": "oscillazione", "it": "oscillazioni", "alt": ["oscillazione"], "fa": "نوسان (تریلر)", "en": "sway (of a trailer)", "lesson": "s17-l06" },
+    { "id": "traino", "it": "traino", "fa": "یدک‌کشی", "en": "towing", "lesson": "s17-l07" },
+    { "id": "bretelle", "it": "bretelle retroriflettenti", "fa": "بند شب‌رنگ", "en": "retroreflective braces", "lesson": "s17-l08" },
+    { "id": "spargimento", "it": "spargimento", "fa": "پخش شدن (مواد روی جاده)", "en": "spillage", "lesson": "s17-l09" },
+    { "id": "visibilita-ridotta", "it": "visibilità ridotta", "fa": "دید کم", "en": "reduced visibility", "lesson": "s17-l11" }
   ]
 }

@@ -416,7 +416,19 @@
     "fa": "قوانین متفرقه: آزادراه، بار، یدک‌کشی",
     "en": "Other rules: motorways, loads, towing"
    },
-   "lessons": [],
+   "lessons": [
+    "s17-l01",
+    "s17-l02",
+    "s17-l03",
+    "s17-l04",
+    "s17-l05",
+    "s17-l06",
+    "s17-l07",
+    "s17-l08",
+    "s17-l09",
+    "s17-l10",
+    "s17-l11"
+   ],
    "test": {
     "questions": 20,
     "seconds": 900,

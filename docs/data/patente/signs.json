@@ -2380,6 +2380,90 @@
       "meaning": { "it": "Per partire dal margine si guarda nello specchietto e si gira la testa per l'angolo cieco, si accende l'indicatore di direzione e si dà la precedenza a chi arriva.", "fa": "برای حرکت از کنار جاده در آینه نگاه می‌کنید و سر را برای نقطه کور می‌چرخانید، راهنما می‌زنید و به کسی که می‌آید حق تقدم می‌دهید.", "en": "To pull away from the kerb, check the mirror and turn your head for the blind spot, switch on the indicator and give way to approaching traffic." },
       "applies": { "it": "Si parte gradualmente, senza costringere gli altri a frenare.", "fa": "به‌تدریج حرکت می‌کنید، بدون آنکه دیگران مجبور به ترمز شوند.", "en": "Move off gradually, without forcing others to brake." },
       "alt": { "it": "Auto parcheggiata con l'indicatore sinistro acceso; un'area grigia mostra l'angolo cieco dove si trova una moto in arrivo.", "fa": "خودروی پارک‌شده با راهنمای چپ روشن؛ ناحیه‌ای خاکستری نقطه کور را نشان می‌دهد که موتوری در آن نزدیک می‌شود.", "en": "Parked car with the left indicator on; a grey area shows the blind spot where an approaching motorbike is." }
+    },
+    {
+      "id": "fig-autostrada-ingresso", "img": "img/patente/fig-autostrada-ingresso.svg", "category": "figura", "season": 17,
+      "name": { "it": "Entrare in autostrada", "fa": "ورود به آزادراه", "en": "Joining the motorway" },
+      "meaning": { "it": "Si usa la corsia di accelerazione per raggiungere una velocità adeguata e si entra dando la precedenza a chi è già in carreggiata.", "fa": "از خط شتاب برای رسیدن به سرعت مناسب استفاده می‌کنید و با حق تقدم دادن به کسانی که در سواره‌رو هستند وارد می‌شوید.", "en": "Use the acceleration lane to reach a suitable speed and join by giving way to traffic already on the carriageway." },
+      "applies": { "it": "Non ci si ferma in fondo alla corsia di accelerazione se non è necessario.", "fa": "اگر لازم نباشد انتهای خط شتاب نمی‌ایستید.", "en": "Do not stop at the end of the acceleration lane unless necessary." },
+      "alt": { "it": "Carreggiata a due corsie vista dall'alto con una corsia di accelerazione a destra; un'auto blu accelera e si inserisce dietro a un'auto grigia, indicatore sinistro acceso.", "fa": "سواره‌روی دوخطه از بالا با خط شتاب در راست؛ خودروی آبی شتاب می‌گیرد و با راهنمای چپ پشت خودروی خاکستری وارد می‌شود.", "en": "Two-lane carriageway seen from above with an acceleration lane on the right; a blue car speeds up and merges behind a grey car, left indicator on." }
+    },
+    {
+      "id": "fig-uscita-mancata", "img": "img/patente/fig-uscita-mancata.svg", "category": "figura", "season": 17,
+      "name": { "it": "Uscita superata", "fa": "خروجی جامانده", "en": "Missed exit" },
+      "meaning": { "it": "Se si supera l'uscita, si prosegue fino a quella successiva. Retromarcia, inversione e attraversamento dello spartitraffico sono vietati.", "fa": "اگر از خروجی رد شدید، تا خروجی بعدی ادامه می‌دهید. دنده عقب، دور زدن و عبور از جداکننده وسط ممنوع است.", "en": "If you miss the exit, carry on to the next one. Reversing, U-turns and crossing the central reservation are forbidden." },
+      "applies": { "it": "Anche fermarsi sulla corsia di emergenza per tornare indietro è vietato.", "fa": "ایستادن در خط اضطراری برای برگشتن هم ممنوع است.", "en": "Stopping in the emergency lane to go back is also forbidden." },
+      "alt": { "it": "Autostrada vista dall'alto con un'uscita appena superata; una freccia di retromarcia verso l'uscita è barrata, una freccia diritto ha una spunta verde.", "fa": "آزادراه از بالا با خروجی‌ای که تازه رد شده؛ فلش دنده عقب به سمت خروجی خط خورده، فلش مستقیم تیک سبز دارد.", "en": "Motorway seen from above with an exit just passed; a reversing arrow back to the exit is crossed out, a straight-on arrow has a green tick." }
+    },
+    {
+      "id": "fig-autostrada-vietati", "img": "img/patente/fig-autostrada-vietati.svg", "category": "figura", "season": 17,
+      "name": { "it": "Chi non può circolare in autostrada", "fa": "چه کسانی در آزادراه مجاز نیستند", "en": "Who may not use the motorway" },
+      "meaning": { "it": "In autostrada e sulle strade extraurbane principali non possono circolare pedoni, animali, biciclette, ciclomotori, motocicli di piccola cilindrata e veicoli che non superano i 40 km/h.", "fa": "در آزادراه و جاده‌های برون‌شهری اصلی عابر، حیوان، دوچرخه، موتور گازی، موتورسیکلت کم‌حجم و وسایلی که از ۴۰ کیلومتر بیشتر نمی‌روند مجاز نیستند.", "en": "Pedestrians, animals, bicycles, mopeds, small motorcycles and vehicles that cannot exceed 40 km/h may not use motorways and main rural roads." },
+      "applies": { "it": "Per i motocicli il limite è legato alla cilindrata: sotto 150 cc in autostrada e sotto 120 cc sulle extraurbane principali.", "fa": "برای موتورسیکلت حد به حجم موتور بستگی دارد: زیر ۱۵۰ سی‌سی در آزادراه و زیر ۱۲۰ سی‌سی در برون‌شهری اصلی.", "en": "For motorcycles the limit depends on engine size: under 150 cc on motorways and under 120 cc on main rural roads." },
+      "alt": { "it": "Tre pittogrammi barrati in rosso: un pedone, una bicicletta e un trattore.", "fa": "سه نماد با خط قرمز: عابر، دوچرخه و تراکتور.", "en": "Three pictograms crossed out in red: a pedestrian, a bicycle and a tractor." }
+    },
+    {
+      "id": "fig-carico-sporgente", "img": "img/patente/fig-carico-sporgente.svg", "category": "figura", "season": 17,
+      "name": { "it": "Carico sporgente", "fa": "بار بیرون‌زده", "en": "Projecting load" },
+      "meaning": { "it": "Il carico non deve sporgere davanti; dietro può sporgere al massimo 3/10 della lunghezza del veicolo e va segnalato con il pannello a strisce bianche e rosse.", "fa": "بار نباید از جلو بیرون بزند؛ از پشت حداکثر ۳/۱۰ طول وسیله و باید با تابلوی راه‌راه سفید و قرمز علامت‌گذاری شود.", "en": "The load must not project at the front; at the rear it may project at most 3/10 of the vehicle's length and must be marked with the red-and-white striped panel." },
+      "applies": { "it": "Il pannello è quadrato, retroriflettente, e si mette all'estremità del carico.", "fa": "تابلو مربعی و شب‌رنگ است و در انتهای بار نصب می‌شود.", "en": "The panel is square, retroreflective, and fitted at the end of the load." },
+      "alt": { "it": "Vista laterale di un furgone con dei tubi che sporgono dietro; all'estremità un pannello a strisce rosse e bianche; una quota indica al massimo 3/10.", "fa": "نمای کناری وانت با لوله‌هایی که از پشت بیرون زده‌اند؛ در انتها تابلوی راه‌راه قرمز و سفید؛ اندازه‌ای حداکثر ۳/۱۰ را نشان می‌دهد.", "en": "Side view of a van with pipes projecting at the rear; at the end a red-and-white striped panel; a dimension shows at most 3/10." }
+    },
+    {
+      "id": "fig-animali-trasporto", "img": "img/patente/fig-animali-trasporto.svg", "category": "figura", "season": 17,
+      "name": { "it": "Trasporto di animali", "fa": "حمل حیوانات", "en": "Carrying animals" },
+      "meaning": { "it": "Si può trasportare un animale domestico libero se non disturba la guida; con più animali si usano gabbie o il vano posteriore separato da una rete.", "fa": "می‌توان یک حیوان خانگی آزاد را حمل کرد اگر مزاحم رانندگی نشود؛ برای چند حیوان از قفس یا صندوق عقب جداشده با توری استفاده می‌شود.", "en": "You may carry one pet loose if it does not disturb driving; with more animals use cages or the rear compartment separated by a net." },
+      "applies": { "it": "Nessuno, persona o animale, deve impedire i movimenti o la visuale del conducente.", "fa": "هیچ کس، انسان یا حیوان، نباید مانع حرکت یا دید راننده شود.", "en": "Nobody, person or animal, may restrict the driver's movements or view." },
+      "alt": { "it": "Auto vista dall'alto: due cani nel bagagliaio dietro una rete; il posto di guida è libero.", "fa": "خودرو از بالا: دو سگ در صندوق عقب پشت توری؛ جای راننده آزاد است.", "en": "Car seen from above: two dogs in the boot behind a net; the driver's seat is clear." }
+    },
+    {
+      "id": "fig-rimorchio-carico", "img": "img/patente/fig-rimorchio-carico.svg", "category": "figura", "season": 17,
+      "name": { "it": "Caricare un rimorchio", "fa": "بارگیری تریلر", "en": "Loading a trailer" },
+      "meaning": { "it": "Le cose pesanti vanno in basso e sopra l'asse, leggermente in avanti; il carico va fissato perché non si sposti.", "fa": "اجسام سنگین پایین و روی محور، کمی به جلو گذاشته می‌شوند؛ بار باید محکم شود تا جابه‌جا نشود.", "en": "Heavy items go low and over the axle, slightly forward; the load must be secured so it cannot move." },
+      "applies": { "it": "Un carico mal distribuito favorisce le oscillazioni del rimorchio.", "fa": "بار بد توزیع‌شده نوسان تریلر را بیشتر می‌کند.", "en": "A badly distributed load makes the trailer more likely to sway." },
+      "alt": { "it": "Vista laterale di un'auto con rimorchio: una cassa pesante è sopra l'asse del rimorchio, in basso; una scatola leggera sopra; spunta verde.", "fa": "نمای کناری خودرو با تریلر: جعبه سنگین روی محور تریلر و پایین؛ جعبه سبک بالای آن؛ تیک سبز.", "en": "Side view of a car with a trailer: a heavy crate over the trailer's axle, low down; a light box on top; green tick." }
+    },
+    {
+      "id": "fig-rimorchio-curva", "img": "img/patente/fig-rimorchio-curva.svg", "category": "figura", "season": 17,
+      "name": { "it": "Il rimorchio in curva", "fa": "تریلر در پیچ", "en": "The trailer on a bend" },
+      "meaning": { "it": "In curva il rimorchio passa più all'interno dell'auto: si allarga la traiettoria e si fa attenzione al marciapiede e ai pedoni.", "fa": "در پیچ تریلر از داخل‌تر از خودرو عبور می‌کند: مسیر را بازتر می‌گیرید و مراقب جدول و عابران هستید.", "en": "On a bend the trailer runs further inside than the car: take a wider line and watch the kerb and pedestrians." },
+      "applies": { "it": "Il complesso è più lungo: serve più spazio anche per sorpassare e per fermarsi.", "fa": "مجموعه بلندتر است: برای سبقت و ایستادن هم جای بیشتری لازم است.", "en": "The combination is longer: it also needs more space to overtake and to stop." },
+      "alt": { "it": "Svolta a destra vista dall'alto: l'auto segue una linea ampia, il rimorchio taglia verso l'angolo; una linea tratteggiata mostra il percorso più interno del rimorchio.", "fa": "گردش به راست از بالا: خودرو مسیر بازی می‌رود و تریلر به سمت گوشه می‌بُرد؛ خط‌چین مسیر داخلی‌تر تریلر را نشان می‌دهد.", "en": "Right turn seen from above: the car follows a wide line, the trailer cuts towards the corner; a dashed line shows the trailer's tighter path." }
+    },
+    {
+      "id": "fig-traino-avaria", "img": "img/patente/fig-traino-avaria.svg", "category": "figura", "season": 17,
+      "name": { "it": "Traino di un veicolo in avaria", "fa": "یدک‌کشی وسیله خراب", "en": "Towing a broken-down vehicle" },
+      "meaning": { "it": "Il veicolo in avaria si traina con una barra rigida o una fune ben visibile; nel veicolo trainato deve esserci un conducente e le luci di emergenza devono essere accese.", "fa": "وسیله خراب با میله محکم یا طناب کاملاً دیدنی یدک کشیده می‌شود؛ در وسیله یدک‌شده باید راننده باشد و چراغ‌های اضطراری روشن باشند.", "en": "A broken-down vehicle is towed with a rigid bar or a clearly visible rope; there must be a driver in the towed vehicle and its hazard lights must be on." },
+      "applies": { "it": "In autostrada il traino con un'auto è consentito solo fino alla prima uscita.", "fa": "در آزادراه یدک‌کشی با خودرو فقط تا اولین خروجی مجاز است.", "en": "On the motorway towing with a car is allowed only as far as the first exit." },
+      "alt": { "it": "Vista laterale: un'auto blu traina un'auto grigia con una fune che porta una bandierina rossa; l'auto grigia ha le luci arancioni lampeggianti.", "fa": "نمای کناری: خودروی آبی با طنابی که پرچم قرمز دارد خودروی خاکستری را می‌کشد؛ خودروی خاکستری چراغ‌های نارنجی چشمک‌زن دارد.", "en": "Side view: a blue car tows a grey car with a rope carrying a red flag; the grey car's orange lights are flashing." }
+    },
+    {
+      "id": "fig-giubbotto-bretelle", "img": "img/patente/fig-giubbotto-bretelle.svg", "category": "figura", "season": 17,
+      "name": { "it": "Giubbotto o bretelle ad alta visibilità", "fa": "جلیقه یا بند شب‌رنگ", "en": "High-visibility vest or braces" },
+      "meaning": { "it": "Fuori dai centri abitati chi scende dal veicolo fermo sulla carreggiata di notte o con scarsa visibilità, o sulla corsia di emergenza e nelle piazzole, indossa il giubbotto o le bretelle retroriflettenti.", "fa": "بیرون از شهر، کسی که در شب یا دید کم از وسیله ایستاده روی سواره‌رو، یا در خط اضطراری و پارکینگ کنار جاده پیاده می‌شود، جلیقه یا بند شب‌رنگ می‌پوشد.", "en": "Outside built-up areas, anyone getting out of a stopped vehicle on the carriageway at night or in poor visibility, or in the emergency lane or lay-bys, wears the retroreflective vest or braces." },
+      "applies": { "it": "Il giubbotto si tiene nell'abitacolo, a portata di mano.", "fa": "جلیقه را داخل اتاق خودرو و در دسترس نگه می‌دارید.", "en": "Keep the vest inside the passenger compartment, within reach." },
+      "alt": { "it": "Una persona con giubbotto giallo e strisce riflettenti accanto a un triangolo rosso.", "fa": "شخصی با جلیقه زرد و نوارهای شب‌رنگ کنار یک مثلث قرمز.", "en": "A person in a yellow vest with reflective stripes next to a red triangle." }
+    },
+    {
+      "id": "fig-carico-caduto", "img": "img/patente/fig-carico-caduto.svg", "category": "figura", "season": 17,
+      "name": { "it": "Carico caduto sulla strada", "fa": "بار افتاده روی جاده", "en": "Load fallen on the road" },
+      "meaning": { "it": "Se cade il carico o si sparge una sostanza scivolosa, il conducente deve rimuoverla o, se non può, segnalare subito il pericolo agli altri.", "fa": "اگر بار بیفتد یا ماده لغزنده‌ای پخش شود، راننده باید آن را بردارد یا، اگر نمی‌تواند، فوراً خطر را به دیگران اعلام کند.", "en": "If the load falls or a slippery substance is spilled, the driver must remove it or, if he cannot, warn others of the danger at once." },
+      "applies": { "it": "Si usano il triangolo e le luci di emergenza e si avvisano le autorità se serve.", "fa": "از مثلث و چراغ اضطراری استفاده می‌کنید و در صورت نیاز به مقامات خبر می‌دهید.", "en": "Use the triangle and hazard lights and call the authorities if needed." },
+      "alt": { "it": "Strada vista dall'alto con casse cadute e una macchia d'olio; più indietro un triangolo; un camion fermo con le frecce accese.", "fa": "جاده از بالا با جعبه‌های افتاده و لکه روغن؛ عقب‌تر یک مثلث؛ کامیونی ایستاده با راهنماهای روشن.", "en": "Road seen from above with fallen crates and an oil patch; further back a triangle; a truck stopped with its hazard lights on." }
+    },
+    {
+      "id": "fig-ciclista-svolta-destra", "img": "img/patente/fig-ciclista-svolta-destra.svg", "category": "figura", "season": 17,
+      "name": { "it": "Svoltare a destra con un ciclista accanto", "fa": "گردش به راست با دوچرخه‌سوار کنار", "en": "Turning right with a cyclist alongside" },
+      "meaning": { "it": "Prima di svoltare a destra si controlla nello specchietto e alla propria destra: un ciclista o un ciclomotorista può arrivare tra l'auto e il marciapiede.", "fa": "پیش از گردش به راست در آینه و سمت راست خود نگاه می‌کنید: دوچرخه یا موتور گازی ممکن است بین خودرو و جدول بیاید.", "en": "Before turning right check the mirror and your right side: a cyclist or moped rider may come up between the car and the kerb." },
+      "applies": { "it": "Chi va diritto ha la precedenza su chi svolta a destra tagliandogli la strada.", "fa": "کسی که مستقیم می‌رود بر کسی که با گردش به راست راهش را می‌بُرد حق تقدم دارد.", "en": "Someone going straight has priority over a vehicle turning right across their path." },
+      "alt": { "it": "Incrocio visto dall'alto: un'auto con la freccia destra sta per svoltare, un ciclista va diritto alla sua destra; un punto esclamativo.", "fa": "تقاطع از بالا: خودرویی با راهنمای راست در حال گردش است، دوچرخه‌سواری در راستش مستقیم می‌رود؛ علامت تعجب.", "en": "Junction seen from above: a car with its right indicator on is about to turn, a cyclist goes straight on its right; an exclamation mark." }
+    },
+    {
+      "id": "fig-nebbia-guida", "img": "img/patente/fig-nebbia-guida.svg", "category": "figura", "season": 17,
+      "name": { "it": "Guidare nella nebbia", "fa": "رانندگی در مه", "en": "Driving in fog" },
+      "meaning": { "it": "Con nebbia si riduce la velocità, si aumenta la distanza, si accendono anabbaglianti e fendinebbia e non si sorpassa.", "fa": "در مه سرعت را کم، فاصله را زیاد، نور پایین و مه‌شکن را روشن می‌کنید و سبقت نمی‌گیرید.", "en": "In fog reduce speed, increase distance, switch on dipped beams and fog lights and do not overtake." },
+      "applies": { "it": "Gli abbaglianti nella nebbia peggiorano la visibilità perché la luce viene riflessa.", "fa": "نور بالا در مه دید را بدتر می‌کند چون نور بازتاب می‌شود.", "en": "Main beams in fog make visibility worse because the light is reflected back." },
+      "alt": { "it": "Strada nella nebbia vista dal posto di guida: le luci posteriori di un'auto davanti si vedono appena; la striscia di margine aiuta a orientarsi.", "fa": "جاده مه‌آلود از جای راننده: چراغ‌های عقب خودروی جلویی به‌سختی دیده می‌شوند؛ خط کناره به جهت‌یابی کمک می‌کند.", "en": "Foggy road seen from the driver's seat: the rear lights of a car ahead are barely visible; the edge line helps you keep your bearings." }
     }
   ]
 }

@@ -1,0 +1,196 @@
+{
+  "season": 17,
+  "lessons": [
+    {
+      "id": "s17-l01",
+      "sections": ["17.1"],
+      "minutes": 12,
+      "title": { "it": "Autostrade e strade extraurbane principali", "fa": "آزادراه‌ها و جاده‌های برون‌شهری اصلی", "en": "Motorways and main rural roads" },
+      "blocks": [
+        { "type": "text", "it": "Autostrade e strade extraurbane principali sono riservate ai veicoli a motore veloci. Non vi possono circolare pedoni, animali, biciclette, ciclomotori, motocicli di piccola cilindrata, macchine agricole e veicoli che non superano i 40 km/h.", "fa": "آزادراه‌ها و جاده‌های برون‌شهری اصلی مخصوص وسایل موتوری سریع‌اند. عابر، حیوان، دوچرخه، موتور گازی، موتورسیکلت کم‌حجم، ماشین کشاورزی و وسایلی که از ۴۰ کیلومتر بیشتر نمی‌روند مجاز نیستند.", "en": "Motorways and main rural roads are reserved for fast motor vehicles. Pedestrians, animals, bicycles, mopeds, small motorcycles, farm machinery and vehicles that cannot exceed 40 km/h may not use them." },
+        { "type": "figure", "sign": "fig-autostrada-vietati" },
+        { "type": "text", "it": "Per entrare si usa la corsia di accelerazione e si dà la precedenza a chi è già sulla carreggiata. Per uscire ci si sposta per tempo sulla corsia di decelerazione.", "fa": "برای ورود از خط شتاب استفاده می‌کنید و به کسانی که در سواره‌رو هستند حق تقدم می‌دهید. برای خروج به‌موقع به خط کاهش سرعت می‌روید.", "en": "To join use the acceleration lane and give way to traffic already on the carriageway. To leave move into the deceleration lane in good time." },
+        { "type": "figure", "sign": "fig-autostrada-ingresso" },
+        { "type": "list", "it": "In autostrada è vietato:", "fa": "در آزادراه ممنوع است:", "en": "On the motorway it is forbidden to:", "items": [
+          { "it": "fare retromarcia o inversione di marcia;", "fa": "دنده عقب یا دور زدن؛", "en": "reverse or make a U-turn;" },
+          { "it": "attraversare lo spartitraffico;", "fa": "عبور از جداکننده وسط؛", "en": "cross the central reservation;" },
+          { "it": "fermarsi o sostare, salvo emergenza nelle piazzole o sulla corsia di emergenza;", "fa": "ایستادن یا پارک، جز در اضطرار در پارکینگ کنار جاده یا خط اضطراری؛", "en": "stop or park, except in an emergency in lay-bys or the emergency lane;" },
+          { "it": "circolare sulla corsia di emergenza.", "fa": "حرکت در خط اضطراری.", "en": "drive in the emergency lane." }
+        ] },
+        { "type": "figure", "sign": "fig-uscita-mancata" },
+        { "type": "note", "kind": "updated", "it": "I neopatentati, per i primi tre anni, non superano 100 km/h in autostrada e 90 km/h sulle extraurbane principali.", "fa": "رانندگان تازه‌کار در سه سال اول در آزادراه از ۱۰۰ و در برون‌شهری اصلی از ۹۰ کیلومتر بر ساعت بیشتر نمی‌روند.", "en": "New drivers, for the first three years, do not exceed 100 km/h on motorways and 90 km/h on main rural roads." }
+      ],
+      "keyPoints": [
+        { "it": "Si entra dalla corsia di accelerazione dando la precedenza.", "fa": "از خط شتاب با حق تقدم دادن وارد می‌شوید.", "en": "Join from the acceleration lane, giving way." },
+        { "it": "Uscita superata: si va alla successiva.", "fa": "خروجی جامانده: به بعدی بروید.", "en": "Missed exit: go on to the next one." },
+        { "it": "Niente retromarcia, inversione o sosta.", "fa": "دنده عقب، دور زدن یا پارک ممنوع.", "en": "No reversing, U-turns or parking." }
+      ]
+    },
+    {
+      "id": "s17-l02",
+      "sections": ["17.2", "17.3", "17.4", "17.5"],
+      "minutes": 8,
+      "title": { "it": "Pannelli dei veicoli e trasporto di persone e animali", "fa": "تابلوهای وسایل و حمل افراد و حیوانات", "en": "Vehicle plates and carrying people and animals" },
+      "blocks": [
+        { "type": "text", "it": "I veicoli che trasportano merci pericolose espongono pannelli arancioni retroriflettenti davanti e dietro. Possono riportare due numeri: in alto il codice del pericolo, in basso il numero ONU della sostanza.", "fa": "وسایلی که کالای خطرناک حمل می‌کنند تابلوهای نارنجی شب‌رنگ در جلو و عقب دارند. ممکن است دو عدد داشته باشند: بالا کد خطر، پایین شماره سازمان ملل ماده.", "en": "Vehicles carrying dangerous goods display orange retroreflective plates at the front and rear. They may carry two numbers: the hazard code at the top, the substance's UN number at the bottom." },
+        { "type": "figure", "sign": "pan-merci-pericolose" },
+        { "type": "text", "it": "Gli autoveicoli e i rimorchi pesanti, oltre 3,5 t, hanno dietro pannelli gialli con bordo rosso retroriflettenti, che li rendono visibili di notte.", "fa": "خودروها و تریلرهای سنگین، بیش از ۳٫۵ تن، در عقب تابلوهای زرد با حاشیه قرمز شب‌رنگ دارند که در شب دیده شوند.", "en": "Heavy motor vehicles and trailers, over 3.5 t, carry yellow retroreflective plates with a red border at the rear, making them visible at night." },
+        { "type": "figure", "sign": "pan-autoveicoli-35t" },
+        { "type": "figure", "sign": "pan-rimorchi-35t" },
+        { "type": "text", "it": "Non si trasportano più persone dei posti indicati sulla carta di circolazione. Passeggeri e animali non devono limitare i movimenti o la visuale del conducente.", "fa": "بیش از تعداد جاهای نوشته‌شده در کارت خودرو مسافر حمل نمی‌شود. مسافران و حیوانات نباید حرکت یا دید راننده را محدود کنند.", "en": "Do not carry more people than the seats shown on the registration document. Passengers and animals must not restrict the driver's movements or view." },
+        { "type": "figure", "sign": "fig-animali-trasporto" }
+      ],
+      "keyPoints": [
+        { "it": "Pannello arancione: merci pericolose.", "fa": "تابلوی نارنجی: کالای خطرناک.", "en": "Orange plate: dangerous goods." },
+        { "it": "Pannelli gialli e rossi dietro: veicoli oltre 3,5 t.", "fa": "تابلوی زرد و قرمز عقب: وسایل بیش از ۳٫۵ تن.", "en": "Yellow and red rear plates: vehicles over 3.5 t." },
+        { "it": "Più animali: in gabbia o dietro una rete.", "fa": "چند حیوان: در قفس یا پشت توری.", "en": "Several animals: in a cage or behind a net." }
+      ]
+    },
+    {
+      "id": "s17-l03",
+      "sections": ["17.6", "17.7"],
+      "minutes": 13,
+      "title": { "it": "Trasporto e segnalazione dei carichi", "fa": "حمل و علامت‌گذاری بار", "en": "Carrying and marking loads" },
+      "blocks": [
+        { "type": "text", "it": "Il carico va sistemato e fissato in modo che non possa cadere, spostarsi o disperdersi, non limiti la visuale e non nasconda luci, targa e segnali del veicolo.", "fa": "بار باید طوری چیده و محکم شود که نیفتد، جابه‌جا یا پخش نشود، دید را محدود نکند و چراغ‌ها، پلاک و علائم وسیله را نپوشاند.", "en": "The load must be arranged and secured so it cannot fall, shift or spill, does not restrict visibility and does not cover the vehicle's lights, plate or signals." },
+        { "type": "text", "it": "Il carico non può sporgere davanti. Dietro può sporgere al massimo per 3/10 della lunghezza del veicolo e va segnalato con il pannello quadrato a strisce bianche e rosse.", "fa": "بار نباید از جلو بیرون بزند. از پشت حداکثر ۳/۱۰ طول وسیله می‌تواند بیرون باشد و باید با تابلوی مربعی راه‌راه سفید و قرمز علامت‌گذاری شود.", "en": "The load may not project at the front. At the rear it may project at most 3/10 of the vehicle's length and must be marked with the square red-and-white striped panel." },
+        { "type": "figure", "sign": "fig-carico-sporgente" },
+        { "type": "figure", "sign": "pan-carichi-sporgenti" },
+        { "type": "note", "kind": "trap", "it": "Se il carico sporge per tutta la larghezza del veicolo, i pannelli sono due, uno per lato.", "fa": "اگر بار در تمام عرض وسیله بیرون باشد، دو تابلو لازم است، یکی در هر طرف.", "en": "If the load projects across the full width of the vehicle, two panels are needed, one on each side." },
+        { "type": "text", "it": "Non si supera la massa a pieno carico scritta sulla carta di circolazione: un veicolo sovraccarico frena peggio e si controlla con più difficoltà.", "fa": "از وزن با بار کامل نوشته‌شده در کارت خودرو بیشتر نمی‌شود: وسیله با بار اضافه بدتر ترمز می‌گیرد و سخت‌تر کنترل می‌شود.", "en": "Do not exceed the maximum laden mass on the registration document: an overloaded vehicle brakes worse and is harder to control." }
+      ],
+      "keyPoints": [
+        { "it": "Carico fissato, senza coprire luci e targa.", "fa": "بار محکم، بدون پوشاندن چراغ و پلاک.", "en": "Load secured, without covering lights and plate." },
+        { "it": "Dietro al massimo 3/10, mai davanti.", "fa": "عقب حداکثر ۳/۱۰، جلو هرگز.", "en": "Rear at most 3/10, never at the front." },
+        { "it": "Pannello a strisce bianche e rosse all'estremità.", "fa": "تابلوی راه‌راه سفید و قرمز در انتها.", "en": "Red-and-white striped panel at the end." }
+      ]
+    },
+    {
+      "id": "s17-l04",
+      "sections": ["17.8"],
+      "minutes": 12,
+      "title": { "it": "Il rimorchio: patente e documenti", "fa": "تریلر: گواهینامه و مدارک", "en": "Trailers: licence and documents" },
+      "blocks": [
+        { "type": "text", "it": "Con la patente B si può trainare un rimorchio leggero, fino a 750 kg. Si può trainare anche un rimorchio più pesante se la massa complessiva dell'auto e del rimorchio non supera 3.500 kg.", "fa": "با گواهینامه B می‌توان تریلر سبک تا ۷۵۰ کیلوگرم یدک کشید. تریلر سنگین‌تر هم مجاز است اگر وزن کل خودرو و تریلر از ۳٬۵۰۰ کیلوگرم بیشتر نشود.", "en": "With a B licence you may tow a light trailer up to 750 kg. A heavier trailer is also allowed if the total mass of car and trailer does not exceed 3,500 kg." },
+        { "type": "text", "it": "Con un corso e un esame aggiuntivo (codice 96) il complesso può arrivare a 4.250 kg; oltre serve la patente BE.", "fa": "با یک دوره و آزمون اضافه (کد ۹۶) مجموعه می‌تواند تا ۴٬۲۵۰ کیلوگرم برسد؛ بیشتر از آن گواهینامه BE لازم است.", "en": "With extra training and a test (code 96) the combination may reach 4,250 kg; beyond that a BE licence is needed." },
+        { "type": "text", "it": "Non si supera mai la massa rimorchiabile indicata sulla carta di circolazione dell'auto. Il rimorchio ha la sua targa e i suoi documenti, e l'impianto luci deve funzionare come quello dell'auto.", "fa": "هرگز از حداکثر وزن قابل یدک نوشته‌شده در کارت خودرو بیشتر نمی‌شود. تریلر پلاک و مدارک خودش را دارد و چراغ‌هایش باید مثل خودرو کار کنند.", "en": "Never exceed the towing capacity shown on the car's registration document. The trailer has its own plate and documents, and its lights must work like the car's." },
+        { "type": "note", "kind": "tip", "it": "Prima di partire si controllano aggancio, cavo di sicurezza, luci, pressione delle gomme e specchietti.", "fa": "پیش از حرکت اتصال، کابل ایمنی، چراغ‌ها، فشار باد و آینه‌ها را بررسی می‌کنید.", "en": "Before setting off check the coupling, safety cable, lights, tyre pressure and mirrors." }
+      ],
+      "keyPoints": [
+        { "it": "Patente B: rimorchio fino a 750 kg, o complesso fino a 3.500 kg.", "fa": "گواهینامه B: تریلر تا ۷۵۰ کیلو، یا مجموعه تا ۳٬۵۰۰ کیلو.", "en": "B licence: trailer up to 750 kg, or combination up to 3,500 kg." },
+        { "it": "Mai oltre la massa rimorchiabile.", "fa": "هرگز بیش از حداکثر وزن قابل یدک.", "en": "Never beyond the towing capacity." }
+      ]
+    },
+    {
+      "id": "s17-l05",
+      "sections": [],
+      "minutes": 12,
+      "title": { "it": "Il rimorchio: caricare e guidare", "fa": "تریلر: بارگیری و رانندگی", "en": "Trailers: loading and driving" },
+      "blocks": [
+        { "type": "text", "it": "Il carico del rimorchio si distribuisce con le cose pesanti in basso e sopra l'asse, leggermente in avanti, e si fissa bene.", "fa": "بار تریلر طوری توزیع می‌شود که اجسام سنگین پایین و روی محور، کمی به جلو باشند، و خوب محکم می‌شود.", "en": "Load the trailer with heavy items low and over the axle, slightly forward, and secure them well." },
+        { "type": "figure", "sign": "fig-rimorchio-carico" },
+        { "type": "text", "it": "Con il rimorchio si fanno curve più larghe, perché il rimorchio passa più all'interno. Serve più spazio per frenare, per sorpassare e per immettersi nel traffico.", "fa": "با تریلر پیچ‌ها را بازتر می‌گیرید چون تریلر از داخل‌تر عبور می‌کند. برای ترمز، سبقت و ورود به ترافیک جای بیشتری لازم است.", "en": "With a trailer take wider bends, because the trailer runs further inside. You need more space to brake, to overtake and to join traffic." },
+        { "type": "figure", "sign": "fig-rimorchio-curva" },
+        { "type": "text", "it": "I limiti di velocità sono più bassi: 70 km/h fuori dai centri abitati e 80 km/h in autostrada.", "fa": "حد سرعت کمتر است: ۷۰ کیلومتر بیرون شهر و ۸۰ کیلومتر در آزادراه.", "en": "Speed limits are lower: 70 km/h outside built-up areas and 80 km/h on the motorway." }
+      ],
+      "keyPoints": [
+        { "it": "Pesi in basso, sopra l'asse.", "fa": "وزن پایین، روی محور.", "en": "Weight low, over the axle." },
+        { "it": "Curve più larghe.", "fa": "پیچ بازتر.", "en": "Wider bends." },
+        { "it": "Limiti: 70 extraurbane, 80 autostrada.", "fa": "حد سرعت: ۷۰ برون‌شهری، ۸۰ آزادراه.", "en": "Limits: 70 rural roads, 80 motorway." }
+      ]
+    },
+    {
+      "id": "s17-l06",
+      "sections": [],
+      "minutes": 12,
+      "title": { "it": "Il rimorchio: oscillazioni e vento", "fa": "تریلر: نوسان و باد", "en": "Trailers: sway and wind" },
+      "blocks": [
+        { "type": "text", "it": "Il rimorchio può iniziare a oscillare a destra e a sinistra, soprattutto in discesa, con vento laterale o quando si è sorpassati da un camion.", "fa": "تریلر ممکن است به چپ و راست نوسان کند، به‌ویژه در سرازیری، با باد جانبی یا وقتی کامیونی از شما سبقت می‌گیرد.", "en": "The trailer may start to sway left and right, especially downhill, in a crosswind or when a truck overtakes you." },
+        { "type": "text", "it": "Se le oscillazioni iniziano, si toglie gradualmente il piede dall'acceleratore e si tiene lo sterzo diritto. Non si frena di colpo e non si accelera.", "fa": "اگر نوسان شروع شد، پا را آرام از گاز برمی‌دارید و فرمان را صاف نگه می‌دارید. ناگهان ترمز نمی‌گیرید و گاز نمی‌دهید.", "en": "If sway begins, ease off the accelerator gradually and hold the steering straight. Do not brake suddenly and do not accelerate." },
+        { "type": "note", "kind": "trap", "it": "Sterzare contro le oscillazioni le aumenta.", "fa": "فرمان دادن در خلاف نوسان آن را بیشتر می‌کند.", "en": "Steering against the sway makes it worse." },
+        { "type": "text", "it": "La retromarcia con il rimorchio è difficile: per mandare il rimorchio a destra si gira il volante a sinistra. Si procede piano, se serve con qualcuno che aiuta da fuori.", "fa": "دنده عقب با تریلر سخت است: برای بردن تریلر به راست فرمان را به چپ می‌چرخانید. آهسته می‌روید و در صورت نیاز کسی از بیرون کمک می‌کند.", "en": "Reversing with a trailer is hard: to send the trailer right, turn the wheel left. Go slowly, with someone helping from outside if needed." }
+      ],
+      "keyPoints": [
+        { "it": "Oscillazioni: piede via dall'acceleratore, sterzo diritto, niente frenate brusche.", "fa": "نوسان: پا از گاز، فرمان صاف، بدون ترمز ناگهانی.", "en": "Sway: ease off, steering straight, no sudden braking." },
+        { "it": "Vento e camion che sorpassano aumentano il rischio.", "fa": "باد و کامیون سبقت‌گیرنده خطر را بیشتر می‌کنند.", "en": "Wind and overtaking trucks increase the risk." }
+      ]
+    },
+    {
+      "id": "s17-l07",
+      "sections": ["17.9", "17.10"],
+      "minutes": 9,
+      "title": { "it": "Caravan e traino di un veicolo in avaria", "fa": "کاروان و یدک‌کشی وسیله خراب", "en": "Caravans and towing a broken-down vehicle" },
+      "blocks": [
+        { "type": "text", "it": "Il caravan (roulotte) è un rimorchio abitabile. Durante la marcia è vietato trasportare persone al suo interno.", "fa": "کاروان تریلر قابل سکونت است. در حین حرکت حمل افراد داخل آن ممنوع است.", "en": "A caravan is a trailer you can live in. While moving it is forbidden to carry people inside it." },
+        { "type": "text", "it": "Un veicolo in avaria si può trainare in modo occasionale con una barra rigida o una fune ben visibile. Nel veicolo trainato deve esserci un conducente, che tiene accese le luci di emergenza.", "fa": "وسیله خراب را می‌توان به‌طور موقت با میله محکم یا طناب کاملاً دیدنی یدک کشید. در وسیله یدک‌شده باید راننده باشد که چراغ‌های اضطراری را روشن نگه دارد.", "en": "A broken-down vehicle may be towed occasionally with a rigid bar or a clearly visible rope. There must be a driver in the towed vehicle, who keeps the hazard lights on." },
+        { "type": "figure", "sign": "fig-traino-avaria" },
+        { "type": "text", "it": "In autostrada il traino di emergenza è consentito solo fino alla prima uscita; di solito si chiama il carro attrezzi.", "fa": "در آزادراه یدک‌کشی اضطراری فقط تا اولین خروجی مجاز است؛ معمولاً جرثقیل خبر می‌کنید.", "en": "On the motorway emergency towing is allowed only to the first exit; usually you call a tow truck." }
+      ],
+      "keyPoints": [
+        { "it": "Mai persone nel caravan in movimento.", "fa": "هرگز کسی در کاروان در حال حرکت.", "en": "Never people in a moving caravan." },
+        { "it": "Traino: barra o fune visibile, conducente nel veicolo trainato, luci di emergenza.", "fa": "یدک: میله یا طناب دیدنی، راننده در وسیله یدک‌شده، چراغ اضطراری.", "en": "Towing: bar or visible rope, driver in the towed vehicle, hazard lights." }
+      ]
+    },
+    {
+      "id": "s17-l08",
+      "sections": ["17.11"],
+      "minutes": 9,
+      "title": { "it": "Triangolo, giubbotto e bretelle", "fa": "مثلث، جلیقه و بند شب‌رنگ", "en": "Triangle, vest and braces" },
+      "blocks": [
+        { "type": "text", "it": "Il segnale mobile triangolare si usa quando il veicolo fermo per guasto o per la caduta del carico è un pericolo, soprattutto di notte o con poca visibilità.", "fa": "مثلث خطر وقتی به کار می‌رود که وسیله‌ای که به خاطر خرابی یا افتادن بار ایستاده خطرناک باشد، به‌ویژه شب یا در دید کم.", "en": "The warning triangle is used when a vehicle stopped by a breakdown or a fallen load is a danger, especially at night or in poor visibility." },
+        { "type": "text", "it": "Fuori dai centri abitati si mette ad almeno 50 metri dal veicolo, in modo che sia visibile da almeno 100 metri. Nei centri abitati può stare più vicino.", "fa": "بیرون از شهر دست‌کم ۵۰ متر پشت وسیله گذاشته می‌شود تا از دست‌کم ۱۰۰ متر دیده شود. در شهر می‌تواند نزدیک‌تر باشد.", "en": "Outside built-up areas place it at least 50 metres from the vehicle, so it is visible from at least 100 metres. In built-up areas it may be closer." },
+        { "type": "text", "it": "Il giubbotto o le bretelle retroriflettenti si indossano fuori dai centri abitati quando si scende dal veicolo sulla carreggiata di notte o con scarsa visibilità, e sempre sulla corsia di emergenza e nelle piazzole.", "fa": "جلیقه یا بند شب‌رنگ بیرون از شهر وقتی پوشیده می‌شود که شب یا در دید کم روی سواره‌رو از وسیله پیاده شوید، و همیشه در خط اضطراری و پارکینگ کنار جاده.", "en": "The retroreflective vest or braces are worn outside built-up areas when you get out on the carriageway at night or in poor visibility, and always in the emergency lane and lay-bys." },
+        { "type": "figure", "sign": "fig-giubbotto-bretelle" }
+      ],
+      "keyPoints": [
+        { "it": "Triangolo: almeno 50 m, visibile da 100 m.", "fa": "مثلث: دست‌کم ۵۰ متر، دیدنی از ۱۰۰ متر.", "en": "Triangle: at least 50 m, visible from 100 m." },
+        { "it": "Giubbotto: notte o poca visibilità fuori città, sempre in corsia di emergenza.", "fa": "جلیقه: شب یا دید کم بیرون شهر، همیشه در خط اضطراری.", "en": "Vest: night or poor visibility outside towns, always in the emergency lane." }
+      ]
+    },
+    {
+      "id": "s17-l09",
+      "sections": ["17.12"],
+      "minutes": 5,
+      "title": { "it": "Ostacoli e materiali sulla strada", "fa": "مانع و مواد روی جاده", "en": "Obstacles and materials on the road" },
+      "blocks": [
+        { "type": "text", "it": "Se il veicolo resta fermo sulla carreggiata, o se dal veicolo cade il carico o avviene uno spargimento di olio, ghiaia o altri materiali, il conducente deve rimuovere il pericolo o, se non può, segnalarlo subito.", "fa": "اگر وسیله روی سواره‌رو بماند، یا بار از آن بیفتد یا روغن، شن یا مواد دیگر پخش شود، راننده باید خطر را برطرف کند یا، اگر نمی‌تواند، فوراً علامت بدهد.", "en": "If the vehicle is left on the carriageway, or its load falls or oil, gravel or other materials are spilled, the driver must remove the danger or, if he cannot, warn of it at once." },
+        { "type": "figure", "sign": "fig-carico-caduto" },
+        { "type": "note", "kind": "tip", "it": "Chi trova la strada sporca o con oggetti caduti rallenta e, se serve, avvisa le autorità.", "fa": "کسی که جاده را کثیف یا با اشیای افتاده می‌بیند سرعت را کم می‌کند و در صورت نیاز به مقامات خبر می‌دهد.", "en": "Anyone who finds the road dirty or with fallen objects slows down and, if needed, alerts the authorities." }
+      ],
+      "keyPoints": [
+        { "it": "Carico caduto: rimuovere o segnalare subito.", "fa": "بار افتاده: برداشتن یا فوراً علامت دادن.", "en": "Fallen load: remove it or warn at once." }
+      ]
+    },
+    {
+      "id": "s17-l10",
+      "sections": ["17.13"],
+      "minutes": 9,
+      "title": { "it": "Biciclette, ciclomotori e motocicli", "fa": "دوچرخه، موتور گازی و موتورسیکلت", "en": "Bicycles, mopeds and motorcycles" },
+      "blocks": [
+        { "type": "text", "it": "Ciclisti, ciclomotoristi e motociclisti sono poco protetti e meno visibili. Possono spostarsi di lato all'improvviso per evitare buche o per il vento.", "fa": "دوچرخه‌سواران و موتورسواران محافظت کمی دارند و کمتر دیده می‌شوند. ممکن است ناگهان برای دوری از چاله یا به خاطر باد به کنار بروند.", "en": "Cyclists, moped riders and motorcyclists are poorly protected and less visible. They may swerve suddenly to avoid potholes or because of wind." },
+        { "type": "text", "it": "Si tiene una distanza maggiore, si sorpassa con ampio spazio laterale e si fa attenzione negli specchietti, perché possono trovarsi nell'angolo cieco.", "fa": "فاصله بیشتری نگه می‌دارید، با فاصله جانبی زیاد سبقت می‌گیرید و به آینه‌ها توجه می‌کنید، چون ممکن است در نقطه کور باشند.", "en": "Keep a greater distance, overtake with plenty of lateral space and watch the mirrors, because they may be in the blind spot." },
+        { "type": "figure", "sign": "fig-ciclista-svolta-destra" },
+        { "type": "note", "kind": "trap", "it": "Prima di svoltare a destra si guarda bene a destra: un ciclista può arrivare tra l'auto e il marciapiede.", "fa": "پیش از گردش به راست خوب به راست نگاه کنید: دوچرخه‌سوار ممکن است بین خودرو و جدول بیاید.", "en": "Before turning right look carefully to the right: a cyclist may come up between the car and the kerb." }
+      ],
+      "keyPoints": [
+        { "it": "Due ruote: meno visibili e meno protette.", "fa": "دوچرخ: کمتر دیده می‌شوند و کمتر محافظت دارند.", "en": "Two-wheelers: less visible and less protected." },
+        { "it": "Prima di svoltare a destra controllare a destra.", "fa": "پیش از گردش به راست، راست را بررسی کنید.", "en": "Check right before turning right." }
+      ]
+    },
+    {
+      "id": "s17-l11",
+      "sections": ["17.14"],
+      "minutes": 5,
+      "title": { "it": "Guidare con visibilità ridotta", "fa": "رانندگی با دید کم", "en": "Driving with reduced visibility" },
+      "blocks": [
+        { "type": "text", "it": "Con visibilità ridotta, per nebbia, pioggia forte, neve, buio o sole basso, si riduce la velocità, si aumenta la distanza di sicurezza e non si sorpassa.", "fa": "با دید کم، به خاطر مه، باران شدید، برف، تاریکی یا آفتاب پایین، سرعت را کم، فاصله ایمنی را زیاد می‌کنید و سبقت نمی‌گیرید.", "en": "With reduced visibility, due to fog, heavy rain, snow, darkness or low sun, reduce speed, increase the safe distance and do not overtake." },
+        { "type": "figure", "sign": "fig-nebbia-guida" },
+        { "type": "text", "it": "Si accendono gli anabbaglianti e, se c'è nebbia fitta, i fendinebbia; i vetri devono essere puliti e non appannati.", "fa": "نور پایین و، در مه غلیظ، مه‌شکن را روشن می‌کنید؛ شیشه‌ها باید تمیز و بدون بخار باشند.", "en": "Switch on dipped beams and, in thick fog, the fog lights; windows must be clean and not misted." }
+      ],
+      "keyPoints": [
+        { "it": "Poca visibilità: più piano, più distanza, niente sorpasso.", "fa": "دید کم: آهسته‌تر، فاصله بیشتر، بدون سبقت.", "en": "Poor visibility: slower, more distance, no overtaking." },
+        { "it": "Nella nebbia niente abbaglianti.", "fa": "در مه نور بالا نه.", "en": "No main beams in fog." }
+      ]
+    }
+  ]
+}
