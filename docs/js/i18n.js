@@ -483,18 +483,88 @@ const UI = {
     writeIn: "این را به {lang} بنویس", typeIn: "به {lang} بنویس", tapPairs: "جفت‌های هم‌معنی را انتخاب کن",
     completeSentence: "جمله را کامل کن", translateSentence: "این جمله را ترجمه کن", bestReply: "بهترین پاسخ را انتخاب کن",
     showTr: "نمایش ترجمه", hideTr: "پنهان کردن ترجمه", listen: "گوش بده", slow: "پخش آهسته"
+  },
+
+  ru: {
+    loading: "Загрузка…",
+    loadFailed: "Не удалось загрузить твой аккаунт. Проверь подключение и попробуй ещё раз.", retry: "Попробовать ещё раз", saveFailed: "Не удалось сохранить прогресс в аккаунте. Мы попробуем ещё раз.",
+    tagline: "Учи новый язык по несколько минут в день.",
+    taglineSub: "Короткие уроки с картинками, диалогами и головоломками из предложений — от A1 до C2, точно с твоего уровня.",
+    getStarted: "Начать", haveAccount: "У меня уже есть аккаунт", back: "Назад", continue: "Продолжить",
+    guideHi: "Привет! Я Фенна, твой гид.", askName: "Как к тебе обращаться?", namePh: "Твоё имя",
+    niceMeet: "Приятно познакомиться, {name}!", whichSpeak: "На каком языке ты говоришь?",
+    whatLearn: "Что ты хочешь учить?", addLater: "Другие языки можно добавить позже.",
+    howMuch: "Насколько хорошо ты знаешь {lang}?",
+    q_reason: "Зачем ты учишь язык?", q_reason_sub: "Мы подберём подходящие тебе примеры.",
+    r_travel: "Путешествия", r_work: "Работа и карьера", r_school: "Учёба или экзамены", r_family: "Семья и друзья", r_culture: "Фильмы, музыка и культура", r_fun: "Просто для удовольствия",
+    q_exp_sub: "Будь честен — тест всё равно это проверит.",
+    e_none: "Я совсем новичок", e_words: "Я знаю несколько слов", e_basic: "Я могу сказать простые вещи", e_more: "Я могу поддержать разговор", e_adv: "Я могу обсуждать сложные темы",
+    q_goal: "Выбери цель на день", q_goal_sub: "Понемногу, но регулярно — так и побеждают. Цель можно изменить позже.",
+    g_20: "Легко · 5 мин в день", g_40: "Регулярно · 10 мин в день", g_60: "Серьёзно · 15 мин в день", g_80: "Интенсивно · 20 мин в день",
+    q_time: "Когда тебе удобно заниматься?", q_time_sub: "Занятия в одно и то же время каждый день создают привычку.",
+    t_morning: "Утром", t_lunch: "В обед", t_evening: "Вечером", t_any: "Когда есть время",
+    findLevel: "Давай определим твой уровень!", findLevelSub: "Тест подстраивается под тебя: пока ты отвечаешь правильно, вопросы становятся сложнее, вплоть до C2.",
+    takeTest: "Пройти тест на уровень", takeTestHint: "Примерно 3–6 минут", fromScratch: "Начать с нуля", fromScratchHint: "С первого урока", chooseAbove: "Выбери вариант выше",
+    placement: "Тест на уровень", testLevel: "Проверяем уровень {level}",
+    yourLevel: "{name}, твой уровень языка «{lang}» — {level}!", startAt: "Ты начнёшь с раздела {n}: {title}", letsStart: "Поехали! 🚀",
+    "lv_Pre-A1": "Начальный", lv_A1: "Начинающий", lv_A2: "Элементарный", lv_B1: "Средний", lv_B2: "Выше среднего", lv_C1: "Продвинутый", lv_C2: "Свободное владение",
+    "lvt_Pre-A1": "Ты только начинаешь. Начнём с самых первых слов.",
+    lvt_A1: "Ты знаешь простые повседневные слова и фразы.",
+    lvt_A2: "Ты справляешься с простыми привычными разговорами.",
+    lvt_B1: "Ты справляешься с большинством бытовых ситуаций и можешь объяснить своё мнение.",
+    lvt_B2: "Ты свободно и спонтанно обсуждаешь сложные темы.",
+    lvt_C1: "Ты выражаешь мысли гибко и точно, даже на сложные темы.",
+    lvt_C2: "Ты понимаешь практически всё — почти как носитель языка!",
+    saveProgress: "Сохрани свой прогресс", saveProgressSub: "Создай бесплатный профиль, чтобы твой уровень и прогресс были доступны на любом устройстве.",
+    welcomeBack: "С возвращением!", welcomeBackSub: "Войди, чтобы продолжить с того места, где остановился.",
+    name: "Имя", email: "Эл. почта", password: "Пароль (не меньше 6 символов)", createProfile: "Создать профиль", login: "Войти", oneMoment: "Минутку…",
+    confirmEmail: "Почти готово! Мы отправили тебе письмо — перейди по ссылке в нём, а затем войди здесь.",
+    forgot: "Забыл пароль?", typeEmailFirst: "Сначала введи свою почту выше.", resetSent: "Проверь почту: мы отправили ссылку для сброса пароля.",
+    alreadyAccount: "Уже есть аккаунт?", newHere: "Впервые здесь?", later: "Может быть, позже — продолжить как гость",
+    err_login: "Почта и пароль не совпадают. Попробуешь ещё раз?", err_exists: "Аккаунт с этой почтой уже существует. Попробуй войти.",
+    err_confirm: "Сначала подтверди свою почту — проверь входящие.", err_password: "Используй пароль не короче 6 символов.", err_generic: "Что-то пошло не так. Попробуй ещё раз.",
+    nav_learn: "Путь", nav_practice: "Практика", nav_profile: "Профиль",
+    changeLang: "Сменить язык", addLanguage: "Добавить язык",
+    unit: "Раздел {n}", unitDone: "Пройден", testedOut: "Зачтён по тесту", lessonsDone: "Уроков: {a}/{b}",
+    lesson0: "Новые слова", lesson1: "Предложения", lesson2: "Разговор",
+    nextUp: "Дальше", continueJourney: "Продолжить путь", journeyDone: "Ты прошёл весь путь! 🏁",
+    yourJourney: "Твой путь", stopReached: "Пройдено", stopNow: "Ты здесь", stopAhead: "Впереди",
+    lockedMsg: "Пройди предыдущий урок, чтобы открыть этот.", replayHint: "+5 XP", newHint: "+15 XP",
+    practiceSub: "Повторяй слова, которые даются тебе труднее всего. За тренировку — 10 XP.",
+    weakWords: "Повторить трудные слова", toReview: "Слов для повторения: {n}", mixedReview: "Смешанное повторение изученного",
+    retakeTest: "Пройти тест на уровень заново", currentLevel: "Текущий уровень: {level}", wordsToReview: "Слова для повторения", missed: "ошибок: {n}",
+    guestNote: "Гость — прогресс сохраняется только на этом устройстве", deviceNote: "Прогресс сохранён на этом устройстве",
+    dayStreak: "дней подряд", totalXp: "всего XP", levelLbl: "уровень", lessonsLbl: "уроков",
+    myLanguages: "Мои языки", active: "Активен", switch: "Перейти", notTested: "без теста",
+    aboutMe: "Обо мне", iSpeak: "Я говорю на", learningFor: "Цель изучения", practiceTime: "Время занятий", dailyGoal: "Цель на день",
+    logout: "Выйти", addPhoto: "Добавить фото", changePhoto: "Сменить фото", removePhoto: "Удалить фото", photoFailed: "Эту картинку нельзя использовать. Попробуй другую.", personalInfo: "Личные данные", account: "Аккаунт", newPassword: "Новый пароль (не меньше 6 символов)", saveChanges: "Сохранить", saved: "Сохранено!", emailChangeSent: "Почти готово! Перейди по ссылке для подтверждения, которую мы отправили на почту (проверь и старый, и новый адрес).", passwordChanged: "Пароль изменён.", changeEmail: "Сменить почту", changePassword: "Сменить пароль", createProfileSave: "Создай профиль, чтобы сохранить прогресс", loginExisting: "Войти в существующий аккаунт",
+    reset: "Сбросить весь прогресс", resetConfirm: "Удалить весь прогресс и ответы? Это нельзя отменить.",
+    xpToday: "{a} / {b} XP сегодня", levelOf: "Уровень: {lang}", saveSideSub: "Создай бесплатный профиль, чтобы никогда не потерять серию.", createProfileBtn: "Создать профиль",
+    quitConfirm: "Выйти? Прогресс в этом уроке будет потерян.",
+    retakeConfirm: "Пройти тест на уровень заново? Начальный раздел будет определён по новому результату (пройденные уроки останутся пройденными).",
+    perfect: "Идеальный урок!", complete: "Урок пройден!", xpLbl: "XP", accuracy: "Точность", time: "Время",
+    goalReached: "🎯 Ты выполнил цель на день!", streakDays: "🔥 Дней подряд: {n}",
+    check: "Проверить", skip: "Пропустить", dontKnow: "Не знаю", prevMistake: "↻ Прошлая ошибка",
+    praise: "Отлично!|Молодец!|Превосходно!|Так держать!|Правильно!",
+    almost: "Правильно, почти идеально!", notQuite: "Не совсем", correctAnswer: "Правильный ответ:",
+    mindAccents: "Обрати внимание на диакритические знаки: {w}", watchSpelling: "Обрати внимание на написание: {w}",
+    selectPicture: "Выбери правильную картинку", howSay: "Как сказать «{w}»?", whatHear: "Что ты слышишь?",
+    writeIn: "Напиши это на языке «{lang}»", typeIn: "Напиши на языке «{lang}»", tapPairs: "Найди подходящие пары",
+    completeSentence: "Дополни предложение", translateSentence: "Переведи это предложение", bestReply: "Выбери лучший ответ",
+    showTr: "Показать перевод", hideTr: "Скрыть перевод", listen: "Слушать", slow: "Медленно"
   }
 };
 
 // Language names written in each interface language.
 const NAMES = {
-  en: { en: "English", it: "Italian", es: "Spanish", tr: "Turkish", fa: "Persian", fr: "French", de: "German" },
-  es: { en: "Inglés", it: "Italiano", es: "Español", tr: "Turco", fa: "Persa", fr: "Francés", de: "Alemán" },
-  it: { en: "Inglese", it: "Italiano", es: "Spagnolo", tr: "Turco", fa: "Persiano", fr: "Francese", de: "Tedesco" },
-  fr: { en: "Anglais", it: "Italien", es: "Espagnol", tr: "Turc", fa: "Persan", fr: "Français", de: "Allemand" },
-  de: { en: "Englisch", it: "Italienisch", es: "Spanisch", tr: "Türkisch", fa: "Persisch", fr: "Französisch", de: "Deutsch" },
-  tr: { en: "İngilizce", it: "İtalyanca", es: "İspanyolca", tr: "Türkçe", fa: "Farsça", fr: "Fransızca", de: "Almanca" },
-  fa: { en: "انگلیسی", it: "ایتالیایی", es: "اسپانیایی", tr: "ترکی", fa: "فارسی", fr: "فرانسوی", de: "آلمانی" }
+  en: { en: "English", it: "Italian", es: "Spanish", tr: "Turkish", fa: "Persian", fr: "French", de: "German", ru: "Russian" },
+  es: { en: "Inglés", it: "Italiano", es: "Español", tr: "Turco", fa: "Persa", fr: "Francés", de: "Alemán", ru: "Ruso" },
+  it: { en: "Inglese", it: "Italiano", es: "Spagnolo", tr: "Turco", fa: "Persiano", fr: "Francese", de: "Tedesco", ru: "Russo" },
+  fr: { en: "Anglais", it: "Italien", es: "Espagnol", tr: "Turc", fa: "Persan", fr: "Français", de: "Allemand", ru: "Russe" },
+  de: { en: "Englisch", it: "Italienisch", es: "Spanisch", tr: "Türkisch", fa: "Persisch", fr: "Französisch", de: "Deutsch", ru: "Russisch" },
+  tr: { en: "İngilizce", it: "İtalyanca", es: "İspanyolca", tr: "Türkçe", fa: "Farsça", fr: "Fransızca", de: "Almanca", ru: "Rusça" },
+  fa: { en: "انگلیسی", it: "ایتالیایی", es: "اسپانیایی", tr: "ترکی", fa: "فارسی", fr: "فرانسوی", de: "آلمانی", ru: "روسی" },
+  ru: { en: "Английский", it: "Итальянский", es: "Испанский", tr: "Турецкий", fa: "Персидский", fr: "Французский", de: "Немецкий", ru: "Русский" }
 };
 
 let ui = "en";
@@ -516,10 +586,10 @@ export function T(key, params = {}) {
   return s;
 }
 
-// Language name for display. In running text, Spanish, Italian and French write language names in lower case.
+// Language name for display. In running text, Spanish, Italian, French and Russian write language names in lower case.
 export function langName(code, { inText = false } = {}) {
   const n = NAMES[ui][code] || code;
-  return inText && ["es", "it", "fr"].includes(ui) ? n.toLowerCase() : n;
+  return inText && ["es", "it", "fr", "ru"].includes(ui) ? n.toLowerCase() : n;
 }
 
 export const praise = () => {

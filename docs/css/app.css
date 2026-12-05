@@ -109,6 +109,7 @@ p { margin: 0; }
 .bubble-art.b5 { top: 46%; left: -6%; color: #3D6FB6; animation-delay: -1.5s; }
 .bubble-art.b6 { top: 52%; right: -6%; color: #333; animation-delay: -2.5s; }
 .bubble-art.b3 { color: #C8102E; }
+.bubble-art.b7 { bottom: -2%; left: 34%; color: var(--primary); animation-delay: -0.5s; }
 @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
 
 /* ---------- Onboarding ---------- */

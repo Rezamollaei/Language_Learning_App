@@ -119,6 +119,7 @@ function showWelcome() {
         h("span", { class: "bubble-art b1" }, "Ciao!"), h("span", { class: "bubble-art b2" }, "¡Hola!"),
         h("span", { class: "bubble-art b3" }, "Merhaba"), h("span", { class: "bubble-art b4", dir: "rtl" }, "سلام"),
         h("span", { class: "bubble-art b5" }, "Bonjour"), h("span", { class: "bubble-art b6" }, "Hallo"),
+        h("span", { class: "bubble-art b7" }, "Привет!"),
         h("span", { class: "welcome-emoji" }, "🌍")),
       h("div", { class: "welcome-text" },
         h("h1", {}, T("tagline")),

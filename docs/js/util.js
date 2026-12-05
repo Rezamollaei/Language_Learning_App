@@ -139,7 +139,8 @@ const FLAGS = {
   es: '<rect width="60" height="30" fill="#AA151B"/><rect y="7.5" width="60" height="15" fill="#F1BF00"/>',
   en: '<rect width="60" height="30" fill="#012169"/><path d="M0,0 60,30 M60,0 0,30" stroke="#fff" stroke-width="6"/><path d="M0,0 60,30 M60,0 0,30" stroke="#C8102E" stroke-width="2"/><path d="M30,0 v30 M0,15 h60" stroke="#fff" stroke-width="10"/><path d="M30,0 v30 M0,15 h60" stroke="#C8102E" stroke-width="6"/>',
   tr: '<rect width="60" height="30" fill="#E30A17"/><circle cx="22" cy="15" r="7.5" fill="#fff"/><circle cx="24" cy="15" r="6" fill="#E30A17"/><polygon fill="#fff" points="30.5,15 34.6,13.7 34.6,9.4 37.1,12.9 41.2,11.6 38.7,15 41.2,18.4 37.1,17.1 34.6,20.6 34.6,16.3"/>',
-  fa: '<rect width="60" height="10" fill="#239F40"/><rect y="10" width="60" height="10" fill="#fff"/><rect y="20" width="60" height="10" fill="#DA0000"/>'
+  fa: '<rect width="60" height="10" fill="#239F40"/><rect y="10" width="60" height="10" fill="#fff"/><rect y="20" width="60" height="10" fill="#DA0000"/>',
+  ru: '<rect width="60" height="10" fill="#fff"/><rect y="10" width="60" height="10" fill="#0039A6"/><rect y="20" width="60" height="10" fill="#D52B1E"/>'
 };
 export function flag(code, size = 32) {
   const span = h("span", { class: "flag", style: { width: size + "px", height: size * 0.7 + "px" } });

@@ -197,8 +197,10 @@ function choiceList(options, ctx, contentOf, cls = "choice") {
   };
 }
 
+// Buttons for letters that are hard to type. Russian gets the whole Cyrillic alphabet in keyboard order,
+// for learners without a Russian keyboard.
 function accentKeys(input, lang) {
-  const letters = { es: "áéíóúñü¿¡", it: "àèéìòù", fr: "àâçéèêëîïôûùœ", de: "äöüß", tr: "çğıİöşü" }[lang] || "";
+  const letters = { es: "áéíóúñü¿¡", it: "àèéìòù", fr: "àâçéèêëîïôûùœ", de: "äöüß", tr: "çğıİöşü", ru: "йцукенгшщзхъфывапролджэячсмитьбюё" }[lang] || "";
   if (!letters) return null;
   return h("div", { class: "accent-keys" }, [...letters].map((ch) => h("button", {
     type: "button", tabindex: "-1",
