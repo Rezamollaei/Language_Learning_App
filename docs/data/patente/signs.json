@@ -861,6 +861,104 @@
       "meaning": { "it": "Obbligo di fermarsi al casello autostradale.", "fa": "الزام به توقف در عوارضی آزادراه.", "en": "You must stop at the motorway toll station." },
       "applies": { "it": "Ci si ferma per ritirare il biglietto o pagare il pedaggio; non riguarda le stazioni ferroviarie.", "fa": "برای گرفتن بلیط یا پرداخت عوارض توقف می‌کنید؛ ربطی به ایستگاه قطار ندارد.", "en": "You stop to take the ticket or pay the toll; it has nothing to do with railway stations." },
       "alt": { "it": "Cerchio bianco con bordo rosso, fascia rossa con ALT e la scritta STAZIONE.", "fa": "دایره سفید با حاشیه قرمز، نوار قرمز با ALT و نوشته STAZIONE.", "en": "White circle with a red border, a red ALT band and the word STAZIONE." }
+    },
+    {
+      "id": "prec-dare-precedenza", "img": "img/patente/prec-dare-precedenza.svg", "category": "segnale di precedenza", "season": 5,
+      "name": { "it": "Dare precedenza", "fa": "حق تقدم بدهید", "en": "Give way" },
+      "meaning": { "it": "Bisogna dare precedenza ai veicoli sulla strada in cui ci si immette, da destra e da sinistra.", "fa": "باید به وسایل جاده‌ای که وارد آن می‌شوید، از راست و چپ، حق تقدم داد.", "en": "You must give way to vehicles on the road you are entering, from the right and the left." },
+      "applies": { "it": "Ci si ferma solo se arriva qualcuno; sull'asfalto c'è una linea tratteggiata.", "fa": "فقط اگر کسی بیاید می‌ایستید؛ روی آسفالت خط بریده‌بریده هست.", "en": "You stop only if someone is coming; on the asphalt there is a broken line." },
+      "alt": { "it": "Triangolo bianco con bordo rosso, con la punta in basso.", "fa": "مثلث سفید با حاشیه قرمز، رو به پایین.", "en": "White triangle with a red border, pointing down." }
+    },
+    {
+      "id": "prec-preavviso-dare-precedenza", "img": "img/patente/prec-preavviso-dare-precedenza.svg", "category": "segnale di precedenza", "season": 5,
+      "name": { "it": "Preavviso di dare precedenza", "fa": "پیش‌آگاهی حق تقدم دادن", "en": "Give way ahead" },
+      "meaning": { "it": "Più avanti, alla distanza indicata, si dovrà dare precedenza.", "fa": "جلوتر، در فاصله نشان‌داده‌شده، باید حق تقدم داد.", "en": "Further on, at the distance shown, you will have to give way." },
+      "applies": { "it": "Il pannello indica la distanza, per esempio 150 m.", "fa": "تابلوی تکمیلی فاصله را نشان می‌دهد، مثلاً ۱۵۰ متر.", "en": "The panel gives the distance, for example 150 m." },
+      "alt": { "it": "Triangolo con la punta in basso e un pannello con la scritta 150 m.", "fa": "مثلث رو به پایین با تابلوی تکمیلی که روی آن ۱۵۰ m نوشته شده.", "en": "Downward triangle with a panel reading 150 m." }
+    },
+    {
+      "id": "prec-stop", "img": "img/patente/prec-stop.svg", "category": "segnale di precedenza", "season": 5,
+      "name": { "it": "Fermarsi e dare precedenza (STOP)", "fa": "ایست و حق تقدم (STOP)", "en": "Stop and give way (STOP)" },
+      "meaning": { "it": "Bisogna fermarsi sempre alla linea di arresto e poi dare precedenza a tutti.", "fa": "همیشه باید پشت خط توقف ایستاد و بعد به همه حق تقدم داد.", "en": "You must always stop at the stop line and then give way to everyone." },
+      "applies": { "it": "Si usa dove la visibilità è scarsa; sull'asfalto c'è una linea continua.", "fa": "جایی استفاده می‌شود که دید کم است؛ روی آسفالت خط ممتد هست.", "en": "It is used where visibility is poor; on the asphalt there is a continuous line." },
+      "alt": { "it": "Ottagono rosso con la scritta bianca STOP.", "fa": "هشت‌ضلعی قرمز با نوشته سفید STOP.", "en": "Red octagon with the word STOP in white." }
+    },
+    {
+      "id": "prec-preavviso-stop", "img": "img/patente/prec-preavviso-stop.svg", "category": "segnale di precedenza", "season": 5,
+      "name": { "it": "Preavviso di stop", "fa": "پیش‌آگاهی ایست", "en": "Stop ahead" },
+      "meaning": { "it": "Più avanti, alla distanza indicata, c'è uno stop.", "fa": "جلوتر، در فاصله نشان‌داده‌شده، تابلوی ایست هست.", "en": "Further on, at the distance shown, there is a stop sign." },
+      "applies": { "it": "Bisogna rallentare per tempo.", "fa": "باید به‌موقع سرعت را کم کرد.", "en": "You must slow down in time." },
+      "alt": { "it": "Triangolo con la punta in basso e un pannello con STOP e 150 m.", "fa": "مثلث رو به پایین با تابلوی تکمیلی STOP و ۱۵۰ m.", "en": "Downward triangle with a panel reading STOP and 150 m." }
+    },
+    {
+      "id": "prec-intersezione-destra", "img": "img/patente/prec-intersezione-destra.svg", "category": "segnale di precedenza", "season": 5,
+      "name": { "it": "Intersezione con precedenza a destra", "fa": "تقاطع با حق تقدم راست", "en": "Junction with priority to the right" },
+      "meaning": { "it": "Più avanti c'è un incrocio dove si dà precedenza a chi arriva da destra.", "fa": "جلوتر تقاطعی هست که در آن به کسی که از راست می‌آید حق تقدم داده می‌شود.", "en": "Ahead there is a junction where you give way to those coming from the right." },
+      "applies": { "it": "Fuori città è posto circa 150 m prima dell'incrocio.", "fa": "بیرون شهر حدود ۱۵۰ متر قبل از تقاطع نصب می‌شود.", "en": "Outside town it is placed about 150 m before the junction." },
+      "alt": { "it": "Triangolo bianco con bordo rosso e una X nera.", "fa": "مثلث سفید با حاشیه قرمز و یک X سیاه.", "en": "White triangle with a red border and a black X." }
+    },
+    {
+      "id": "prec-intersezione-diritto", "img": "img/patente/prec-intersezione-diritto.svg", "category": "segnale di precedenza", "season": 5,
+      "name": { "it": "Intersezione con diritto di precedenza", "fa": "تقاطع با حق تقدم", "en": "Junction with right of way" },
+      "meaning": { "it": "Più avanti c'è un incrocio dove la tua strada ha la precedenza su quelle laterali.", "fa": "جلوتر تقاطعی هست که در آن جاده شما بر جاده‌های فرعی حق تقدم دارد.", "en": "Ahead there is a junction where your road has priority over the side roads." },
+      "applies": { "it": "Chi arriva da destra e da sinistra deve dare precedenza.", "fa": "کسانی که از راست و چپ می‌آیند باید حق تقدم بدهند.", "en": "Those coming from the right and left must give way." },
+      "alt": { "it": "Triangolo con una linea nera spessa verticale incrociata da una linea sottile.", "fa": "مثلث با یک خط سیاه ضخیم عمودی که یک خط نازک آن را قطع کرده.", "en": "Triangle with a thick black vertical line crossed by a thin line." }
+    },
+    {
+      "id": "prec-inserzione-t-destra", "img": "img/patente/prec-inserzione-t-destra.svg", "category": "segnale di precedenza", "season": 5,
+      "name": { "it": "Inserzione con diritto di precedenza a destra", "fa": "اتصال جاده فرعی از راست، با حق تقدم", "en": "Side road from the right, with right of way" },
+      "meaning": { "it": "Una strada secondaria si immette da destra; la tua strada ha la precedenza.", "fa": "یک جاده فرعی از راست وصل می‌شود؛ جاده شما حق تقدم دارد.", "en": "A side road joins from the right; your road has priority." },
+      "applies": { "it": "Fai comunque attenzione a chi si immette.", "fa": "با این حال مراقب کسی که وارد می‌شود باشید.", "en": "Still, watch out for those joining." },
+      "alt": { "it": "Triangolo con una linea spessa verticale e una sottile che arriva da destra.", "fa": "مثلث با یک خط ضخیم عمودی و یک خط نازک که از راست می‌آید.", "en": "Triangle with a thick vertical line and a thin line from the right." }
+    },
+    {
+      "id": "prec-inserzione-t-sinistra", "img": "img/patente/prec-inserzione-t-sinistra.svg", "category": "segnale di precedenza", "season": 5,
+      "name": { "it": "Inserzione con diritto di precedenza a sinistra", "fa": "اتصال جاده فرعی از چپ، با حق تقدم", "en": "Side road from the left, with right of way" },
+      "meaning": { "it": "Una strada secondaria si immette da sinistra; la tua strada ha la precedenza.", "fa": "یک جاده فرعی از چپ وصل می‌شود؛ جاده شما حق تقدم دارد.", "en": "A side road joins from the left; your road has priority." },
+      "applies": { "it": "Fai comunque attenzione a chi si immette.", "fa": "با این حال مراقب کسی که وارد می‌شود باشید.", "en": "Still, watch out for those joining." },
+      "alt": { "it": "Triangolo con una linea spessa verticale e una sottile che arriva da sinistra.", "fa": "مثلث با یک خط ضخیم عمودی و یک خط نازک که از چپ می‌آید.", "en": "Triangle with a thick vertical line and a thin line from the left." }
+    },
+    {
+      "id": "prec-confluenza-destra", "img": "img/patente/prec-confluenza-destra.svg", "category": "segnale di precedenza", "season": 5,
+      "name": { "it": "Confluenza a destra", "fa": "به‌هم‌پیوستن از راست", "en": "Merging traffic from the right" },
+      "meaning": { "it": "Un'altra strada si unisce di sbieco da destra; chi confluisce deve dare precedenza.", "fa": "جاده دیگری به‌صورت مورب از راست وصل می‌شود؛ کسی که وارد می‌شود باید حق تقدم بدهد.", "en": "Another road joins at an angle from the right; those merging must give way." },
+      "applies": { "it": "Fai attenzione ai veicoli che si immettono.", "fa": "مراقب وسایلی که وارد می‌شوند باشید.", "en": "Watch out for vehicles joining." },
+      "alt": { "it": "Triangolo con una linea spessa verticale e una sottile che arriva di sbieco da destra.", "fa": "مثلث با یک خط ضخیم عمودی و یک خط نازک که مورب از راست می‌آید.", "en": "Triangle with a thick vertical line and a thin line coming in at an angle from the right." }
+    },
+    {
+      "id": "prec-confluenza-sinistra", "img": "img/patente/prec-confluenza-sinistra.svg", "category": "segnale di precedenza", "season": 5,
+      "name": { "it": "Confluenza a sinistra", "fa": "به‌هم‌پیوستن از چپ", "en": "Merging traffic from the left" },
+      "meaning": { "it": "Un'altra strada si unisce di sbieco da sinistra; chi confluisce deve dare precedenza.", "fa": "جاده دیگری به‌صورت مورب از چپ وصل می‌شود؛ کسی که وارد می‌شود باید حق تقدم بدهد.", "en": "Another road joins at an angle from the left; those merging must give way." },
+      "applies": { "it": "Fai attenzione ai veicoli che si immettono.", "fa": "مراقب وسایلی که وارد می‌شوند باشید.", "en": "Watch out for vehicles joining." },
+      "alt": { "it": "Triangolo con una linea spessa verticale e una sottile che arriva di sbieco da sinistra.", "fa": "مثلث با یک خط ضخیم عمودی و یک خط نازک که مورب از چپ می‌آید.", "en": "Triangle with a thick vertical line and a thin line coming in at an angle from the left." }
+    },
+    {
+      "id": "prec-diritto-precedenza", "img": "img/patente/prec-diritto-precedenza.svg", "category": "segnale di precedenza", "season": 5,
+      "name": { "it": "Diritto di precedenza", "fa": "جاده دارای حق تقدم", "en": "Priority road" },
+      "meaning": { "it": "Si percorre una strada con diritto di precedenza a tutti gli incroci.", "fa": "در جاده‌ای هستید که در همه تقاطع‌ها حق تقدم دارد.", "en": "You are on a road with priority at every junction." },
+      "applies": { "it": "È posto all'inizio e ripetuto dopo gli incroci; fuori città vietata la sosta in carreggiata.", "fa": "در ابتدا نصب و بعد از تقاطع‌ها تکرار می‌شود؛ بیرون شهر پارک در سواره‌رو ممنوع است.", "en": "Placed at the start and repeated after junctions; outside town parking on the carriageway is forbidden." },
+      "alt": { "it": "Quadrato messo a rombo, giallo con il bordo bianco.", "fa": "مربعی به شکل لوزی، زرد با حاشیه سفید.", "en": "Square turned into a diamond, yellow with a white border." }
+    },
+    {
+      "id": "prec-fine-diritto-precedenza", "img": "img/patente/prec-fine-diritto-precedenza.svg", "category": "segnale di precedenza", "season": 5,
+      "name": { "it": "Fine del diritto di precedenza", "fa": "پایان حق تقدم", "en": "End of priority road" },
+      "meaning": { "it": "La strada non ha più la precedenza.", "fa": "جاده دیگر حق تقدم ندارد.", "en": "The road no longer has priority." },
+      "applies": { "it": "Agli incroci valgono di nuovo i segnali o la precedenza a destra.", "fa": "در تقاطع‌ها دوباره تابلوها یا حق تقدم با راست اعمال می‌شود.", "en": "At junctions the signs or priority to the right apply again." },
+      "alt": { "it": "Rombo giallo e bianco attraversato da strisce nere diagonali.", "fa": "لوزی زرد و سفید با خط‌های سیاه مورب.", "en": "Yellow and white diamond crossed by black diagonal stripes." }
+    },
+    {
+      "id": "prec-senso-alternato-dare", "img": "img/patente/prec-senso-alternato-dare.svg", "category": "segnale di precedenza", "season": 5,
+      "name": { "it": "Dare precedenza nel senso unico alternato", "fa": "حق تقدم دادن در یک‌طرفه نوبتی", "en": "Give way to oncoming traffic" },
+      "meaning": { "it": "Nella strettoia bisogna dare precedenza a chi arriva di fronte.", "fa": "در باریک‌شدگی باید به کسی که از روبه‌رو می‌آید حق تقدم داد.", "en": "In the narrowing you must give way to oncoming traffic." },
+      "applies": { "it": "Se gli altri stanno passando, ci si ferma e si aspetta.", "fa": "اگر دیگران در حال عبورند، باید ایستاد و منتظر ماند.", "en": "If others are passing, you stop and wait." },
+      "alt": { "it": "Cerchio bianco con bordo rosso, una freccia rossa verso l'alto e una nera verso il basso.", "fa": "دایره سفید با حاشیه قرمز، یک پیکان قرمز رو به بالا و یک پیکان سیاه رو به پایین.", "en": "White circle with a red border, a red arrow pointing up and a black arrow pointing down." }
+    },
+    {
+      "id": "prec-senso-alternato-diritto", "img": "img/patente/prec-senso-alternato-diritto.svg", "category": "segnale di precedenza", "season": 5,
+      "name": { "it": "Diritto di precedenza nel senso unico alternato", "fa": "حق تقدم در یک‌طرفه نوبتی", "en": "Priority over oncoming traffic" },
+      "meaning": { "it": "Nella strettoia hai la precedenza su chi arriva di fronte.", "fa": "در باریک‌شدگی شما بر کسی که از روبه‌رو می‌آید حق تقدم دارید.", "en": "In the narrowing you have priority over oncoming traffic." },
+      "applies": { "it": "Si passa comunque con prudenza.", "fa": "با این حال با احتیاط عبور کنید.", "en": "Still, pass with care." },
+      "alt": { "it": "Quadrato blu con una freccia bianca verso l'alto e una rossa verso il basso.", "fa": "مربع آبی با یک پیکان سفید رو به بالا و یک پیکان قرمز رو به پایین.", "en": "Blue square with a white arrow pointing up and a red arrow pointing down." }
     }
   ]
 }

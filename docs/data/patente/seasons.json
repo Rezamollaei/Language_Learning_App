@@ -127,7 +127,13 @@
     "fa": "تابلوهای حق تقدم",
     "en": "Right-of-way signs"
    },
-   "lessons": [],
+   "lessons": [
+    "s05-l01",
+    "s05-l02",
+    "s05-l03",
+    "s05-l04",
+    "s05-l05"
+   ],
    "test": {
     "questions": 20,
     "seconds": 900,
