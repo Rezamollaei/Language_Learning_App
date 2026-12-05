@@ -17,6 +17,8 @@ function load(file) {
 }
 
 export const loadSeasons = () => load("seasons.json").then((d) => d.seasons);
+// Translation languages that are complete for the whole course (the Italian is always there).
+export const loadTranslations = () => load("seasons.json").then((d) => d.translations || ["fa"]);
 export const loadSigns = () => load("signs.json").then((d) => new Map(d.signs.map((s) => [s.id, s])));
 export const loadGlossary = () => load("glossary.json").then((d) => d.terms);
 export const loadLessons = (seasonId) => load(`lessons/${seasonId}.json`).then((d) => d?.lessons || []);

@@ -10,14 +10,30 @@ const dataDir = path.join(docs, "data/patente");
 const read = (p) => JSON.parse(fs.readFileSync(path.join(dataDir, p), "utf8"));
 const errors = [], warnings = [];
 const err = (m) => errors.push(m), warn = (m) => warnings.push(m);
+// Every text has the Italian original and each translation listed in seasons.json "translations".
+// Other languages may be partly done (work in progress): they are counted, not required.
+const { LANGUAGE_CODES } = await import(new URL("../../docs/js/languages.js", import.meta.url));
+const SCRIPT = { fa: /[؀-ۿ]/, ru: /[Ѐ-ӿ]/ };
+const NOT_LATIN = /[؀-ۿЀ-ӿ]/;
+const meta = read("seasons.json");
+const translations = meta.translations || ["fa"];
+for (const code of translations) if (code === "it" || !LANGUAGE_CODES.includes(code)) err(`seasons.json: unknown translation language "${code}"`);
+const partial = Object.fromEntries(LANGUAGE_CODES.filter((c) => c !== "it" && !translations.includes(c)).map((c) => [c, 0]));
+let textCount = 0;
 const bilingual = (o, where) => {
   if (!o || typeof o.it !== "string" || !o.it.trim()) err(`${where}: missing Italian text`);
-  if (!o || typeof o.fa !== "string" || !o.fa.trim()) err(`${where}: missing Persian text`);
-  else if (!/[؀-ۿ]/.test(o.fa)) err(`${where}: Persian text has no Persian letters`);
+  textCount++;
+  for (const code of translations) {
+    const t = o?.[code];
+    if (typeof t !== "string" || !t.trim()) err(`${where}: missing ${code} translation`);
+    else if (SCRIPT[code] && !SCRIPT[code].test(t)) err(`${where}: ${code} translation is not in the right alphabet`);
+    else if (!SCRIPT[code] && NOT_LATIN.test(t)) err(`${where}: ${code} translation contains Persian or Cyrillic letters`);
+  }
+  for (const code of Object.keys(partial)) if (typeof o?.[code] === "string" && o[code].trim()) partial[code]++;
 };
 const MIN_QUESTIONS_PER_LESSON = 5;
 
-const { seasons } = read("seasons.json");
+const { seasons } = meta;
 const { signs } = read("signs.json");
 const { terms } = read("glossary.json");
 const book = JSON.parse(fs.readFileSync(path.join(root, "tools/patente/book-sections.json"), "utf8")).chapters;
@@ -119,6 +135,10 @@ for (const t of terms) {
   if (text === undefined) { err(`glossary ${t.id}: unknown lesson ${t.lesson}`); continue; }
   const forms = [t.it, ...(t.alt || [])].map((f) => f.toLowerCase());
   if (!forms.some((f) => text.includes(f))) warn(`glossary ${t.id}: "${t.it}" does not appear in ${t.lesson}`);
+}
+
+for (const [code, n] of Object.entries(partial)) {
+  if (n) warn(`${code}: ${n} of ${textCount} texts translated so far (add "${code}" to seasons.json "translations" when complete)`);
 }
 
 for (const w of warnings) console.log("warning: " + w);
