@@ -2464,6 +2464,146 @@
       "meaning": { "it": "Con nebbia si riduce la velocità, si aumenta la distanza, si accendono anabbaglianti e fendinebbia e non si sorpassa.", "fa": "در مه سرعت را کم، فاصله را زیاد، نور پایین و مه‌شکن را روشن می‌کنید و سبقت نمی‌گیرید.", "en": "In fog reduce speed, increase distance, switch on dipped beams and fog lights and do not overtake." },
       "applies": { "it": "Gli abbaglianti nella nebbia peggiorano la visibilità perché la luce viene riflessa.", "fa": "نور بالا در مه دید را بدتر می‌کند چون نور بازتاب می‌شود.", "en": "Main beams in fog make visibility worse because the light is reflected back." },
       "alt": { "it": "Strada nella nebbia vista dal posto di guida: le luci posteriori di un'auto davanti si vedono appena; la striscia di margine aiuta a orientarsi.", "fa": "جاده مه‌آلود از جای راننده: چراغ‌های عقب خودروی جلویی به‌سختی دیده می‌شوند؛ خط کناره به جهت‌یابی کمک می‌کند.", "en": "Foggy road seen from the driver's seat: the rear lights of a car ahead are barely visible; the edge line helps you keep your bearings." }
+    },
+    {
+      "id": "spia-posizione", "img": "img/patente/spia-posizione.svg", "category": "spia", "season": 18,
+      "name": { "it": "Spia delle luci di posizione", "fa": "چراغ نشانگر چراغ‌های موقعیت", "en": "Side lights indicator" },
+      "meaning": { "it": "Le luci di posizione sono accese.", "fa": "چراغ‌های موقعیت روشن‌اند.", "en": "The side lights are on." },
+      "applies": { "it": "Spia verde: è solo un'informazione.", "fa": "نشانگر سبز: فقط یک اطلاع است.", "en": "Green light: information only." },
+      "alt": { "it": "Simbolo verde su sfondo scuro: spia delle luci di posizione.", "fa": "نماد سبز روی زمینه تیره: چراغ نشانگر چراغ‌های موقعیت.", "en": "Green symbol on a dark background: side lights indicator." }
+    },
+    {
+      "id": "spia-abbaglianti", "img": "img/patente/spia-abbaglianti.svg", "category": "spia", "season": 18,
+      "name": { "it": "Spia degli abbaglianti", "fa": "نشانگر نور بالا", "en": "Main beam indicator" },
+      "meaning": { "it": "Gli abbaglianti sono accesi.", "fa": "نور بالا روشن است.", "en": "The main beams are on." },
+      "applies": { "it": "È blu. Si spengono gli abbaglianti quando si incrocia o si segue un altro veicolo.", "fa": "آبی است. وقتی با وسیله‌ای روبه‌رو می‌شوید یا پشت آن هستید نور بالا را خاموش می‌کنید.", "en": "It is blue. Switch off main beams when meeting or following another vehicle." },
+      "alt": { "it": "Simbolo blu su sfondo scuro: spia degli abbaglianti.", "fa": "نماد آبی روی زمینه تیره: نشانگر نور بالا.", "en": "Blue symbol on a dark background: main beam indicator." }
+    },
+    {
+      "id": "spia-anabbaglianti", "img": "img/patente/spia-anabbaglianti.svg", "category": "spia", "season": 18,
+      "name": { "it": "Spia degli anabbaglianti", "fa": "نشانگر نور پایین", "en": "Dipped beam indicator" },
+      "meaning": { "it": "Gli anabbaglianti sono accesi.", "fa": "نور پایین روشن است.", "en": "The dipped beams are on." },
+      "applies": { "it": "È verde; i raggi sono inclinati verso il basso.", "fa": "سبز است؛ پرتوها رو به پایین‌اند.", "en": "It is green; the rays slope downwards." },
+      "alt": { "it": "Simbolo verde su sfondo scuro: spia degli anabbaglianti.", "fa": "نماد سبز روی زمینه تیره: نشانگر نور پایین.", "en": "Green symbol on a dark background: dipped beam indicator." }
+    },
+    {
+      "id": "spia-indicatori", "img": "img/patente/spia-indicatori.svg", "category": "spia", "season": 18,
+      "name": { "it": "Spia degli indicatori di direzione", "fa": "نشانگر راهنما", "en": "Direction indicator light" },
+      "meaning": { "it": "Lampeggia quando l'indicatore di direzione è in funzione.", "fa": "وقتی راهنما کار می‌کند چشمک می‌زند.", "en": "It flashes when the direction indicator is working." },
+      "applies": { "it": "Se lampeggia più veloce del solito, una lampadina è bruciata.", "fa": "اگر سریع‌تر از معمول چشمک بزند، یک لامپ سوخته است.", "en": "If it flashes faster than usual, a bulb has failed." },
+      "alt": { "it": "Simbolo verde su sfondo scuro: spia degli indicatori di direzione.", "fa": "نماد سبز روی زمینه تیره: نشانگر راهنما.", "en": "Green symbol on a dark background: direction indicator light." }
+    },
+    {
+      "id": "spia-emergenza", "img": "img/patente/spia-emergenza.svg", "category": "spia", "season": 18,
+      "name": { "it": "Spia del segnale di emergenza", "fa": "نشانگر چراغ اضطراری", "en": "Hazard warning indicator" },
+      "meaning": { "it": "Le luci di emergenza sono accese: tutti gli indicatori lampeggiano insieme.", "fa": "چراغ‌های اضطراری روشن‌اند: همه راهنماها با هم چشمک می‌زنند.", "en": "The hazard lights are on: all indicators flash together." },
+      "applies": { "it": "Si usa per guasto, traino o per avvisare di un rallentamento improvviso.", "fa": "برای خرابی، یدک‌کشی یا خبر دادن از کاهش سرعت ناگهانی استفاده می‌شود.", "en": "Used for a breakdown, towing or to warn of a sudden slowdown." },
+      "alt": { "it": "Simbolo rossa su sfondo scuro: spia del segnale di emergenza.", "fa": "نماد قرمز روی زمینه تیره: نشانگر چراغ اضطراری.", "en": "Red symbol on a dark background: hazard warning indicator." }
+    },
+    {
+      "id": "spia-tergicristallo", "img": "img/patente/spia-tergicristallo.svg", "category": "spia", "season": 18,
+      "name": { "it": "Simbolo del tergicristallo", "fa": "نماد برف‌پاک‌کن", "en": "Windscreen wiper symbol" },
+      "meaning": { "it": "Comando o spia del tergicristallo.", "fa": "کلید یا نشانگر برف‌پاک‌کن.", "en": "Wiper control or indicator." },
+      "applies": { "it": "Le spazzole consumate lasciano righe sul vetro e vanno sostituite.", "fa": "تیغه‌های فرسوده روی شیشه خط می‌اندازند و باید عوض شوند.", "en": "Worn blades leave streaks on the glass and must be replaced." },
+      "alt": { "it": "Simbolo bianca su sfondo scuro: simbolo del tergicristallo.", "fa": "نماد سفید روی زمینه تیره: نماد برف‌پاک‌کن.", "en": "White symbol on a dark background: windscreen wiper symbol." }
+    },
+    {
+      "id": "spia-lavacristallo", "img": "img/patente/spia-lavacristallo.svg", "category": "spia", "season": 18,
+      "name": { "it": "Simbolo del tergi-lavacristallo", "fa": "نماد برف‌پاک‌کن و شیشه‌شوی", "en": "Wiper and washer symbol" },
+      "meaning": { "it": "Comando che spruzza il liquido sul parabrezza e aziona il tergicristallo.", "fa": "کلیدی که مایع روی شیشه می‌پاشد و برف‌پاک‌کن را راه می‌اندازد.", "en": "Control that sprays fluid on the windscreen and runs the wiper." },
+      "applies": { "it": "D'inverno si usa un liquido antigelo.", "fa": "در زمستان از مایع ضدیخ استفاده می‌شود.", "en": "In winter use antifreeze fluid." },
+      "alt": { "it": "Simbolo bianca su sfondo scuro: simbolo del tergi-lavacristallo.", "fa": "نماد سفید روی زمینه تیره: نماد برف‌پاک‌کن و شیشه‌شوی.", "en": "White symbol on a dark background: wiper and washer symbol." }
+    },
+    {
+      "id": "spia-clacson", "img": "img/patente/spia-clacson.svg", "category": "spia", "season": 18,
+      "name": { "it": "Simbolo del clacson", "fa": "نماد بوق", "en": "Horn symbol" },
+      "meaning": { "it": "Indica il comando del dispositivo acustico.", "fa": "کلید بوق را نشان می‌دهد.", "en": "Shows the horn control." },
+      "applies": { "it": "Il clacson si usa con moderazione e solo per sicurezza.", "fa": "بوق با اعتدال و فقط برای ایمنی به کار می‌رود.", "en": "The horn is used sparingly and only for safety." },
+      "alt": { "it": "Simbolo bianca su sfondo scuro: simbolo del clacson.", "fa": "نماد سفید روی زمینه تیره: نماد بوق.", "en": "White symbol on a dark background: horn symbol." }
+    },
+    {
+      "id": "spia-riserva", "img": "img/patente/spia-riserva.svg", "category": "spia", "season": 18,
+      "name": { "it": "Spia della riserva carburante", "fa": "نشانگر ذخیره سوخت", "en": "Low fuel warning light" },
+      "meaning": { "it": "Il carburante è in riserva.", "fa": "سوخت به ذخیره رسیده است.", "en": "Fuel is on reserve." },
+      "applies": { "it": "È gialla o arancione: si fa rifornimento appena possibile.", "fa": "زرد یا نارنجی است: هرچه زودتر سوخت‌گیری کنید.", "en": "It is yellow or amber: refuel as soon as possible." },
+      "alt": { "it": "Simbolo arancione su sfondo scuro: spia della riserva carburante.", "fa": "نماد نارنجی روی زمینه تیره: نشانگر ذخیره سوخت.", "en": "Amber symbol on a dark background: low fuel warning light." }
+    },
+    {
+      "id": "spia-temperatura", "img": "img/patente/spia-temperatura.svg", "category": "spia", "season": 18,
+      "name": { "it": "Spia della temperatura del liquido di raffreddamento", "fa": "نشانگر دمای مایع خنک‌کننده", "en": "Coolant temperature warning light" },
+      "meaning": { "it": "Il motore è troppo caldo.", "fa": "موتور بیش از حد داغ است.", "en": "The engine is too hot." },
+      "applies": { "it": "Ci si ferma appena possibile e si spegne il motore; non si apre il tappo del radiatore a motore caldo.", "fa": "هرچه زودتر می‌ایستید و موتور را خاموش می‌کنید؛ در رادیاتور را با موتور داغ باز نمی‌کنید.", "en": "Stop as soon as possible and switch off the engine; do not open the radiator cap while the engine is hot." },
+      "alt": { "it": "Simbolo rossa su sfondo scuro: spia della temperatura del liquido di raffreddamento.", "fa": "نماد قرمز روی زمینه تیره: نشانگر دمای مایع خنک‌کننده.", "en": "Red symbol on a dark background: coolant temperature warning light." }
+    },
+    {
+      "id": "spia-batteria", "img": "img/patente/spia-batteria.svg", "category": "spia", "season": 18,
+      "name": { "it": "Spia della batteria", "fa": "نشانگر باتری", "en": "Battery warning light" },
+      "meaning": { "it": "La batteria non viene ricaricata: possibile guasto all'alternatore o alla cinghia.", "fa": "باتری شارژ نمی‌شود: احتمال خرابی دینام یا تسمه.", "en": "The battery is not charging: possible alternator or belt fault." },
+      "applies": { "it": "Si accende brevemente all'avvio; se resta accesa in marcia c'è un guasto.", "fa": "هنگام روشن کردن کوتاه روشن می‌شود؛ اگر در حرکت روشن بماند خرابی هست.", "en": "It lights briefly at start-up; if it stays on while driving there is a fault." },
+      "alt": { "it": "Simbolo rossa su sfondo scuro: spia della batteria.", "fa": "نماد قرمز روی زمینه تیره: نشانگر باتری.", "en": "Red symbol on a dark background: battery warning light." }
+    },
+    {
+      "id": "spia-olio", "img": "img/patente/spia-olio.svg", "category": "spia", "season": 18,
+      "name": { "it": "Spia della pressione dell'olio", "fa": "نشانگر فشار روغن", "en": "Oil pressure warning light" },
+      "meaning": { "it": "La pressione dell'olio motore è insufficiente.", "fa": "فشار روغن موتور کافی نیست.", "en": "Engine oil pressure is too low." },
+      "applies": { "it": "Ci si ferma subito e si spegne il motore per non danneggiarlo.", "fa": "فوراً می‌ایستید و موتور را خاموش می‌کنید تا آسیب نبیند.", "en": "Stop at once and switch off the engine to avoid damaging it." },
+      "alt": { "it": "Simbolo rossa su sfondo scuro: spia della pressione dell'olio.", "fa": "نماد قرمز روی زمینه تیره: نشانگر فشار روغن.", "en": "Red symbol on a dark background: oil pressure warning light." }
+    },
+    {
+      "id": "spia-lunotto", "img": "img/patente/spia-lunotto.svg", "category": "spia", "season": 18,
+      "name": { "it": "Simbolo del lunotto termico", "fa": "نماد گرم‌کن شیشه عقب", "en": "Heated rear window symbol" },
+      "meaning": { "it": "Il riscaldamento del vetro posteriore è acceso.", "fa": "گرم‌کن شیشه عقب روشن است.", "en": "The rear window heater is on." },
+      "applies": { "it": "Toglie appannamento e brina dal lunotto.", "fa": "بخار و یخ را از شیشه عقب پاک می‌کند.", "en": "It clears mist and frost from the rear window." },
+      "alt": { "it": "Simbolo arancione su sfondo scuro: simbolo del lunotto termico.", "fa": "نماد نارنجی روی زمینه تیره: نماد گرم‌کن شیشه عقب.", "en": "Amber symbol on a dark background: heated rear window symbol." }
+    },
+    {
+      "id": "spia-sbrinamento", "img": "img/patente/spia-sbrinamento.svg", "category": "spia", "season": 18,
+      "name": { "it": "Simbolo di sbrinamento del parabrezza", "fa": "نماد یخ‌زدایی شیشه جلو", "en": "Windscreen demist symbol" },
+      "meaning": { "it": "L'aria calda è diretta verso il parabrezza.", "fa": "هوای گرم به سمت شیشه جلو هدایت می‌شود.", "en": "Warm air is directed at the windscreen." },
+      "applies": { "it": "Si usa per togliere l'appannamento prima di partire.", "fa": "برای پاک کردن بخار پیش از حرکت استفاده می‌شود.", "en": "Used to clear misting before setting off." },
+      "alt": { "it": "Simbolo arancione su sfondo scuro: simbolo di sbrinamento del parabrezza.", "fa": "نماد نارنجی روی زمینه تیره: نماد یخ‌زدایی شیشه جلو.", "en": "Amber symbol on a dark background: windscreen demist symbol." }
+    },
+    {
+      "id": "spia-fendinebbia-post", "img": "img/patente/spia-fendinebbia-post.svg", "category": "spia", "season": 18,
+      "name": { "it": "Spia del fendinebbia posteriore", "fa": "نشانگر مه‌شکن عقب", "en": "Rear fog light indicator" },
+      "meaning": { "it": "Il fendinebbia posteriore è acceso.", "fa": "مه‌شکن عقب روشن است.", "en": "The rear fog light is on." },
+      "applies": { "it": "Si accende solo con visibilità inferiore a 50 metri; altrimenti abbaglia chi segue.", "fa": "فقط با دید کمتر از ۵۰ متر روشن می‌شود؛ وگرنه چشم پشت‌سری را می‌زند.", "en": "Switch it on only with visibility under 50 metres; otherwise it dazzles following drivers." },
+      "alt": { "it": "Simbolo arancione su sfondo scuro: spia del fendinebbia posteriore.", "fa": "نماد نارنجی روی زمینه تیره: نشانگر مه‌شکن عقب.", "en": "Amber symbol on a dark background: rear fog light indicator." }
+    },
+    {
+      "id": "spia-fendinebbia-ant", "img": "img/patente/spia-fendinebbia-ant.svg", "category": "spia", "season": 18,
+      "name": { "it": "Spia dei fendinebbia anteriori", "fa": "نشانگر مه‌شکن جلو", "en": "Front fog lights indicator" },
+      "meaning": { "it": "I fendinebbia anteriori sono accesi.", "fa": "مه‌شکن‌های جلو روشن‌اند.", "en": "The front fog lights are on." },
+      "applies": { "it": "Si usano con nebbia, neve o pioggia forte.", "fa": "در مه، برف یا باران شدید استفاده می‌شوند.", "en": "Used in fog, snow or heavy rain." },
+      "alt": { "it": "Simbolo verde su sfondo scuro: spia dei fendinebbia anteriori.", "fa": "نماد سبز روی زمینه تیره: نشانگر مه‌شکن جلو.", "en": "Green symbol on a dark background: front fog lights indicator." }
+    },
+    {
+      "id": "spia-freno-stazionamento", "img": "img/patente/spia-freno-stazionamento.svg", "category": "spia", "season": 18,
+      "name": { "it": "Spia del freno di stazionamento", "fa": "نشانگر ترمز دستی", "en": "Parking brake warning light" },
+      "meaning": { "it": "Il freno di stazionamento è inserito.", "fa": "ترمز دستی کشیده است.", "en": "The parking brake is on." },
+      "applies": { "it": "Prima di partire si controlla che sia spenta.", "fa": "پیش از حرکت بررسی می‌کنید که خاموش باشد.", "en": "Check that it is off before setting off." },
+      "alt": { "it": "Simbolo rossa su sfondo scuro: spia del freno di stazionamento.", "fa": "نماد قرمز روی زمینه تیره: نشانگر ترمز دستی.", "en": "Red symbol on a dark background: parking brake warning light." }
+    },
+    {
+      "id": "spia-impianto-frenante", "img": "img/patente/spia-impianto-frenante.svg", "category": "spia", "season": 18,
+      "name": { "it": "Spia di guasto all'impianto frenante", "fa": "نشانگر خرابی سیستم ترمز", "en": "Brake system fault light" },
+      "meaning": { "it": "C'è un problema all'impianto frenante, per esempio liquido dei freni basso.", "fa": "سیستم ترمز مشکل دارد، مثلاً روغن ترمز کم است.", "en": "There is a brake system problem, for example low brake fluid." },
+      "applies": { "it": "Ci si ferma in sicurezza e si fa controllare il veicolo.", "fa": "با ایمنی می‌ایستید و وسیله را بررسی می‌کنید.", "en": "Stop safely and have the vehicle checked." },
+      "alt": { "it": "Simbolo rossa su sfondo scuro: spia di guasto all'impianto frenante.", "fa": "نماد قرمز روی زمینه تیره: نشانگر خرابی سیستم ترمز.", "en": "Red symbol on a dark background: brake system fault light." }
+    },
+    {
+      "id": "spia-cinture", "img": "img/patente/spia-cinture.svg", "category": "spia", "season": 18,
+      "name": { "it": "Spia delle cinture di sicurezza", "fa": "نشانگر کمربند ایمنی", "en": "Seat belt reminder" },
+      "meaning": { "it": "Qualcuno non ha allacciato la cintura.", "fa": "کسی کمربند را نبسته است.", "en": "Someone has not fastened their belt." },
+      "applies": { "it": "Spesso è accompagnata da un segnale acustico.", "fa": "اغلب با صدای هشدار همراه است.", "en": "Often accompanied by a warning sound." },
+      "alt": { "it": "Simbolo rossa su sfondo scuro: spia delle cinture di sicurezza.", "fa": "نماد قرمز روی زمینه تیره: نشانگر کمربند ایمنی.", "en": "Red symbol on a dark background: seat belt reminder." }
+    },
+    {
+      "id": "fig-luci-moto", "img": "img/patente/fig-luci-moto.svg", "category": "figura", "season": 18,
+      "name": { "it": "Luci accese su ciclomotori e motocicli", "fa": "چراغ روشن در موتور گازی و موتورسیکلت", "en": "Lights on for mopeds and motorcycles" },
+      "meaning": { "it": "Ciclomotori e motocicli circolano sempre con le luci anabbaglianti accese, anche di giorno.", "fa": "موتور گازی و موتورسیکلت همیشه با نور پایین روشن حرکت می‌کنند، حتی در روز.", "en": "Mopeds and motorcycles always ride with dipped beams on, even by day." },
+      "applies": { "it": "Così sono più visibili agli altri utenti.", "fa": "این‌طور بهتر دیده می‌شوند.", "en": "This makes them more visible to others." },
+      "alt": { "it": "Una moto di giorno con il faro anteriore acceso e una spunta verde.", "fa": "یک موتور در روز با چراغ جلو روشن و تیک سبز.", "en": "A motorcycle by day with its headlight on and a green tick." }
     }
   ]
 }

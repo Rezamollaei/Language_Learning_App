@@ -446,7 +446,13 @@
     "fa": "چراغ‌ها، بوق، چراغ‌های هشدار و نمادها",
     "en": "Lights, horns, warning lights and symbols"
    },
-   "lessons": [],
+   "lessons": [
+    "s18-l01",
+    "s18-l02",
+    "s18-l03",
+    "s18-l04",
+    "s18-l05"
+   ],
    "test": {
     "questions": 20,
     "seconds": 900,

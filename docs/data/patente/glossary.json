@@ -347,6 +347,12 @@
     { "id": "traino", "it": "traino", "fa": "یدک‌کشی", "en": "towing", "lesson": "s17-l07" },
     { "id": "bretelle", "it": "bretelle retroriflettenti", "fa": "بند شب‌رنگ", "en": "retroreflective braces", "lesson": "s17-l08" },
     { "id": "spargimento", "it": "spargimento", "fa": "پخش شدن (مواد روی جاده)", "en": "spillage", "lesson": "s17-l09" },
-    { "id": "visibilita-ridotta", "it": "visibilità ridotta", "fa": "دید کم", "en": "reduced visibility", "lesson": "s17-l11" }
+    { "id": "visibilita-ridotta", "it": "visibilità ridotta", "fa": "دید کم", "en": "reduced visibility", "lesson": "s17-l11" },
+    { "id": "luci-posizione", "it": "luci di posizione", "fa": "چراغ‌های موقعیت", "en": "side lights", "lesson": "s18-l01" },
+    { "id": "anabbaglianti", "it": "anabbaglianti", "fa": "نور پایین", "en": "dipped beams", "lesson": "s18-l01" },
+    { "id": "indicatori-direzione", "it": "indicatori di direzione", "fa": "راهنماها", "en": "direction indicators", "lesson": "s18-l02" },
+    { "id": "catadiottri", "it": "catadiottri", "fa": "شب‌رنگ‌ها (بازتابنده)", "en": "reflectors", "lesson": "s18-l03" },
+    { "id": "spia", "it": "spia", "alt": ["spie"], "fa": "چراغ هشدار داشبورد", "en": "warning light", "lesson": "s18-l03" },
+    { "id": "lunotto-termico", "it": "lunotto termico", "fa": "گرم‌کن شیشه عقب", "en": "heated rear window", "lesson": "s18-l05" }
   ]
 }

@@ -1,0 +1,555 @@
+{
+ "topic": 18,
+ "questions": [
+  {
+   "id": "s18-001",
+   "topic": 18,
+   "season": 18,
+   "lesson": "s18-l01",
+   "answer": true,
+   "it": "Le luci di posizione segnalano la presenza e la larghezza del veicolo.",
+   "fa": "چراغ‌های موقعیت حضور و پهنای وسیله را نشان می‌دهند.",
+   "en": "Side lights show the vehicle's presence and width.",
+   "why": {
+    "it": "Non illuminano la strada.",
+    "fa": "جاده را روشن نمی‌کنند.",
+    "en": "They do not light the road."
+   },
+   "fig": "spia-posizione",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s18-002",
+   "topic": 18,
+   "season": 18,
+   "lesson": "s18-l01",
+   "answer": true,
+   "it": "Fuori dai centri abitati gli anabbaglianti vanno tenuti accesi anche di giorno.",
+   "fa": "بیرون از شهر نور پایین در روز هم باید روشن باشد.",
+   "en": "Outside built-up areas dipped beams must be on by day too.",
+   "why": {
+    "it": "Per essere più visibili.",
+    "fa": "برای دیده شدن بیشتر.",
+    "en": "To be more visible."
+   },
+   "fig": "spia-anabbaglianti",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s18-003",
+   "topic": 18,
+   "season": 18,
+   "lesson": "s18-l01",
+   "answer": false,
+   "it": "In galleria si possono tenere spente le luci se la galleria è illuminata.",
+   "fa": "در تونل اگر روشن باشد می‌توان چراغ‌ها را خاموش نگه داشت.",
+   "en": "In a tunnel you may keep the lights off if the tunnel is lit.",
+   "why": {
+    "it": "In galleria vanno accesi gli anabbaglianti.",
+    "fa": "در تونل نور پایین باید روشن باشد.",
+    "en": "Dipped beams must be on in tunnels."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s18-004",
+   "topic": 18,
+   "season": 18,
+   "lesson": "s18-l01",
+   "answer": true,
+   "it": "Quando si incrocia un veicolo di notte si passa dagli abbaglianti agli anabbaglianti.",
+   "fa": "هنگام روبه‌رو شدن با وسیله در شب از نور بالا به نور پایین می‌روید.",
+   "en": "When meeting a vehicle at night switch from main to dipped beams.",
+   "why": {
+    "it": "Per non abbagliarlo.",
+    "fa": "تا چشمش را نزنید.",
+    "en": "So as not to dazzle it."
+   },
+   "fig": "fig-abbaglianti-incrocio",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s18-005",
+   "topic": 18,
+   "season": 18,
+   "lesson": "s18-l01",
+   "answer": false,
+   "it": "Gli abbaglianti si possono usare anche quando si segue da vicino un altro veicolo.",
+   "fa": "نور بالا را می‌توان حتی وقتی نزدیک پشت وسیله دیگری هستید استفاده کرد.",
+   "en": "Main beams may be used even when closely following another vehicle.",
+   "why": {
+    "it": "Abbagliano attraverso gli specchietti.",
+    "fa": "از طریق آینه‌ها چشم را می‌زنند.",
+    "en": "They dazzle through the mirrors."
+   },
+   "fig": "fig-abbaglianti-incrocio",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s18-006",
+   "topic": 18,
+   "season": 18,
+   "lesson": "s18-l01",
+   "answer": true,
+   "it": "La spia degli abbaglianti è di colore blu.",
+   "fa": "نشانگر نور بالا آبی است.",
+   "en": "The main beam indicator is blue.",
+   "why": {
+    "it": "Le altre luci hanno spie verdi.",
+    "fa": "چراغ‌های دیگر نشانگر سبز دارند.",
+    "en": "Other lights have green indicators."
+   },
+   "fig": "spia-abbaglianti",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s18-007",
+   "topic": 18,
+   "season": 18,
+   "lesson": "s18-l01",
+   "answer": false,
+   "it": "Nei centri abitati ben illuminati si usano gli abbaglianti.",
+   "fa": "در شهرهای پرنور از نور بالا استفاده می‌شود.",
+   "en": "In well-lit built-up areas main beams are used.",
+   "why": {
+    "it": "Solo dove manca l'illuminazione.",
+    "fa": "فقط جایی که روشنایی نیست.",
+    "en": "Only where there is no lighting."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s18-008",
+   "topic": 18,
+   "season": 18,
+   "lesson": "s18-l02",
+   "answer": true,
+   "it": "L'indicatore di direzione si aziona prima di cambiare corsia.",
+   "fa": "راهنما پیش از تغییر خط زده می‌شود.",
+   "en": "The indicator is used before changing lane.",
+   "why": {
+    "it": "Per avvisare gli altri.",
+    "fa": "برای خبر دادن به دیگران.",
+    "en": "To warn others."
+   },
+   "fig": "spia-indicatori",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s18-009",
+   "topic": 18,
+   "season": 18,
+   "lesson": "s18-l02",
+   "answer": false,
+   "it": "L'indicatore di direzione si può lasciare acceso dopo la svolta.",
+   "fa": "راهنما را می‌توان پس از گردش روشن گذاشت.",
+   "en": "The indicator may be left on after the turn.",
+   "why": {
+    "it": "Inganna gli altri utenti.",
+    "fa": "دیگران را گمراه می‌کند.",
+    "en": "It misleads other road users."
+   },
+   "fig": "spia-indicatori",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s18-010",
+   "topic": 18,
+   "season": 18,
+   "lesson": "s18-l02",
+   "answer": true,
+   "it": "Le luci di emergenza si usano quando il veicolo è fermo per un guasto.",
+   "fa": "چراغ‌های اضطراری وقتی وسیله به خاطر خرابی ایستاده استفاده می‌شوند.",
+   "en": "Hazard lights are used when the vehicle is stopped by a breakdown.",
+   "why": {
+    "it": "Anche durante il traino.",
+    "fa": "هنگام یدک‌کشی هم.",
+    "en": "Also while towing."
+   },
+   "fig": "spia-emergenza",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s18-011",
+   "topic": 18,
+   "season": 18,
+   "lesson": "s18-l02",
+   "answer": true,
+   "it": "Le luci di emergenza si possono usare per avvisare chi segue di una coda improvvisa.",
+   "fa": "چراغ‌های اضطراری را می‌توان برای خبر دادن به پشت‌سری از صف ناگهانی استفاده کرد.",
+   "en": "Hazard lights may be used to warn following drivers of a sudden queue.",
+   "why": {
+    "it": "Così rallentano in tempo.",
+    "fa": "تا به‌موقع سرعت کم کنند.",
+    "en": "So they slow down in time."
+   },
+   "fig": "spia-emergenza",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s18-012",
+   "topic": 18,
+   "season": 18,
+   "lesson": "s18-l02",
+   "answer": false,
+   "it": "Le luci di emergenza permettono di sostare in doppia fila.",
+   "fa": "چراغ‌های اضطراری اجازه پارک دوبل می‌دهند.",
+   "en": "Hazard lights allow double parking.",
+   "why": {
+    "it": "La doppia fila resta vietata.",
+    "fa": "پارک دوبل همچنان ممنوع است.",
+    "en": "Double parking is still forbidden."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s18-013",
+   "topic": 18,
+   "season": 18,
+   "lesson": "s18-l02",
+   "answer": true,
+   "it": "La luce della targa posteriore è bianca.",
+   "fa": "چراغ پلاک عقب سفید است.",
+   "en": "The rear number plate light is white.",
+   "why": {
+    "it": "Si accende con le luci di posizione.",
+    "fa": "با چراغ موقعیت روشن می‌شود.",
+    "en": "It comes on with the side lights."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s18-014",
+   "topic": 18,
+   "season": 18,
+   "lesson": "s18-l03",
+   "answer": true,
+   "it": "I catadiottri riflettono la luce dei fari degli altri veicoli.",
+   "fa": "شب‌رنگ‌ها نور چراغ وسایل دیگر را بازتاب می‌دهند.",
+   "en": "Reflectors reflect the headlights of other vehicles.",
+   "why": {
+    "it": "Non hanno lampade.",
+    "fa": "لامپ ندارند.",
+    "en": "They have no bulbs."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s18-015",
+   "topic": 18,
+   "season": 18,
+   "lesson": "s18-l03",
+   "answer": false,
+   "it": "I catadiottri posteriori sono di colore bianco.",
+   "fa": "شب‌رنگ‌های عقب سفیدند.",
+   "en": "Rear reflectors are white.",
+   "why": {
+    "it": "Sono rossi.",
+    "fa": "قرمزند.",
+    "en": "They are red."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s18-016",
+   "topic": 18,
+   "season": 18,
+   "lesson": "s18-l03",
+   "answer": true,
+   "it": "Il fendinebbia posteriore si accende solo con visibilità inferiore a 50 metri.",
+   "fa": "مه‌شکن عقب فقط با دید کمتر از ۵۰ متر روشن می‌شود.",
+   "en": "The rear fog light is switched on only with visibility under 50 metres.",
+   "why": {
+    "it": "Altrimenti abbaglia.",
+    "fa": "وگرنه چشم را می‌زند.",
+    "en": "Otherwise it dazzles."
+   },
+   "fig": "spia-fendinebbia-post",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s18-017",
+   "topic": 18,
+   "season": 18,
+   "lesson": "s18-l03",
+   "answer": true,
+   "it": "Motocicli e ciclomotori devono avere le luci accese anche di giorno.",
+   "fa": "موتورسیکلت و موتور گازی در روز هم باید چراغ روشن داشته باشند.",
+   "en": "Motorcycles and mopeds must have their lights on by day too.",
+   "why": {
+    "it": "Per essere visibili.",
+    "fa": "برای دیده شدن.",
+    "en": "To be visible."
+   },
+   "fig": "fig-luci-moto",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s18-018",
+   "topic": 18,
+   "season": 18,
+   "lesson": "s18-l03",
+   "answer": false,
+   "it": "Nei centri abitati il clacson si può usare per salutare.",
+   "fa": "در شهر می‌توان برای سلام بوق زد.",
+   "en": "In built-up areas the horn may be used to greet people.",
+   "why": {
+    "it": "Solo in caso di pericolo immediato.",
+    "fa": "فقط در خطر فوری.",
+    "en": "Only in immediate danger."
+   },
+   "fig": "spia-clacson",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s18-019",
+   "topic": 18,
+   "season": 18,
+   "lesson": "s18-l03",
+   "answer": true,
+   "it": "Una spia rossa che si accende durante la marcia segnala un guasto o un pericolo.",
+   "fa": "چراغ قرمزی که در حرکت روشن شود خرابی یا خطر را نشان می‌دهد.",
+   "en": "A red light coming on while driving signals a fault or danger.",
+   "why": {
+    "it": "Ci si ferma appena possibile.",
+    "fa": "هرچه زودتر بایستید.",
+    "en": "Stop as soon as possible."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s18-020",
+   "topic": 18,
+   "season": 18,
+   "lesson": "s18-l04",
+   "answer": true,
+   "it": "La spia della riserva indica che il carburante sta per finire.",
+   "fa": "نشانگر ذخیره نشان می‌دهد سوخت رو به پایان است.",
+   "en": "The reserve light shows that fuel is running out.",
+   "why": {
+    "it": "Si fa rifornimento.",
+    "fa": "سوخت‌گیری کنید.",
+    "en": "Refuel."
+   },
+   "fig": "spia-riserva",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s18-021",
+   "topic": 18,
+   "season": 18,
+   "lesson": "s18-l04",
+   "answer": false,
+   "it": "La spia della temperatura accesa indica che il motore è troppo freddo.",
+   "fa": "روشن بودن نشانگر دما یعنی موتور خیلی سرد است.",
+   "en": "The temperature light on means the engine is too cold.",
+   "why": {
+    "it": "È troppo caldo.",
+    "fa": "خیلی داغ است.",
+    "en": "It is too hot."
+   },
+   "fig": "spia-temperatura",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s18-022",
+   "topic": 18,
+   "season": 18,
+   "lesson": "s18-l04",
+   "answer": true,
+   "it": "Con la spia della temperatura accesa non si apre il tappo del radiatore a motore caldo.",
+   "fa": "با روشن بودن نشانگر دما در رادیاتور را با موتور داغ باز نمی‌کنید.",
+   "en": "With the temperature light on do not open the radiator cap while the engine is hot.",
+   "why": {
+    "it": "Il liquido bollente può ustionare.",
+    "fa": "مایع جوش می‌تواند بسوزاند.",
+    "en": "Boiling fluid can burn you."
+   },
+   "fig": "spia-temperatura",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s18-023",
+   "topic": 18,
+   "season": 18,
+   "lesson": "s18-l04",
+   "answer": true,
+   "it": "Il simbolo con il parabrezza e gli spruzzi indica il lavacristallo.",
+   "fa": "نمادی با شیشه جلو و پاشش نشان‌دهنده شیشه‌شوی است.",
+   "en": "The symbol with the windscreen and spray shows the washer.",
+   "why": {
+    "it": "Insieme al tergicristallo.",
+    "fa": "همراه برف‌پاک‌کن.",
+    "en": "Together with the wiper."
+   },
+   "fig": "spia-lavacristallo",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s18-024",
+   "topic": 18,
+   "season": 18,
+   "lesson": "s18-l04",
+   "answer": false,
+   "it": "Le spie verdi indicano sempre un guasto grave.",
+   "fa": "نشانگرهای سبز همیشه خرابی جدی را نشان می‌دهند.",
+   "en": "Green lights always indicate a serious fault.",
+   "why": {
+    "it": "Sono informative.",
+    "fa": "اطلاع‌رسان‌اند.",
+    "en": "They are informative."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s18-025",
+   "topic": 18,
+   "season": 18,
+   "lesson": "s18-l05",
+   "answer": true,
+   "it": "La spia dell'olio accesa in marcia impone di fermarsi e spegnere il motore.",
+   "fa": "روشن شدن نشانگر روغن در حرکت یعنی باید ایستاد و موتور را خاموش کرد.",
+   "en": "The oil light on while driving means you must stop and switch off the engine.",
+   "why": {
+    "it": "Per non danneggiarlo.",
+    "fa": "تا آسیب نبیند.",
+    "en": "To avoid damaging it."
+   },
+   "fig": "spia-olio",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s18-026",
+   "topic": 18,
+   "season": 18,
+   "lesson": "s18-l05",
+   "answer": false,
+   "it": "La spia della batteria accesa in marcia indica che la batteria è carica.",
+   "fa": "روشن بودن نشانگر باتری در حرکت یعنی باتری پر است.",
+   "en": "The battery light on while driving means the battery is charged.",
+   "why": {
+    "it": "Non si sta ricaricando.",
+    "fa": "شارژ نمی‌شود.",
+    "en": "It is not charging."
+   },
+   "fig": "spia-batteria",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s18-027",
+   "topic": 18,
+   "season": 18,
+   "lesson": "s18-l05",
+   "answer": true,
+   "it": "Il lunotto termico toglie l'appannamento dal vetro posteriore.",
+   "fa": "گرم‌کن شیشه عقب بخار را از شیشه عقب پاک می‌کند.",
+   "en": "The heated rear window clears mist from the rear glass.",
+   "why": {
+    "it": "Anche la brina.",
+    "fa": "یخ را هم.",
+    "en": "Frost too."
+   },
+   "fig": "spia-lunotto",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s18-028",
+   "topic": 18,
+   "season": 18,
+   "lesson": "s18-l05",
+   "answer": true,
+   "it": "La spia con la P nel cerchio indica il freno di stazionamento inserito.",
+   "fa": "نشانگر با P در دایره یعنی ترمز دستی کشیده است.",
+   "en": "The light with P in a circle shows the parking brake is on.",
+   "why": {
+    "it": "Si toglie prima di partire.",
+    "fa": "پیش از حرکت خوابانده می‌شود.",
+    "en": "Release it before setting off."
+   },
+   "fig": "spia-freno-stazionamento",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s18-029",
+   "topic": 18,
+   "season": 18,
+   "lesson": "s18-l05",
+   "answer": false,
+   "it": "La spia con il punto esclamativo nel cerchio indica che le gomme sono nuove.",
+   "fa": "نشانگر با علامت تعجب در دایره یعنی لاستیک‌ها نو هستند.",
+   "en": "The light with an exclamation mark in a circle means the tyres are new.",
+   "why": {
+    "it": "Indica un guasto ai freni.",
+    "fa": "خرابی ترمز را نشان می‌دهد.",
+    "en": "It shows a brake fault."
+   },
+   "fig": "spia-impianto-frenante",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s18-030",
+   "topic": 18,
+   "season": 18,
+   "lesson": "s18-l05",
+   "answer": true,
+   "it": "La spia delle cinture segnala che qualcuno non ha la cintura allacciata.",
+   "fa": "نشانگر کمربند نشان می‌دهد کسی کمربند را نبسته است.",
+   "en": "The belt light shows that someone has not fastened their belt.",
+   "why": {
+    "it": "Spesso con un suono.",
+    "fa": "اغلب با صدا.",
+    "en": "Often with a sound."
+   },
+   "fig": "spia-cinture",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s18-031",
+   "topic": 18,
+   "season": 18,
+   "lesson": "s18-l05",
+   "answer": false,
+   "it": "Il simbolo di sbrinamento del parabrezza indica che i fari sono accesi.",
+   "fa": "نماد یخ‌زدای شیشه جلو یعنی چراغ‌ها روشن‌اند.",
+   "en": "The windscreen demist symbol means the headlights are on.",
+   "why": {
+    "it": "Indica aria calda sul parabrezza.",
+    "fa": "هوای گرم روی شیشه جلو را نشان می‌دهد.",
+    "en": "It shows warm air on the windscreen."
+   },
+   "fig": "spia-sbrinamento",
+   "source": "original",
+   "status": "active"
+  }
+ ]
+}

@@ -1,0 +1,104 @@
+{
+  "season": 18,
+  "lessons": [
+    {
+      "id": "s18-l01",
+      "sections": ["18.1", "18.2", "18.3"],
+      "minutes": 10,
+      "title": { "it": "Luci di posizione, anabbaglianti e abbaglianti", "fa": "چراغ موقعیت، نور پایین و نور بالا", "en": "Side lights, dipped and main beams" },
+      "blocks": [
+        { "type": "text", "it": "Le luci di posizione segnalano la presenza e la larghezza del veicolo. Si accendono insieme agli anabbaglianti e, da sole, si possono usare quando il veicolo è in sosta al buio.", "fa": "چراغ‌های موقعیت حضور و پهنای وسیله را نشان می‌دهند. همراه نور پایین روشن می‌شوند و به‌تنهایی وقتی وسیله در تاریکی پارک است قابل استفاده‌اند.", "en": "Side lights show the vehicle's presence and width. They come on with the dipped beams and, on their own, may be used when the vehicle is parked in the dark." },
+        { "type": "figure", "sign": "spia-posizione" },
+        { "type": "text", "it": "Gli anabbaglianti si accendono da mezz'ora dopo il tramonto a mezz'ora prima dell'alba, in galleria e con scarsa visibilità. Fuori dai centri abitati vanno tenuti accesi anche di giorno.", "fa": "نور پایین از نیم ساعت بعد از غروب تا نیم ساعت پیش از طلوع، در تونل و در دید کم روشن می‌شود. بیرون از شهر در روز هم باید روشن باشد.", "en": "Dipped beams are switched on from half an hour after sunset to half an hour before sunrise, in tunnels and in poor visibility. Outside built-up areas they must be on by day too." },
+        { "type": "figure", "sign": "spia-anabbaglianti" },
+        { "type": "text", "it": "Gli abbaglianti illuminano lontano. Si usano fuori dai centri abitati quando non c'è nessuno davanti; in città solo se l'illuminazione pubblica manca. Si passa agli anabbaglianti quando si incrocia o si segue un veicolo, e in curva se si rischia di abbagliare.", "fa": "نور بالا دور را روشن می‌کند. بیرون از شهر وقتی کسی جلو نیست استفاده می‌شود؛ در شهر فقط اگر روشنایی عمومی نباشد. وقتی با وسیله‌ای روبه‌رو می‌شوید یا پشتش هستید، و در پیچ اگر خطر زدن چشم باشد، به نور پایین می‌روید.", "en": "Main beams light far ahead. Use them outside built-up areas when nobody is ahead; in towns only if there is no street lighting. Switch to dipped beams when meeting or following a vehicle, and on bends if you might dazzle someone." },
+        { "type": "figure", "sign": "spia-abbaglianti" },
+        { "type": "figure", "sign": "fig-abbaglianti-incrocio" },
+        { "type": "note", "kind": "tip", "it": "Un breve lampeggio con gli abbaglianti può avvisare del sorpasso fuori dai centri abitati o di un pericolo.", "fa": "یک چشمک کوتاه با نور بالا می‌تواند بیرون شهر از سبقت یا خطری خبر دهد.", "en": "A brief flash of the main beams can warn of overtaking outside built-up areas or of a danger." }
+      ],
+      "keyPoints": [
+        { "it": "Fuori città anabbaglianti accesi anche di giorno.", "fa": "بیرون شهر نور پایین در روز هم روشن.", "en": "Outside towns dipped beams on by day too." },
+        { "it": "Abbaglianti: spenti quando si incrocia o si segue.", "fa": "نور بالا: هنگام روبه‌رو شدن یا پشت سر بودن خاموش.", "en": "Main beams: off when meeting or following." }
+      ]
+    },
+    {
+      "id": "s18-l02",
+      "sections": ["18.4", "18.5", "18.6", "18.7"],
+      "minutes": 11,
+      "title": { "it": "Indicatori, emergenza, targa e sosta", "fa": "راهنما، اضطراری، پلاک و پارک", "en": "Indicators, hazards, plate and parking lights" },
+      "blocks": [
+        { "type": "text", "it": "Gli indicatori di direzione si azionano per tempo prima di svoltare, cambiare corsia, sorpassare, partire o accostare, e si spengono finita la manovra.", "fa": "راهنماها به‌موقع پیش از گردش، تغییر خط، سبقت، حرکت یا کنار کشیدن زده می‌شوند و پس از پایان کار خاموش می‌شوند.", "en": "Direction indicators are used in good time before turning, changing lane, overtaking, pulling away or pulling in, and switched off after the manoeuvre." },
+        { "type": "figure", "sign": "spia-indicatori" },
+        { "type": "text", "it": "Il lampeggio di tutti gli indicatori insieme è il segnale di emergenza: si usa quando il veicolo è fermo per guasto, durante il traino e per avvisare chi segue di un rallentamento improvviso o di una coda.", "fa": "چشمک زدن همه راهنماها با هم علامت اضطراری است: وقتی وسیله به خاطر خرابی ایستاده، هنگام یدک‌کشی و برای خبر دادن به پشت‌سری از کاهش سرعت ناگهانی یا صف.", "en": "All indicators flashing together is the hazard signal: used when the vehicle is stopped by a breakdown, while towing and to warn following drivers of a sudden slowdown or queue." },
+        { "type": "figure", "sign": "spia-emergenza" },
+        { "type": "text", "it": "La targa posteriore è illuminata da una luce bianca, che si accende con le luci di posizione. Le luci di sosta segnalano di notte un veicolo parcheggiato dove manca l'illuminazione.", "fa": "پلاک عقب با نور سفیدی روشن می‌شود که با چراغ موقعیت روشن می‌شود. چراغ‌های پارک در شب وسیله پارک‌شده را جایی که روشنایی نیست نشان می‌دهند.", "en": "The rear plate is lit by a white light, which comes on with the side lights. Parking lights mark a vehicle parked at night where there is no lighting." }
+      ],
+      "keyPoints": [
+        { "it": "Indicatori: prima della manovra, poi spenti.", "fa": "راهنما: پیش از حرکت، سپس خاموش.", "en": "Indicators: before the manoeuvre, then off." },
+        { "it": "Emergenza: guasto, traino, coda improvvisa.", "fa": "اضطراری: خرابی، یدک‌کشی، صف ناگهانی.", "en": "Hazards: breakdown, towing, sudden queue." }
+      ]
+    },
+    {
+      "id": "s18-l03",
+      "sections": ["18.8", "18.9", "18.10", "18.11", "18.12", "18.13", "18.14"],
+      "minutes": 10,
+      "title": { "it": "Catadiottri, fendinebbia, moto, clacson e spie rosse", "fa": "شب‌رنگ، مه‌شکن، موتور، بوق و چراغ‌های قرمز", "en": "Reflectors, fog lights, motorcycles, horn and red lights" },
+      "blocks": [
+        { "type": "text", "it": "I catadiottri non emettono luce: riflettono quella dei fari degli altri. Dietro sono rossi, sui lati arancioni.", "fa": "شب‌رنگ‌ها نور تولید نمی‌کنند: نور چراغ دیگران را بازتاب می‌دهند. در عقب قرمز و در کنارها نارنجی‌اند.", "en": "Reflectors do not give off light: they reflect other vehicles' headlights. At the rear they are red, on the sides amber." },
+        { "type": "text", "it": "I fendinebbia anteriori si usano con nebbia, neve o pioggia forte. Il fendinebbia posteriore si accende solo quando la visibilità è inferiore a 50 metri.", "fa": "مه‌شکن جلو در مه، برف یا باران شدید استفاده می‌شود. مه‌شکن عقب فقط وقتی دید کمتر از ۵۰ متر است روشن می‌شود.", "en": "Front fog lights are used in fog, snow or heavy rain. The rear fog light is switched on only when visibility is under 50 metres." },
+        { "type": "figure", "sign": "spia-fendinebbia-ant" },
+        { "type": "figure", "sign": "spia-fendinebbia-post" },
+        { "type": "text", "it": "Le lampade bruciate vanno sostituite subito. Ciclomotori e motocicli devono avere sempre gli anabbaglianti accesi, anche di giorno.", "fa": "لامپ‌های سوخته باید فوراً عوض شوند. موتور گازی و موتورسیکلت همیشه باید نور پایین روشن داشته باشند، حتی در روز.", "en": "Failed bulbs must be replaced at once. Mopeds and motorcycles must always have dipped beams on, even by day." },
+        { "type": "figure", "sign": "fig-luci-moto" },
+        { "type": "text", "it": "Il clacson si usa solo per sicurezza, con suoni brevi. Nei centri abitati è vietato, salvo pericolo immediato.", "fa": "بوق فقط برای ایمنی و با صدای کوتاه استفاده می‌شود. در شهر ممنوع است مگر خطر فوری باشد.", "en": "The horn is used only for safety, with short sounds. In built-up areas it is forbidden except in immediate danger." },
+        { "type": "figure", "sign": "spia-clacson" },
+        { "type": "note", "kind": "trap", "it": "Una spia rossa accesa durante la marcia indica un guasto o un pericolo: ci si ferma appena possibile.", "fa": "چراغ قرمزی که در حرکت روشن شود خرابی یا خطر را نشان می‌دهد: هرچه زودتر بایستید.", "en": "A red warning light coming on while driving means a fault or danger: stop as soon as possible." }
+      ],
+      "keyPoints": [
+        { "it": "Catadiottri: riflettono, non illuminano.", "fa": "شب‌رنگ: بازتاب، نه نور.", "en": "Reflectors: reflect, do not shine." },
+        { "it": "Fendinebbia posteriore solo sotto 50 m di visibilità.", "fa": "مه‌شکن عقب فقط با دید زیر ۵۰ متر.", "en": "Rear fog light only under 50 m visibility." },
+        { "it": "Spia rossa: fermarsi.", "fa": "چراغ قرمز: بایستید.", "en": "Red light: stop." }
+      ]
+    },
+    {
+      "id": "s18-l04",
+      "sections": ["18.15", "18.16", "18.17", "18.18", "18.19", "18.20", "18.21", "18.22"],
+      "minutes": 10,
+      "title": { "it": "Simboli: luci, tergicristallo, carburante, temperatura", "fa": "نمادها: چراغ‌ها، برف‌پاک‌کن، سوخت، دما", "en": "Symbols: lights, wipers, fuel, temperature" },
+      "blocks": [
+        { "type": "text", "it": "I colori delle spie aiutano: verde e blu informano, giallo o arancione avvisano di controllare qualcosa, rosso indica un pericolo.", "fa": "رنگ نشانگرها کمک می‌کند: سبز و آبی اطلاع می‌دهند، زرد یا نارنجی هشدار بررسی می‌دهند، قرمز خطر را نشان می‌دهد.", "en": "Warning-light colours help: green and blue inform, yellow or amber warn you to check something, red means danger." },
+        { "type": "figure", "sign": "spia-tergicristallo" },
+        { "type": "figure", "sign": "spia-lavacristallo" },
+        { "type": "figure", "sign": "spia-riserva" },
+        { "type": "figure", "sign": "spia-temperatura" },
+        { "type": "text", "it": "Se si accende la spia della temperatura, il motore è troppo caldo: ci si ferma e lo si lascia raffreddare prima di controllare il liquido.", "fa": "اگر نشانگر دما روشن شود، موتور بیش از حد داغ است: می‌ایستید و می‌گذارید خنک شود پیش از بررسی مایع.", "en": "If the temperature light comes on, the engine is too hot: stop and let it cool before checking the coolant." }
+      ],
+      "keyPoints": [
+        { "it": "Verde e blu informano, arancione avvisa, rosso è pericolo.", "fa": "سبز و آبی اطلاع، نارنجی هشدار، قرمز خطر.", "en": "Green and blue inform, amber warns, red is danger." },
+        { "it": "Temperatura rossa: fermarsi e far raffreddare.", "fa": "دمای قرمز: بایستید و خنک کنید.", "en": "Red temperature: stop and let it cool." }
+      ]
+    },
+    {
+      "id": "s18-l05",
+      "sections": ["18.23", "18.24", "18.25", "18.26", "18.27", "18.28", "18.29", "18.30", "18.31"],
+      "minutes": 12,
+      "title": { "it": "Simboli: batteria, olio, vetri, freni e cinture", "fa": "نمادها: باتری، روغن، شیشه‌ها، ترمز و کمربند", "en": "Symbols: battery, oil, windows, brakes and belts" },
+      "blocks": [
+        { "type": "figure", "sign": "spia-batteria" },
+        { "type": "figure", "sign": "spia-olio" },
+        { "type": "text", "it": "La spia dell'olio indica pressione insufficiente: si spegne subito il motore. La spia della batteria accesa in marcia indica che la batteria non si ricarica.", "fa": "نشانگر روغن فشار ناکافی را نشان می‌دهد: فوراً موتور را خاموش کنید. نشانگر باتری که در حرکت روشن باشد یعنی باتری شارژ نمی‌شود.", "en": "The oil light means insufficient pressure: switch off the engine at once. The battery light on while driving means the battery is not charging." },
+        { "type": "figure", "sign": "spia-lunotto" },
+        { "type": "figure", "sign": "spia-sbrinamento" },
+        { "type": "text", "it": "Il lunotto termico e lo sbrinamento del parabrezza tolgono appannamento e brina dai vetri.", "fa": "گرم‌کن شیشه عقب و یخ‌زدای شیشه جلو بخار و یخ را از شیشه‌ها پاک می‌کنند.", "en": "The heated rear window and windscreen demist clear mist and frost from the glass." },
+        { "type": "figure", "sign": "spia-freno-stazionamento" },
+        { "type": "figure", "sign": "spia-impianto-frenante" },
+        { "type": "figure", "sign": "spia-cinture" },
+        { "type": "note", "kind": "trap", "it": "Se la spia del freno resta accesa dopo aver tolto il freno di stazionamento, può esserci un guasto all'impianto frenante.", "fa": "اگر نشانگر ترمز پس از خواباندن ترمز دستی روشن بماند، ممکن است سیستم ترمز خراب باشد.", "en": "If the brake light stays on after releasing the parking brake, there may be a brake system fault." }
+      ],
+      "keyPoints": [
+        { "it": "Olio rosso: motore spento subito.", "fa": "روغن قرمز: فوراً موتور خاموش.", "en": "Red oil: engine off at once." },
+        { "it": "Freno: P = stazionamento, ! = guasto.", "fa": "ترمز: P = دستی، ! = خرابی.", "en": "Brake: P = parking, ! = fault." }
+      ]
+    }
+  ]
+}
