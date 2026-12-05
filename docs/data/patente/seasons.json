@@ -102,7 +102,14 @@
     "fa": "تابلوهای الزامی",
     "en": "Mandatory signs"
    },
-   "lessons": [],
+   "lessons": [
+    "s04-l01",
+    "s04-l02",
+    "s04-l03",
+    "s04-l04",
+    "s04-l05",
+    "s04-l06"
+   ],
    "test": {
     "questions": 20,
     "seconds": 900,

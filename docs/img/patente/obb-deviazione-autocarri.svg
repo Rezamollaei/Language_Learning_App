@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+<rect x="10" y="30" width="220" height="180" rx="16" fill="#1f5aa8"/>
+<g transform="translate(76 98)" fill="#fff"><rect x="-38" y="-30" width="50" height="40" rx="3"/><path d="M14 -18 H34 L46 -2 V10 H14 Z"/><circle cx="-24" cy="18" r="10"/><circle cx="32" cy="18" r="10"/></g><polyline points="150,150 150,98 182,98" fill="none" stroke="#fff" stroke-width="16" stroke-linejoin="round"/><polygon points="182,118.9 204,98 182,77.1" fill="#fff"/><text x="120" y="190" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#fff">TRANSITO</text>
+</svg>
