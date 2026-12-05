@@ -316,7 +316,8 @@ All new interface text goes through `T()` in all 8 languages. Persian pages use 
 ## 5. Screens
 
 1. **After login: choose a track.** Two cards: "Learn a language" and "Patente B (Italian driving licence)". It is shown once, then the choice is remembered; it can be changed from the profile.
-2. **Patente onboarding** (3 questions): interface and translation language (default Persian), exam date (optional), and Italian + Persian / Italian only / Persian only.
+2. **Patente onboarding**: interface language, translation language (Persian or English for now; it follows the interface language when that translation exists), exam date (optional), and Italian + translation / Italian only / translation only.
+   - Translations offered are listed in `translations` in `docs/data/patente/seasons.json`. To add a language, fill the `xx` field next to every `it`/`fa` text in the data files, add `xx` and `why_xx` columns to the question TSVs, re-import, add the code to `translations` and run the validator (it checks the alphabet and counts missing texts).
 3. **Season map.** Same journey style as the language course: 25 seasons, locked and unlocked, with progress bars. A "Today" card shows the study plan: lessons and simulations due today.
 4. **Lesson:** theory → signs → key points → flashcards → quiz with explanations.
 5. **Season test** (timed).

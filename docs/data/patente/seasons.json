@@ -1,5 +1,9 @@
 {
  "version": 1,
+ "translations": [
+  "fa",
+  "en"
+ ],
  "seasons": [
   {
    "id": "s01",
@@ -9,7 +13,8 @@
    "color": "#3b82c4",
    "title": {
     "it": "Definizioni generali e doveri nell'uso della strada",
-    "fa": "تعاریف کلی و وظایف در استفاده از جاده"
+    "fa": "تعاریف کلی و وظایف در استفاده از جاده",
+    "en": "General definitions and duties when using the road"
    },
    "lessons": [
     "s01-l01",
@@ -37,7 +42,8 @@
    "color": "#e0a21b",
    "title": {
     "it": "Segnali di pericolo",
-    "fa": "تابلوهای خطر"
+    "fa": "تابلوهای خطر",
+    "en": "Danger signs"
    },
    "lessons": [
     "s02-l01",
@@ -65,7 +71,8 @@
    "color": "#d64545",
    "title": {
     "it": "Segnali di divieto",
-    "fa": "تابلوهای ممنوعیت"
+    "fa": "تابلوهای ممنوعیت",
+    "en": "Prohibition signs"
    },
    "lessons": [
     "s03-l01",
@@ -92,7 +99,8 @@
    "color": "#2f6fd6",
    "title": {
     "it": "Segnali di obbligo",
-    "fa": "تابلوهای الزامی"
+    "fa": "تابلوهای الزامی",
+    "en": "Mandatory signs"
    },
    "lessons": [],
    "test": {
@@ -109,7 +117,8 @@
    "color": "#c0392b",
    "title": {
     "it": "Segnali di precedenza",
-    "fa": "تابلوهای حق تقدم"
+    "fa": "تابلوهای حق تقدم",
+    "en": "Right-of-way signs"
    },
    "lessons": [],
    "test": {
@@ -126,7 +135,8 @@
    "color": "#6c7a89",
    "title": {
     "it": "Segnaletica orizzontale e segni sugli ostacoli",
-    "fa": "خط‌کشی سطح جاده و علائم روی موانع"
+    "fa": "خط‌کشی سطح جاده و علائم روی موانع",
+    "en": "Road markings and markings on obstacles"
    },
    "lessons": [],
    "test": {
@@ -143,7 +153,8 @@
    "color": "#27ae60",
    "title": {
     "it": "Semafori e segnalazioni degli agenti del traffico",
-    "fa": "چراغ راهنمایی و علائم مأموران راهنمایی"
+    "fa": "چراغ راهنمایی و علائم مأموران راهنمایی",
+    "en": "Traffic lights and signals from traffic officers"
    },
    "lessons": [],
    "test": {
@@ -160,7 +171,8 @@
    "color": "#1f8a70",
    "title": {
     "it": "Segnali di indicazione",
-    "fa": "تابلوهای راهنما و اطلاعاتی"
+    "fa": "تابلوهای راهنما و اطلاعاتی",
+    "en": "Information signs"
    },
    "lessons": [],
    "test": {
@@ -177,7 +189,8 @@
    "color": "#8e6bbf",
    "title": {
     "it": "Pannelli integrativi dei segnali",
-    "fa": "پلاک‌های تکمیلی تابلوها"
+    "fa": "پلاک‌های تکمیلی تابلوها",
+    "en": "Supplementary panels for signs"
    },
    "lessons": [],
    "test": {
@@ -194,7 +207,8 @@
    "color": "#e67e22",
    "title": {
     "it": "Segnali complementari, temporanei e di cantiere",
-    "fa": "علائم تکمیلی، موقت و کارگاهی"
+    "fa": "علائم تکمیلی، موقت و کارگاهی",
+    "en": "Additional, temporary and roadworks signs"
    },
    "lessons": [],
    "test": {
@@ -211,7 +225,8 @@
    "color": "#c0392b",
    "title": {
     "it": "Limiti di velocità, pericolo e intralcio alla circolazione",
-    "fa": "محدودیت سرعت، خطر و ایجاد مانع در تردد"
+    "fa": "محدودیت سرعت، خطر و ایجاد مانع در تردد",
+    "en": "Speed limits, danger and obstructing traffic"
    },
    "lessons": [],
    "test": {
@@ -228,7 +243,8 @@
    "color": "#16a085",
    "title": {
     "it": "Distanza di sicurezza",
-    "fa": "فاصله ایمنی"
+    "fa": "فاصله ایمنی",
+    "en": "Safe distance"
    },
    "lessons": [],
    "test": {
@@ -245,7 +261,8 @@
    "color": "#2980b9",
    "title": {
     "it": "Norme sulla circolazione dei veicoli",
-    "fa": "قوانین تردد وسایل نقلیه"
+    "fa": "قوانین تردد وسایل نقلیه",
+    "en": "Rules for vehicle traffic"
    },
    "lessons": [],
    "test": {
@@ -262,7 +279,8 @@
    "color": "#8e44ad",
    "title": {
     "it": "Esempi di precedenza agli incroci",
-    "fa": "نمونه‌های حق تقدم در تقاطع‌ها"
+    "fa": "نمونه‌های حق تقدم در تقاطع‌ها",
+    "en": "Right-of-way examples at junctions"
    },
    "lessons": [],
    "test": {
@@ -279,7 +297,8 @@
    "color": "#d35400",
    "title": {
     "it": "Norme sul sorpasso",
-    "fa": "قوانین سبقت"
+    "fa": "قوانین سبقت",
+    "en": "Overtaking rules"
    },
    "lessons": [],
    "test": {
@@ -296,7 +315,8 @@
    "color": "#2c3e94",
    "title": {
     "it": "Fermata, sosta, arresto e partenza",
-    "fa": "توقف کوتاه، پارک، ایست و حرکت"
+    "fa": "توقف کوتاه، پارک، ایست و حرکت",
+    "en": "Stopping, parking, halting and moving off"
    },
    "lessons": [],
    "test": {
@@ -313,7 +333,8 @@
    "color": "#7f8c8d",
    "title": {
     "it": "Norme varie: autostrade, carichi, traino",
-    "fa": "قوانین متفرقه: آزادراه، بار، یدک‌کشی"
+    "fa": "قوانین متفرقه: آزادراه، بار، یدک‌کشی",
+    "en": "Other rules: motorways, loads, towing"
    },
    "lessons": [],
    "test": {
@@ -330,7 +351,8 @@
    "color": "#f1c40f",
    "title": {
     "it": "Luci, dispositivi acustici, spie e simboli",
-    "fa": "چراغ‌ها، بوق، چراغ‌های هشدار و نمادها"
+    "fa": "چراغ‌ها، بوق، چراغ‌های هشدار و نمادها",
+    "en": "Lights, horns, warning lights and symbols"
    },
    "lessons": [],
    "test": {
@@ -347,7 +369,8 @@
    "color": "#e67e22",
    "title": {
     "it": "Cinture, sistemi di ritenuta per bambini e casco",
-    "fa": "کمربند، صندلی کودک و کلاه ایمنی"
+    "fa": "کمربند، صندلی کودک و کلاه ایمنی",
+    "en": "Seat belts, child restraints and helmets"
    },
    "lessons": [],
    "test": {
@@ -364,7 +387,8 @@
    "color": "#34495e",
    "title": {
     "it": "Patenti, punti, sanzioni e documenti",
-    "fa": "گواهینامه، امتیاز منفی، جریمه‌ها و مدارک"
+    "fa": "گواهینامه، امتیاز منفی، جریمه‌ها و مدارک",
+    "en": "Licences, points, penalties and documents"
    },
    "lessons": [],
    "test": {
@@ -381,7 +405,8 @@
    "color": "#c0392b",
    "title": {
     "it": "Incidenti stradali e cosa fare",
-    "fa": "تصادفات و کارهایی که باید کرد"
+    "fa": "تصادفات و کارهایی که باید کرد",
+    "en": "Road accidents and what to do"
    },
    "lessons": [],
    "test": {
@@ -398,7 +423,8 @@
    "color": "#16a085",
    "title": {
     "it": "Condizioni fisiche, alcol, droga e primo soccorso",
-    "fa": "شرایط جسمی، الکل، مواد مخدر و کمک‌های اولیه"
+    "fa": "شرایط جسمی، الکل، مواد مخدر و کمک‌های اولیه",
+    "en": "Physical fitness, alcohol, drugs and first aid"
    },
    "lessons": [],
    "test": {
@@ -415,7 +441,8 @@
    "color": "#2c3e50",
    "title": {
     "it": "Responsabilità e assicurazione",
-    "fa": "مسئولیت قانونی و بیمه"
+    "fa": "مسئولیت قانونی و بیمه",
+    "en": "Liability and insurance"
    },
    "lessons": [],
    "test": {
@@ -432,7 +459,8 @@
    "color": "#27ae60",
    "title": {
     "it": "Consumi, ambiente e inquinamento",
-    "fa": "مصرف سوخت، محیط زیست و آلودگی"
+    "fa": "مصرف سوخت، محیط زیست و آلودگی",
+    "en": "Fuel consumption, environment and pollution"
    },
    "lessons": [],
    "test": {
@@ -449,7 +477,8 @@
    "color": "#5d6d7e",
    "title": {
     "it": "Il veicolo: manutenzione, stabilità e tenuta di strada",
-    "fa": "خودرو: نگهداری، پایداری و چسبندگی به جاده"
+    "fa": "خودرو: نگهداری، پایداری و چسبندگی به جاده",
+    "en": "The vehicle: maintenance, stability and road holding"
    },
    "lessons": [],
    "test": {

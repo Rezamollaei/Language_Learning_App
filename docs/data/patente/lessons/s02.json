@@ -5,392 +5,392 @@
       "id": "s02-l01",
       "sections": ["2.1", "2.2", "2.3"],
       "minutes": 10,
-      "title": { "it": "Segnali di pericolo e fondo irregolare", "fa": "تابلوهای خطر و سطح ناهموار جاده" },
+      "title": { "it": "Segnali di pericolo e fondo irregolare", "fa": "تابلوهای خطر و سطح ناهموار جاده", "en": "Danger signs and uneven roads" },
       "blocks": [
-        { "type": "text", "it": "I segnali di pericolo avvisano che più avanti c'è un pericolo e chiedono di guidare con più prudenza: rallentare e stare pronti a fermarsi.", "fa": "تابلوهای خطر خبر می‌دهند که جلوتر خطری هست و می‌خواهند با احتیاط بیشتری رانندگی کنید: سرعت را کم کنید و آماده ایستادن باشید." },
-        { "type": "list", "it": "Come si riconoscono:", "fa": "چطور شناخته می‌شوند:", "items": [
-          { "it": "forma di triangolo con la punta in alto", "fa": "شکل مثلث با رأس رو به بالا" },
-          { "it": "bordo rosso e fondo bianco", "fa": "حاشیه قرمز و زمینه سفید" },
-          { "it": "un disegno nero al centro che mostra il tipo di pericolo", "fa": "تصویری سیاه در وسط که نوع خطر را نشان می‌دهد" },
-          { "it": "fanno eccezione la croce di Sant'Andrea e i pannelli distanziometrici: hanno un'altra forma, ma sono anch'essi segnali di pericolo", "fa": "استثنا: صلیب سنت آندره و تابلوهای نشانگر فاصله شکل دیگری دارند، اما آن‌ها هم تابلوی خطرند" }
+        { "type": "text", "it": "I segnali di pericolo avvisano che più avanti c'è un pericolo e chiedono di guidare con più prudenza: rallentare e stare pronti a fermarsi.", "fa": "تابلوهای خطر خبر می‌دهند که جلوتر خطری هست و می‌خواهند با احتیاط بیشتری رانندگی کنید: سرعت را کم کنید و آماده ایستادن باشید.", "en": "Danger signs warn that there is a danger ahead and ask you to drive more carefully: slow down and be ready to stop." },
+        { "type": "list", "it": "Come si riconoscono:", "fa": "چطور شناخته می‌شوند:", "en": "How to recognise them:", "items": [
+          { "it": "forma di triangolo con la punta in alto", "fa": "شکل مثلث با رأس رو به بالا", "en": "triangular shape with the point at the top" },
+          { "it": "bordo rosso e fondo bianco", "fa": "حاشیه قرمز و زمینه سفید", "en": "red border and white background" },
+          { "it": "un disegno nero al centro che mostra il tipo di pericolo", "fa": "تصویری سیاه در وسط که نوع خطر را نشان می‌دهد", "en": "a black symbol in the middle showing the type of danger" },
+          { "it": "fanno eccezione la croce di Sant'Andrea e i pannelli distanziometrici: hanno un'altra forma, ma sono anch'essi segnali di pericolo", "fa": "استثنا: صلیب سنت آندره و تابلوهای نشانگر فاصله شکل دیگری دارند، اما آن‌ها هم تابلوی خطرند", "en": "the exceptions are the St Andrew's cross and the distance panels: they have a different shape, but they are danger signs too" }
         ] },
-        { "type": "text", "it": "Di norma il segnale si trova circa 150 metri prima del punto pericoloso, così c'è il tempo per rallentare.", "fa": "معمولاً تابلو حدود ۱۵۰ متر پیش از نقطه خطرناک نصب می‌شود تا برای کم کردن سرعت وقت باشد." },
-        { "type": "list", "it": "Sotto il segnale può esserci un pannello integrativo:", "fa": "زیر تابلو ممکن است یک تابلوی تکمیلی باشد:", "items": [
-          { "it": "DISTANZA: tra quanti metri comincia il pericolo, quando non sono 150", "fa": "DISTANZA (فاصله): خطر چند متر جلوتر شروع می‌شود، وقتی ۱۵۰ متر نیست" },
-          { "it": "ESTESA: quanto è lungo il tratto pericoloso", "fa": "ESTESA (طول مسیر): بخش خطرناک چقدر طول دارد" },
-          { "it": "un limite di velocità, quando il pericolo lo richiede", "fa": "یک محدودیت سرعت، وقتی خطر آن را لازم کند" }
+        { "type": "text", "it": "Di norma il segnale si trova circa 150 metri prima del punto pericoloso, così c'è il tempo per rallentare.", "fa": "معمولاً تابلو حدود ۱۵۰ متر پیش از نقطه خطرناک نصب می‌شود تا برای کم کردن سرعت وقت باشد.", "en": "Normally the sign is about 150 metres before the dangerous point, so there is time to slow down." },
+        { "type": "list", "it": "Sotto il segnale può esserci un pannello integrativo:", "fa": "زیر تابلو ممکن است یک تابلوی تکمیلی باشد:", "en": "Below the sign there may be a supplementary panel:", "items": [
+          { "it": "DISTANZA: tra quanti metri comincia il pericolo, quando non sono 150", "fa": "DISTANZA (فاصله): خطر چند متر جلوتر شروع می‌شود، وقتی ۱۵۰ متر نیست", "en": "DISTANCE: in how many metres the danger begins, when it is not 150" },
+          { "it": "ESTESA: quanto è lungo il tratto pericoloso", "fa": "ESTESA (طول مسیر): بخش خطرناک چقدر طول دارد", "en": "LENGTH: how long the dangerous stretch is" },
+          { "it": "un limite di velocità, quando il pericolo lo richiede", "fa": "یک محدودیت سرعت، وقتی خطر آن را لازم کند", "en": "a speed limit, when the danger requires it" }
         ] },
         { "type": "figure", "sign": "fig-pericolo-pannelli" },
-        { "type": "text", "it": "Se il fondo è giallo invece che bianco, il segnale è temporaneo: annuncia un pericolo dovuto a un cantiere stradale.", "fa": "اگر زمینه تابلو به جای سفید زرد باشد، تابلو موقت است: خطری را خبر می‌دهد که به خاطر کارگاه جاده‌ای است." },
+        { "type": "text", "it": "Se il fondo è giallo invece che bianco, il segnale è temporaneo: annuncia un pericolo dovuto a un cantiere stradale.", "fa": "اگر زمینه تابلو به جای سفید زرد باشد، تابلو موقت است: خطری را خبر می‌دهد که به خاطر کارگاه جاده‌ای است.", "en": "If the background is yellow instead of white, the sign is temporary: it announces a danger due to roadworks." },
         { "type": "figure", "sign": "fig-pericolo-giallo" },
         { "type": "figure", "sign": "per-strada-deformata" },
-        { "type": "text", "it": "Strada deformata: più avanti il fondo è in cattivo stato, dissestato, con buche o pavimentazione irregolare. Sotto può esserci il pannello ESTESA o DISTANZA, oppure un limite di velocità.", "fa": "جاده ناهموار: جلوتر سطح جاده خراب و پر از چاله است یا روکش ناصاف دارد. زیر آن ممکن است تابلوی ESTESA یا DISTANZA، یا یک محدودیت سرعت باشد." },
-        { "type": "list", "it": "Con questo segnale:", "fa": "با این تابلو:", "items": [
-          { "it": "rallenta in base allo stato della strada, soprattutto se trai un rimorchio, anche per evitare forti sollecitazioni alle sospensioni", "fa": "سرعت را با وضع جاده تنظیم کنید، به‌ویژه اگر تریلر می‌کشید، تا به سیستم تعلیق فشار و ضربه زیادی وارد نشود" },
-          { "it": "tieni saldo il volante, perché il veicolo può sbandare", "fa": "فرمان را محکم بگیرید، چون خودرو ممکن است از مسیرش منحرف شود" },
-          { "it": "aspettati sbandamenti anche dei veicoli che arrivano di fronte", "fa": "انتظار داشته باشید خودروهای روبه‌رو هم منحرف شوند" }
+        { "type": "text", "it": "Strada deformata: più avanti il fondo è in cattivo stato, dissestato, con buche o pavimentazione irregolare. Sotto può esserci il pannello ESTESA o DISTANZA, oppure un limite di velocità.", "fa": "جاده ناهموار: جلوتر سطح جاده خراب و پر از چاله است یا روکش ناصاف دارد. زیر آن ممکن است تابلوی ESTESA یا DISTANZA، یا یک محدودیت سرعت باشد.", "en": "Uneven road: ahead the surface is in poor condition, damaged, with potholes or uneven paving. Below there may be a LENGTH or DISTANCE panel, or a speed limit." },
+        { "type": "list", "it": "Con questo segnale:", "fa": "با این تابلو:", "en": "With this sign:", "items": [
+          { "it": "rallenta in base allo stato della strada, soprattutto se trai un rimorchio, anche per evitare forti sollecitazioni alle sospensioni", "fa": "سرعت را با وضع جاده تنظیم کنید، به‌ویژه اگر تریلر می‌کشید، تا به سیستم تعلیق فشار و ضربه زیادی وارد نشود", "en": "slow down according to the state of the road, especially if you are towing a trailer, also to avoid heavy stress on the suspension" },
+          { "it": "tieni saldo il volante, perché il veicolo può sbandare", "fa": "فرمان را محکم بگیرید، چون خودرو ممکن است از مسیرش منحرف شود", "en": "hold the steering wheel firmly, because the vehicle may skid" },
+          { "it": "aspettati sbandamenti anche dei veicoli che arrivano di fronte", "fa": "انتظار داشته باشید خودروهای روبه‌رو هم منحرف شوند", "en": "expect oncoming vehicles to swerve as well" }
         ] },
-        { "type": "note", "kind": "trap", "it": "La strada deformata non è una serie di dossi né una cunetta, e non annuncia una strettoia o un tratto con poca visibilità. Non obbliga a circolare al centro della carreggiata.", "fa": "جاده ناهموار یک ردیف برآمدگی یا فرورفتگی نیست و باریک‌شدگی یا بخشی با دید کم را خبر نمی‌دهد. حرکت در وسط سواره‌رو را هم اجباری نمی‌کند." },
+        { "type": "note", "kind": "trap", "it": "La strada deformata non è una serie di dossi né una cunetta, e non annuncia una strettoia o un tratto con poca visibilità. Non obbliga a circolare al centro della carreggiata.", "fa": "جاده ناهموار یک ردیف برآمدگی یا فرورفتگی نیست و باریک‌شدگی یا بخشی با دید کم را خبر نمی‌دهد. حرکت در وسط سواره‌رو را هم اجباری نمی‌کند.", "en": "An uneven road is not a series of humps or a dip, and it does not announce a road narrowing or a stretch with poor visibility. It does not oblige you to drive in the middle of the carriageway." },
         { "type": "figure", "sign": "per-dosso" },
-        { "type": "text", "it": "Dosso: la strada sale e subito dopo scende. In cima non si vede chi arriva dall'altra parte, per questo è pericoloso. Lo stesso segnale può annunciare anche i dossi artificiali, cioè i rallentatori costruiti sulla carreggiata.", "fa": "برآمدگی (dosso): جاده بالا می‌رود و بلافاصله پایین می‌آید. بالای آن کسی را که از آن طرف می‌آید نمی‌بینید و به همین دلیل خطرناک است. همین تابلو ممکن است سرعت‌گیرهای مصنوعی ساخته‌شده روی سواره‌رو را هم خبر دهد." },
-        { "type": "list", "it": "Sul dosso:", "fa": "روی برآمدگی:", "items": [
-          { "it": "modera la velocità in base a quanto riesci a vedere", "fa": "سرعت را به اندازه‌ای که جلو را می‌بینید کم کنید" },
-          { "it": "non fare inversione di marcia e non fermarti né sostare, né in salita né in discesa", "fa": "دور نزنید، توقف کوتاه یا پارک هم نکنید، نه در سربالایی و نه در سرازیری آن" },
-          { "it": "non sorpassare nel tratto in salita se la strada è a doppio senso con due sole corsie", "fa": "اگر جاده دوطرفه و فقط دوخطه است، در بخش سربالایی سبقت نگیرید" }
+        { "type": "text", "it": "Dosso: la strada sale e subito dopo scende. In cima non si vede chi arriva dall'altra parte, per questo è pericoloso. Lo stesso segnale può annunciare anche i dossi artificiali, cioè i rallentatori costruiti sulla carreggiata.", "fa": "برآمدگی (dosso): جاده بالا می‌رود و بلافاصله پایین می‌آید. بالای آن کسی را که از آن طرف می‌آید نمی‌بینید و به همین دلیل خطرناک است. همین تابلو ممکن است سرعت‌گیرهای مصنوعی ساخته‌شده روی سواره‌رو را هم خبر دهد.", "en": "Hump: the road goes up and immediately goes down again. At the top you cannot see who is coming from the other side, which is why it is dangerous. The same sign can also announce artificial humps, that is, speed bumps built on the carriageway." },
+        { "type": "list", "it": "Sul dosso:", "fa": "روی برآمدگی:", "en": "On a hump:", "items": [
+          { "it": "modera la velocità in base a quanto riesci a vedere", "fa": "سرعت را به اندازه‌ای که جلو را می‌بینید کم کنید", "en": "adjust your speed to how far you can see" },
+          { "it": "non fare inversione di marcia e non fermarti né sostare, né in salita né in discesa", "fa": "دور نزنید، توقف کوتاه یا پارک هم نکنید، نه در سربالایی و نه در سرازیری آن", "en": "do not make a U-turn and do not stop or park, either going up or going down" },
+          { "it": "non sorpassare nel tratto in salita se la strada è a doppio senso con due sole corsie", "fa": "اگر جاده دوطرفه و فقط دوخطه است، در بخش سربالایی سبقت نگیرید", "en": "do not overtake on the uphill stretch if the road is two-way with only two lanes" }
         ] },
         { "type": "figure", "sign": "per-cunetta" },
-        { "type": "text", "it": "Cunetta: il contrario del dosso. La strada scende e poi risale, formando un avvallamento. Con piogge forti la cunetta può allagarsi e raccogliere acqua, fango e detriti.", "fa": "فرورفتگی (cunetta): برعکس برآمدگی. جاده پایین می‌رود و دوباره بالا می‌آید و یک گودی می‌سازد. در باران شدید ممکن است آب بگیرد و آب، گل و خرده‌سنگ در آن جمع شود." },
-        { "type": "list", "it": "Con questo segnale:", "fa": "با این تابلو:", "items": [
-          { "it": "rallenta per non perdere il controllo e per non danneggiare le sospensioni", "fa": "سرعت را کم کنید تا کنترل خودرو را از دست ندهید و به سیستم تعلیق آسیب نرسد" },
-          { "it": "tieni il volante con una presa più sicura", "fa": "فرمان را محکم‌تر بگیرید" },
-          { "it": "se piove, aspettati acqua o fango nel fondo della cunetta", "fa": "اگر باران می‌بارد، انتظار آب یا گل در ته گودی را داشته باشید" }
+        { "type": "text", "it": "Cunetta: il contrario del dosso. La strada scende e poi risale, formando un avvallamento. Con piogge forti la cunetta può allagarsi e raccogliere acqua, fango e detriti.", "fa": "فرورفتگی (cunetta): برعکس برآمدگی. جاده پایین می‌رود و دوباره بالا می‌آید و یک گودی می‌سازد. در باران شدید ممکن است آب بگیرد و آب، گل و خرده‌سنگ در آن جمع شود.", "en": "Dip: the opposite of a hump. The road goes down and then up again, forming a hollow. In heavy rain the dip may flood and collect water, mud and debris." },
+        { "type": "list", "it": "Con questo segnale:", "fa": "با این تابلو:", "en": "With this sign:", "items": [
+          { "it": "rallenta per non perdere il controllo e per non danneggiare le sospensioni", "fa": "سرعت را کم کنید تا کنترل خودرو را از دست ندهید و به سیستم تعلیق آسیب نرسد", "en": "slow down so as not to lose control and not to damage the suspension" },
+          { "it": "tieni il volante con una presa più sicura", "fa": "فرمان را محکم‌تر بگیرید", "en": "grip the steering wheel more firmly" },
+          { "it": "se piove, aspettati acqua o fango nel fondo della cunetta", "fa": "اگر باران می‌بارد، انتظار آب یا گل در ته گودی را داشته باشید", "en": "if it is raining, expect water or mud at the bottom of the dip" }
         ] },
-        { "type": "note", "kind": "trap", "it": "Con il segnale cunetta il sorpasso non è vietato. Non confondere i tre disegni: due gobbe = strada deformata, una gobba = dosso, una conca = cunetta.", "fa": "با تابلوی فرورفتگی سبقت ممنوع نیست. سه تصویر را با هم اشتباه نگیرید: دو برآمدگی = جاده ناهموار، یک برآمدگی = dosso، یک گودی = cunetta." }
+        { "type": "note", "kind": "trap", "it": "Con il segnale cunetta il sorpasso non è vietato. Non confondere i tre disegni: due gobbe = strada deformata, una gobba = dosso, una conca = cunetta.", "fa": "با تابلوی فرورفتگی سبقت ممنوع نیست. سه تصویر را با هم اشتباه نگیرید: دو برآمدگی = جاده ناهموار، یک برآمدگی = dosso، یک گودی = cunetta.", "en": "With the dip sign overtaking is not forbidden. Do not confuse the three symbols: two bumps = uneven road, one bump = hump, a hollow = dip." }
       ],
       "keyPoints": [
-        { "it": "I segnali di pericolo sono triangoli con bordo rosso; di norma stanno circa 150 m prima del pericolo.", "fa": "تابلوهای خطر مثلث‌هایی با حاشیه قرمزند؛ معمولاً حدود ۱۵۰ متر پیش از خطر نصب می‌شوند." },
-        { "it": "DISTANZA = tra quanti metri inizia il pericolo; ESTESA = quanto è lungo il tratto.", "fa": "DISTANZA = خطر چند متر بعد شروع می‌شود؛ ESTESA = بخش خطرناک چقدر طول دارد." },
-        { "it": "Fondo giallo = segnale temporaneo per un cantiere stradale.", "fa": "زمینه زرد = تابلوی موقت برای کارگاه جاده‌ای." },
-        { "it": "Dosso: vietate fermata, sosta e inversione di marcia; niente sorpasso in salita su doppio senso a due corsie.", "fa": "برآمدگی: توقف کوتاه، پارک و دور زدن ممنوع؛ در جاده دوطرفه دوخطه سبقت در سربالایی ممنوع." },
-        { "it": "Cunetta: rallentare e attenzione ad acqua e fango; il sorpasso non è vietato.", "fa": "فرورفتگی: آهسته کنید و مراقب آب و گل باشید؛ سبقت ممنوع نیست." }
+        { "it": "I segnali di pericolo sono triangoli con bordo rosso; di norma stanno circa 150 m prima del pericolo.", "fa": "تابلوهای خطر مثلث‌هایی با حاشیه قرمزند؛ معمولاً حدود ۱۵۰ متر پیش از خطر نصب می‌شوند.", "en": "Danger signs are triangles with a red border; normally they are about 150 m before the danger." },
+        { "it": "DISTANZA = tra quanti metri inizia il pericolo; ESTESA = quanto è lungo il tratto.", "fa": "DISTANZA = خطر چند متر بعد شروع می‌شود؛ ESTESA = بخش خطرناک چقدر طول دارد.", "en": "DISTANCE = in how many metres the danger begins; LENGTH = how long the stretch is." },
+        { "it": "Fondo giallo = segnale temporaneo per un cantiere stradale.", "fa": "زمینه زرد = تابلوی موقت برای کارگاه جاده‌ای.", "en": "Yellow background = temporary sign for roadworks." },
+        { "it": "Dosso: vietate fermata, sosta e inversione di marcia; niente sorpasso in salita su doppio senso a due corsie.", "fa": "برآمدگی: توقف کوتاه، پارک و دور زدن ممنوع؛ در جاده دوطرفه دوخطه سبقت در سربالایی ممنوع.", "en": "Hump: no stopping, parking or U-turns; no overtaking uphill on a two-way road with two lanes." },
+        { "it": "Cunetta: rallentare e attenzione ad acqua e fango; il sorpasso non è vietato.", "fa": "فرورفتگی: آهسته کنید و مراقب آب و گل باشید؛ سبقت ممنوع نیست.", "en": "Dip: slow down and watch out for water and mud; overtaking is not forbidden." }
       ]
     },
     {
       "id": "s02-l02",
       "sections": ["2.4", "2.5", "2.6", "2.7"],
       "minutes": 10,
-      "title": { "it": "Curve pericolose", "fa": "پیچ‌های خطرناک" },
+      "title": { "it": "Curve pericolose", "fa": "پیچ‌های خطرناک", "en": "Dangerous bends" },
       "blocks": [
         { "type": "figure", "sign": "per-curva-destra" },
         { "type": "figure", "sign": "per-curva-sinistra" },
-        { "type": "text", "it": "Questi segnali annunciano una curva pericolosa, a destra o a sinistra: un tratto non rettilineo in cui si vede poco avanti. Il disegno mostra da che parte piega la strada.", "fa": "این تابلوها یک پیچ خطرناک به راست یا چپ را خبر می‌دهند: بخشی غیرمستقیم از جاده که جلو را کم می‌بینید. تصویر نشان می‌دهد جاده به کدام سمت می‌پیچد." },
+        { "type": "text", "it": "Questi segnali annunciano una curva pericolosa, a destra o a sinistra: un tratto non rettilineo in cui si vede poco avanti. Il disegno mostra da che parte piega la strada.", "fa": "این تابلوها یک پیچ خطرناک به راست یا چپ را خبر می‌دهند: بخشی غیرمستقیم از جاده که جلو را کم می‌بینید. تصویر نشان می‌دهد جاده به کدام سمت می‌پیچد.", "en": "These signs announce a dangerous bend, to the right or to the left: a stretch that is not straight where you can see little ahead. The symbol shows which way the road turns." },
         { "type": "figure", "sign": "per-doppia-curva-destra" },
         { "type": "figure", "sign": "per-doppia-curva-sinistra" },
-        { "type": "text", "it": "La doppia curva annuncia due curve vicine. Conta il verso della prima: «la prima a destra» vuol dire che si piega prima a destra e poi a sinistra.", "fa": "پیچ دوگانه دو پیچ نزدیک به هم را خبر می‌دهد. جهت پیچ اول مهم است: «اولی به راست» یعنی اول به راست و بعد به چپ می‌پیچید." },
+        { "type": "text", "it": "La doppia curva annuncia due curve vicine. Conta il verso della prima: «la prima a destra» vuol dire che si piega prima a destra e poi a sinistra.", "fa": "پیچ دوگانه دو پیچ نزدیک به هم را خبر می‌دهد. جهت پیچ اول مهم است: «اولی به راست» یعنی اول به راست و بعد به چپ می‌پیچید.", "en": "The double bend announces two bends close together. The direction of the first one counts: \"first to the right\" means the road turns right first and then left." },
         { "type": "figure", "sign": "fig-curva-tornante" },
-        { "type": "list", "it": "Sotto i segnali di curva possono esserci dei pannelli:", "fa": "زیر تابلوهای پیچ ممکن است تابلوهای تکمیلی باشد:", "items": [
-          { "it": "TORNANTE (sotto la curva singola) o TORNANTI (sotto la doppia curva): curve molto strette, a gomito", "fa": "TORNANTE (زیر پیچ تکی) یا TORNANTI (زیر پیچ دوگانه): پیچ‌های بسیار تند و سنجاقی" },
-          { "it": "ESTESA: quanto è lungo il tratto con le curve", "fa": "ESTESA: بخش پرپیچ چقدر طول دارد" },
-          { "it": "DISTANZA: tra quanti metri comincia il tratto", "fa": "DISTANZA: آن بخش چند متر جلوتر شروع می‌شود" }
+        { "type": "list", "it": "Sotto i segnali di curva possono esserci dei pannelli:", "fa": "زیر تابلوهای پیچ ممکن است تابلوهای تکمیلی باشد:", "en": "Below bend signs there may be panels:", "items": [
+          { "it": "TORNANTE (sotto la curva singola) o TORNANTI (sotto la doppia curva): curve molto strette, a gomito", "fa": "TORNANTE (زیر پیچ تکی) یا TORNANTI (زیر پیچ دوگانه): پیچ‌های بسیار تند و سنجاقی", "en": "TORNANTE (below the single bend) or TORNANTI (below the double bend): very tight, elbow-shaped bends (hairpins)" },
+          { "it": "ESTESA: quanto è lungo il tratto con le curve", "fa": "ESTESA: بخش پرپیچ چقدر طول دارد", "en": "LENGTH: how long the stretch with the bends is" },
+          { "it": "DISTANZA: tra quanti metri comincia il tratto", "fa": "DISTANZA: آن بخش چند متر جلوتر شروع می‌شود", "en": "DISTANCE: in how many metres the stretch begins" }
         ] },
-        { "type": "list", "it": "In curva:", "fa": "در پیچ:", "items": [
-          { "it": "regola la velocità secondo la visibilità e quanto è stretta la curva, così da poterti fermare davanti a un ostacolo improvviso", "fa": "سرعت را بر اساس دید و تندی پیچ تنظیم کنید تا بتوانید جلوی مانعی ناگهانی بایستید" },
-          { "it": "tieni conto anche del carico del veicolo: più è carico, più serve prudenza", "fa": "بار خودرو را هم در نظر بگیرید: هرچه پربارتر، احتیاط بیشتر" },
-          { "it": "su strada bagnata percorri la curva con ancora più attenzione", "fa": "در جاده خیس با احتیاط بیشتری از پیچ بگذرید" },
-          { "it": "fai attenzione ai veicoli che arrivano di fronte", "fa": "مراقب خودروهایی باشید که از روبه‌رو می‌آیند" },
-          { "it": "se la strada è a doppio senso con due sole corsie, stai il più possibile vicino al margine destro", "fa": "اگر جاده دوطرفه و فقط دوخطه است، تا جای ممکن نزدیک لبه راست حرکت کنید" },
-          { "it": "se monti il ruotino, cioè la ruota di scorta piccola, vai particolarmente piano", "fa": "اگر ruotino، یعنی زاپاس کوچک، بسته‌اید، خیلی آهسته بروید" }
+        { "type": "list", "it": "In curva:", "fa": "در پیچ:", "en": "On a bend:", "items": [
+          { "it": "regola la velocità secondo la visibilità e quanto è stretta la curva, così da poterti fermare davanti a un ostacolo improvviso", "fa": "سرعت را بر اساس دید و تندی پیچ تنظیم کنید تا بتوانید جلوی مانعی ناگهانی بایستید", "en": "adjust your speed to the visibility and to how tight the bend is, so you can stop in front of a sudden obstacle" },
+          { "it": "tieni conto anche del carico del veicolo: più è carico, più serve prudenza", "fa": "بار خودرو را هم در نظر بگیرید: هرچه پربارتر، احتیاط بیشتر", "en": "also take the vehicle's load into account: the heavier it is, the more care is needed" },
+          { "it": "su strada bagnata percorri la curva con ancora più attenzione", "fa": "در جاده خیس با احتیاط بیشتری از پیچ بگذرید", "en": "on a wet road take the bend with even more care" },
+          { "it": "fai attenzione ai veicoli che arrivano di fronte", "fa": "مراقب خودروهایی باشید که از روبه‌رو می‌آیند", "en": "watch out for oncoming vehicles" },
+          { "it": "se la strada è a doppio senso con due sole corsie, stai il più possibile vicino al margine destro", "fa": "اگر جاده دوطرفه و فقط دوخطه است، تا جای ممکن نزدیک لبه راست حرکت کنید", "en": "if the road is two-way with only two lanes, keep as close as possible to the right edge" },
+          { "it": "se monti il ruotino, cioè la ruota di scorta piccola, vai particolarmente piano", "fa": "اگر ruotino، یعنی زاپاس کوچک، بسته‌اید، خیلی آهسته بروید", "en": "if you have fitted the space-saver, the small spare wheel, drive particularly slowly" }
         ] },
-        { "type": "list", "it": "In curva è vietato:", "fa": "در پیچ ممنوع است:", "items": [
-          { "it": "fermarsi e sostare", "fa": "توقف کوتاه و پارک" },
-          { "it": "fare retromarcia o inversione di marcia", "fa": "دنده‌عقب و دور زدن" },
-          { "it": "sorpassare, se la strada è a doppio senso con due sole corsie", "fa": "سبقت، اگر جاده دوطرفه و فقط دوخطه است" }
+        { "type": "list", "it": "In curva è vietato:", "fa": "در پیچ ممنوع است:", "en": "On a bend it is forbidden to:", "items": [
+          { "it": "fermarsi e sostare", "fa": "توقف کوتاه و پارک", "en": "stop and park" },
+          { "it": "fare retromarcia o inversione di marcia", "fa": "دنده‌عقب و دور زدن", "en": "reverse or make a U-turn" },
+          { "it": "sorpassare, se la strada è a doppio senso con due sole corsie", "fa": "سبقت، اگر جاده دوطرفه و فقط دوخطه است", "en": "overtake, if the road is two-way with only two lanes" }
         ] },
-        { "type": "note", "kind": "trap", "it": "Su una strada a doppio senso con due corsie, il divieto di sorpasso in curva vale anche per un sorpasso «piccolo», per esempio di una moto, senza superare la striscia di mezzeria.", "fa": "در جاده دوطرفه دوخطه، ممنوعیت سبقت در پیچ حتی برای سبقتی «کوچک» هم هست، مثلاً از یک موتورسیکلت، بدون رد شدن از خط وسط." },
-        { "type": "note", "kind": "tip", "it": "Rallenta prima della curva, quando la strada è ancora dritta; dentro la curva evita frenate brusche.", "fa": "پیش از پیچ، وقتی جاده هنوز صاف است، سرعت را کم کنید؛ داخل پیچ از ترمز ناگهانی پرهیز کنید." }
+        { "type": "note", "kind": "trap", "it": "Su una strada a doppio senso con due corsie, il divieto di sorpasso in curva vale anche per un sorpasso «piccolo», per esempio di una moto, senza superare la striscia di mezzeria.", "fa": "در جاده دوطرفه دوخطه، ممنوعیت سبقت در پیچ حتی برای سبقتی «کوچک» هم هست، مثلاً از یک موتورسیکلت، بدون رد شدن از خط وسط.", "en": "On a two-way road with two lanes, the ban on overtaking on bends also applies to a \"small\" overtake, for example of a motorcycle, without crossing the centre line." },
+        { "type": "note", "kind": "tip", "it": "Rallenta prima della curva, quando la strada è ancora dritta; dentro la curva evita frenate brusche.", "fa": "پیش از پیچ، وقتی جاده هنوز صاف است، سرعت را کم کنید؛ داخل پیچ از ترمز ناگهانی پرهیز کنید.", "en": "Slow down before the bend, while the road is still straight; in the bend avoid braking sharply." }
       ],
       "keyPoints": [
-        { "it": "Curva pericolosa: la strada piega a destra o a sinistra e si vede poco.", "fa": "پیچ خطرناک: جاده به راست یا چپ می‌پیچد و دید کم است." },
-        { "it": "Doppia curva: conta il verso della prima curva.", "fa": "پیچ دوگانه: جهت پیچ اول مهم است." },
-        { "it": "Pannelli possibili: TORNANTE o TORNANTI, ESTESA, DISTANZA.", "fa": "تابلوهای تکمیلی ممکن: TORNANTE یا TORNANTI، ESTESA، DISTANZA." },
-        { "it": "In curva: niente fermata, sosta, retromarcia o inversione; niente sorpasso su doppio senso a due corsie.", "fa": "در پیچ: بدون توقف، پارک، دنده‌عقب یا دور زدن؛ بدون سبقت در جاده دوطرفه دوخطه." },
-        { "it": "Velocità adatta a visibilità, curva, carico e fondo bagnato; molto piano con il ruotino.", "fa": "سرعت متناسب با دید، پیچ، بار و جاده خیس؛ با زاپاس کوچک خیلی آهسته." }
+        { "it": "Curva pericolosa: la strada piega a destra o a sinistra e si vede poco.", "fa": "پیچ خطرناک: جاده به راست یا چپ می‌پیچد و دید کم است.", "en": "Dangerous bend: the road turns right or left and you can see little." },
+        { "it": "Doppia curva: conta il verso della prima curva.", "fa": "پیچ دوگانه: جهت پیچ اول مهم است.", "en": "Double bend: the direction of the first bend counts." },
+        { "it": "Pannelli possibili: TORNANTE o TORNANTI, ESTESA, DISTANZA.", "fa": "تابلوهای تکمیلی ممکن: TORNANTE یا TORNANTI، ESTESA، DISTANZA.", "en": "Possible panels: TORNANTE or TORNANTI, LENGTH, DISTANCE." },
+        { "it": "In curva: niente fermata, sosta, retromarcia o inversione; niente sorpasso su doppio senso a due corsie.", "fa": "در پیچ: بدون توقف، پارک، دنده‌عقب یا دور زدن؛ بدون سبقت در جاده دوطرفه دوخطه.", "en": "On a bend: no stopping, parking, reversing or U-turns; no overtaking on a two-way road with two lanes." },
+        { "it": "Velocità adatta a visibilità, curva, carico e fondo bagnato; molto piano con il ruotino.", "fa": "سرعت متناسب با دید، پیچ، بار و جاده خیس؛ با زاپاس کوچک خیلی آهسته.", "en": "Speed suited to visibility, the bend, the load and a wet surface; very slowly with the space-saver." }
       ]
     },
     {
       "id": "s02-l03",
       "sections": ["2.8", "2.9", "2.10", "2.11", "2.12"],
       "minutes": 12,
-      "title": { "it": "Passaggi a livello", "fa": "تقاطع‌های ریلی" },
+      "title": { "it": "Passaggi a livello", "fa": "تقاطع‌های ریلی", "en": "Level crossings" },
       "blocks": [
-        { "type": "text", "it": "Il passaggio a livello è il punto in cui la strada attraversa una ferrovia allo stesso livello. I segnali dicono se il passaggio ha le barriere oppure no.", "fa": "تقاطع ریلی (passaggio a livello) جایی است که جاده هم‌سطح از روی راه‌آهن می‌گذرد. تابلوها می‌گویند این تقاطع راه‌بند دارد یا نه." },
+        { "type": "text", "it": "Il passaggio a livello è il punto in cui la strada attraversa una ferrovia allo stesso livello. I segnali dicono se il passaggio ha le barriere oppure no.", "fa": "تقاطع ریلی (passaggio a livello) جایی است که جاده هم‌سطح از روی راه‌آهن می‌گذرد. تابلوها می‌گویند این تقاطع راه‌بند دارد یا نه.", "en": "A level crossing is the point where the road crosses a railway at the same level. The signs tell you whether the crossing has barriers or not." },
         { "type": "figure", "sign": "per-pl-barriere" },
-        { "type": "text", "it": "Passaggio a livello con barriere o semibarriere: le barriere chiudono tutta la carreggiata, le semibarriere solo metà. Il segnale si usa qualunque sia il numero dei binari.", "fa": "تقاطع ریلی با راه‌بند یا نیم‌راه‌بند: راه‌بند کل سواره‌رو را می‌بندد و نیم‌راه‌بند فقط نیمی از آن را. این تابلو برای هر تعداد ریل به کار می‌رود." },
-        { "type": "text", "it": "Vicino alle barriere c'è di solito una luce rossa fissa; vicino alle semibarriere, due luci rosse lampeggianti. Se le luci sono spente e le barriere alzate, non c'è obbligo di fermarsi.", "fa": "کنار راه‌بند معمولاً یک چراغ قرمز ثابت هست و کنار نیم‌راه‌بند دو چراغ قرمز چشمک‌زن. اگر چراغ‌ها خاموش و راه‌بندها بالا باشند، ایستادن اجباری نیست." },
-        { "type": "list", "it": "Devi fermarti se:", "fa": "باید بایستید اگر:", "items": [
-          { "it": "la luce rossa è accesa, fissa o lampeggiante", "fa": "چراغ قرمز روشن است، ثابت یا چشمک‌زن" },
-          { "it": "suona la campana del passaggio a livello", "fa": "زنگ تقاطع ریلی به صدا درآمده" },
-          { "it": "le barriere si stanno abbassando o sono abbassate", "fa": "راه‌بندها در حال پایین آمدن یا پایین‌اند" },
-          { "it": "dei cavalletti a strisce bianche e rosse sbarrano i binari", "fa": "پایه‌های مانع با نوارهای سفید و قرمز جلوی ریل‌ها را بسته‌اند" }
+        { "type": "text", "it": "Passaggio a livello con barriere o semibarriere: le barriere chiudono tutta la carreggiata, le semibarriere solo metà. Il segnale si usa qualunque sia il numero dei binari.", "fa": "تقاطع ریلی با راه‌بند یا نیم‌راه‌بند: راه‌بند کل سواره‌رو را می‌بندد و نیم‌راه‌بند فقط نیمی از آن را. این تابلو برای هر تعداد ریل به کار می‌رود.", "en": "Level crossing with barriers or half-barriers: barriers close the whole carriageway, half-barriers only half. The sign is used whatever the number of tracks." },
+        { "type": "text", "it": "Vicino alle barriere c'è di solito una luce rossa fissa; vicino alle semibarriere, due luci rosse lampeggianti. Se le luci sono spente e le barriere alzate, non c'è obbligo di fermarsi.", "fa": "کنار راه‌بند معمولاً یک چراغ قرمز ثابت هست و کنار نیم‌راه‌بند دو چراغ قرمز چشمک‌زن. اگر چراغ‌ها خاموش و راه‌بندها بالا باشند، ایستادن اجباری نیست.", "en": "Near barriers there is usually a steady red light; near half-barriers, two flashing red lights. If the lights are off and the barriers are up, you do not have to stop." },
+        { "type": "list", "it": "Devi fermarti se:", "fa": "باید بایستید اگر:", "en": "You must stop if:", "items": [
+          { "it": "la luce rossa è accesa, fissa o lampeggiante", "fa": "چراغ قرمز روشن است، ثابت یا چشمک‌زن", "en": "the red light is on, steady or flashing" },
+          { "it": "suona la campana del passaggio a livello", "fa": "زنگ تقاطع ریلی به صدا درآمده", "en": "the level crossing bell is ringing" },
+          { "it": "le barriere si stanno abbassando o sono abbassate", "fa": "راه‌بندها در حال پایین آمدن یا پایین‌اند", "en": "the barriers are coming down or are down" },
+          { "it": "dei cavalletti a strisce bianche e rosse sbarrano i binari", "fa": "پایه‌های مانع با نوارهای سفید و قرمز جلوی ریل‌ها را بسته‌اند", "en": "trestles with white and red stripes block the tracks" }
         ] },
-        { "type": "list", "it": "Inoltre:", "fa": "همچنین:", "items": [
-          { "it": "rallenta in base a quanto vedi della linea ferroviaria", "fa": "سرعت را به اندازه‌ای که خط راه‌آهن را می‌بینید کم کنید" },
-          { "it": "non entrare nel passaggio se il traffico non ti lascia uscire subito dall'altra parte", "fa": "اگر ترافیک اجازه نمی‌دهد فوراً از آن طرف خارج شوید، وارد تقاطع نشوید" },
-          { "it": "se il veicolo resta in avaria sui binari, fai tutto il possibile per evitare un incidente", "fa": "اگر خودرو روی ریل دچار خرابی شد، هر کاری می‌توانید برای جلوگیری از تصادف بکنید" },
-          { "it": "sono vietate fermata, sosta, retromarcia e inversione di marcia", "fa": "توقف کوتاه، پارک، دنده‌عقب و دور زدن ممنوع است" },
-          { "it": "il sorpasso è permesso solo se resti nella tua metà della carreggiata", "fa": "سبقت فقط وقتی مجاز است که در نیمه خودتان از سواره‌رو بمانید" }
+        { "type": "list", "it": "Inoltre:", "fa": "همچنین:", "en": "Also:", "items": [
+          { "it": "rallenta in base a quanto vedi della linea ferroviaria", "fa": "سرعت را به اندازه‌ای که خط راه‌آهن را می‌بینید کم کنید", "en": "slow down according to how much of the railway line you can see" },
+          { "it": "non entrare nel passaggio se il traffico non ti lascia uscire subito dall'altra parte", "fa": "اگر ترافیک اجازه نمی‌دهد فوراً از آن طرف خارج شوید، وارد تقاطع نشوید", "en": "do not drive onto the crossing if traffic does not let you get off the other side immediately" },
+          { "it": "se il veicolo resta in avaria sui binari, fai tutto il possibile per evitare un incidente", "fa": "اگر خودرو روی ریل دچار خرابی شد، هر کاری می‌توانید برای جلوگیری از تصادف بکنید", "en": "if the vehicle breaks down on the tracks, do everything possible to avoid an accident" },
+          { "it": "sono vietate fermata, sosta, retromarcia e inversione di marcia", "fa": "توقف کوتاه، پارک، دنده‌عقب و دور زدن ممنوع است", "en": "stopping, parking, reversing and U-turns are forbidden" },
+          { "it": "il sorpasso è permesso solo se resti nella tua metà della carreggiata", "fa": "سبقت فقط وقتی مجاز است که در نیمه خودتان از سواره‌رو بمانید", "en": "overtaking is allowed only if you stay in your own half of the carriageway" }
         ] },
         { "type": "figure", "sign": "per-pl-senza-barriere" },
-        { "type": "text", "it": "Passaggio a livello senza barriere: il disegno è una vecchia locomotiva. Nessuna barriera si chiude, quindi tocca a te controllare che non arrivi un treno, sia da destra sia da sinistra. Sotto il segnale c'è il pannello con tre barre rosse.", "fa": "تقاطع ریلی بدون راه‌بند: تصویرش یک لوکوموتیو قدیمی است. هیچ راه‌بندی بسته نمی‌شود، پس خودتان باید مطمئن شوید که قطاری نه از راست و نه از چپ نمی‌آید. زیر تابلو، تابلوی سه‌خط قرمز است." },
-        { "type": "list", "it": "Qui:", "fa": "اینجا:", "items": [
-          { "it": "usa la massima prudenza e rallenta, per poterti fermare prima dei binari", "fa": "بیشترین احتیاط را داشته باشید و آهسته کنید تا بتوانید پیش از ریل بایستید" },
-          { "it": "sono vietati sorpasso, sosta, inversione di marcia e retromarcia", "fa": "سبقت، پارک، دور زدن و دنده‌عقب ممنوع است" }
+        { "type": "text", "it": "Passaggio a livello senza barriere: il disegno è una vecchia locomotiva. Nessuna barriera si chiude, quindi tocca a te controllare che non arrivi un treno, sia da destra sia da sinistra. Sotto il segnale c'è il pannello con tre barre rosse.", "fa": "تقاطع ریلی بدون راه‌بند: تصویرش یک لوکوموتیو قدیمی است. هیچ راه‌بندی بسته نمی‌شود، پس خودتان باید مطمئن شوید که قطاری نه از راست و نه از چپ نمی‌آید. زیر تابلو، تابلوی سه‌خط قرمز است.", "en": "Level crossing without barriers: the symbol is an old locomotive. No barrier closes, so it is up to you to check that no train is coming, from either the right or the left. Below the sign is the panel with three red bars." },
+        { "type": "list", "it": "Qui:", "fa": "اینجا:", "en": "Here:", "items": [
+          { "it": "usa la massima prudenza e rallenta, per poterti fermare prima dei binari", "fa": "بیشترین احتیاط را داشته باشید و آهسته کنید تا بتوانید پیش از ریل بایستید", "en": "take the greatest care and slow down, so you can stop before the tracks" },
+          { "it": "sono vietati sorpasso, sosta, inversione di marcia e retromarcia", "fa": "سبقت، پارک، دور زدن و دنده‌عقب ممنوع است", "en": "overtaking, parking, U-turns and reversing are forbidden" }
         ] },
-        { "type": "note", "kind": "trap", "it": "Attenzione alla differenza: con le barriere il sorpasso è permesso se resti nella tua metà della carreggiata; senza barriere il sorpasso è vietato.", "fa": "به این تفاوت دقت کنید: با راه‌بند، سبقت در نیمه خودتان مجاز است؛ بدون راه‌بند، سبقت ممنوع است." },
+        { "type": "note", "kind": "trap", "it": "Attenzione alla differenza: con le barriere il sorpasso è permesso se resti nella tua metà della carreggiata; senza barriere il sorpasso è vietato.", "fa": "به این تفاوت دقت کنید: با راه‌بند، سبقت در نیمه خودتان مجاز است؛ بدون راه‌بند، سبقت ممنوع است.", "en": "Note the difference: with barriers overtaking is allowed if you stay in your own half of the carriageway; without barriers overtaking is forbidden." },
         { "type": "figure", "sign": "per-croce-s-andrea" },
         { "type": "figure", "sign": "per-doppia-croce-s-andrea" },
-        { "type": "text", "it": "Vicino ai binari di un passaggio a livello, di solito senza barriere, c'è la croce di Sant'Andrea. La croce semplice vuol dire un solo binario; la doppia croce vuol dire più binari, quindi può passare più di un treno, anche uno dopo l'altro. Può essere montata in orizzontale o in verticale.", "fa": "نزدیک ریل‌های تقاطع ریلی، معمولاً بدون راه‌بند، صلیب سنت آندره نصب شده است. صلیب ساده یعنی یک ریل؛ صلیب دوگانه یعنی چند ریل، پس ممکن است بیش از یک قطار، حتی پشت سر هم، بگذرد. می‌تواند افقی یا عمودی نصب شود." },
-        { "type": "list", "it": "Con la croce di Sant'Andrea:", "fa": "با صلیب سنت آندره:", "items": [
-          { "it": "se arriva un treno, fermati prima della striscia di arresto", "fa": "اگر قطاری می‌آید، پیش از خط ایست بایستید" },
-          { "it": "se i binari si vedono bene solo da vicino, la croce può essere abbinata al segnale STOP (fermarsi e dare precedenza)", "fa": "اگر ریل‌ها فقط از نزدیک خوب دیده می‌شوند، صلیب ممکن است همراه تابلوی ایست (STOP) باشد" }
+        { "type": "text", "it": "Vicino ai binari di un passaggio a livello, di solito senza barriere, c'è la croce di Sant'Andrea. La croce semplice vuol dire un solo binario; la doppia croce vuol dire più binari, quindi può passare più di un treno, anche uno dopo l'altro. Può essere montata in orizzontale o in verticale.", "fa": "نزدیک ریل‌های تقاطع ریلی، معمولاً بدون راه‌بند، صلیب سنت آندره نصب شده است. صلیب ساده یعنی یک ریل؛ صلیب دوگانه یعنی چند ریل، پس ممکن است بیش از یک قطار، حتی پشت سر هم، بگذرد. می‌تواند افقی یا عمودی نصب شود.", "en": "Next to the tracks of a level crossing, usually one without barriers, there is the St Andrew's cross. The single cross means one track; the double cross means several tracks, so more than one train can pass, even one after another. It can be mounted horizontally or vertically." },
+        { "type": "list", "it": "Con la croce di Sant'Andrea:", "fa": "با صلیب سنت آندره:", "en": "With the St Andrew's cross:", "items": [
+          { "it": "se arriva un treno, fermati prima della striscia di arresto", "fa": "اگر قطاری می‌آید، پیش از خط ایست بایستید", "en": "if a train is coming, stop before the stop line" },
+          { "it": "se i binari si vedono bene solo da vicino, la croce può essere abbinata al segnale STOP (fermarsi e dare precedenza)", "fa": "اگر ریل‌ها فقط از نزدیک خوب دیده می‌شوند، صلیب ممکن است همراه تابلوی ایست (STOP) باشد", "en": "if the tracks can be seen well only from close up, the cross may be combined with the STOP sign (stop and give way)" }
         ] },
-        { "type": "note", "kind": "trap", "it": "La croce di Sant'Andrea non è accompagnata da una luce verde e da una rossa fissa, e la doppia croce non esiste a fondo giallo.", "fa": "صلیب سنت آندره همراه چراغ سبز و چراغ قرمز ثابت نیست، و صلیب دوگانه نسخه با زمینه زرد ندارد." },
+        { "type": "note", "kind": "trap", "it": "La croce di Sant'Andrea non è accompagnata da una luce verde e da una rossa fissa, e la doppia croce non esiste a fondo giallo.", "fa": "صلیب سنت آندره همراه چراغ سبز و چراغ قرمز ثابت نیست، و صلیب دوگانه نسخه با زمینه زرد ندارد.", "en": "The St Andrew's cross does not come with a green light and a steady red one, and the double cross does not exist with a yellow background." },
         { "type": "figure", "sign": "per-pannelli-distanziometrici" },
-        { "type": "text", "it": "I pannelli distanziometrici sono rettangoli bianchi con barre rosse oblique. Annunciano qualsiasi passaggio a livello, con o senza barriere: 3 barre a circa 150 m, 2 barre a circa 100 m, 1 barra a circa 50 m. Più barre ci sono, più sei lontano.", "fa": "تابلوهای نشانگر فاصله مستطیل‌های سفید با خط‌های مورب قرمزند. هر نوع تقاطع ریلی، با یا بدون راه‌بند، را خبر می‌دهند: ۳ خط حدود ۱۵۰ متر، ۲ خط حدود ۱۰۰ متر و ۱ خط حدود ۵۰ متر مانده. هرچه خط بیشتر، فاصله بیشتر." }
+        { "type": "text", "it": "I pannelli distanziometrici sono rettangoli bianchi con barre rosse oblique. Annunciano qualsiasi passaggio a livello, con o senza barriere: 3 barre a circa 150 m, 2 barre a circa 100 m, 1 barra a circa 50 m. Più barre ci sono, più sei lontano.", "fa": "تابلوهای نشانگر فاصله مستطیل‌های سفید با خط‌های مورب قرمزند. هر نوع تقاطع ریلی، با یا بدون راه‌بند، را خبر می‌دهند: ۳ خط حدود ۱۵۰ متر، ۲ خط حدود ۱۰۰ متر و ۱ خط حدود ۵۰ متر مانده. هرچه خط بیشتر، فاصله بیشتر.", "en": "Distance panels are white rectangles with diagonal red bars. They announce any level crossing, with or without barriers: 3 bars at about 150 m, 2 bars at about 100 m, 1 bar at about 50 m. The more bars there are, the further away you are." }
       ],
       "keyPoints": [
-        { "it": "Con barriere: fermarsi con luce rossa accesa, campana o barriere in movimento; sorpasso solo restando nella propria metà.", "fa": "با راه‌بند: با چراغ قرمز روشن، زنگ یا حرکت راه‌بندها بایستید؛ سبقت فقط در نیمه خودتان." },
-        { "it": "Senza barriere (locomotiva): massima prudenza, guardare a destra e a sinistra; sorpasso vietato.", "fa": "بدون راه‌بند (لوکوموتیو): بیشترین احتیاط، به راست و چپ نگاه کنید؛ سبقت ممنوع." },
-        { "it": "Croce di Sant'Andrea: un binario; doppia croce: più binari. Se arriva il treno, fermarsi alla striscia di arresto.", "fa": "صلیب سنت آندره: یک ریل؛ صلیب دوگانه: چند ریل. اگر قطار می‌آید، پشت خط ایست بایستید." },
-        { "it": "Pannelli distanziometrici: 3 barre 150 m, 2 barre 100 m, 1 barra 50 m.", "fa": "تابلوهای فاصله: ۳ خط ۱۵۰ متر، ۲ خط ۱۰۰ متر، ۱ خط ۵۰ متر." },
-        { "it": "Mai entrare nel passaggio a livello se non si può uscire subito.", "fa": "هرگز وارد تقاطع ریلی نشوید اگر نمی‌توانید فوراً خارج شوید." }
+        { "it": "Con barriere: fermarsi con luce rossa accesa, campana o barriere in movimento; sorpasso solo restando nella propria metà.", "fa": "با راه‌بند: با چراغ قرمز روشن، زنگ یا حرکت راه‌بندها بایستید؛ سبقت فقط در نیمه خودتان.", "en": "With barriers: stop if the red light is on, the bell rings or the barriers are moving; overtaking only while staying in your own half." },
+        { "it": "Senza barriere (locomotiva): massima prudenza, guardare a destra e a sinistra; sorpasso vietato.", "fa": "بدون راه‌بند (لوکوموتیو): بیشترین احتیاط، به راست و چپ نگاه کنید؛ سبقت ممنوع.", "en": "Without barriers (locomotive): greatest care, look right and left; overtaking forbidden." },
+        { "it": "Croce di Sant'Andrea: un binario; doppia croce: più binari. Se arriva il treno, fermarsi alla striscia di arresto.", "fa": "صلیب سنت آندره: یک ریل؛ صلیب دوگانه: چند ریل. اگر قطار می‌آید، پشت خط ایست بایستید.", "en": "St Andrew's cross: one track; double cross: several tracks. If a train is coming, stop at the stop line." },
+        { "it": "Pannelli distanziometrici: 3 barre 150 m, 2 barre 100 m, 1 barra 50 m.", "fa": "تابلوهای فاصله: ۳ خط ۱۵۰ متر، ۲ خط ۱۰۰ متر، ۱ خط ۵۰ متر.", "en": "Distance panels: 3 bars 150 m, 2 bars 100 m, 1 bar 50 m." },
+        { "it": "Mai entrare nel passaggio a livello se non si può uscire subito.", "fa": "هرگز وارد تقاطع ریلی نشوید اگر نمی‌توانید فوراً خارج شوید.", "en": "Never drive onto a level crossing if you cannot get off it immediately." }
       ]
     },
     {
       "id": "s02-l04",
       "sections": ["2.13", "2.14", "2.15", "2.25"],
       "minutes": 11,
-      "title": { "it": "Tram, pedoni, ciclisti e bambini", "fa": "تراموا، عابران، دوچرخه‌سواران و کودکان" },
+      "title": { "it": "Tram, pedoni, ciclisti e bambini", "fa": "تراموا، عابران، دوچرخه‌سواران و کودکان", "en": "Trams, pedestrians, cyclists and children" },
       "blocks": [
         { "type": "figure", "sign": "per-tram" },
-        { "type": "text", "it": "Attraversamento tranviario: più avanti la strada incrocia i binari del tram in un punto senza semaforo, in città o fuori. I binari tolgono spazio ai veicoli e il tram non può cambiare traiettoria, quindi bisogna stare attenti a non ostacolarlo.", "fa": "تقاطع با خط تراموا: جلوتر جاده در نقطه‌ای بدون چراغ راهنمایی، در شهر یا بیرون آن، از ریل تراموا می‌گذرد. ریل‌ها جای خودروها را تنگ می‌کنند و تراموا نمی‌تواند مسیرش را عوض کند، پس باید مراقب بود که مانع حرکتش نشد." },
-        { "type": "list", "it": "Con il tram:", "fa": "با تراموا:", "items": [
-          { "it": "puoi sorpassare a destra un tram in movimento, se c'è spazio", "fa": "اگر جا هست، می‌توانید از سمت راست از ترامواییِ در حال حرکت سبقت بگیرید" },
-          { "it": "se il tram è fermo in mezzo alla strada per far salire e scendere i passeggeri, puoi superarlo a destra solo se c'è il salvagente", "fa": "اگر تراموا برای سوار و پیاده شدن مسافران وسط خیابان ایستاده، فقط وقتی سکوی ایمنی (salvagente) هست می‌توانید از سمت راست از آن بگذرید" },
-          { "it": "puoi circolare sui binari, purché non intralci il tram", "fa": "می‌توانید روی ریل‌ها حرکت کنید، به شرطی که مانع تراموا نشوید" },
-          { "it": "fai attenzione ai pedoni alle fermate del tram", "fa": "مراقب عابران در ایستگاه‌های تراموا باشید" },
-          { "it": "frenando sui binari le ruote hanno meno aderenza", "fa": "هنگام ترمز روی ریل، چرخ‌ها چسبندگی کمتری دارند" },
-          { "it": "il tram ha bisogno di più spazio di un'auto per fermarsi", "fa": "تراموا برای ایستادن به مسافتی بیشتر از خودرو نیاز دارد" }
+        { "type": "text", "it": "Attraversamento tranviario: più avanti la strada incrocia i binari del tram in un punto senza semaforo, in città o fuori. I binari tolgono spazio ai veicoli e il tram non può cambiare traiettoria, quindi bisogna stare attenti a non ostacolarlo.", "fa": "تقاطع با خط تراموا: جلوتر جاده در نقطه‌ای بدون چراغ راهنمایی، در شهر یا بیرون آن، از ریل تراموا می‌گذرد. ریل‌ها جای خودروها را تنگ می‌کنند و تراموا نمی‌تواند مسیرش را عوض کند، پس باید مراقب بود که مانع حرکتش نشد.", "en": "Tram crossing: ahead the road crosses tram tracks at a point without traffic lights, in town or outside. The tracks take space away from vehicles and the tram cannot change its path, so you must be careful not to get in its way." },
+        { "type": "list", "it": "Con il tram:", "fa": "با تراموا:", "en": "With trams:", "items": [
+          { "it": "puoi sorpassare a destra un tram in movimento, se c'è spazio", "fa": "اگر جا هست، می‌توانید از سمت راست از ترامواییِ در حال حرکت سبقت بگیرید", "en": "you may overtake a moving tram on the right, if there is room" },
+          { "it": "se il tram è fermo in mezzo alla strada per far salire e scendere i passeggeri, puoi superarlo a destra solo se c'è il salvagente", "fa": "اگر تراموا برای سوار و پیاده شدن مسافران وسط خیابان ایستاده، فقط وقتی سکوی ایمنی (salvagente) هست می‌توانید از سمت راست از آن بگذرید", "en": "if the tram has stopped in the middle of the road to let passengers on and off, you may pass it on the right only if there is a refuge island" },
+          { "it": "puoi circolare sui binari, purché non intralci il tram", "fa": "می‌توانید روی ریل‌ها حرکت کنید، به شرطی که مانع تراموا نشوید", "en": "you may drive on the tracks, as long as you do not obstruct the tram" },
+          { "it": "fai attenzione ai pedoni alle fermate del tram", "fa": "مراقب عابران در ایستگاه‌های تراموا باشید", "en": "watch out for pedestrians at tram stops" },
+          { "it": "frenando sui binari le ruote hanno meno aderenza", "fa": "هنگام ترمز روی ریل، چرخ‌ها چسبندگی کمتری دارند", "en": "when braking on the tracks the wheels have less grip" },
+          { "it": "il tram ha bisogno di più spazio di un'auto per fermarsi", "fa": "تراموا برای ایستادن به مسافتی بیشتر از خودرو نیاز دارد", "en": "a tram needs more space than a car to stop" }
         ] },
-        { "type": "note", "kind": "trap", "it": "Questo segnale non riguarda i filobus, che non viaggiano su binari, e non è accompagnato da luci rosse.", "fa": "این تابلو به اتوبوس برقی (filobus) که روی ریل حرکت نمی‌کند مربوط نیست و همراه چراغ قرمز نیست." },
+        { "type": "note", "kind": "trap", "it": "Questo segnale non riguarda i filobus, che non viaggiano su binari, e non è accompagnato da luci rosse.", "fa": "این تابلو به اتوبوس برقی (filobus) که روی ریل حرکت نمی‌کند مربوط نیست و همراه چراغ قرمز نیست.", "en": "This sign does not concern trolleybuses, which do not run on tracks, and it does not come with red lights." },
         { "type": "figure", "sign": "per-attraversamento-pedonale" },
-        { "type": "text", "it": "Attraversamento pedonale: annuncia le strisce pedonali, in città o fuori. Questo segnale di pericolo non sta sulle strisce: di norma è circa 150 metri prima.", "fa": "گذرگاه عابر پیاده: خط‌کشی عابر را خبر می‌دهد، در شهر یا بیرون آن. این تابلوی خطر روی خود خط‌کشی نیست: معمولاً حدود ۱۵۰ متر پیش از آن است." },
-        { "type": "list", "it": "Avvicinandoti alle strisce:", "fa": "وقتی به خط‌کشی نزدیک می‌شوید:", "items": [
-          { "it": "rallenta, pronto a fermarti se qualcuno attraversa", "fa": "آهسته کنید و آماده ایستادن باشید اگر کسی عبور می‌کند" },
-          { "it": "dai la precedenza ai pedoni che attraversano sulle strisce: chi non lo fa perde punti della patente", "fa": "به عابرانی که روی خط‌کشی عبور می‌کنند حق تقدم بدهید: کسی که این کار را نکند از نمره گواهینامه‌اش کم می‌شود" },
-          { "it": "non sorpassare chi rallenta o si ferma per far passare i pedoni, e attento a non tamponarlo", "fa": "از کسی که برای عبور عابران آهسته کرده یا ایستاده سبقت نگیرید و مراقب باشید از پشت به او نزنید" },
-          { "it": "non fermarti e non sostare sulle strisce", "fa": "روی خط‌کشی توقف یا پارک نکنید" }
+        { "type": "text", "it": "Attraversamento pedonale: annuncia le strisce pedonali, in città o fuori. Questo segnale di pericolo non sta sulle strisce: di norma è circa 150 metri prima.", "fa": "گذرگاه عابر پیاده: خط‌کشی عابر را خبر می‌دهد، در شهر یا بیرون آن. این تابلوی خطر روی خود خط‌کشی نیست: معمولاً حدود ۱۵۰ متر پیش از آن است.", "en": "Pedestrian crossing: it announces a zebra crossing, in town or outside. This danger sign is not on the crossing: normally it is about 150 metres before." },
+        { "type": "list", "it": "Avvicinandoti alle strisce:", "fa": "وقتی به خط‌کشی نزدیک می‌شوید:", "en": "When approaching the crossing:", "items": [
+          { "it": "rallenta, pronto a fermarti se qualcuno attraversa", "fa": "آهسته کنید و آماده ایستادن باشید اگر کسی عبور می‌کند", "en": "slow down, ready to stop if someone crosses" },
+          { "it": "dai la precedenza ai pedoni che attraversano sulle strisce: chi non lo fa perde punti della patente", "fa": "به عابرانی که روی خط‌کشی عبور می‌کنند حق تقدم بدهید: کسی که این کار را نکند از نمره گواهینامه‌اش کم می‌شود", "en": "give way to pedestrians crossing on the zebra crossing: drivers who do not lose licence points" },
+          { "it": "non sorpassare chi rallenta o si ferma per far passare i pedoni, e attento a non tamponarlo", "fa": "از کسی که برای عبور عابران آهسته کرده یا ایستاده سبقت نگیرید و مراقب باشید از پشت به او نزنید", "en": "do not overtake anyone who slows down or stops to let pedestrians cross, and be careful not to run into the back of them" },
+          { "it": "non fermarti e non sostare sulle strisce", "fa": "روی خط‌کشی توقف یا پارک نکنید", "en": "do not stop or park on the crossing" }
         ] },
         { "type": "figure", "sign": "per-attraversamento-ciclabile" },
-        { "type": "text", "it": "Attraversamento ciclabile: annuncia un punto, segnato sulla carreggiata, dove passano i ciclisti. Anche questo segnale è di norma 150 metri prima, non sull'attraversamento.", "fa": "گذرگاه دوچرخه: جایی را خبر می‌دهد که روی سواره‌رو علامت‌گذاری شده و دوچرخه‌سواران از آن عبور می‌کنند. این تابلو هم معمولاً ۱۵۰ متر قبل است، نه روی خود گذرگاه." },
-        { "type": "list", "it": "Qui:", "fa": "اینجا:", "items": [
-          { "it": "modera la velocità per non mettere in pericolo i ciclisti e fermati, se serve, per dare loro la precedenza", "fa": "سرعت را کم کنید تا دوچرخه‌سواران را به خطر نیندازید و در صورت لزوم بایستید تا به آن‌ها حق تقدم بدهید" },
-          { "it": "non sorpassare i veicoli fermi per lasciar passare i ciclisti", "fa": "از وسایلی که برای عبور دوچرخه‌سواران ایستاده‌اند سبقت نگیرید" },
-          { "it": "non fermarti e non sostare sull'attraversamento", "fa": "روی گذرگاه توقف یا پارک نکنید" }
+        { "type": "text", "it": "Attraversamento ciclabile: annuncia un punto, segnato sulla carreggiata, dove passano i ciclisti. Anche questo segnale è di norma 150 metri prima, non sull'attraversamento.", "fa": "گذرگاه دوچرخه: جایی را خبر می‌دهد که روی سواره‌رو علامت‌گذاری شده و دوچرخه‌سواران از آن عبور می‌کنند. این تابلو هم معمولاً ۱۵۰ متر قبل است، نه روی خود گذرگاه.", "en": "Cycle crossing: it announces a point, marked on the carriageway, where cyclists cross. This sign too is normally 150 metres before, not on the crossing." },
+        { "type": "list", "it": "Qui:", "fa": "اینجا:", "en": "Here:", "items": [
+          { "it": "modera la velocità per non mettere in pericolo i ciclisti e fermati, se serve, per dare loro la precedenza", "fa": "سرعت را کم کنید تا دوچرخه‌سواران را به خطر نیندازید و در صورت لزوم بایستید تا به آن‌ها حق تقدم بدهید", "en": "moderate your speed so as not to endanger cyclists and stop, if necessary, to give them way" },
+          { "it": "non sorpassare i veicoli fermi per lasciar passare i ciclisti", "fa": "از وسایلی که برای عبور دوچرخه‌سواران ایستاده‌اند سبقت نگیرید", "en": "do not overtake vehicles that have stopped to let cyclists cross" },
+          { "it": "non fermarti e non sostare sull'attraversamento", "fa": "روی گذرگاه توقف یا پارک نکنید", "en": "do not stop or park on the crossing" }
         ] },
         { "type": "figure", "sign": "per-bambini" },
-        { "type": "text", "it": "Attenzione ai bambini: annuncia luoghi frequentati da bambini, come scuole, giardini pubblici e campi da gioco. I bambini possono comportarsi in modo imprudente, anche quando sono sul marciapiede.", "fa": "مراقب کودکان باشید: جاهایی را خبر می‌دهد که کودکان زیاد رفت‌وآمد می‌کنند، مثل مدرسه، پارک و زمین بازی. کودکان ممکن است بی‌احتیاط رفتار کنند، حتی وقتی روی پیاده‌رو هستند." },
-        { "type": "list", "it": "Qui:", "fa": "اینجا:", "items": [
-          { "it": "procedi a velocità moderata, pronto a frenare", "fa": "با سرعت کم و آماده ترمز حرکت کنید" },
-          { "it": "non sorpassare i veicoli che si fermano per far attraversare i bambini", "fa": "از وسایلی که برای عبور کودکان ایستاده‌اند سبقت نگیرید" }
+        { "type": "text", "it": "Attenzione ai bambini: annuncia luoghi frequentati da bambini, come scuole, giardini pubblici e campi da gioco. I bambini possono comportarsi in modo imprudente, anche quando sono sul marciapiede.", "fa": "مراقب کودکان باشید: جاهایی را خبر می‌دهد که کودکان زیاد رفت‌وآمد می‌کنند، مثل مدرسه، پارک و زمین بازی. کودکان ممکن است بی‌احتیاط رفتار کنند، حتی وقتی روی پیاده‌رو هستند.", "en": "Watch out for children: it announces places used by children, such as schools, public gardens and playgrounds. Children may behave carelessly, even when they are on the pavement." },
+        { "type": "list", "it": "Qui:", "fa": "اینجا:", "en": "Here:", "items": [
+          { "it": "procedi a velocità moderata, pronto a frenare", "fa": "با سرعت کم و آماده ترمز حرکت کنید", "en": "drive at a moderate speed, ready to brake" },
+          { "it": "non sorpassare i veicoli che si fermano per far attraversare i bambini", "fa": "از وسایلی که برای عبور کودکان ایستاده‌اند سبقت نگیرید", "en": "do not overtake vehicles that stop to let children cross" }
         ] },
-        { "type": "note", "kind": "trap", "it": "Il segnale bambini non indica la fermata dello scuolabus, non si mette sul retro dello scuolabus e non impone il limite di 30 km/h.", "fa": "تابلوی کودکان ایستگاه سرویس مدرسه را نشان نمی‌دهد، پشت سرویس مدرسه نصب نمی‌شود و محدودیت ۳۰ کیلومتر بر ساعت نمی‌گذارد." }
+        { "type": "note", "kind": "trap", "it": "Il segnale bambini non indica la fermata dello scuolabus, non si mette sul retro dello scuolabus e non impone il limite di 30 km/h.", "fa": "تابلوی کودکان ایستگاه سرویس مدرسه را نشان نمی‌دهد، پشت سرویس مدرسه نصب نمی‌شود و محدودیت ۳۰ کیلومتر بر ساعت نمی‌گذارد.", "en": "The children sign does not mean a school bus stop, is not placed on the back of school buses and does not impose a 30 km/h limit." }
       ],
       "keyPoints": [
-        { "it": "Tram: si sorpassa a destra; se è fermo in mezzo alla strada, solo se c'è il salvagente.", "fa": "تراموا: از راست سبقت؛ اگر وسط خیابان ایستاده، فقط وقتی سکوی ایمنی هست." },
-        { "it": "Il tram si ferma in uno spazio più lungo; sui binari le ruote hanno meno aderenza.", "fa": "تراموا در مسافت بیشتری می‌ایستد؛ روی ریل چسبندگی چرخ‌ها کمتر است." },
-        { "it": "Strisce pedonali e ciclabili: il segnale è 150 m prima; precedenza a pedoni e ciclisti.", "fa": "گذرگاه عابر و دوچرخه: تابلو ۱۵۰ متر قبل است؛ حق تقدم با عابر و دوچرخه‌سوار." },
-        { "it": "Mai sorpassare chi si ferma per far attraversare pedoni, ciclisti o bambini.", "fa": "هرگز از کسی که برای عبور عابر، دوچرخه‌سوار یا کودک ایستاده سبقت نگیرید." },
-        { "it": "Bambini: scuole e giardini; nessun limite di 30 km/h, non è lo scuolabus.", "fa": "کودکان: مدرسه و پارک؛ نه محدودیت ۳۰ و نه سرویس مدرسه." }
+        { "it": "Tram: si sorpassa a destra; se è fermo in mezzo alla strada, solo se c'è il salvagente.", "fa": "تراموا: از راست سبقت؛ اگر وسط خیابان ایستاده، فقط وقتی سکوی ایمنی هست.", "en": "Trams: overtake on the right; if one is stopped in the middle of the road, only if there is a refuge island." },
+        { "it": "Il tram si ferma in uno spazio più lungo; sui binari le ruote hanno meno aderenza.", "fa": "تراموا در مسافت بیشتری می‌ایستد؛ روی ریل چسبندگی چرخ‌ها کمتر است.", "en": "A tram needs a longer distance to stop; on the tracks the wheels have less grip." },
+        { "it": "Strisce pedonali e ciclabili: il segnale è 150 m prima; precedenza a pedoni e ciclisti.", "fa": "گذرگاه عابر و دوچرخه: تابلو ۱۵۰ متر قبل است؛ حق تقدم با عابر و دوچرخه‌سوار.", "en": "Pedestrian and cycle crossings: the sign is 150 m before; give way to pedestrians and cyclists." },
+        { "it": "Mai sorpassare chi si ferma per far attraversare pedoni, ciclisti o bambini.", "fa": "هرگز از کسی که برای عبور عابر، دوچرخه‌سوار یا کودک ایستاده سبقت نگیرید.", "en": "Never overtake anyone who stops to let pedestrians, cyclists or children cross." },
+        { "it": "Bambini: scuole e giardini; nessun limite di 30 km/h, non è lo scuolabus.", "fa": "کودکان: مدرسه و پارک؛ نه محدودیت ۳۰ و نه سرویس مدرسه.", "en": "Children: schools and gardens; no 30 km/h limit, it is not the school bus." }
       ]
     },
     {
       "id": "s02-l05",
       "sections": ["2.16", "2.17", "2.18", "2.19", "2.20"],
       "minutes": 11,
-      "title": { "it": "Discese, salite e strettoie", "fa": "سرازیری، سربالایی و باریک‌شدگی" },
+      "title": { "it": "Discese, salite e strettoie", "fa": "سرازیری، سربالایی و باریک‌شدگی", "en": "Descents, climbs and road narrowings" },
       "blocks": [
         { "type": "figure", "sign": "per-discesa-pericolosa" },
-        { "type": "text", "it": "Discesa pericolosa: più avanti la strada scende ripida. Il numero è la pendenza: 10% vuol dire che la strada scende di 10 metri ogni 100 metri. In discesa lo spazio di frenatura diventa più lungo.", "fa": "سرازیری خطرناک: جلوتر جاده با شیب تند پایین می‌رود. عدد، میزان شیب است: ۱۰٪ یعنی جاده در هر ۱۰۰ متر، ۱۰ متر پایین می‌رود. در سرازیری مسافت ترمز طولانی‌تر می‌شود." },
-        { "type": "list", "it": "In discesa:", "fa": "در سرازیری:", "items": [
-          { "it": "inserisci una marcia bassa: il freno motore aiuta a frenare", "fa": "دنده سنگین بگذارید: ترمز موتور به ترمز گرفتن کمک می‌کند" },
-          { "it": "non tenere i freni premuti a lungo: si surriscaldano e frenano meno", "fa": "ترمز را مدت طولانی نگه ندارید: بیش از حد داغ می‌شود و کمتر ترمز می‌گیرد" },
-          { "it": "modera la velocità per non tamponare i veicoli più lenti davanti a te", "fa": "سرعت را کم کنید تا از پشت به وسایل کندتر جلویی نزنید" },
-          { "it": "se la strada è bagnata, serve ancora più prudenza", "fa": "اگر جاده خیس است، احتیاط بیشتری لازم است" }
+        { "type": "text", "it": "Discesa pericolosa: più avanti la strada scende ripida. Il numero è la pendenza: 10% vuol dire che la strada scende di 10 metri ogni 100 metri. In discesa lo spazio di frenatura diventa più lungo.", "fa": "سرازیری خطرناک: جلوتر جاده با شیب تند پایین می‌رود. عدد، میزان شیب است: ۱۰٪ یعنی جاده در هر ۱۰۰ متر، ۱۰ متر پایین می‌رود. در سرازیری مسافت ترمز طولانی‌تر می‌شود.", "en": "Dangerous descent: ahead the road goes steeply down. The number is the gradient: 10% means the road drops 10 metres every 100 metres. Downhill the braking distance gets longer." },
+        { "type": "list", "it": "In discesa:", "fa": "در سرازیری:", "en": "Going downhill:", "items": [
+          { "it": "inserisci una marcia bassa: il freno motore aiuta a frenare", "fa": "دنده سنگین بگذارید: ترمز موتور به ترمز گرفتن کمک می‌کند", "en": "select a low gear: engine braking helps you slow down" },
+          { "it": "non tenere i freni premuti a lungo: si surriscaldano e frenano meno", "fa": "ترمز را مدت طولانی نگه ندارید: بیش از حد داغ می‌شود و کمتر ترمز می‌گیرد", "en": "do not keep the brakes pressed for a long time: they overheat and brake less" },
+          { "it": "modera la velocità per non tamponare i veicoli più lenti davanti a te", "fa": "سرعت را کم کنید تا از پشت به وسایل کندتر جلویی نزنید", "en": "moderate your speed so as not to run into slower vehicles in front of you" },
+          { "it": "se la strada è bagnata, serve ancora più prudenza", "fa": "اگر جاده خیس است، احتیاط بیشتری لازم است", "en": "if the road is wet, even more care is needed" }
         ] },
-        { "type": "note", "kind": "trap", "it": "Mai scendere con la frizione premuta o in folle: il motore smette di frenare il veicolo.", "fa": "هرگز با کلاچ گرفته یا دنده خلاص سرازیر نشوید: موتور دیگر خودرو را ترمز نمی‌کند." },
+        { "type": "note", "kind": "trap", "it": "Mai scendere con la frizione premuta o in folle: il motore smette di frenare il veicolo.", "fa": "هرگز با کلاچ گرفته یا دنده خلاص سرازیر نشوید: موتور دیگر خودرو را ترمز نمی‌کند.", "en": "Never go downhill with the clutch pressed or in neutral: the engine stops braking the vehicle." },
         { "type": "figure", "sign": "per-salita-ripida" },
-        { "type": "text", "it": "Salita ripida: più avanti la strada sale ripida; anche qui il numero indica la pendenza. Affrontala con prudenza e con una marcia abbastanza bassa.", "fa": "سربالایی تند: جلوتر جاده با شیب تند بالا می‌رود؛ اینجا هم عدد میزان شیب را نشان می‌دهد. با احتیاط و با دنده‌ای به اندازه کافی سنگین از آن بالا بروید." },
-        { "type": "note", "kind": "trap", "it": "Il segnale di salita ripida non annuncia un aumento dello spazio di frenatura: quello riguarda la discesa. E anche in salita non si guida con la frizione premuta.", "fa": "تابلوی سربالایی تند افزایش مسافت ترمز را خبر نمی‌دهد: آن مربوط به سرازیری است. در سربالایی هم با کلاچ گرفته رانندگی نمی‌کنند." },
+        { "type": "text", "it": "Salita ripida: più avanti la strada sale ripida; anche qui il numero indica la pendenza. Affrontala con prudenza e con una marcia abbastanza bassa.", "fa": "سربالایی تند: جلوتر جاده با شیب تند بالا می‌رود؛ اینجا هم عدد میزان شیب را نشان می‌دهد. با احتیاط و با دنده‌ای به اندازه کافی سنگین از آن بالا بروید.", "en": "Steep climb: ahead the road goes steeply up; here too the number shows the gradient. Take it carefully and in a low enough gear." },
+        { "type": "note", "kind": "trap", "it": "Il segnale di salita ripida non annuncia un aumento dello spazio di frenatura: quello riguarda la discesa. E anche in salita non si guida con la frizione premuta.", "fa": "تابلوی سربالایی تند افزایش مسافت ترمز را خبر نمی‌دهد: آن مربوط به سرازیری است. در سربالایی هم با کلاچ گرفته رانندگی نمی‌کنند.", "en": "The steep climb sign does not announce a longer braking distance: that concerns the descent. And uphill too you do not drive with the clutch pressed." },
         { "type": "figure", "sign": "per-strettoia-simmetrica" },
         { "type": "figure", "sign": "per-strettoia-sinistra" },
         { "type": "figure", "sign": "per-strettoia-destra" },
-        { "type": "text", "it": "Le strettoie annunciano che la carreggiata si restringe: su entrambi i lati (strettoia simmetrica), oppure solo a sinistra o solo a destra (strettoia asimmetrica). Può essere difficile incrociare i veicoli che arrivano di fronte. Se il fondo è giallo, la strettoia è dovuta a un cantiere.", "fa": "تابلوهای باریک‌شدگی خبر می‌دهند که سواره‌رو باریک می‌شود: از هر دو طرف (متقارن)، یا فقط از چپ یا فقط از راست (نامتقارن). ممکن است رد شدن از کنار خودروهای روبه‌رو سخت باشد. اگر زمینه زرد باشد، باریک‌شدگی به خاطر کارگاه جاده‌ای است." },
-        { "type": "list", "it": "Nella strettoia:", "fa": "در باریک‌شدگی:", "items": [
-          { "it": "modera la velocità e, se serve, fermati", "fa": "سرعت را کم کنید و در صورت لزوم بایستید" },
-          { "it": "sono vietati sorpasso, sosta, inversione di marcia e retromarcia", "fa": "سبقت، پارک، دور زدن و دنده‌عقب ممنوع است" }
+        { "type": "text", "it": "Le strettoie annunciano che la carreggiata si restringe: su entrambi i lati (strettoia simmetrica), oppure solo a sinistra o solo a destra (strettoia asimmetrica). Può essere difficile incrociare i veicoli che arrivano di fronte. Se il fondo è giallo, la strettoia è dovuta a un cantiere.", "fa": "تابلوهای باریک‌شدگی خبر می‌دهند که سواره‌رو باریک می‌شود: از هر دو طرف (متقارن)، یا فقط از چپ یا فقط از راست (نامتقارن). ممکن است رد شدن از کنار خودروهای روبه‌رو سخت باشد. اگر زمینه زرد باشد، باریک‌شدگی به خاطر کارگاه جاده‌ای است.", "en": "Road narrowing signs announce that the carriageway gets narrower: on both sides (symmetrical narrowing), or only on the left or only on the right (asymmetrical narrowing). Passing oncoming vehicles may be difficult. If the background is yellow, the narrowing is due to roadworks." },
+        { "type": "list", "it": "Nella strettoia:", "fa": "در باریک‌شدگی:", "en": "In the narrowing:", "items": [
+          { "it": "modera la velocità e, se serve, fermati", "fa": "سرعت را کم کنید و در صورت لزوم بایستید", "en": "moderate your speed and, if necessary, stop" },
+          { "it": "sono vietati sorpasso, sosta, inversione di marcia e retromarcia", "fa": "سبقت، پارک، دور زدن و دنده‌عقب ممنوع است", "en": "overtaking, parking, U-turns and reversing are forbidden" }
         ] },
-        { "type": "text", "it": "Dopo una strettoia si può trovare un segnale che regola il senso unico alternato, cioè dice chi deve passare per primo.", "fa": "بعد از باریک‌شدگی ممکن است تابلویی باشد که یک‌طرفه نوبتی را تنظیم می‌کند، یعنی می‌گوید چه کسی باید اول رد شود." },
-        { "type": "note", "kind": "trap", "it": "Il segnale di strettoia, da solo, non annuncia un senso unico alternato e non obbliga a dare la precedenza a chi arriva di fronte. Attenzione al lato: «a sinistra» vuol dire che si restringe il lato sinistro.", "fa": "تابلوی باریک‌شدگی به‌تنهایی یک‌طرفه نوبتی را خبر نمی‌دهد و حق تقدم دادن به خودروی روبه‌رو را اجباری نمی‌کند. به سمت دقت کنید: «به چپ» یعنی سمت چپ باریک می‌شود." }
+        { "type": "text", "it": "Dopo una strettoia si può trovare un segnale che regola il senso unico alternato, cioè dice chi deve passare per primo.", "fa": "بعد از باریک‌شدگی ممکن است تابلویی باشد که یک‌طرفه نوبتی را تنظیم می‌کند، یعنی می‌گوید چه کسی باید اول رد شود.", "en": "After a narrowing you may find a sign regulating alternating one-way traffic, that is, saying who must go first." },
+        { "type": "note", "kind": "trap", "it": "Il segnale di strettoia, da solo, non annuncia un senso unico alternato e non obbliga a dare la precedenza a chi arriva di fronte. Attenzione al lato: «a sinistra» vuol dire che si restringe il lato sinistro.", "fa": "تابلوی باریک‌شدگی به‌تنهایی یک‌طرفه نوبتی را خبر نمی‌دهد و حق تقدم دادن به خودروی روبه‌رو را اجباری نمی‌کند. به سمت دقت کنید: «به چپ» یعنی سمت چپ باریک می‌شود.", "en": "The narrowing sign on its own does not announce alternating one-way traffic and does not oblige you to give way to oncoming traffic. Watch the side: \"on the left\" means the left side gets narrower." }
       ],
       "keyPoints": [
-        { "it": "Discesa: marcia bassa (freno motore), freni non sempre premuti, mai frizione premuta.", "fa": "سرازیری: دنده سنگین (ترمز موتور)، ترمز نه به‌طور مداوم، هرگز کلاچ گرفته." },
-        { "it": "In discesa lo spazio di frenatura aumenta; il segnale di salita non lo dice.", "fa": "در سرازیری مسافت ترمز بیشتر می‌شود؛ تابلوی سربالایی این را نمی‌گوید." },
-        { "it": "10% = 10 m di dislivello ogni 100 m.", "fa": "۱۰٪ = ۱۰ متر اختلاف ارتفاع در هر ۱۰۰ متر." },
-        { "it": "Strettoia: simmetrica su due lati, asimmetrica su un lato; vietati sorpasso, sosta, inversione e retromarcia.", "fa": "باریک‌شدگی: متقارن از دو طرف، نامتقارن از یک طرف؛ سبقت، پارک، دور زدن و دنده‌عقب ممنوع." },
-        { "it": "La strettoia non è un senso unico alternato.", "fa": "باریک‌شدگی یک‌طرفه نوبتی نیست." }
+        { "it": "Discesa: marcia bassa (freno motore), freni non sempre premuti, mai frizione premuta.", "fa": "سرازیری: دنده سنگین (ترمز موتور)، ترمز نه به‌طور مداوم، هرگز کلاچ گرفته.", "en": "Descent: low gear (engine braking), brakes not pressed all the time, never the clutch pressed." },
+        { "it": "In discesa lo spazio di frenatura aumenta; il segnale di salita non lo dice.", "fa": "در سرازیری مسافت ترمز بیشتر می‌شود؛ تابلوی سربالایی این را نمی‌گوید.", "en": "Downhill the braking distance increases; the climb sign does not say this." },
+        { "it": "10% = 10 m di dislivello ogni 100 m.", "fa": "۱۰٪ = ۱۰ متر اختلاف ارتفاع در هر ۱۰۰ متر.", "en": "10% = 10 m drop every 100 m." },
+        { "it": "Strettoia: simmetrica su due lati, asimmetrica su un lato; vietati sorpasso, sosta, inversione e retromarcia.", "fa": "باریک‌شدگی: متقارن از دو طرف، نامتقارن از یک طرف؛ سبقت، پارک، دور زدن و دنده‌عقب ممنوع.", "en": "Narrowing: symmetrical on both sides, asymmetrical on one side; overtaking, parking, U-turns and reversing forbidden." },
+        { "it": "La strettoia non è un senso unico alternato.", "fa": "باریک‌شدگی یک‌طرفه نوبتی نیست.", "en": "A narrowing is not alternating one-way traffic." }
       ]
     },
     {
       "id": "s02-l06",
       "sections": ["2.21", "2.22", "2.29"],
       "minutes": 8,
-      "title": { "it": "Ponti mobili, banchine e acqua", "fa": "پل متحرک، شانه جاده و آب" },
+      "title": { "it": "Ponti mobili, banchine e acqua", "fa": "پل متحرک، شانه جاده و آب", "en": "Movable bridges, verges and water" },
       "blocks": [
         { "type": "figure", "sign": "per-ponte-mobile" },
-        { "type": "text", "it": "Ponte mobile: più avanti c'è un ponte che si può alzare o aprire per far passare le barche. Mentre il ponte si muove, la strada è interrotta.", "fa": "پل متحرک: جلوتر پلی هست که برای عبور قایق‌ها بالا می‌رود یا باز می‌شود. وقتی پل در حرکت است، جاده بسته است." },
-        { "type": "list", "it": "Da sapere:", "fa": "بدانید:", "items": [
-          { "it": "sotto il segnale può esserci un pannello con gli orari in cui il ponte si muove", "fa": "زیر تابلو ممکن است تابلویی با ساعت‌های حرکت پل باشد" },
-          { "it": "può avere sotto il pannello distanziometrico a tre barre rosse (solo quello, non quelli a due o a una barra)", "fa": "زیر آن ممکن است تابلوی فاصله با سه خط قرمز باشد (فقط همین، نه دو خط یا یک خط)" },
-          { "it": "prima del ponte ci sono luci rosse lampeggianti: se sono accese, devi fermarti", "fa": "پیش از پل چراغ‌های قرمز چشمک‌زن هست: اگر روشن‌اند، باید بایستید" }
+        { "type": "text", "it": "Ponte mobile: più avanti c'è un ponte che si può alzare o aprire per far passare le barche. Mentre il ponte si muove, la strada è interrotta.", "fa": "پل متحرک: جلوتر پلی هست که برای عبور قایق‌ها بالا می‌رود یا باز می‌شود. وقتی پل در حرکت است، جاده بسته است.", "en": "Swing or lift bridge: ahead there is a bridge that can be raised or opened to let boats through. While the bridge is moving, the road is closed." },
+        { "type": "list", "it": "Da sapere:", "fa": "بدانید:", "en": "Good to know:", "items": [
+          { "it": "sotto il segnale può esserci un pannello con gli orari in cui il ponte si muove", "fa": "زیر تابلو ممکن است تابلویی با ساعت‌های حرکت پل باشد", "en": "below the sign there may be a panel with the times at which the bridge moves" },
+          { "it": "può avere sotto il pannello distanziometrico a tre barre rosse (solo quello, non quelli a due o a una barra)", "fa": "زیر آن ممکن است تابلوی فاصله با سه خط قرمز باشد (فقط همین، نه دو خط یا یک خط)", "en": "it may have the distance panel with three red bars below it (only that one, not the two- or one-bar panels)" },
+          { "it": "prima del ponte ci sono luci rosse lampeggianti: se sono accese, devi fermarti", "fa": "پیش از پل چراغ‌های قرمز چشمک‌زن هست: اگر روشن‌اند، باید بایستید", "en": "before the bridge there are flashing red lights: if they are on, you must stop" }
         ] },
-        { "type": "note", "kind": "trap", "it": "Il segnale ponte mobile non annuncia un'area portuale e non obbliga a fermarsi sempre prima del ponte: ci si ferma solo quando le luci rosse sono accese.", "fa": "تابلوی پل متحرک منطقه بندری را خبر نمی‌دهد و همیشه ایستادن پیش از پل را اجباری نمی‌کند: فقط وقتی چراغ‌های قرمز روشن‌اند می‌ایستید." },
+        { "type": "note", "kind": "trap", "it": "Il segnale ponte mobile non annuncia un'area portuale e non obbliga a fermarsi sempre prima del ponte: ci si ferma solo quando le luci rosse sono accese.", "fa": "تابلوی پل متحرک منطقه بندری را خبر نمی‌دهد و همیشه ایستادن پیش از پل را اجباری نمی‌کند: فقط وقتی چراغ‌های قرمز روشن‌اند می‌ایستید.", "en": "The movable bridge sign does not announce a port area and does not oblige you to always stop before the bridge: you stop only when the red lights are on." },
         { "type": "figure", "sign": "per-banchina-pericolosa" },
-        { "type": "text", "it": "Banchina pericolosa: più avanti la banchina, cioè la striscia a lato della carreggiata, è cedevole o non si può percorrere. Se le ruote ci finiscono sopra, il veicolo può scivolare nel fosso accanto alla strada.", "fa": "شانه خطرناک جاده: جلوتر شانه جاده، یعنی نوار کنار سواره‌رو، سست است یا نمی‌شود از آن عبور کرد. اگر چرخ‌ها روی آن بروند، خودرو ممکن است به داخل جوی کنار جاده بلغزد." },
-        { "type": "text", "it": "È consigliabile non avvicinarsi troppo al margine destro della strada.", "fa": "توصیه می‌شود زیاد به لبه راست جاده نزدیک نشوید." },
-        { "type": "note", "kind": "trap", "it": "Banchina pericolosa non vuol dire strada dissestata né pietrisco sull'asfalto, e non deve per forza avere sotto un limite di velocità.", "fa": "شانه خطرناک به معنای جاده خراب یا سنگ‌ریزه روی آسفالت نیست و لازم نیست حتماً زیرش محدودیت سرعت باشد." },
+        { "type": "text", "it": "Banchina pericolosa: più avanti la banchina, cioè la striscia a lato della carreggiata, è cedevole o non si può percorrere. Se le ruote ci finiscono sopra, il veicolo può scivolare nel fosso accanto alla strada.", "fa": "شانه خطرناک جاده: جلوتر شانه جاده، یعنی نوار کنار سواره‌رو، سست است یا نمی‌شود از آن عبور کرد. اگر چرخ‌ها روی آن بروند، خودرو ممکن است به داخل جوی کنار جاده بلغزد.", "en": "Dangerous verge: ahead the verge, the strip beside the carriageway, is soft or cannot be driven on. If the wheels go onto it, the vehicle may slide into the ditch beside the road." },
+        { "type": "text", "it": "È consigliabile non avvicinarsi troppo al margine destro della strada.", "fa": "توصیه می‌شود زیاد به لبه راست جاده نزدیک نشوید.", "en": "It is advisable not to get too close to the right edge of the road." },
+        { "type": "note", "kind": "trap", "it": "Banchina pericolosa non vuol dire strada dissestata né pietrisco sull'asfalto, e non deve per forza avere sotto un limite di velocità.", "fa": "شانه خطرناک به معنای جاده خراب یا سنگ‌ریزه روی آسفالت نیست و لازم نیست حتماً زیرش محدودیت سرعت باشد.", "en": "Dangerous verge does not mean a damaged road or loose chippings on the asphalt, and it does not necessarily have a speed limit below it." },
         { "type": "figure", "sign": "per-sbocco-molo" },
-        { "type": "text", "it": "Sbocco su molo o su argine: più avanti la strada arriva su un molo, su una banchina portuale o sull'argine di un fiume o di un canale. Se non ci si ferma in tempo, si cade in acqua.", "fa": "انتهای جاده به اسکله یا خاکریز رود: جلوتر جاده به اسکله، لنگرگاه بندر یا خاکریز رودخانه یا کانال می‌رسد. اگر به‌موقع نایستید، در آب می‌افتید." },
-        { "type": "list", "it": "Qui:", "fa": "اینجا:", "items": [
-          { "it": "usa molta prudenza, soprattutto di notte, quando l'acqua si vede poco", "fa": "احتیاط زیادی کنید، به‌ویژه در شب که آب کمتر دیده می‌شود" },
-          { "it": "potrebbe servire tornare indietro in retromarcia", "fa": "ممکن است لازم شود با دنده‌عقب برگردید" }
+        { "type": "text", "it": "Sbocco su molo o su argine: più avanti la strada arriva su un molo, su una banchina portuale o sull'argine di un fiume o di un canale. Se non ci si ferma in tempo, si cade in acqua.", "fa": "انتهای جاده به اسکله یا خاکریز رود: جلوتر جاده به اسکله، لنگرگاه بندر یا خاکریز رودخانه یا کانال می‌رسد. اگر به‌موقع نایستید، در آب می‌افتید.", "en": "Road leads onto a quay or embankment: ahead the road reaches a quay, a harbour wharf or the bank of a river or canal. If you do not stop in time, you fall into the water." },
+        { "type": "list", "it": "Qui:", "fa": "اینجا:", "en": "Here:", "items": [
+          { "it": "usa molta prudenza, soprattutto di notte, quando l'acqua si vede poco", "fa": "احتیاط زیادی کنید، به‌ویژه در شب که آب کمتر دیده می‌شود", "en": "take great care, especially at night, when the water is hard to see" },
+          { "it": "potrebbe servire tornare indietro in retromarcia", "fa": "ممکن است لازم شود با دنده‌عقب برگردید", "en": "you might need to back out in reverse" }
         ] },
-        { "type": "note", "kind": "trap", "it": "Il segnale vale per tutti i veicoli, non solo per le auto, e non annuncia un ponte mobile.", "fa": "این تابلو برای همه وسایل نقلیه است، نه فقط خودروها، و پل متحرک را خبر نمی‌دهد." }
+        { "type": "note", "kind": "trap", "it": "Il segnale vale per tutti i veicoli, non solo per le auto, e non annuncia un ponte mobile.", "fa": "این تابلو برای همه وسایل نقلیه است، نه فقط خودروها، و پل متحرک را خبر نمی‌دهد.", "en": "The sign applies to all vehicles, not only cars, and it does not announce a movable bridge." }
       ],
       "keyPoints": [
-        { "it": "Ponte mobile: fermarsi solo se le luci rosse lampeggianti sono accese.", "fa": "پل متحرک: فقط وقتی چراغ‌های قرمز چشمک‌زن روشن‌اند بایستید." },
-        { "it": "Sotto il ponte mobile: pannello con gli orari e solo il pannello a tre barre.", "fa": "زیر تابلوی پل متحرک: تابلوی ساعت کار و فقط تابلوی سه‌خط." },
-        { "it": "Banchina pericolosa: banchina cedevole, rischio di finire nel fosso; stare lontani dal margine destro.", "fa": "شانه خطرناک: شانه سست، خطر افتادن در جوی؛ از لبه راست فاصله بگیرید." },
-        { "it": "Sbocco su molo o argine: rischio di cadere in acqua, specie di notte; vale per tutti i veicoli.", "fa": "انتهای جاده به اسکله یا خاکریز: خطر افتادن در آب، به‌ویژه در شب؛ برای همه وسایل." }
+        { "it": "Ponte mobile: fermarsi solo se le luci rosse lampeggianti sono accese.", "fa": "پل متحرک: فقط وقتی چراغ‌های قرمز چشمک‌زن روشن‌اند بایستید.", "en": "Movable bridge: stop only if the flashing red lights are on." },
+        { "it": "Sotto il ponte mobile: pannello con gli orari e solo il pannello a tre barre.", "fa": "زیر تابلوی پل متحرک: تابلوی ساعت کار و فقط تابلوی سه‌خط.", "en": "Below the movable bridge sign: a panel with the times, and only the three-bar panel." },
+        { "it": "Banchina pericolosa: banchina cedevole, rischio di finire nel fosso; stare lontani dal margine destro.", "fa": "شانه خطرناک: شانه سست، خطر افتادن در جوی؛ از لبه راست فاصله بگیرید.", "en": "Dangerous verge: soft verge, risk of ending up in the ditch; keep away from the right edge." },
+        { "it": "Sbocco su molo o argine: rischio di cadere in acqua, specie di notte; vale per tutti i veicoli.", "fa": "انتهای جاده به اسکله یا خاکریز: خطر افتادن در آب، به‌ویژه در شب؛ برای همه وسایل.", "en": "Quay or embankment: risk of falling into the water, especially at night; it applies to all vehicles." }
       ]
     },
     {
       "id": "s02-l07",
       "sections": ["2.23", "2.24", "2.30", "2.31"],
       "minutes": 10,
-      "title": { "it": "Strada scivolosa, pietrisco e caduta massi", "fa": "جاده لغزنده، سنگ‌ریزه و ریزش سنگ" },
+      "title": { "it": "Strada scivolosa, pietrisco e caduta massi", "fa": "جاده لغزنده، سنگ‌ریزه و ریزش سنگ", "en": "Slippery road, loose chippings and falling rocks" },
       "blocks": [
         { "type": "figure", "sign": "per-strada-sdrucciolevole" },
-        { "type": "text", "it": "Strada sdrucciolevole: più avanti la strada può diventare scivolosa in certe condizioni del tempo, per esempio con la pioggia o il ghiaccio. Le gomme hanno meno aderenza, quindi lo spazio di frenatura aumenta. Un pannello sotto il segnale può indicare la causa.", "fa": "جاده لغزنده: جلوتر جاده ممکن است در شرایط آب‌وهوایی خاصی لغزنده شود، مثلاً با باران یا یخ. لاستیک‌ها چسبندگی کمتری دارند و مسافت ترمز بیشتر می‌شود. تابلوی تکمیلی زیر آن ممکن است علت را بگوید." },
-        { "type": "list", "it": "Su strada sdrucciolevole:", "fa": "در جاده لغزنده:", "items": [
-          { "it": "procedi a velocità moderata", "fa": "با سرعت کم حرکت کنید" },
-          { "it": "evita manovre, accelerazioni e frenate brusche", "fa": "از مانور، گاز دادن و ترمز ناگهانی پرهیز کنید" },
-          { "it": "aumenta la distanza di sicurezza", "fa": "فاصله ایمنی را بیشتر کنید" },
-          { "it": "sorpassa solo con particolare attenzione", "fa": "فقط با دقت ویژه سبقت بگیرید" }
+        { "type": "text", "it": "Strada sdrucciolevole: più avanti la strada può diventare scivolosa in certe condizioni del tempo, per esempio con la pioggia o il ghiaccio. Le gomme hanno meno aderenza, quindi lo spazio di frenatura aumenta. Un pannello sotto il segnale può indicare la causa.", "fa": "جاده لغزنده: جلوتر جاده ممکن است در شرایط آب‌وهوایی خاصی لغزنده شود، مثلاً با باران یا یخ. لاستیک‌ها چسبندگی کمتری دارند و مسافت ترمز بیشتر می‌شود. تابلوی تکمیلی زیر آن ممکن است علت را بگوید.", "en": "Slippery road: ahead the road may become slippery in certain weather, for example with rain or ice. The tyres have less grip, so the braking distance increases. A panel below the sign may give the cause." },
+        { "type": "list", "it": "Su strada sdrucciolevole:", "fa": "در جاده لغزنده:", "en": "On a slippery road:", "items": [
+          { "it": "procedi a velocità moderata", "fa": "با سرعت کم حرکت کنید", "en": "drive at a moderate speed" },
+          { "it": "evita manovre, accelerazioni e frenate brusche", "fa": "از مانور، گاز دادن و ترمز ناگهانی پرهیز کنید", "en": "avoid sudden manoeuvres, acceleration and braking" },
+          { "it": "aumenta la distanza di sicurezza", "fa": "فاصله ایمنی را بیشتر کنید", "en": "increase the safe distance" },
+          { "it": "sorpassa solo con particolare attenzione", "fa": "فقط با دقت ویژه سبقت بگیرید", "en": "overtake only with particular care" }
         ] },
-        { "type": "note", "kind": "trap", "it": "Questo segnale non annuncia il vento laterale e non obbliga a montare le catene.", "fa": "این تابلو باد از پهلو را خبر نمی‌دهد و بستن زنجیر چرخ را اجباری نمی‌کند." },
+        { "type": "note", "kind": "trap", "it": "Questo segnale non annuncia il vento laterale e non obbliga a montare le catene.", "fa": "این تابلو باد از پهلو را خبر نمی‌دهد و بستن زنجیر چرخ را اجباری نمی‌کند.", "en": "This sign does not announce side wind and does not oblige you to fit chains." },
         { "type": "figure", "sign": "per-materiale-instabile" },
-        { "type": "text", "it": "Materiale instabile sulla strada: sull'asfalto può esserci pietrisco. Oltre a ridurre l'aderenza, i sassolini possono essere lanciati lontano dalle ruote e colpire altri veicoli o i pedoni.", "fa": "مصالح ناپایدار روی جاده: ممکن است روی آسفالت سنگ‌ریزه باشد. علاوه بر کم کردن چسبندگی، چرخ‌ها ممکن است سنگ‌ریزه‌ها را به دور پرتاب کنند و به خودروهای دیگر یا عابران بخورند." },
-        { "type": "list", "it": "Qui:", "fa": "اینجا:", "items": [
-          { "it": "aumenta la distanza dal veicolo che ti precede", "fa": "فاصله با خودروی جلویی را بیشتر کنید" },
-          { "it": "procedi con cautela se ci sono pedoni, anche fuori dalla carreggiata", "fa": "اگر عابر هست، حتی بیرون از سواره‌رو، با احتیاط حرکت کنید" }
+        { "type": "text", "it": "Materiale instabile sulla strada: sull'asfalto può esserci pietrisco. Oltre a ridurre l'aderenza, i sassolini possono essere lanciati lontano dalle ruote e colpire altri veicoli o i pedoni.", "fa": "مصالح ناپایدار روی جاده: ممکن است روی آسفالت سنگ‌ریزه باشد. علاوه بر کم کردن چسبندگی، چرخ‌ها ممکن است سنگ‌ریزه‌ها را به دور پرتاب کنند و به خودروهای دیگر یا عابران بخورند.", "en": "Loose material on the road: there may be loose chippings on the asphalt. Besides reducing grip, the small stones can be thrown far by the wheels and hit other vehicles or pedestrians." },
+        { "type": "list", "it": "Qui:", "fa": "اینجا:", "en": "Here:", "items": [
+          { "it": "aumenta la distanza dal veicolo che ti precede", "fa": "فاصله با خودروی جلویی را بیشتر کنید", "en": "increase the distance from the vehicle in front" },
+          { "it": "procedi con cautela se ci sono pedoni, anche fuori dalla carreggiata", "fa": "اگر عابر هست، حتی بیرون از سواره‌رو، با احتیاط حرکت کنید", "en": "proceed carefully if there are pedestrians, even off the carriageway" }
         ] },
-        { "type": "note", "kind": "trap", "it": "Non annuncia una frana o una caduta di massi; e se ha il fondo giallo non vuol dire che la strada è chiusa per lavori.", "fa": "رانش زمین یا ریزش سنگ را خبر نمی‌دهد؛ و اگر زمینه زرد داشته باشد به این معنا نیست که جاده برای تعمیر بسته است." },
+        { "type": "note", "kind": "trap", "it": "Non annuncia una frana o una caduta di massi; e se ha il fondo giallo non vuol dire che la strada è chiusa per lavori.", "fa": "رانش زمین یا ریزش سنگ را خبر نمی‌دهد؛ و اگر زمینه زرد داشته باشد به این معنا نیست که جاده برای تعمیر بسته است.", "en": "It does not announce a landslide or falling rocks; and if it has a yellow background it does not mean the road is closed for works." },
         { "type": "figure", "sign": "per-caduta-massi-sinistra" },
         { "type": "figure", "sign": "per-caduta-massi-destra" },
-        { "type": "text", "it": "Caduta massi: più avanti possono cadere pietre dal lato indicato dal disegno, da sinistra o da destra, e alcune possono restare sulla carreggiata.", "fa": "ریزش سنگ: جلوتر ممکن است از سمتی که تصویر نشان می‌دهد، چپ یا راست، سنگ بریزد و بعضی سنگ‌ها روی سواره‌رو بمانند." },
-        { "type": "list", "it": "Con questo segnale:", "fa": "با این تابلو:", "items": [
-          { "it": "modera la velocità per non urtare massi già caduti", "fa": "سرعت را کم کنید تا به سنگ‌های افتاده برخورد نکنید" },
-          { "it": "evita le soste lunghe in quel tratto", "fa": "در آن بخش توقف طولانی نکنید" },
-          { "it": "fai attenzione a frenate improvvise di chi ti precede", "fa": "مراقب ترمزهای ناگهانی خودروی جلویی باشید" }
+        { "type": "text", "it": "Caduta massi: più avanti possono cadere pietre dal lato indicato dal disegno, da sinistra o da destra, e alcune possono restare sulla carreggiata.", "fa": "ریزش سنگ: جلوتر ممکن است از سمتی که تصویر نشان می‌دهد، چپ یا راست، سنگ بریزد و بعضی سنگ‌ها روی سواره‌رو بمانند.", "en": "Falling rocks: ahead stones may fall from the side shown in the symbol, from the left or from the right, and some may stay on the carriageway." },
+        { "type": "list", "it": "Con questo segnale:", "fa": "با این تابلو:", "en": "With this sign:", "items": [
+          { "it": "modera la velocità per non urtare massi già caduti", "fa": "سرعت را کم کنید تا به سنگ‌های افتاده برخورد نکنید", "en": "moderate your speed so as not to hit rocks that have already fallen" },
+          { "it": "evita le soste lunghe in quel tratto", "fa": "در آن بخش توقف طولانی نکنید", "en": "avoid long stops on that stretch" },
+          { "it": "fai attenzione a frenate improvvise di chi ti precede", "fa": "مراقب ترمزهای ناگهانی خودروی جلویی باشید", "en": "watch out for sudden braking by the vehicle in front" }
         ] },
-        { "type": "note", "kind": "trap", "it": "Con il segnale caduta massi il sorpasso non è vietato e non c'è un limite di 30 km/h.", "fa": "با تابلوی ریزش سنگ سبقت ممنوع نیست و محدودیت ۳۰ کیلومتر بر ساعت هم نیست." }
+        { "type": "note", "kind": "trap", "it": "Con il segnale caduta massi il sorpasso non è vietato e non c'è un limite di 30 km/h.", "fa": "با تابلوی ریزش سنگ سبقت ممنوع نیست و محدودیت ۳۰ کیلومتر بر ساعت هم نیست.", "en": "With the falling rocks sign overtaking is not forbidden and there is no 30 km/h limit." }
       ],
       "keyPoints": [
-        { "it": "Strada sdrucciolevole: meno aderenza, più spazio di frenatura; niente manovre brusche, più distanza.", "fa": "جاده لغزنده: چسبندگی کمتر، مسافت ترمز بیشتر؛ بدون حرکت ناگهانی، فاصله بیشتر." },
-        { "it": "Il pannello sotto può indicare la causa: ghiaccio o pioggia.", "fa": "تابلوی زیر می‌تواند علت را بگوید: یخ یا باران." },
-        { "it": "Materiale instabile: pietrisco che le ruote possono lanciare; più distanza, attenzione ai pedoni.", "fa": "مصالح ناپایدار: سنگ‌ریزه‌ای که چرخ‌ها ممکن است پرتاب کنند؛ فاصله بیشتر، مراقب عابران." },
-        { "it": "Caduta massi: rallentare, niente soste lunghe; il sorpasso è permesso.", "fa": "ریزش سنگ: آهسته کنید، توقف طولانی نکنید؛ سبقت مجاز است." }
+        { "it": "Strada sdrucciolevole: meno aderenza, più spazio di frenatura; niente manovre brusche, più distanza.", "fa": "جاده لغزنده: چسبندگی کمتر، مسافت ترمز بیشتر؛ بدون حرکت ناگهانی، فاصله بیشتر.", "en": "Slippery road: less grip, longer braking distance; no sudden manoeuvres, more distance." },
+        { "it": "Il pannello sotto può indicare la causa: ghiaccio o pioggia.", "fa": "تابلوی زیر می‌تواند علت را بگوید: یخ یا باران.", "en": "The panel below may give the cause: ice or rain." },
+        { "it": "Materiale instabile: pietrisco che le ruote possono lanciare; più distanza, attenzione ai pedoni.", "fa": "مصالح ناپایدار: سنگ‌ریزه‌ای که چرخ‌ها ممکن است پرتاب کنند؛ فاصله بیشتر، مراقب عابران.", "en": "Loose material: chippings the wheels can throw; more distance, watch out for pedestrians." },
+        { "it": "Caduta massi: rallentare, niente soste lunghe; il sorpasso è permesso.", "fa": "ریزش سنگ: آهسته کنید، توقف طولانی نکنید؛ سبقت مجاز است.", "en": "Falling rocks: slow down, no long stops; overtaking is allowed." }
       ]
     },
     {
       "id": "s02-l08",
       "sections": ["2.26", "2.27", "2.28"],
       "minutes": 8,
-      "title": { "it": "Animali sulla strada e doppio senso", "fa": "حیوانات در جاده و جاده دوطرفه" },
+      "title": { "it": "Animali sulla strada e doppio senso", "fa": "حیوانات در جاده و جاده دوطرفه", "en": "Animals on the road and two-way traffic" },
       "blocks": [
         { "type": "figure", "sign": "per-animali-domestici" },
         { "type": "figure", "sign": "per-animali-selvatici" },
-        { "type": "text", "it": "Animali vaganti: questi segnali annunciano un tratto in cui possono attraversare animali domestici, per esempio mucche, pecore o cavalli, oppure animali selvatici, per esempio cervi o cinghiali. Gli animali selvatici possono sbucare all'improvviso.", "fa": "حیوانات آزاد: این تابلوها بخشی از جاده را خبر می‌دهند که ممکن است حیوانات اهلی، مثلاً گاو، گوسفند یا اسب، یا حیوانات وحشی، مثلاً گوزن یا گراز، از آن عبور کنند. حیوانات وحشی ممکن است ناگهان بیرون بپرند." },
-        { "type": "list", "it": "Se vedi animali sulla strada:", "fa": "اگر حیوانی در جاده دیدید:", "items": [
-          { "it": "rallenta e, se serve, fermati", "fa": "آهسته کنید و در صورت لزوم بایستید" },
-          { "it": "fermati se attraversano, se si spaventano o se non si spostano", "fa": "اگر عبور می‌کنند، می‌ترسند یا کنار نمی‌روند، بایستید" },
-          { "it": "non suonare il clacson: si spaventerebbero ancora di più", "fa": "بوق نزنید: بیشتر می‌ترسند" }
+        { "type": "text", "it": "Animali vaganti: questi segnali annunciano un tratto in cui possono attraversare animali domestici, per esempio mucche, pecore o cavalli, oppure animali selvatici, per esempio cervi o cinghiali. Gli animali selvatici possono sbucare all'improvviso.", "fa": "حیوانات آزاد: این تابلوها بخشی از جاده را خبر می‌دهند که ممکن است حیوانات اهلی، مثلاً گاو، گوسفند یا اسب، یا حیوانات وحشی، مثلاً گوزن یا گراز، از آن عبور کنند. حیوانات وحشی ممکن است ناگهان بیرون بپرند.", "en": "Stray animals: these signs announce a stretch where domestic animals, for example cows, sheep or horses, or wild animals, for example deer or wild boar, may cross. Wild animals may appear suddenly." },
+        { "type": "list", "it": "Se vedi animali sulla strada:", "fa": "اگر حیوانی در جاده دیدید:", "en": "If you see animals on the road:", "items": [
+          { "it": "rallenta e, se serve, fermati", "fa": "آهسته کنید و در صورت لزوم بایستید", "en": "slow down and, if necessary, stop" },
+          { "it": "fermati se attraversano, se si spaventano o se non si spostano", "fa": "اگر عبور می‌کنند، می‌ترسند یا کنار نمی‌روند، بایستید", "en": "stop if they cross, get frightened or do not move" },
+          { "it": "non suonare il clacson: si spaventerebbero ancora di più", "fa": "بوق نزنید: بیشتر می‌ترسند", "en": "do not sound the horn: they would get even more frightened" }
         ] },
         { "type": "figure", "sign": "per-doppio-senso" },
-        { "type": "text", "it": "Doppio senso di circolazione: annuncia che la carreggiata, finora a senso unico, diventa a doppio senso. Da lì in avanti puoi incontrare veicoli che arrivano di fronte, quindi serve più prudenza.", "fa": "جاده دوطرفه: خبر می‌دهد که سواره‌رو که تا اینجا یک‌طرفه بود، دوطرفه می‌شود. از آنجا به بعد ممکن است با وسایلی روبه‌رو شوید که از مقابل می‌آیند، پس احتیاط بیشتری لازم است." },
-        { "type": "list", "it": "Da sapere:", "fa": "بدانید:", "items": [
-          { "it": "il sorpasso, dove è permesso, va fatto con particolare prudenza", "fa": "سبقت، جایی که مجاز است، باید با احتیاط ویژه انجام شود" },
-          { "it": "a fondo giallo, si usa per i lavori in corso", "fa": "با زمینه زرد، برای کارهای در حال انجام به کار می‌رود" }
+        { "type": "text", "it": "Doppio senso di circolazione: annuncia che la carreggiata, finora a senso unico, diventa a doppio senso. Da lì in avanti puoi incontrare veicoli che arrivano di fronte, quindi serve più prudenza.", "fa": "جاده دوطرفه: خبر می‌دهد که سواره‌رو که تا اینجا یک‌طرفه بود، دوطرفه می‌شود. از آنجا به بعد ممکن است با وسایلی روبه‌رو شوید که از مقابل می‌آیند، پس احتیاط بیشتری لازم است.", "en": "Two-way traffic: it announces that the carriageway, one-way until now, becomes two-way. From there on you may meet oncoming vehicles, so more care is needed." },
+        { "type": "list", "it": "Da sapere:", "fa": "بدانید:", "en": "Good to know:", "items": [
+          { "it": "il sorpasso, dove è permesso, va fatto con particolare prudenza", "fa": "سبقت، جایی که مجاز است، باید با احتیاط ویژه انجام شود", "en": "overtaking, where allowed, must be done with particular care" },
+          { "it": "a fondo giallo, si usa per i lavori in corso", "fa": "با زمینه زرد، برای کارهای در حال انجام به کار می‌رود", "en": "with a yellow background it is used for roadworks" }
         ] },
-        { "type": "note", "kind": "trap", "it": "Doppio senso non vuol dire senso unico alternato e non obbliga a dare la precedenza a chi arriva di fronte. Non confonderlo con i segnali di precedenza nei sensi unici alternati.", "fa": "جاده دوطرفه به معنای یک‌طرفه نوبتی نیست و حق تقدم دادن به خودروی روبه‌رو را اجباری نمی‌کند. آن را با تابلوهای حق تقدم در یک‌طرفه نوبتی اشتباه نگیرید." }
+        { "type": "note", "kind": "trap", "it": "Doppio senso non vuol dire senso unico alternato e non obbliga a dare la precedenza a chi arriva di fronte. Non confonderlo con i segnali di precedenza nei sensi unici alternati.", "fa": "جاده دوطرفه به معنای یک‌طرفه نوبتی نیست و حق تقدم دادن به خودروی روبه‌رو را اجباری نمی‌کند. آن را با تابلوهای حق تقدم در یک‌طرفه نوبتی اشتباه نگیرید.", "en": "Two-way traffic does not mean alternating one-way traffic and does not oblige you to give way to oncoming traffic. Do not confuse it with the right-of-way signs for alternating one-way traffic." }
       ],
       "keyPoints": [
-        { "it": "Animali domestici o selvatici: rallentare o fermarsi; mai suonare il clacson.", "fa": "حیوانات اهلی یا وحشی: آهسته کنید یا بایستید؛ هرگز بوق نزنید." },
-        { "it": "Fermarsi se gli animali attraversano, si spaventano o restano sulla strada.", "fa": "اگر حیوانات عبور می‌کنند، می‌ترسند یا روی جاده می‌مانند، بایستید." },
-        { "it": "Doppio senso: finisce il senso unico, arrivano veicoli di fronte.", "fa": "جاده دوطرفه: یک‌طرفه تمام می‌شود و وسایل از روبه‌رو می‌آیند." },
-        { "it": "Doppio senso non è senso unico alternato e non impone di dare la precedenza.", "fa": "جاده دوطرفه یک‌طرفه نوبتی نیست و حق تقدم دادن را اجباری نمی‌کند." }
+        { "it": "Animali domestici o selvatici: rallentare o fermarsi; mai suonare il clacson.", "fa": "حیوانات اهلی یا وحشی: آهسته کنید یا بایستید؛ هرگز بوق نزنید.", "en": "Domestic or wild animals: slow down or stop; never sound the horn." },
+        { "it": "Fermarsi se gli animali attraversano, si spaventano o restano sulla strada.", "fa": "اگر حیوانات عبور می‌کنند، می‌ترسند یا روی جاده می‌مانند، بایستید.", "en": "Stop if the animals cross, get frightened or stay on the road." },
+        { "it": "Doppio senso: finisce il senso unico, arrivano veicoli di fronte.", "fa": "جاده دوطرفه: یک‌طرفه تمام می‌شود و وسایل از روبه‌رو می‌آیند.", "en": "Two-way traffic: the one-way stretch ends, vehicles come towards you." },
+        { "it": "Doppio senso non è senso unico alternato e non impone di dare la precedenza.", "fa": "جاده دوطرفه یک‌طرفه نوبتی نیست و حق تقدم دادن را اجباری نمی‌کند.", "en": "Two-way traffic is not alternating one-way traffic and does not require you to give way." }
       ]
     },
     {
       "id": "s02-l09",
       "sections": ["2.32", "2.33", "2.34"],
       "minutes": 7,
-      "title": { "it": "Rotatorie e semafori", "fa": "میدان‌ها و چراغ‌های راهنمایی" },
+      "title": { "it": "Rotatorie e semafori", "fa": "میدان‌ها و چراغ‌های راهنمایی", "en": "Roundabouts and traffic lights" },
       "blocks": [
         { "type": "figure", "sign": "per-rotatoria" },
-        { "type": "text", "it": "Preavviso di circolazione rotatoria: più avanti c'è un incrocio di due o più strade, in città o fuori, regolato con una rotatoria. Le frecce mostrano il verso in cui si gira: antiorario, cioè con il centro della rotatoria alla propria sinistra.", "fa": "پیش‌اخطار میدان: جلوتر تقاطع دو یا چند جاده، در شهر یا بیرون شهر، هست که با میدان اداره می‌شود. پیکان‌ها جهت چرخش را نشان می‌دهند: خلاف عقربه‌های ساعت، یعنی وسط میدان در سمت چپ شما می‌ماند." },
-        { "type": "note", "kind": "tip", "it": "Rallenta prima della rotatoria e guarda i segnali all'ingresso: di solito c'è il «dare precedenza» verso chi è già dentro.", "fa": "پیش از میدان آهسته کنید و به تابلوهای ورودی نگاه کنید: معمولاً تابلوی «حق تقدم بدهید» به کسانی که داخل میدان‌اند وجود دارد." },
+        { "type": "text", "it": "Preavviso di circolazione rotatoria: più avanti c'è un incrocio di due o più strade, in città o fuori, regolato con una rotatoria. Le frecce mostrano il verso in cui si gira: antiorario, cioè con il centro della rotatoria alla propria sinistra.", "fa": "پیش‌اخطار میدان: جلوتر تقاطع دو یا چند جاده، در شهر یا بیرون شهر، هست که با میدان اداره می‌شود. پیکان‌ها جهت چرخش را نشان می‌دهند: خلاف عقربه‌های ساعت، یعنی وسط میدان در سمت چپ شما می‌ماند.", "en": "Roundabout ahead: ahead there is a junction of two or more roads, in town or outside, controlled by a roundabout. The arrows show the direction you go round: anticlockwise, that is, with the centre of the roundabout on your left." },
+        { "type": "note", "kind": "tip", "it": "Rallenta prima della rotatoria e guarda i segnali all'ingresso: di solito c'è il «dare precedenza» verso chi è già dentro.", "fa": "پیش از میدان آهسته کنید و به تابلوهای ورودی نگاه کنید: معمولاً تابلوی «حق تقدم بدهید» به کسانی که داخل میدان‌اند وجود دارد.", "en": "Slow down before the roundabout and look at the signs at the entrance: usually there is a \"give way\" to those already inside." },
         { "type": "figure", "sign": "per-semaforo-verticale" },
         { "type": "figure", "sign": "per-semaforo-orizzontale" },
-        { "type": "text", "it": "Preavviso di semaforo: annuncia un semaforo con le luci in verticale, una sopra l'altra, o in orizzontale, una accanto all'altra. Modera la velocità per poterti fermare se serve.", "fa": "پیش‌اخطار چراغ راهنمایی: چراغی را خبر می‌دهد که چراغ‌هایش عمودی (زیر هم) یا افقی (کنار هم) چیده شده‌اند. سرعت را کم کنید تا در صورت لزوم بتوانید بایستید." },
-        { "type": "list", "it": "Da sapere:", "fa": "بدانید:", "items": [
-          { "it": "sulle strade extraurbane questo segnale è obbligatorio prima di un semaforo", "fa": "در جاده‌های برون‌شهری این تابلو پیش از چراغ راهنمایی اجباری است" },
-          { "it": "al centro del segnale il disco giallo può essere sostituito da una luce gialla lampeggiante", "fa": "در وسط تابلو، دایره زرد ممکن است با یک چراغ زرد چشمک‌زن جایگزین شود" },
-          { "it": "a fondo giallo, si trova prima di un cantiere stradale", "fa": "با زمینه زرد، پیش از کارگاه جاده‌ای نصب می‌شود" }
+        { "type": "text", "it": "Preavviso di semaforo: annuncia un semaforo con le luci in verticale, una sopra l'altra, o in orizzontale, una accanto all'altra. Modera la velocità per poterti fermare se serve.", "fa": "پیش‌اخطار چراغ راهنمایی: چراغی را خبر می‌دهد که چراغ‌هایش عمودی (زیر هم) یا افقی (کنار هم) چیده شده‌اند. سرعت را کم کنید تا در صورت لزوم بتوانید بایستید.", "en": "Traffic light ahead: it announces a traffic light with the lights arranged vertically, one above the other, or horizontally, side by side. Moderate your speed so you can stop if necessary." },
+        { "type": "list", "it": "Da sapere:", "fa": "بدانید:", "en": "Good to know:", "items": [
+          { "it": "sulle strade extraurbane questo segnale è obbligatorio prima di un semaforo", "fa": "در جاده‌های برون‌شهری این تابلو پیش از چراغ راهنمایی اجباری است", "en": "on extra-urban roads this sign is compulsory before a traffic light" },
+          { "it": "al centro del segnale il disco giallo può essere sostituito da una luce gialla lampeggiante", "fa": "در وسط تابلو، دایره زرد ممکن است با یک چراغ زرد چشمک‌زن جایگزین شود", "en": "in the middle of the sign the yellow disc may be replaced by a flashing yellow light" },
+          { "it": "a fondo giallo, si trova prima di un cantiere stradale", "fa": "با زمینه زرد، پیش از کارگاه جاده‌ای نصب می‌شود", "en": "with a yellow background it is found before roadworks" }
         ] },
-        { "type": "note", "kind": "trap", "it": "Al centro del segnale non c'è mai una luce gialla fissa, e il disco rosso non è mai sostituito da una luce rossa lampeggiante.", "fa": "در وسط تابلو هرگز چراغ زرد ثابت نیست و دایره قرمز هرگز با چراغ قرمز چشمک‌زن جایگزین نمی‌شود." }
+        { "type": "note", "kind": "trap", "it": "Al centro del segnale non c'è mai una luce gialla fissa, e il disco rosso non è mai sostituito da una luce rossa lampeggiante.", "fa": "در وسط تابلو هرگز چراغ زرد ثابت نیست و دایره قرمز هرگز با چراغ قرمز چشمک‌زن جایگزین نمی‌شود.", "en": "In the middle of the sign there is never a steady yellow light, and the red disc is never replaced by a flashing red light." }
       ],
       "keyPoints": [
-        { "it": "Rotatoria: incrocio di due o più strade, si gira in senso antiorario.", "fa": "میدان: تقاطع دو یا چند جاده؛ خلاف عقربه‌های ساعت می‌چرخیم." },
-        { "it": "Preavviso di semaforo: verticale o orizzontale; rallentare per potersi fermare.", "fa": "پیش‌اخطار چراغ: عمودی یا افقی؛ آهسته کنید تا بتوانید بایستید." },
-        { "it": "Obbligatorio sulle strade extraurbane prima di un semaforo.", "fa": "در جاده‌های برون‌شهری پیش از چراغ راهنمایی اجباری است." },
-        { "it": "Può avere una luce gialla lampeggiante al posto del disco giallo; mai gialla fissa, mai rossa lampeggiante.", "fa": "ممکن است به جای دایره زرد، چراغ زرد چشمک‌زن داشته باشد؛ هرگز زرد ثابت یا قرمز چشمک‌زن." }
+        { "it": "Rotatoria: incrocio di due o più strade, si gira in senso antiorario.", "fa": "میدان: تقاطع دو یا چند جاده؛ خلاف عقربه‌های ساعت می‌چرخیم.", "en": "Roundabout: a junction of two or more roads, you go round anticlockwise." },
+        { "it": "Preavviso di semaforo: verticale o orizzontale; rallentare per potersi fermare.", "fa": "پیش‌اخطار چراغ: عمودی یا افقی؛ آهسته کنید تا بتوانید بایستید.", "en": "Traffic light ahead: vertical or horizontal; slow down so you can stop." },
+        { "it": "Obbligatorio sulle strade extraurbane prima di un semaforo.", "fa": "در جاده‌های برون‌شهری پیش از چراغ راهنمایی اجباری است.", "en": "Compulsory on extra-urban roads before a traffic light." },
+        { "it": "Può avere una luce gialla lampeggiante al posto del disco giallo; mai gialla fissa, mai rossa lampeggiante.", "fa": "ممکن است به جای دایره زرد، چراغ زرد چشمک‌زن داشته باشد؛ هرگز زرد ثابت یا قرمز چشمک‌زن.", "en": "It may have a flashing yellow light instead of the yellow disc; never a steady yellow, never a flashing red." }
       ]
     },
     {
       "id": "s02-l10",
       "sections": ["2.35", "2.36", "2.37", "2.38"],
       "minutes": 9,
-      "title": { "it": "Aerei, vento, incendi e altri pericoli", "fa": "هواپیما، باد، آتش‌سوزی و خطرهای دیگر" },
+      "title": { "it": "Aerei, vento, incendi e altri pericoli", "fa": "هواپیما، باد، آتش‌سوزی و خطرهای دیگر", "en": "Aircraft, wind, fires and other dangers" },
       "blocks": [
         { "type": "figure", "sign": "per-aeromobili" },
-        { "type": "text", "it": "Aeromobili a bassa quota: si trova vicino ad aeroporti e piste di decollo e atterraggio. Un aereo che passa basso può abbagliare all'improvviso o fare un rumore fortissimo che sorprende chi guida.", "fa": "هواپیما در ارتفاع پایین: نزدیک فرودگاه‌ها و باندهای برخاست و فرود نصب می‌شود. هواپیمایی که پایین می‌گذرد ممکن است ناگهان چشم را خیره کند یا صدای بسیار بلندی داشته باشد که راننده را غافلگیر کند." },
+        { "type": "text", "it": "Aeromobili a bassa quota: si trova vicino ad aeroporti e piste di decollo e atterraggio. Un aereo che passa basso può abbagliare all'improvviso o fare un rumore fortissimo che sorprende chi guida.", "fa": "هواپیما در ارتفاع پایین: نزدیک فرودگاه‌ها و باندهای برخاست و فرود نصب می‌شود. هواپیمایی که پایین می‌گذرد ممکن است ناگهان چشم را خیره کند یا صدای بسیار بلندی داشته باشد که راننده را غافلگیر کند.", "en": "Low-flying aircraft: found near airports and runways. A plane passing low can suddenly dazzle you or make a very loud noise that startles drivers." },
         { "type": "figure", "sign": "per-vento-laterale" },
-        { "type": "text", "it": "Forte vento laterale: più avanti possono arrivare raffiche di vento forti e improvvise dal lato, per esempio all'uscita di una galleria, su un viadotto o su un ponte. Il vento può spingere il veicolo fuori traiettoria.", "fa": "باد شدید از پهلو: جلوتر ممکن است تندبادهای شدید و ناگهانی از پهلو بوزد، مثلاً در خروجی تونل، روی پل دره‌ای یا روی پل. باد ممکن است خودرو را از مسیرش خارج کند." },
-        { "type": "list", "it": "Con vento laterale:", "fa": "با باد از پهلو:", "items": [
-          { "it": "procedi con prudenza e tieni saldo il volante", "fa": "با احتیاط حرکت کنید و فرمان را محکم نگه دارید" },
-          { "it": "aspettati che sbandino anche i veicoli che arrivano di fronte", "fa": "انتظار داشته باشید وسایل روبه‌رو هم منحرف شوند" },
-          { "it": "il pericolo è maggiore per i veicoli a due ruote e per quelli con fiancate alte, soprattutto se vuoti: furgoni, camion telonati, veicoli che trainano un rimorchio o con bagagli voluminosi sul tetto", "fa": "خطر برای وسایل دوچرخ و وسایل با بدنه بلند بیشتر است، به‌ویژه اگر خالی باشند: ون‌ها، کامیون‌های چادری، وسایلی که تریلر می‌کشند یا بار حجیم روی سقف دارند" },
-          { "it": "questi veicoli devono rallentare e, se serve, fermarsi", "fa": "این وسایل باید آهسته کنند و در صورت لزوم بایستند" }
+        { "type": "text", "it": "Forte vento laterale: più avanti possono arrivare raffiche di vento forti e improvvise dal lato, per esempio all'uscita di una galleria, su un viadotto o su un ponte. Il vento può spingere il veicolo fuori traiettoria.", "fa": "باد شدید از پهلو: جلوتر ممکن است تندبادهای شدید و ناگهانی از پهلو بوزد، مثلاً در خروجی تونل، روی پل دره‌ای یا روی پل. باد ممکن است خودرو را از مسیرش خارج کند.", "en": "Strong side wind: ahead strong, sudden gusts of wind may come from the side, for example at a tunnel exit, on a viaduct or on a bridge. The wind can push the vehicle off its path." },
+        { "type": "list", "it": "Con vento laterale:", "fa": "با باد از پهلو:", "en": "With side wind:", "items": [
+          { "it": "procedi con prudenza e tieni saldo il volante", "fa": "با احتیاط حرکت کنید و فرمان را محکم نگه دارید", "en": "proceed carefully and hold the steering wheel firmly" },
+          { "it": "aspettati che sbandino anche i veicoli che arrivano di fronte", "fa": "انتظار داشته باشید وسایل روبه‌رو هم منحرف شوند", "en": "expect oncoming vehicles to swerve too" },
+          { "it": "il pericolo è maggiore per i veicoli a due ruote e per quelli con fiancate alte, soprattutto se vuoti: furgoni, camion telonati, veicoli che trainano un rimorchio o con bagagli voluminosi sul tetto", "fa": "خطر برای وسایل دوچرخ و وسایل با بدنه بلند بیشتر است، به‌ویژه اگر خالی باشند: ون‌ها، کامیون‌های چادری، وسایلی که تریلر می‌کشند یا بار حجیم روی سقف دارند", "en": "the danger is greater for two-wheeled vehicles and for those with high sides, especially when empty: vans, lorries with canvas covers, vehicles towing a trailer or with bulky luggage on the roof" },
+          { "it": "questi veicoli devono rallentare e, se serve, fermarsi", "fa": "این وسایل باید آهسته کنند و در صورت لزوم بایستند", "en": "these vehicles must slow down and, if necessary, stop" }
         ] },
-        { "type": "note", "kind": "trap", "it": "Il pericolo è maggiore all'uscita della galleria, non all'entrata. E la manica a vento disegnata non indica da dove soffia il vento.", "fa": "خطر در خروجی تونل بیشتر است، نه در ورودی. و بادنمای روی تابلو نشان نمی‌دهد باد از کدام سمت می‌وزد." },
+        { "type": "note", "kind": "trap", "it": "Il pericolo è maggiore all'uscita della galleria, non all'entrata. E la manica a vento disegnata non indica da dove soffia il vento.", "fa": "خطر در خروجی تونل بیشتر است، نه در ورودی. و بادنمای روی تابلو نشان نمی‌دهد باد از کدام سمت می‌وزد.", "en": "The danger is greater at the tunnel exit, not at the entrance. And the windsock in the symbol does not show where the wind is blowing from." },
         { "type": "figure", "sign": "per-pericolo-incendio" },
-        { "type": "text", "it": "Pericolo di incendio: accanto alla strada ci sono zone che possono prendere fuoco facilmente, per esempio un bosco secco. Sotto il segnale c'è sempre il pannello ESTESA, che dice quanto è lungo il tratto.", "fa": "خطر آتش‌سوزی: کنار جاده مناطقی هست که به‌آسانی آتش می‌گیرند، مثلاً جنگلی خشک. زیر تابلو همیشه تابلوی ESTESA هست که می‌گوید آن بخش چقدر طول دارد." },
-        { "type": "list", "it": "In questo tratto:", "fa": "در این بخش:", "items": [
-          { "it": "non gettare mai sigarette accese dal finestrino, e non devono farlo nemmeno i passeggeri", "fa": "هرگز سیگار روشن از پنجره بیرون نیندازید و مسافران هم نباید این کار را بکنند" },
-          { "it": "non fermarti sull'erba secca o sulla sterpaglia: la marmitta catalitica diventa molto calda e può incendiarla", "fa": "روی علف خشک یا بوته‌های خشک توقف نکنید: اگزوز کاتالیزوری بسیار داغ می‌شود و ممکن است آن را آتش بزند" }
+        { "type": "text", "it": "Pericolo di incendio: accanto alla strada ci sono zone che possono prendere fuoco facilmente, per esempio un bosco secco. Sotto il segnale c'è sempre il pannello ESTESA, che dice quanto è lungo il tratto.", "fa": "خطر آتش‌سوزی: کنار جاده مناطقی هست که به‌آسانی آتش می‌گیرند، مثلاً جنگلی خشک. زیر تابلو همیشه تابلوی ESTESA هست که می‌گوید آن بخش چقدر طول دارد.", "en": "Fire danger: beside the road there are areas that can easily catch fire, for example dry woodland. Below the sign there is always the LENGTH panel, which says how long the stretch is." },
+        { "type": "list", "it": "In questo tratto:", "fa": "در این بخش:", "en": "On this stretch:", "items": [
+          { "it": "non gettare mai sigarette accese dal finestrino, e non devono farlo nemmeno i passeggeri", "fa": "هرگز سیگار روشن از پنجره بیرون نیندازید و مسافران هم نباید این کار را بکنند", "en": "never throw lit cigarettes out of the window, and passengers must not do so either" },
+          { "it": "non fermarti sull'erba secca o sulla sterpaglia: la marmitta catalitica diventa molto calda e può incendiarla", "fa": "روی علف خشک یا بوته‌های خشک توقف نکنید: اگزوز کاتالیزوری بسیار داغ می‌شود و ممکن است آن را آتش بزند", "en": "do not stop on dry grass or brush: the catalytic converter gets very hot and can set it on fire" }
         ] },
-        { "type": "note", "kind": "trap", "it": "Il segnale pericolo di incendio non vieta il passaggio ai veicoli che trasportano esplosivi o materiali infiammabili.", "fa": "تابلوی خطر آتش‌سوزی عبور وسایل حامل مواد منفجره یا آتش‌گیر را ممنوع نمی‌کند." },
+        { "type": "note", "kind": "trap", "it": "Il segnale pericolo di incendio non vieta il passaggio ai veicoli che trasportano esplosivi o materiali infiammabili.", "fa": "تابلوی خطر آتش‌سوزی عبور وسایل حامل مواد منفجره یا آتش‌گیر را ممنوع نمی‌کند.", "en": "The fire danger sign does not forbid vehicles carrying explosives or flammable materials." },
         { "type": "figure", "sign": "per-altri-pericoli" },
-        { "type": "text", "it": "Altri pericoli: annuncia un pericolo diverso da tutti quelli che hanno un segnale proprio. Di norma sotto c'è un pannello che dice di che pericolo si tratta, per esempio ghiaccio, sgombraneve in azione o mezzi di lavoro in azione. Senza pannello si usa solo in caso di emergenza.", "fa": "خطرهای دیگر: خطری را خبر می‌دهد که تابلوی مخصوص خودش را ندارد. معمولاً زیرش تابلویی هست که می‌گوید چه خطری است، مثلاً یخ، برف‌روب در حال کار یا ماشین‌آلات در حال کار. بدون تابلوی تکمیلی فقط در موقعیت اضطراری به کار می‌رود." },
-        { "type": "text", "it": "Con questo segnale bisogna procedere con prudenza.", "fa": "با این تابلو باید با احتیاط حرکت کرد." }
+        { "type": "text", "it": "Altri pericoli: annuncia un pericolo diverso da tutti quelli che hanno un segnale proprio. Di norma sotto c'è un pannello che dice di che pericolo si tratta, per esempio ghiaccio, sgombraneve in azione o mezzi di lavoro in azione. Senza pannello si usa solo in caso di emergenza.", "fa": "خطرهای دیگر: خطری را خبر می‌دهد که تابلوی مخصوص خودش را ندارد. معمولاً زیرش تابلویی هست که می‌گوید چه خطری است، مثلاً یخ، برف‌روب در حال کار یا ماشین‌آلات در حال کار. بدون تابلوی تکمیلی فقط در موقعیت اضطراری به کار می‌رود.", "en": "Other dangers: it announces a danger different from all those that have their own sign. Normally there is a panel below saying what the danger is, for example ice, snowploughs at work or working machines. Without a panel it is used only in emergencies." },
+        { "type": "text", "it": "Con questo segnale bisogna procedere con prudenza.", "fa": "با این تابلو باید با احتیاط حرکت کرد.", "en": "With this sign you must proceed carefully." }
       ],
       "keyPoints": [
-        { "it": "Aeromobili a bassa quota: vicino agli aeroporti; possibile abbagliamento o forte rumore.", "fa": "هواپیما در ارتفاع پایین: نزدیک فرودگاه؛ احتمال خیره شدن چشم یا صدای بلند." },
-        { "it": "Vento laterale: volante saldo; pericolo maggiore all'uscita delle gallerie e per veicoli alti, vuoti o con rimorchio.", "fa": "باد از پهلو: فرمان محکم؛ خطر بیشتر در خروجی تونل و برای وسایل بلند، خالی یا با تریلر." },
-        { "it": "Pericolo di incendio: sempre con il pannello ESTESA; niente sigarette, niente soste sulla sterpaglia.", "fa": "خطر آتش‌سوزی: همیشه با تابلوی ESTESA؛ بدون سیگار، بدون توقف روی بوته‌های خشک." },
-        { "it": "Altri pericoli: punto esclamativo; il pannello sotto spiega quale pericolo.", "fa": "خطرهای دیگر: علامت تعجب؛ تابلوی زیر آن توضیح می‌دهد چه خطری." }
+        { "it": "Aeromobili a bassa quota: vicino agli aeroporti; possibile abbagliamento o forte rumore.", "fa": "هواپیما در ارتفاع پایین: نزدیک فرودگاه؛ احتمال خیره شدن چشم یا صدای بلند.", "en": "Low-flying aircraft: near airports; possible dazzle or loud noise." },
+        { "it": "Vento laterale: volante saldo; pericolo maggiore all'uscita delle gallerie e per veicoli alti, vuoti o con rimorchio.", "fa": "باد از پهلو: فرمان محکم؛ خطر بیشتر در خروجی تونل و برای وسایل بلند، خالی یا با تریلر.", "en": "Side wind: firm grip on the steering wheel; greater danger at tunnel exits and for tall, empty vehicles or those with a trailer." },
+        { "it": "Pericolo di incendio: sempre con il pannello ESTESA; niente sigarette, niente soste sulla sterpaglia.", "fa": "خطر آتش‌سوزی: همیشه با تابلوی ESTESA؛ بدون سیگار، بدون توقف روی بوته‌های خشک.", "en": "Fire danger: always with the LENGTH panel; no cigarettes, no stopping on dry brush." },
+        { "it": "Altri pericoli: punto esclamativo; il pannello sotto spiega quale pericolo.", "fa": "خطرهای دیگر: علامت تعجب؛ تابلوی زیر آن توضیح می‌دهد چه خطری.", "en": "Other dangers: exclamation mark; the panel below explains which danger." }
       ]
     }
   ]

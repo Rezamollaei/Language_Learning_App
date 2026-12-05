@@ -1,15 +1,15 @@
 // Screens of the Patente track (Italian driving licence, category B).
 // app.js passes in what is shared with the language course (saved data, profile parts, navigation) through initPatente().
 import { h, langAttrs, today, speak, flag } from "../util.js";
-import { T, setUiLang, addStrings } from "../i18n.js";
+import { T, setUiLang, addStrings, langName } from "../i18n.js";
 import { LANGUAGE_LIST } from "../languages.js";
 import * as store from "../store.js";
 import { PATENTE_STRINGS } from "./strings.js";
-import { emptyPatente, MAX_FULL_SHEETS } from "./progress.js";
+import { emptyPatente, patenteSettings, MAX_FULL_SHEETS } from "./progress.js";
 import { EXAM, SEASON_TEST } from "./exam-config.js";
 import { generateExam, generateSeasonTest, practiceSet, scoreSheet, createCountdown, formatClock } from "./exam.js";
 import { recordAnswer, reviewItem, mistakeIds, dueItems } from "./srs.js";
-import { loadSeasons, loadSigns, loadGlossary, loadLessons, loadBank } from "./data.js";
+import { loadSeasons, loadSigns, loadGlossary, loadLessons, loadBank, loadTranslations } from "./data.js";
 import { ask, notify } from "../dialog.js";
 
 addStrings(PATENTE_STRINGS);
@@ -17,21 +17,28 @@ addStrings(PATENTE_STRINGS);
 let ctx = null;
 let tab = "path";
 let openSeason = null; // season shown open on the map
-let seasons = [], signs = new Map(), glossary = [];
+let seasons = [], signs = new Map(), glossary = [], translations = ["fa"];
 const lessonCache = {};
 let closeSheet = null;
 
 export function initPatente(context) { ctx = context; }
 
 const P = () => ctx.data().patente;
-const S = () => P().settings;
+const S = () => patenteSettings(P());
 const btn = (label, onclick, cls = "btn primary", attrs = {}) => h("button", { class: cls, type: "button", onclick, ...attrs }, label);
-const IT = langAttrs("it"), FA = langAttrs("fa");
-// The Patente content is written in Italian with a Persian translation, so these are the ways to read it.
-const MODES = ["both", "it", "fa"];
-const modeFlags = (m) => (m === "both" ? ["it", "fa"] : [m]);
+const IT = langAttrs("it");
+// The content is written in Italian (the language of the exam) with a translation in the learner's language
+// (settings.trans, one of seasons.json "translations"). Ways to read it: both, Italian only, translation only.
+const MODES = ["both", "it", "tr"];
+const trans = () => S().trans;
+const TR = () => langAttrs(trans());
+const tx = (o) => o?.[trans()] ?? o?.it ?? ""; // the translation of a text
+const modeFlags = (m, code) => (m === "both" ? ["it", code] : [m === "tr" ? code : "it"]);
+const cap = (s) => s.charAt(0).toUpperCase() + s.slice(1);
+const modeLabel = (m, code) => cap(T("pt_mode_" + m, { lang: langName(code, { inText: true }) }));
 const NOTE_ICONS = { trap: "⚠️", tip: "💡", updated: "🆕" };
-const mainLang = () => (S().mode === "fa" ? "fa" : "it");
+const mainLang = () => (S().mode === "tr" ? trans() : "it");
+const inMain = (o) => (mainLang() === "it" ? o?.it : tx(o)); // a text in the main reading language
 
 function mount(...children) {
   closeSheet?.();
@@ -45,7 +52,10 @@ const guard = (fn) => async (...args) => {
 };
 
 async function ensureBase() {
-  if (!seasons.length) [seasons, signs, glossary] = await Promise.all([loadSeasons(), loadSigns(), loadGlossary()]);
+  if (!seasons.length) [seasons, signs, glossary, translations] = await Promise.all([loadSeasons(), loadSigns(), loadGlossary(), loadTranslations()]);
+  // A translation that is no longer offered falls back to one that is.
+  const s = S();
+  if (!translations.includes(s.trans)) s.trans = translations.includes("en") ? "en" : translations[0];
 }
 async function lessonsOf(season) {
   if (!season?.lessons.length) return [];
@@ -85,21 +95,26 @@ function addXp(amount) {
   ctx.save();
 }
 
-// ---------- Text in Italian, Persian or both ----------
+// ---------- Text in Italian, the translation or both ----------
 // Lesson text follows the learner's reading mode. `link` turns glossary words into buttons.
 function bi(o, { tag = "p", cls = "", link } = {}) {
-  const part = (code) => h(tag, { class: `bi-${code} ${cls}`, ...langAttrs(code) }, link ? link(o[code], code) : o[code]);
+  const tr = trans();
+  const part = (code) => {
+    const text = code === "it" ? o.it : tx(o);
+    return h(tag, { class: `${code === "it" ? "bi-it" : "bi-tr"} ${cls}`, ...langAttrs(code) }, link ? link(text, code) : text);
+  };
   const m = S().mode;
-  if (m !== "both") return part(m);
-  return h(["p", "div", "h1", "h2", "h3"].includes(tag) ? "div" : "span", { class: "bi" }, part("it"), part("fa"));
+  if (m !== "both") return part(m === "tr" ? tr : "it");
+  return h(["p", "div", "h1", "h2", "h3"].includes(tag) ? "div" : "span", { class: "bi" }, part("it"), part(tr));
 }
 // Statements and explanations: the main language, with the other one shown (mode "both") or one tap away.
 function dual(o, cls = "") {
   const m = S().mode;
-  const main = mainLang(), other = main === "it" ? "fa" : "it";
-  const second = h("p", { class: "pt-trans " + cls, ...langAttrs(other), hidden: m !== "both" }, o[other]);
+  const main = mainLang(), other = main === "it" ? trans() : "it";
+  const text = (code) => (code === "it" ? o.it : tx(o));
+  const second = h("p", { class: "pt-trans " + cls, ...langAttrs(other), hidden: m !== "both" }, text(other));
   return h("div", { class: "pt-dual" },
-    h("p", { class: "pt-main " + cls, ...langAttrs(main) }, o[main]),
+    h("p", { class: "pt-main " + cls, ...langAttrs(main) }, text(main)),
     second,
     m === "both" ? null : h("button", {
       class: "link-btn small", type: "button", "aria-expanded": "false",
@@ -108,7 +123,7 @@ function dual(o, cls = "") {
 }
 // Tests: the statement in Italian only, as in the real exam. The translation stays hidden until the learner asks.
 function testStatement(q, shown, onToggle) {
-  const trans = h("p", { class: "pt-trans pt-st-text pt-trans-box", id: "pt-trans-" + q.id, ...FA, hidden: !shown }, q.fa);
+  const trans = h("p", { class: "pt-trans pt-st-text pt-trans-box", id: "pt-trans-" + q.id, ...TR(), hidden: !shown }, tx(q));
   const label = h("span", {}, T(shown ? "pt_hideTranslation" : "pt_showTranslation"));
   const toggle = h("button", {
     class: "pt-trans-btn", type: "button", "aria-expanded": String(shown), "aria-controls": trans.id, "aria-keyshortcuts": "T",
@@ -156,7 +171,7 @@ function showTerm(t) {
       btn("🔊", () => speak(t.it, "it"), "speak-btn", { "aria-label": T("listen") }),
       h("span", { class: "grow" }),
       btn("✕", () => closeSheet?.(), "icon-btn", { "aria-label": T("back") })),
-    h("p", { class: "pt-sheet-fa", ...FA }, t.fa));
+    h("p", { class: "pt-sheet-tr", ...TR() }, tx(t)));
   closeSheet = () => { sheet.remove(); document.removeEventListener("keydown", onKey); closeSheet = null; };
   document.body.append(sheet);
   document.addEventListener("keydown", onKey);
@@ -166,7 +181,7 @@ function showTerm(t) {
 function figureEl(sign, { compact = false } = {}) {
   const altLang = mainLang();
   return h("figure", { class: "pt-figure" + (compact ? " compact" : "") },
-    h("img", { src: sign.img, alt: sign.alt[altLang], lang: altLang, loading: "lazy" }),
+    h("img", { src: sign.img, alt: inMain(sign.alt), lang: altLang, loading: "lazy" }),
     compact ? null : h("figcaption", {},
       bi(sign.name, { tag: "strong" }),
       sign.legend ? h("ol", { class: "pt-legend" }, sign.legend.map((l) => h("li", {}, bi(l, { tag: "span" })))) : null,
@@ -174,11 +189,18 @@ function figureEl(sign, { compact = false } = {}) {
 }
 
 // ---------- Onboarding ----------
-export function startPatenteOnboarding() {
+export async function startPatenteOnboarding() {
   const d = ctx.data();
+  let available = ["fa"];
+  try { available = await loadTranslations(); } catch (err) { console.error(err); }
+  const choices = LANGUAGE_LIST.filter((l) => l.code !== "it" && available.includes(l.code));
   // The app opens in English; the learner picks the interface language on the first screen.
   const draft = { uiLang: "en", mode: "both", examDate: null, ...(d.patente?.settings || {}) };
-  const steps = ["lang", ...(d.profile.name ? [] : ["name"]), "date", "mode"];
+  if (draft.mode === "fa") draft.mode = "tr";
+  let transPicked = Boolean(draft.trans && available.includes(draft.trans));
+  // Until the learner picks one, the translation follows the app language when it is available.
+  const defaultTrans = () => (available.includes(draft.uiLang) && draft.uiLang !== "it" ? draft.uiLang : available.includes("en") ? "en" : choices[0]?.code || "fa");
+  const steps = ["lang", ...(d.profile.name ? [] : ["name"]), "trans", "date", "mode"];
 
   const frame = (i, title, sub, body, { canContinue = true, onContinue, continueLabel = T("continue") } = {}) => {
     const cont = btn(continueLabel, onContinue, "btn primary big", { disabled: !canContinue });
@@ -216,6 +238,11 @@ export function startPatenteOnboarding() {
       input.focus();
       return;
     }
+    if (!transPicked) draft.trans = defaultTrans();
+    if (step === "trans") {
+      const opts = choices.map((l) => ({ value: l.code, label: l.native, labelLang: l.code, iconEl: flag(l.code, 44) }));
+      return frame(i, T("pt_transQ"), T("pt_transSub"), grid(opts, draft.trans, (v) => { draft.trans = v; transPicked = true; show(i); }, "option lang"), { onContinue: next });
+    }
     if (step === "date") {
       const input = h("input", { class: "text-answer", type: "date", min: today(), value: draft.examDate || "", dir: "ltr", "aria-label": T("pt_examDate") });
       return frame(i, T("pt_dateQ"), T("pt_dateSub"),
@@ -224,8 +251,8 @@ export function startPatenteOnboarding() {
         { onContinue: () => { draft.examDate = input.value || null; next(); } });
     }
     const opts = MODES.map((m) => ({
-      value: m, label: T("pt_mode_" + m), hint: m === "both" ? T("pt_mode_both_hint") : null,
-      iconEl: h("span", { class: "pt-flags" }, modeFlags(m).map((c) => flag(c, 30)))
+      value: m, label: modeLabel(m, draft.trans), hint: m === "both" ? T("pt_mode_both_hint") : null,
+      iconEl: h("span", { class: "pt-flags" }, modeFlags(m, draft.trans).map((c) => flag(c, 30)))
     }));
     frame(i, T("pt_modeQ"), T("pt_modeSub"), grid(opts, draft.mode, (v) => { draft.mode = v; show(i); }, "option tall"), { onContinue: next });
   }
@@ -447,9 +474,13 @@ function profileView() {
       h("label", { class: "kv" }, h("span", {}, T("pt_uiLang")),
         h("select", { class: "select", onchange: (e) => change("uiLang", e.target.value) },
           LANGUAGE_LIST.map((l) => h("option", { value: l.code, selected: l.code === s.uiLang }, l.native)))),
+      h("label", { class: "kv" }, h("span", {}, T("pt_trans")),
+        h("select", { class: "select", onchange: (e) => change("trans", e.target.value) },
+          LANGUAGE_LIST.filter((l) => l.code !== "it" && translations.includes(l.code))
+            .map((l) => h("option", { value: l.code, selected: l.code === s.trans }, l.native)))),
       h("label", { class: "kv" }, h("span", {}, T("pt_mode")),
         h("select", { class: "select", onchange: (e) => change("mode", e.target.value) },
-          MODES.map((m) => h("option", { value: m, selected: m === s.mode }, T("pt_mode_" + m))))),
+          MODES.map((m) => h("option", { value: m, selected: m === s.mode }, modeLabel(m, s.trans))))),
       h("label", { class: "kv" }, h("span", {}, T("pt_examDate")),
         h("input", { class: "select", type: "date", dir: "ltr", value: s.examDate || "", onchange: (e) => change("examDate", e.target.value || null) }))),
     ...parts.personal,
@@ -495,10 +526,10 @@ function blockEl(b, link) {
 }
 
 function lessonCards(lesson) {
-  const terms = glossary.filter((t) => t.lesson === lesson.id).map((t) => ({ id: "g:" + t.id, it: t.it, fa: t.fa }));
+  const terms = glossary.filter((t) => t.lesson === lesson.id).map((t) => ({ id: "g:" + t.id, it: t.it, text: t }));
   const figs = [...new Set(lesson.blocks.filter((b) => b.type === "figure").map((b) => b.sign))]
     .map((id) => signs.get(id)).filter(Boolean)
-    .map((s) => ({ id: "s:" + s.id, img: s.img, alt: s.alt, it: s.name.it, fa: s.name.fa }));
+    .map((s) => ({ id: "s:" + s.id, img: s.img, alt: s.alt, it: s.name.it, text: s.name }));
   return [...terms, ...figs];
 }
 
@@ -513,9 +544,9 @@ function runCards(sh, cards, onDone, range = [0, 1]) {
     let flipped = false;
     const back = h("div", { class: "pt-card-back", hidden: true },
       c.img ? h("p", { class: "pt-card-it", ...IT }, c.it) : null,
-      h("p", { class: "pt-card-fa", ...FA }, c.fa));
+      h("p", { class: "pt-card-tr", ...TR() }, tx(c.text)));
     const front = c.img
-      ? h("img", { class: "pt-card-img", src: c.img, alt: c.alt[mainLang()], lang: mainLang() })
+      ? h("img", { class: "pt-card-img", src: c.img, alt: inMain(c.alt), lang: mainLang() })
       : h("div", { class: "prompt-row" }, h("strong", { class: "prompt-word", ...IT }, c.it), btn("🔊", () => speak(c.it, "it"), "speak-btn", { "aria-label": T("listen") }));
     sh.show(stepLabel("🃏", `${T("pt_flashcards")} · ${i + 1}/${queue.length}`), h("div", { class: "pt-card", "aria-live": "polite" }, front, back));
     const grade = (ok) => {
@@ -647,8 +678,8 @@ async function startReview() {
   const due = dueItems(P());
   const bank = await allBank();
   const all = new Map([
-    ...glossary.map((t) => ["g:" + t.id, { id: "g:" + t.id, it: t.it, fa: t.fa }]),
-    ...[...signs.values()].map((s) => ["s:" + s.id, { id: "s:" + s.id, img: s.img, alt: s.alt, it: s.name.it, fa: s.name.fa }])
+    ...glossary.map((t) => ["g:" + t.id, { id: "g:" + t.id, it: t.it, text: t }]),
+    ...[...signs.values()].map((s) => ["s:" + s.id, { id: "s:" + s.id, img: s.img, alt: s.alt, it: s.name.it, text: s.name }])
   ]);
   const cards = due.filter((id) => all.has(id)).slice(0, 20).map((id) => all.get(id));
   const qs = practiceSet(bank, due.filter((id) => id.startsWith("q:")).map((id) => id.slice(2)), 20);
@@ -851,8 +882,8 @@ function showResult(attempt, questions, { timeUp = false, onExit, again } = {}) 
             h("span", { class: "grow small" }, `${T("pt_yourAnswer", { a: ans(g) })} · ${T("pt_answerIs", { a: ans(q.answer) })}`)),
           fig ? figureEl(fig, { compact: true }) : null,
           h("p", { class: "pt-st-text", ...IT }, q.it),
-          h("p", { class: "pt-trans", ...FA }, q.fa),
-          h("div", { class: "pt-why" }, h("p", IT, q.why.it), h("p", FA, q.why.fa)));
+          h("p", { class: "pt-trans", ...TR() }, tx(q)),
+          h("div", { class: "pt-why" }, h("p", IT, q.why.it), h("p", TR(), tx(q.why))));
       })) : null));
   ctx.setKeys(null);
 }

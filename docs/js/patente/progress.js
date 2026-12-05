@@ -18,6 +18,16 @@ export function emptyPatente() {
   };
 }
 
+// The learner's settings, brought up to date. Saved data from before other translations existed has no
+// `trans` (it was always Persian) and used mode "fa" for "translation only"; both are filled in here.
+export function patenteSettings(p) {
+  const s = p.settings || (p.settings = {});
+  if (!s.trans) s.trans = "fa";
+  if (s.mode === "fa") s.mode = "tr";
+  if (!["both", "it", "tr"].includes(s.mode)) s.mode = "both";
+  return s;
+}
+
 // Combine two copies (e.g. phone and PC). Settings come from `main`; progress from both is kept.
 export function mergePatente(main, other) {
   if (!other) return main || null;

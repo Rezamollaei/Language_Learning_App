@@ -9,9 +9,11 @@
    "answer": true,
    "it": "Il segnale raffigurato preannuncia un tratto di strada in cattivo stato, con pavimentazione irregolare.",
    "fa": "تابلوی نشان‌داده‌شده بخشی از جاده را خبر می‌دهد که خراب است و روکش ناصاف دارد.",
+   "en": "The sign shown announces a stretch of road in poor condition, with an uneven surface.",
    "why": {
     "it": "È il segnale di strada deformata: annuncia un fondo dissestato o irregolare.",
-    "fa": "این تابلوی جاده ناهموار است: سطح خراب یا ناصاف را خبر می‌دهد."
+    "fa": "این تابلوی جاده ناهموار است: سطح خراب یا ناصاف را خبر می‌دهد.",
+    "en": "It is the uneven road sign: it announces a damaged or irregular surface."
    },
    "fig": "per-strada-deformata",
    "source": "original",
@@ -25,9 +27,11 @@
    "answer": false,
    "it": "Il segnale raffigurato preannuncia una serie di dossi.",
    "fa": "تابلوی نشان‌داده‌شده یک ردیف برآمدگی را خبر می‌دهد.",
+   "en": "The sign shown announces a series of humps.",
    "why": {
     "it": "Annuncia una strada deformata, non una serie di dossi: il segnale di dosso ha una sola gobba.",
-    "fa": "جاده ناهموار را خبر می‌دهد، نه ردیفی از برآمدگی‌ها: تابلوی dosso فقط یک برآمدگی دارد."
+    "fa": "جاده ناهموار را خبر می‌دهد، نه ردیفی از برآمدگی‌ها: تابلوی dosso فقط یک برآمدگی دارد.",
+    "en": "It announces an uneven road, not a series of humps: the hump sign has a single bump."
    },
    "fig": "per-strada-deformata",
    "source": "original",
@@ -41,9 +45,11 @@
    "answer": true,
    "it": "In presenza del segnale raffigurato bisogna tenere saldamente il volante, per controllare eventuali sbandamenti.",
    "fa": "با این تابلو باید فرمان را محکم نگه داشت تا منحرف شدن احتمالی خودرو کنترل شود.",
+   "en": "With the sign shown you must hold the steering wheel firmly, to control any skidding.",
    "why": {
     "it": "Sul fondo irregolare il veicolo può sbandare: il volante va tenuto saldo.",
-    "fa": "روی سطح ناهموار خودرو ممکن است منحرف شود: فرمان را باید محکم گرفت."
+    "fa": "روی سطح ناهموار خودرو ممکن است منحرف شود: فرمان را باید محکم گرفت.",
+    "en": "On an uneven surface the vehicle may skid: hold the steering wheel firmly."
    },
    "fig": "per-strada-deformata",
    "source": "original",
@@ -57,9 +63,11 @@
    "answer": false,
    "it": "Il segnale di strada deformata obbliga a circolare al centro della carreggiata.",
    "fa": "تابلوی جاده ناهموار حرکت در وسط سواره‌رو را اجباری می‌کند.",
+   "en": "The uneven road sign obliges you to drive in the middle of the carriageway.",
    "why": {
     "it": "Non c'è nessun obbligo di questo tipo: bisogna adeguare la velocità e tenere saldo il volante.",
-    "fa": "چنین اجباری وجود ندارد: باید سرعت را تنظیم کرد و فرمان را محکم گرفت."
+    "fa": "چنین اجباری وجود ندارد: باید سرعت را تنظیم کرد و فرمان را محکم گرفت.",
+    "en": "There is no such obligation: you must adjust your speed and hold the steering wheel firmly."
    },
    "source": "original",
    "status": "active"
@@ -72,9 +80,11 @@
    "answer": true,
    "it": "Di norma i segnali di pericolo sono posti circa 150 metri prima del punto pericoloso.",
    "fa": "معمولاً تابلوهای خطر حدود ۱۵۰ متر پیش از نقطه خطرناک نصب می‌شوند.",
+   "en": "Normally danger signs are placed about 150 metres before the dangerous point.",
    "why": {
     "it": "È la distanza normale; se è diversa, la indica il pannello DISTANZA.",
-    "fa": "این فاصله عادی است؛ اگر متفاوت باشد، تابلوی DISTANZA آن را نشان می‌دهد."
+    "fa": "این فاصله عادی است؛ اگر متفاوت باشد، تابلوی DISTANZA آن را نشان می‌دهد.",
+    "en": "That is the normal distance; if it is different, the DISTANCE panel shows it."
    },
    "source": "original",
    "status": "active"
@@ -87,9 +97,11 @@
    "answer": false,
    "it": "Il pannello ESTESA sotto un segnale di pericolo indica tra quanti metri comincia il pericolo.",
    "fa": "تابلوی ESTESA زیر تابلوی خطر نشان می‌دهد خطر چند متر جلوتر شروع می‌شود.",
+   "en": "The LENGTH panel below a danger sign shows in how many metres the danger begins.",
    "why": {
     "it": "Quello è il pannello DISTANZA; ESTESA indica quanto è lungo il tratto pericoloso.",
-    "fa": "آن تابلوی DISTANZA است؛ ESTESA طول بخش خطرناک را نشان می‌دهد."
+    "fa": "آن تابلوی DISTANZA است؛ ESTESA طول بخش خطرناک را نشان می‌دهد.",
+    "en": "That is the DISTANCE panel; LENGTH shows how long the dangerous stretch is."
    },
    "source": "original",
    "status": "active"
@@ -102,9 +114,11 @@
    "answer": true,
    "it": "Un segnale di pericolo a fondo giallo annuncia un pericolo dovuto a un cantiere stradale.",
    "fa": "تابلوی خطر با زمینه زرد خطری ناشی از کارگاه جاده‌ای را خبر می‌دهد.",
+   "en": "A danger sign with a yellow background announces a danger due to roadworks.",
    "why": {
     "it": "Il fondo giallo si usa per i segnali temporanei dei cantieri.",
-    "fa": "زمینه زرد برای تابلوهای موقت کارگاه‌ها به کار می‌رود."
+    "fa": "زمینه زرد برای تابلوهای موقت کارگاه‌ها به کار می‌رود.",
+    "en": "The yellow background is used for temporary roadworks signs."
    },
    "source": "original",
    "status": "active"
@@ -117,9 +131,11 @@
    "answer": true,
    "it": "Il segnale raffigurato preannuncia un tratto pericoloso per la limitata visibilità, dovuta a una salita seguita da una discesa.",
    "fa": "تابلوی نشان‌داده‌شده بخشی را خبر می‌دهد که به خاطر دید محدود خطرناک است: سربالایی‌ای که پس از آن سرازیری می‌آید.",
+   "en": "The sign shown announces a stretch that is dangerous because of limited visibility, caused by a climb followed by a descent.",
    "why": {
     "it": "È il dosso: in cima alla salita non si vede chi arriva.",
-    "fa": "این برآمدگی است: بالای سربالایی کسی را که می‌آید نمی‌بینید."
+    "fa": "این برآمدگی است: بالای سربالایی کسی را که می‌آید نمی‌بینید.",
+    "en": "It is the hump: at the top of the climb you cannot see who is coming."
    },
    "fig": "per-dosso",
    "source": "original",
@@ -133,9 +149,11 @@
    "answer": true,
    "it": "Il segnale raffigurato può presegnalare anche un dosso artificiale.",
    "fa": "تابلوی نشان‌داده‌شده ممکن است سرعت‌گیر مصنوعی را هم از قبل خبر دهد.",
+   "en": "The sign shown can also announce an artificial hump.",
    "why": {
     "it": "Lo stesso segnale si usa anche per i dossi artificiali (rallentatori).",
-    "fa": "همین تابلو برای سرعت‌گیرهای مصنوعی هم به کار می‌رود."
+    "fa": "همین تابلو برای سرعت‌گیرهای مصنوعی هم به کار می‌رود.",
+    "en": "The same sign is also used for artificial humps (speed bumps)."
    },
    "fig": "per-dosso",
    "source": "original",
@@ -149,9 +167,11 @@
    "answer": false,
    "it": "In presenza del segnale raffigurato è consentito sostare nel tratto in discesa del dosso.",
    "fa": "با این تابلو پارک کردن در بخش سرازیری برآمدگی مجاز است.",
+   "en": "With the sign shown, parking is allowed on the downhill side of the hump.",
    "why": {
     "it": "Sul dosso sosta e fermata sono vietate, sia in salita sia in discesa.",
-    "fa": "روی برآمدگی پارک و توقف کوتاه ممنوع است، هم در سربالایی و هم در سرازیری."
+    "fa": "روی برآمدگی پارک و توقف کوتاه ممنوع است، هم در سربالایی و هم در سرازیری.",
+    "en": "On a hump parking and stopping are forbidden, both going up and going down."
    },
    "fig": "per-dosso",
    "source": "original",
@@ -165,9 +185,11 @@
    "answer": true,
    "it": "In presenza del segnale raffigurato, su una strada a doppio senso con due sole corsie, è vietato sorpassare nel tratto in salita.",
    "fa": "با این تابلو، در جاده دوطرفه با فقط دو خط، سبقت در بخش سربالایی ممنوع است.",
+   "en": "With the sign shown, on a two-way road with only two lanes, overtaking is forbidden on the uphill stretch.",
    "why": {
     "it": "In salita non si vede chi arriva dall'altra parte del dosso.",
-    "fa": "در سربالایی کسی را که از آن طرف برآمدگی می‌آید نمی‌بینید."
+    "fa": "در سربالایی کسی را که از آن طرف برآمدگی می‌آید نمی‌بینید.",
+    "en": "Going uphill you cannot see who is coming from the other side of the hump."
    },
    "fig": "per-dosso",
    "source": "original",
@@ -181,9 +203,11 @@
    "answer": true,
    "it": "Il segnale raffigurato preannuncia un tratto di strada che, con forti piogge, potrebbe allagarsi.",
    "fa": "تابلوی نشان‌داده‌شده بخشی از جاده را خبر می‌دهد که ممکن است در باران شدید آب بگیرد.",
+   "en": "The sign shown announces a stretch of road that could flood in heavy rain.",
    "why": {
     "it": "È la cunetta: un avvallamento dove si raccolgono acqua, fango e detriti.",
-    "fa": "این فرورفتگی است: گودی‌ای که آب، گل و خرده‌سنگ در آن جمع می‌شود."
+    "fa": "این فرورفتگی است: گودی‌ای که آب، گل و خرده‌سنگ در آن جمع می‌شود.",
+    "en": "It is the dip: a hollow where water, mud and debris collect."
    },
    "fig": "per-cunetta",
    "source": "original",
@@ -197,9 +221,11 @@
    "answer": false,
    "it": "In presenza del segnale raffigurato il sorpasso è sempre vietato.",
    "fa": "با این تابلو سبقت همیشه ممنوع است.",
+   "en": "With the sign shown overtaking is always forbidden.",
    "why": {
     "it": "La cunetta non comporta il divieto di sorpasso.",
-    "fa": "فرورفتگی ممنوعیت سبقت به همراه ندارد."
+    "fa": "فرورفتگی ممنوعیت سبقت به همراه ندارد.",
+    "en": "A dip does not mean overtaking is forbidden."
    },
    "fig": "per-cunetta",
    "source": "original",
@@ -213,9 +239,11 @@
    "answer": false,
    "it": "Il segnale raffigurato preannuncia un dosso.",
    "fa": "تابلوی نشان‌داده‌شده یک برآمدگی را خبر می‌دهد.",
+   "en": "The sign shown announces a hump.",
    "why": {
     "it": "Il disegno mostra un avvallamento (cunetta), non una gobba (dosso).",
-    "fa": "تصویر یک گودی (فرورفتگی) را نشان می‌دهد، نه برآمدگی."
+    "fa": "تصویر یک گودی (فرورفتگی) را نشان می‌دهد، نه برآمدگی.",
+    "en": "The drawing shows a hollow (dip), not a bump (hump)."
    },
    "fig": "per-cunetta",
    "source": "original",
@@ -229,9 +257,11 @@
    "answer": true,
    "it": "Il segnale raffigurato preannuncia una curva pericolosa a destra.",
    "fa": "تابلوی نشان‌داده‌شده یک پیچ خطرناک به راست را خبر می‌دهد.",
+   "en": "The sign shown announces a dangerous bend to the right.",
    "why": {
     "it": "La linea piega a destra: curva pericolosa a destra.",
-    "fa": "خط به راست می‌پیچد: پیچ خطرناک به راست."
+    "fa": "خط به راست می‌پیچد: پیچ خطرناک به راست.",
+    "en": "The line turns right: dangerous bend to the right."
    },
    "fig": "per-curva-destra",
    "source": "original",
@@ -245,9 +275,11 @@
    "answer": false,
    "it": "Il segnale raffigurato preannuncia una curva pericolosa a destra.",
    "fa": "تابلوی نشان‌داده‌شده یک پیچ خطرناک به راست را خبر می‌دهد.",
+   "en": "The sign shown announces a dangerous bend to the right.",
    "why": {
     "it": "Il disegno piega a sinistra: è la curva pericolosa a sinistra.",
-    "fa": "تصویر به چپ می‌پیچد: پیچ خطرناک به چپ است."
+    "fa": "تصویر به چپ می‌پیچد: پیچ خطرناک به چپ است.",
+    "en": "The drawing turns left: it is the dangerous bend to the left."
    },
    "fig": "per-curva-sinistra",
    "source": "original",
@@ -261,9 +293,11 @@
    "answer": true,
    "it": "In presenza del segnale raffigurato è vietato fermarsi e sostare in curva.",
    "fa": "با این تابلو توقف کوتاه و پارک در پیچ ممنوع است.",
+   "en": "With the sign shown, stopping and parking on the bend are forbidden.",
    "why": {
     "it": "In curva fermata e sosta sono vietate.",
-    "fa": "در پیچ توقف کوتاه و پارک ممنوع است."
+    "fa": "در پیچ توقف کوتاه و پارک ممنوع است.",
+    "en": "On a bend stopping and parking are forbidden."
    },
    "fig": "per-curva-sinistra",
    "source": "original",
@@ -277,9 +311,11 @@
    "answer": false,
    "it": "In presenza del segnale raffigurato è consentito fare inversione di marcia nella curva, se non arrivano veicoli.",
    "fa": "با این تابلو دور زدن در پیچ مجاز است، اگر وسیله‌ای نمی‌آید.",
+   "en": "With the sign shown, you may make a U-turn on the bend if no vehicles are coming.",
    "why": {
     "it": "In curva l'inversione di marcia e la retromarcia sono sempre vietate.",
-    "fa": "در پیچ دور زدن و دنده‌عقب همیشه ممنوع است."
+    "fa": "در پیچ دور زدن و دنده‌عقب همیشه ممنوع است.",
+    "en": "On a bend U-turns and reversing are always forbidden."
    },
    "fig": "per-curva-destra",
    "source": "original",
@@ -293,9 +329,11 @@
    "answer": false,
    "it": "Su una strada a doppio senso con due sole corsie, in presenza del segnale raffigurato si può sorpassare una moto se non si supera la striscia di mezzeria.",
    "fa": "در جاده دوطرفه با فقط دو خط، با این تابلو می‌توان از موتورسیکلت سبقت گرفت اگر از خط وسط رد نشویم.",
+   "en": "On a two-way road with only two lanes, with the sign shown you may overtake a motorcycle if you do not cross the centre line.",
    "why": {
     "it": "In curva, su una strada a doppio senso con due corsie, il sorpasso è vietato anche in questo caso.",
-    "fa": "در پیچ، در جاده دوطرفه دوخطه، سبقت حتی در این حالت هم ممنوع است."
+    "fa": "در پیچ، در جاده دوطرفه دوخطه، سبقت حتی در این حالت هم ممنوع است.",
+    "en": "On a bend, on a two-way road with two lanes, overtaking is forbidden in this case too."
    },
    "fig": "per-curva-destra",
    "source": "original",
@@ -309,9 +347,11 @@
    "answer": true,
    "it": "In presenza del segnale raffigurato bisogna regolare la velocità anche in base al carico del veicolo.",
    "fa": "با این تابلو باید سرعت را بر اساس بار خودرو هم تنظیم کرد.",
+   "en": "With the sign shown you must also adjust your speed to the vehicle's load.",
    "why": {
     "it": "Un veicolo carico è meno stabile in curva.",
-    "fa": "خودروی پربار در پیچ پایداری کمتری دارد."
+    "fa": "خودروی پربار در پیچ پایداری کمتری دارد.",
+    "en": "A loaded vehicle is less stable on a bend."
    },
    "fig": "per-curva-sinistra",
    "source": "original",
@@ -325,9 +365,11 @@
    "answer": true,
    "it": "Se si circola con il ruotino di scorta, le curve vanno affrontate ad andatura particolarmente moderata.",
    "fa": "اگر با زاپاس کوچک (ruotino) رانندگی می‌کنید، باید با سرعت بسیار کم از پیچ‌ها گذشت.",
+   "en": "If you are driving on the space-saver spare wheel, take bends particularly slowly.",
    "why": {
     "it": "Il ruotino è una ruota provvisoria e tiene meno la strada.",
-    "fa": "ruotino چرخی موقت است و کمتر به جاده می‌چسبد."
+    "fa": "ruotino چرخی موقت است و کمتر به جاده می‌چسبد.",
+    "en": "The space-saver is a temporary wheel and has less grip."
    },
    "source": "original",
    "status": "active"
@@ -340,9 +382,11 @@
    "answer": true,
    "it": "Su una strada a doppio senso con due sole corsie, in curva bisogna tenersi il più possibile vicino al margine destro.",
    "fa": "در جاده دوطرفه با فقط دو خط، در پیچ باید تا جای ممکن نزدیک لبه راست ماند.",
+   "en": "On a two-way road with only two lanes, on a bend you must keep as close as possible to the right edge.",
    "why": {
     "it": "Così si lascia spazio a chi arriva di fronte e non si vede.",
-    "fa": "این‌طور برای خودروی روبه‌رو که دیده نمی‌شود جا می‌ماند."
+    "fa": "این‌طور برای خودروی روبه‌رو که دیده نمی‌شود جا می‌ماند.",
+    "en": "That way you leave room for oncoming vehicles you cannot see."
    },
    "source": "original",
    "status": "active"
@@ -355,9 +399,11 @@
    "answer": true,
    "it": "Il segnale raffigurato preannuncia una doppia curva, la prima a destra.",
    "fa": "تابلوی نشان‌داده‌شده یک پیچ دوگانه را خبر می‌دهد که اولی به راست است.",
+   "en": "The sign shown announces a double bend, first to the right.",
    "why": {
     "it": "La linea piega prima a destra e poi a sinistra.",
-    "fa": "خط اول به راست و بعد به چپ می‌پیچد."
+    "fa": "خط اول به راست و بعد به چپ می‌پیچد.",
+    "en": "The line turns first right and then left."
    },
    "fig": "per-doppia-curva-destra",
    "source": "original",
@@ -371,9 +417,11 @@
    "answer": false,
    "it": "Il segnale raffigurato preannuncia una doppia curva, la prima a destra.",
    "fa": "تابلوی نشان‌داده‌شده پیچ دوگانه‌ای را خبر می‌دهد که اولی به راست است.",
+   "en": "The sign shown announces a double bend, first to the right.",
    "why": {
     "it": "Qui la prima curva è a sinistra.",
-    "fa": "اینجا پیچ اول به چپ است."
+    "fa": "اینجا پیچ اول به چپ است.",
+    "en": "Here the first bend is to the left."
    },
    "fig": "per-doppia-curva-sinistra",
    "source": "original",
@@ -387,9 +435,11 @@
    "answer": true,
    "it": "Il segnale raffigurato può essere integrato con il pannello TORNANTI.",
    "fa": "تابلوی نشان‌داده‌شده ممکن است تابلوی تکمیلی TORNANTI داشته باشد.",
+   "en": "The sign shown can be combined with the TORNANTI (hairpins) panel.",
    "why": {
     "it": "Sotto la doppia curva il pannello TORNANTI segnala curve molto strette.",
-    "fa": "زیر پیچ دوگانه، تابلوی TORNANTI پیچ‌های بسیار تند را خبر می‌دهد."
+    "fa": "زیر پیچ دوگانه، تابلوی TORNANTI پیچ‌های بسیار تند را خبر می‌دهد.",
+    "en": "Below the double bend, the TORNANTI panel marks very tight bends."
    },
    "fig": "per-doppia-curva-sinistra",
    "source": "original",
@@ -403,9 +453,11 @@
    "answer": true,
    "it": "Il pannello sotto il segnale raffigurato indica una curva molto stretta, a gomito.",
    "fa": "تابلوی زیر تابلوی نشان‌داده‌شده یک پیچ بسیار تند و سنجاقی را نشان می‌دهد.",
+   "en": "The panel below the sign shown indicates a very tight, elbow-shaped bend.",
    "why": {
     "it": "TORNANTE vuol dire curva molto stretta, che quasi inverte la direzione.",
-    "fa": "TORNANTE یعنی پیچی بسیار تند که تقریباً جهت را برمی‌گرداند."
+    "fa": "TORNANTE یعنی پیچی بسیار تند که تقریباً جهت را برمی‌گرداند.",
+    "en": "TORNANTE means a very tight bend that almost reverses your direction."
    },
    "fig": "fig-curva-tornante",
    "source": "original",
@@ -419,9 +471,11 @@
    "answer": false,
    "it": "Il segnale raffigurato obbliga a suonare il clacson prima di ogni curva.",
    "fa": "تابلوی نشان‌داده‌شده بوق زدن پیش از هر پیچ را اجباری می‌کند.",
+   "en": "The sign shown obliges you to sound the horn before every bend.",
    "why": {
     "it": "Non c'è questo obbligo: bisogna regolare la velocità e tenersi a destra.",
-    "fa": "چنین اجباری نیست: باید سرعت را تنظیم کرد و سمت راست ماند."
+    "fa": "چنین اجباری نیست: باید سرعت را تنظیم کرد و سمت راست ماند.",
+    "en": "There is no such obligation: you must adjust your speed and keep right."
    },
    "fig": "per-doppia-curva-destra",
    "source": "original",
@@ -435,9 +489,11 @@
    "answer": true,
    "it": "Il segnale raffigurato preannuncia un passaggio a livello con barriere o semibarriere.",
    "fa": "تابلوی نشان‌داده‌شده تقاطع ریلی با راه‌بند یا نیم‌راه‌بند را خبر می‌دهد.",
+   "en": "The sign shown announces a level crossing with barriers or half-barriers.",
    "why": {
     "it": "Il cancello indica che il passaggio a livello ha barriere o semibarriere.",
-    "fa": "تصویر دروازه نشان می‌دهد که تقاطع ریلی راه‌بند یا نیم‌راه‌بند دارد."
+    "fa": "تصویر دروازه نشان می‌دهد که تقاطع ریلی راه‌بند یا نیم‌راه‌بند دارد.",
+    "en": "The gate shows that the level crossing has barriers or half-barriers."
    },
    "fig": "per-pl-barriere",
    "source": "original",
@@ -451,9 +507,11 @@
    "answer": false,
    "it": "Il segnale raffigurato si usa solo se la ferrovia ha un unico binario.",
    "fa": "تابلوی نشان‌داده‌شده فقط وقتی به کار می‌رود که راه‌آهن یک ریل داشته باشد.",
+   "en": "The sign shown is used only if the railway has a single track.",
    "why": {
     "it": "Si usa qualunque sia il numero dei binari.",
-    "fa": "برای هر تعداد ریل به کار می‌رود."
+    "fa": "برای هر تعداد ریل به کار می‌رود.",
+    "en": "It is used whatever the number of tracks."
    },
    "fig": "per-pl-barriere",
    "source": "original",
@@ -467,9 +525,11 @@
    "answer": true,
    "it": "In presenza del segnale raffigurato bisogna fermarsi se le semibarriere si stanno abbassando.",
    "fa": "با این تابلو اگر نیم‌راه‌بندها در حال پایین آمدن هستند باید ایستاد.",
+   "en": "With the sign shown you must stop if the half-barriers are coming down.",
    "why": {
     "it": "Con le barriere in movimento ci si deve fermare.",
-    "fa": "وقتی راه‌بندها در حرکت‌اند باید ایستاد."
+    "fa": "وقتی راه‌بندها در حرکت‌اند باید ایستاد.",
+    "en": "When the barriers are moving you must stop."
    },
    "fig": "per-pl-barriere",
    "source": "original",
@@ -483,9 +543,11 @@
    "answer": false,
    "it": "In presenza del segnale raffigurato bisogna fermarsi anche se le luci rosse vicino alle barriere sono spente e le barriere sono alzate.",
    "fa": "با این تابلو حتی اگر چراغ‌های قرمز کنار راه‌بند خاموش و راه‌بندها بالا باشند باید ایستاد.",
+   "en": "With the sign shown you must stop even if the red lights near the barriers are off and the barriers are up.",
    "why": {
     "it": "Con le luci spente e le barriere alzate non c'è obbligo di fermarsi.",
-    "fa": "اگر چراغ‌ها خاموش و راه‌بندها بالا باشند، ایستادن اجباری نیست."
+    "fa": "اگر چراغ‌ها خاموش و راه‌بندها بالا باشند، ایستادن اجباری نیست.",
+    "en": "With the lights off and the barriers up there is no need to stop."
    },
    "fig": "per-pl-barriere",
    "source": "original",
@@ -499,9 +561,11 @@
    "answer": true,
    "it": "In presenza del segnale raffigurato il sorpasso è consentito se non si invade la metà opposta della carreggiata.",
    "fa": "با این تابلو سبقت مجاز است اگر وارد نیمه مقابل سواره‌رو نشوید.",
+   "en": "With the sign shown, overtaking is allowed if you do not enter the opposite half of the carriageway.",
    "why": {
     "it": "Con le barriere si può sorpassare restando nel proprio senso di marcia.",
-    "fa": "با راه‌بند می‌توان در جهت حرکت خود ماند و سبقت گرفت."
+    "fa": "با راه‌بند می‌توان در جهت حرکت خود ماند و سبقت گرفت.",
+    "en": "With barriers you may overtake while staying on your own side of the road."
    },
    "fig": "per-pl-barriere",
    "source": "original",
@@ -515,9 +579,11 @@
    "answer": false,
    "it": "Si può entrare in un passaggio a livello anche se il traffico intenso impedisce di uscirne subito.",
    "fa": "حتی اگر ترافیک سنگین اجازه خروج فوری ندهد، می‌توان وارد تقاطع ریلی شد.",
+   "en": "You may drive onto a level crossing even if heavy traffic stops you from getting off it straight away.",
    "why": {
     "it": "Non si deve mai restare fermi sui binari: se non si può uscire, non si entra.",
-    "fa": "هرگز نباید روی ریل متوقف ماند: اگر نمی‌توانید خارج شوید، وارد نشوید."
+    "fa": "هرگز نباید روی ریل متوقف ماند: اگر نمی‌توانید خارج شوید، وارد نشوید.",
+    "en": "You must never stay stopped on the tracks: if you cannot get off, do not drive on."
    },
    "source": "original",
    "status": "active"
@@ -530,9 +596,11 @@
    "answer": true,
    "it": "Il segnale raffigurato preannuncia un passaggio a livello senza barriere.",
    "fa": "تابلوی نشان‌داده‌شده تقاطع ریلی بدون راه‌بند را خبر می‌دهد.",
+   "en": "The sign shown announces a level crossing without barriers.",
    "why": {
     "it": "La locomotiva indica un passaggio a livello senza barriere.",
-    "fa": "لوکوموتیو یعنی تقاطع ریلی بدون راه‌بند."
+    "fa": "لوکوموتیو یعنی تقاطع ریلی بدون راه‌بند.",
+    "en": "The locomotive shows a level crossing without barriers."
    },
    "fig": "per-pl-senza-barriere",
    "source": "original",
@@ -546,9 +614,11 @@
    "answer": false,
    "it": "In presenza del segnale raffigurato il sorpasso è consentito.",
    "fa": "با این تابلو سبقت مجاز است.",
+   "en": "With the sign shown overtaking is allowed.",
    "why": {
     "it": "Al passaggio a livello senza barriere il sorpasso è vietato.",
-    "fa": "در تقاطع ریلی بدون راه‌بند سبقت ممنوع است."
+    "fa": "در تقاطع ریلی بدون راه‌بند سبقت ممنوع است.",
+    "en": "At a level crossing without barriers overtaking is forbidden."
    },
    "fig": "per-pl-senza-barriere",
    "source": "original",
@@ -562,9 +632,11 @@
    "answer": true,
    "it": "Dopo il segnale raffigurato, prima dei binari, si trova la croce di Sant'Andrea.",
    "fa": "بعد از تابلوی نشان‌داده‌شده، پیش از ریل‌ها، صلیب سنت آندره هست.",
+   "en": "After the sign shown, before the tracks, you find the St Andrew's cross.",
    "why": {
     "it": "Croce semplice con un binario, doppia croce con più binari.",
-    "fa": "صلیب ساده برای یک ریل و صلیب دوگانه برای چند ریل."
+    "fa": "صلیب ساده برای یک ریل و صلیب دوگانه برای چند ریل.",
+    "en": "Single cross with one track, double cross with several tracks."
    },
    "fig": "per-pl-senza-barriere",
    "source": "original",
@@ -578,9 +650,11 @@
    "answer": true,
    "it": "Il segnale raffigurato indica che la ferrovia ha un solo binario.",
    "fa": "تابلوی نشان‌داده‌شده نشان می‌دهد که راه‌آهن فقط یک ریل دارد.",
+   "en": "The sign shown indicates that the railway has a single track.",
    "why": {
     "it": "Croce semplice = un binario; doppia croce = più binari.",
-    "fa": "صلیب ساده = یک ریل؛ صلیب دوگانه = چند ریل."
+    "fa": "صلیب ساده = یک ریل؛ صلیب دوگانه = چند ریل.",
+    "en": "Single cross = one track; double cross = several tracks."
    },
    "fig": "per-croce-s-andrea",
    "source": "original",
@@ -594,9 +668,11 @@
    "answer": false,
    "it": "Il segnale raffigurato è integrato da una luce verde e da una luce rossa fissa.",
    "fa": "تابلوی نشان‌داده‌شده یک چراغ سبز و یک چراغ قرمز ثابت دارد.",
+   "en": "The sign shown comes with a green light and a steady red light.",
    "why": {
     "it": "La croce di Sant'Andrea non ha una luce verde.",
-    "fa": "صلیب سنت آندره چراغ سبز ندارد."
+    "fa": "صلیب سنت آندره چراغ سبز ندارد.",
+    "en": "The St Andrew's cross has no green light."
    },
    "fig": "per-croce-s-andrea",
    "source": "original",
@@ -610,9 +686,11 @@
    "answer": true,
    "it": "Il segnale raffigurato avverte che, prima di attraversare, potrebbe passare più di un treno.",
    "fa": "تابلوی نشان‌داده‌شده هشدار می‌دهد که پیش از عبور ممکن است بیش از یک قطار بگذرد.",
+   "en": "The sign shown warns that more than one train might pass before you can cross.",
    "why": {
     "it": "La doppia croce indica più binari.",
-    "fa": "صلیب دوگانه یعنی چند ریل."
+    "fa": "صلیب دوگانه یعنی چند ریل.",
+    "en": "The double cross shows several tracks."
    },
    "fig": "per-doppia-croce-s-andrea",
    "source": "original",
@@ -626,9 +704,11 @@
    "answer": false,
    "it": "Il segnale raffigurato può avere il fondo giallo quando ci sono lavori sui binari.",
    "fa": "تابلوی نشان‌داده‌شده وقتی روی ریل‌ها کار انجام می‌شود ممکن است زمینه زرد داشته باشد.",
+   "en": "The sign shown can have a yellow background when there is work on the tracks.",
    "why": {
     "it": "La doppia croce di Sant'Andrea non esiste a fondo giallo.",
-    "fa": "صلیب دوگانه سنت آندره نسخه با زمینه زرد ندارد."
+    "fa": "صلیب دوگانه سنت آندره نسخه با زمینه زرد ندارد.",
+    "en": "The double St Andrew's cross does not exist with a yellow background."
    },
    "fig": "per-doppia-croce-s-andrea",
    "source": "original",
@@ -642,9 +722,11 @@
    "answer": true,
    "it": "Il segnale raffigurato impone di fermarsi prima della striscia di arresto quando arriva il treno.",
    "fa": "تابلوی نشان‌داده‌شده هنگام رسیدن قطار ایستادن پیش از خط ایست را اجباری می‌کند.",
+   "en": "The sign shown requires you to stop before the stop line when a train is coming.",
    "why": {
     "it": "Se il treno è in arrivo, ci si ferma entro la striscia di arresto.",
-    "fa": "اگر قطار در حال رسیدن است، پشت خط ایست می‌ایستید."
+    "fa": "اگر قطار در حال رسیدن است، پشت خط ایست می‌ایستید.",
+    "en": "If a train is coming, you stop at the stop line."
    },
    "fig": "per-croce-s-andrea",
    "source": "original",
@@ -658,9 +740,11 @@
    "answer": false,
    "it": "Il pannello con tre barre rosse si trova a circa 50 metri dal passaggio a livello.",
    "fa": "تابلوی با سه خط قرمز حدود ۵۰ متر پیش از تقاطع ریلی است.",
+   "en": "The panel with three red bars is about 50 metres from the level crossing.",
    "why": {
     "it": "Tre barre = circa 150 m; una barra = circa 50 m.",
-    "fa": "سه خط = حدود ۱۵۰ متر؛ یک خط = حدود ۵۰ متر."
+    "fa": "سه خط = حدود ۱۵۰ متر؛ یک خط = حدود ۵۰ متر.",
+    "en": "Three bars = about 150 m; one bar = about 50 m."
    },
    "fig": "per-pannelli-distanziometrici",
    "source": "original",
@@ -674,9 +758,11 @@
    "answer": false,
    "it": "I pannelli raffigurati si trovano solo prima dei passaggi a livello senza barriere.",
    "fa": "تابلوهای نشان‌داده‌شده فقط پیش از تقاطع‌های ریلی بدون راه‌بند هستند.",
+   "en": "The panels shown are found only before level crossings without barriers.",
    "why": {
     "it": "Si trovano prima di tutti i tipi di passaggio a livello.",
-    "fa": "پیش از همه نوع تقاطع ریلی هستند."
+    "fa": "پیش از همه نوع تقاطع ریلی هستند.",
+    "en": "They are found before all types of level crossing."
    },
    "fig": "per-pannelli-distanziometrici",
    "source": "original",
@@ -690,9 +776,11 @@
    "answer": true,
    "it": "Il segnale raffigurato preannuncia l'incrocio con una linea tranviaria non regolata da semafori.",
    "fa": "تابلوی نشان‌داده‌شده تقاطع با خط ترامواییِ بدون چراغ راهنمایی را خبر می‌دهد.",
+   "en": "The sign shown announces a crossing with a tram line not controlled by traffic lights.",
    "why": {
     "it": "Annuncia l'attraversamento dei binari del tram senza semaforo.",
-    "fa": "عبور از ریل تراموا بدون چراغ راهنمایی را خبر می‌دهد."
+    "fa": "عبور از ریل تراموا بدون چراغ راهنمایی را خبر می‌دهد.",
+    "en": "It announces tram tracks crossing the road without traffic lights."
    },
    "fig": "per-tram",
    "source": "original",
@@ -706,9 +794,11 @@
    "answer": false,
    "it": "Il segnale raffigurato interessa anche il transito dei filobus.",
    "fa": "تابلوی نشان‌داده‌شده به عبور اتوبوس‌های برقی هم مربوط است.",
+   "en": "The sign shown also concerns trolleybuses.",
    "why": {
     "it": "I filobus non viaggiano su binari: il segnale riguarda solo il tram.",
-    "fa": "اتوبوس برقی روی ریل نمی‌رود: تابلو فقط به تراموا مربوط است."
+    "fa": "اتوبوس برقی روی ریل نمی‌رود: تابلو فقط به تراموا مربوط است.",
+    "en": "Trolleybuses do not run on tracks: the sign concerns only trams."
    },
    "fig": "per-tram",
    "source": "original",
@@ -722,9 +812,11 @@
    "answer": true,
    "it": "In presenza del segnale raffigurato si può sorpassare a destra il tram in marcia, se c'è spazio sufficiente.",
    "fa": "با این تابلو اگر جای کافی باشد می‌توان از سمت راست از ترامواییِ در حال حرکت سبقت گرفت.",
+   "en": "With the sign shown you may overtake a moving tram on the right, if there is enough room.",
    "why": {
     "it": "Il tram in movimento si sorpassa a destra.",
-    "fa": "از ترامواییِ در حال حرکت از سمت راست سبقت می‌گیرند."
+    "fa": "از ترامواییِ در حال حرکت از سمت راست سبقت می‌گیرند.",
+    "en": "A moving tram is overtaken on the right."
    },
    "fig": "per-tram",
    "source": "original",
@@ -738,9 +830,11 @@
    "answer": false,
    "it": "Un tram fermo al centro della strada per la salita e la discesa dei passeggeri si può superare a destra anche se non c'è il salvagente.",
    "fa": "از ترامواییِ که برای سوار و پیاده شدن مسافران وسط خیابان ایستاده، حتی بدون سکوی ایمنی می‌توان از سمت راست گذشت.",
+   "en": "A tram stopped in the middle of the road to let passengers on and off may be passed on the right even if there is no refuge island.",
    "why": {
     "it": "Senza salvagente bisogna fermarsi: i passeggeri attraversano la carreggiata.",
-    "fa": "بدون سکوی ایمنی باید ایستاد: مسافران از عرض سواره‌رو می‌گذرند."
+    "fa": "بدون سکوی ایمنی باید ایستاد: مسافران از عرض سواره‌رو می‌گذرند.",
+    "en": "Without a refuge island you must stop: passengers cross the carriageway."
    },
    "source": "original",
    "status": "active"
@@ -753,9 +847,11 @@
    "answer": true,
    "it": "Il tram ha bisogno di uno spazio di arresto più lungo di quello di un'automobile.",
    "fa": "تراموا به مسافت توقفی بیشتر از خودرو نیاز دارد.",
+   "en": "A tram needs a longer stopping distance than a car.",
    "why": {
     "it": "È pesante e viaggia su rotaie: per fermarsi gli serve più spazio.",
-    "fa": "سنگین است و روی ریل حرکت می‌کند: برای ایستادن مسافت بیشتری لازم دارد."
+    "fa": "سنگین است و روی ریل حرکت می‌کند: برای ایستادن مسافت بیشتری لازم دارد.",
+    "en": "It is heavy and runs on rails: it needs more space to stop."
    },
    "source": "original",
    "status": "active"
@@ -768,9 +864,11 @@
    "answer": true,
    "it": "Frenando sui binari del tram le ruote dell'auto possono avere meno aderenza.",
    "fa": "هنگام ترمز روی ریل تراموا، چرخ‌های خودرو ممکن است چسبندگی کمتری داشته باشند.",
+   "en": "When braking on tram tracks, a car's wheels may have less grip.",
    "why": {
     "it": "Le rotaie di metallo sono più scivolose dell'asfalto.",
-    "fa": "ریل فلزی از آسفالت لغزنده‌تر است."
+    "fa": "ریل فلزی از آسفالت لغزنده‌تر است.",
+    "en": "Metal rails are more slippery than asphalt."
    },
    "source": "original",
    "status": "active"
@@ -783,9 +881,11 @@
    "answer": false,
    "it": "Il segnale raffigurato è posto esattamente in corrispondenza delle strisce pedonali.",
    "fa": "تابلوی نشان‌داده‌شده دقیقاً روی خط‌کشی عابر پیاده نصب می‌شود.",
+   "en": "The sign shown is placed exactly at the zebra crossing.",
    "why": {
     "it": "È un segnale di pericolo: di norma sta 150 metri prima delle strisce.",
-    "fa": "تابلوی خطر است: معمولاً ۱۵۰ متر پیش از خط‌کشی است."
+    "fa": "تابلوی خطر است: معمولاً ۱۵۰ متر پیش از خط‌کشی است.",
+    "en": "It is a danger sign: normally it is 150 metres before the crossing."
    },
    "fig": "per-attraversamento-pedonale",
    "source": "original",
@@ -799,9 +899,11 @@
    "answer": true,
    "it": "In presenza del segnale raffigurato non si devono sorpassare i veicoli che si fermano per far attraversare i pedoni.",
    "fa": "با این تابلو نباید از وسایلی که برای عبور عابران ایستاده‌اند سبقت گرفت.",
+   "en": "With the sign shown you must not overtake vehicles that stop to let pedestrians cross.",
    "why": {
     "it": "Superandoli si rischia di investire un pedone che non si vede.",
-    "fa": "با سبقت ممکن است به عابری بزنید که دیده نمی‌شود."
+    "fa": "با سبقت ممکن است به عابری بزنید که دیده نمی‌شود.",
+    "en": "If you pass them you risk hitting a pedestrian you cannot see."
    },
    "fig": "per-attraversamento-pedonale",
    "source": "original",
@@ -815,9 +917,11 @@
    "answer": true,
    "it": "Chi non dà la precedenza ai pedoni sulle strisce perde punti della patente.",
    "fa": "کسی که روی خط‌کشی به عابران حق تقدم ندهد از نمره گواهینامه‌اش کم می‌شود.",
+   "en": "Drivers who do not give way to pedestrians on zebra crossings lose licence points.",
    "why": {
     "it": "È un'infrazione che comporta la decurtazione di punti.",
-    "fa": "این تخلف کسر نمره گواهینامه را در پی دارد."
+    "fa": "این تخلف کسر نمره گواهینامه را در پی دارد.",
+    "en": "It is an offence that costs points."
    },
    "source": "original",
    "status": "active"
@@ -830,9 +934,11 @@
    "answer": true,
    "it": "Il segnale raffigurato preannuncia un attraversamento ciclabile.",
    "fa": "تابلوی نشان‌داده‌شده گذرگاه دوچرخه را خبر می‌دهد.",
+   "en": "The sign shown announces a cycle crossing.",
    "why": {
     "it": "La bicicletta indica il punto in cui attraversano i ciclisti.",
-    "fa": "دوچرخه نشان‌دهنده جایی است که دوچرخه‌سواران عبور می‌کنند."
+    "fa": "دوچرخه نشان‌دهنده جایی است که دوچرخه‌سواران عبور می‌کنند.",
+    "en": "The bicycle shows the point where cyclists cross."
    },
    "fig": "per-attraversamento-ciclabile",
    "source": "original",
@@ -846,9 +952,11 @@
    "answer": false,
    "it": "In presenza del segnale raffigurato è consentito sostare sull'attraversamento, se non passano ciclisti.",
    "fa": "با این تابلو پارک روی گذرگاه مجاز است اگر دوچرخه‌سواری عبور نمی‌کند.",
+   "en": "With the sign shown, parking on the crossing is allowed if no cyclists are passing.",
    "why": {
     "it": "Sull'attraversamento ciclabile sosta e fermata sono vietate.",
-    "fa": "روی گذرگاه دوچرخه پارک و توقف کوتاه ممنوع است."
+    "fa": "روی گذرگاه دوچرخه پارک و توقف کوتاه ممنوع است.",
+    "en": "On a cycle crossing parking and stopping are forbidden."
    },
    "fig": "per-attraversamento-ciclabile",
    "source": "original",
@@ -862,9 +970,11 @@
    "answer": true,
    "it": "Il segnale raffigurato preannuncia luoghi frequentati da bambini, come scuole e giardini.",
    "fa": "تابلوی نشان‌داده‌شده جاهایی را خبر می‌دهد که کودکان زیاد رفت‌وآمد می‌کنند، مثل مدرسه و پارک.",
+   "en": "The sign shown announces places used by children, such as schools and gardens.",
    "why": {
     "it": "Annuncia scuole, giardini e campi da gioco.",
-    "fa": "مدرسه، پارک و زمین بازی را خبر می‌دهد."
+    "fa": "مدرسه، پارک و زمین بازی را خبر می‌دهد.",
+    "en": "It announces schools, gardens and playgrounds."
    },
    "fig": "per-bambini",
    "source": "original",
@@ -878,9 +988,11 @@
    "answer": false,
    "it": "Il segnale raffigurato impone un limite di velocità di 30 km/h.",
    "fa": "تابلوی نشان‌داده‌شده محدودیت سرعت ۳۰ کیلومتر بر ساعت را اجباری می‌کند.",
+   "en": "The sign shown imposes a 30 km/h speed limit.",
    "why": {
     "it": "Chiede una velocità moderata, ma non impone un limite preciso.",
-    "fa": "سرعت کم را می‌خواهد، اما محدودیت مشخصی نمی‌گذارد."
+    "fa": "سرعت کم را می‌خواهد، اما محدودیت مشخصی نمی‌گذارد.",
+    "en": "It asks for a moderate speed, but does not impose a specific limit."
    },
    "fig": "per-bambini",
    "source": "original",
@@ -894,9 +1006,11 @@
    "answer": false,
    "it": "Il segnale raffigurato si trova sul retro degli scuolabus.",
    "fa": "تابلوی نشان‌داده‌شده پشت سرویس‌های مدرسه نصب می‌شود.",
+   "en": "The sign shown is found on the back of school buses.",
    "why": {
     "it": "Non è il segnale dello scuolabus: annuncia luoghi frequentati da bambini.",
-    "fa": "تابلوی سرویس مدرسه نیست: جاهایی را خبر می‌دهد که کودکان رفت‌وآمد می‌کنند."
+    "fa": "تابلوی سرویس مدرسه نیست: جاهایی را خبر می‌دهد که کودکان رفت‌وآمد می‌کنند.",
+    "en": "It is not the school bus sign: it announces places used by children."
    },
    "fig": "per-bambini",
    "source": "original",
@@ -910,9 +1024,11 @@
    "answer": true,
    "it": "In presenza del segnale raffigurato bisogna considerare che i bambini possono comportarsi in modo imprudente, anche se sono sul marciapiede.",
    "fa": "با این تابلو باید در نظر داشت که کودکان ممکن است بی‌احتیاط رفتار کنند، حتی اگر روی پیاده‌رو باشند.",
+   "en": "With the sign shown you must bear in mind that children may behave carelessly, even when they are on the pavement.",
    "why": {
     "it": "Un bambino può scendere in strada all'improvviso.",
-    "fa": "کودک ممکن است ناگهان به خیابان بیاید."
+    "fa": "کودک ممکن است ناگهان به خیابان بیاید.",
+    "en": "A child may suddenly step into the road."
    },
    "fig": "per-bambini",
    "source": "original",
@@ -926,9 +1042,11 @@
    "answer": true,
    "it": "Il segnale raffigurato preannuncia una discesa pericolosa e ne indica la pendenza.",
    "fa": "تابلوی نشان‌داده‌شده سرازیری خطرناکی را خبر می‌دهد و شیب آن را نشان می‌دهد.",
+   "en": "The sign shown announces a dangerous descent and shows its gradient.",
    "why": {
     "it": "Il pendio scende e il numero è la pendenza.",
-    "fa": "شیب پایین می‌رود و عدد، میزان شیب است."
+    "fa": "شیب پایین می‌رود و عدد، میزان شیب است.",
+    "en": "The slope goes down and the number is the gradient."
    },
    "fig": "per-discesa-pericolosa",
    "source": "original",
@@ -942,9 +1060,11 @@
    "answer": false,
    "it": "In presenza del segnale raffigurato conviene procedere con la frizione premuta.",
    "fa": "با این تابلو بهتر است با کلاچ گرفته حرکت کرد.",
+   "en": "With the sign shown it is best to drive with the clutch pressed.",
    "why": {
     "it": "Con la frizione premuta si perde il freno motore.",
-    "fa": "با کلاچ گرفته ترمز موتور از دست می‌رود."
+    "fa": "با کلاچ گرفته ترمز موتور از دست می‌رود.",
+    "en": "With the clutch pressed you lose engine braking."
    },
    "fig": "per-discesa-pericolosa",
    "source": "original",
@@ -958,9 +1078,11 @@
    "answer": true,
    "it": "In presenza del segnale raffigurato una marcia bassa permette di sfruttare il freno motore.",
    "fa": "با این تابلو دنده سنگین امکان استفاده از ترمز موتور را می‌دهد.",
+   "en": "With the sign shown, a low gear lets you use engine braking.",
    "why": {
     "it": "Il motore trattiene il veicolo e i freni si scaldano meno.",
-    "fa": "موتور خودرو را نگه می‌دارد و ترمزها کمتر داغ می‌شوند."
+    "fa": "موتور خودرو را نگه می‌دارد و ترمزها کمتر داغ می‌شوند.",
+    "en": "The engine holds the vehicle back and the brakes heat up less."
    },
    "fig": "per-discesa-pericolosa",
    "source": "original",
@@ -974,9 +1096,11 @@
    "answer": true,
    "it": "In presenza del segnale raffigurato bisogna evitare l'uso prolungato dei freni, perché si surriscaldano e frenano meno.",
    "fa": "با این تابلو باید از استفاده طولانی از ترمز پرهیز کرد، چون بیش از حد داغ می‌شود و کمتر ترمز می‌گیرد.",
+   "en": "With the sign shown you must avoid using the brakes for a long time, because they overheat and brake less.",
    "why": {
     "it": "Freni troppo caldi diventano poco efficaci.",
-    "fa": "ترمزهای بیش از حد داغ کارایی کمی دارند."
+    "fa": "ترمزهای بیش از حد داغ کارایی کمی دارند.",
+    "en": "Brakes that are too hot become less effective."
    },
    "fig": "per-discesa-pericolosa",
    "source": "original",
@@ -990,9 +1114,11 @@
    "answer": true,
    "it": "Il segnale raffigurato preannuncia un tratto lungo il quale lo spazio di frenatura aumenta.",
    "fa": "تابلوی نشان‌داده‌شده بخشی را خبر می‌دهد که در آن مسافت ترمز افزایش می‌یابد.",
+   "en": "The sign shown announces a stretch along which the braking distance increases.",
    "why": {
     "it": "In discesa il veicolo ha bisogno di più spazio per fermarsi.",
-    "fa": "در سرازیری خودرو برای ایستادن به مسافت بیشتری نیاز دارد."
+    "fa": "در سرازیری خودرو برای ایستادن به مسافت بیشتری نیاز دارد.",
+    "en": "Downhill the vehicle needs more space to stop."
    },
    "fig": "per-discesa-pericolosa",
    "source": "original",
@@ -1006,9 +1132,11 @@
    "answer": false,
    "it": "Il segnale raffigurato preannuncia un tratto lungo il quale lo spazio di frenatura aumenta.",
    "fa": "تابلوی نشان‌داده‌شده بخشی را خبر می‌دهد که در آن مسافت ترمز افزایش می‌یابد.",
+   "en": "The sign shown announces a stretch along which the braking distance increases.",
    "why": {
     "it": "È la salita ripida: lo spazio di frenatura aumenta in discesa, non in salita.",
-    "fa": "این سربالایی تند است: مسافت ترمز در سرازیری بیشتر می‌شود، نه در سربالایی."
+    "fa": "این سربالایی تند است: مسافت ترمز در سرازیری بیشتر می‌شود، نه در سربالایی.",
+    "en": "It is the steep climb: the braking distance increases downhill, not uphill."
    },
    "fig": "per-salita-ripida",
    "source": "original",
@@ -1022,9 +1150,11 @@
    "answer": true,
    "it": "In presenza del segnale raffigurato la salita va percorsa con prudenza e con una marcia adeguatamente bassa.",
    "fa": "با این تابلو باید با احتیاط و با دنده‌ای به اندازه کافی سنگین از سربالایی بالا رفت.",
+   "en": "With the sign shown the climb must be taken carefully and in a suitably low gear.",
    "why": {
     "it": "Una marcia bassa dà la forza per salire.",
-    "fa": "دنده سنگین قدرت بالا رفتن را می‌دهد."
+    "fa": "دنده سنگین قدرت بالا رفتن را می‌دهد.",
+    "en": "A low gear gives the power to climb."
    },
    "fig": "per-salita-ripida",
    "source": "original",
@@ -1038,9 +1168,11 @@
    "answer": true,
    "it": "Una pendenza del 10% indica un dislivello di 10 metri ogni 100 metri.",
    "fa": "شیب ۱۰٪ یعنی ۱۰ متر اختلاف ارتفاع در هر ۱۰۰ متر.",
+   "en": "A 10% gradient means a height difference of 10 metres every 100 metres.",
    "why": {
     "it": "La percentuale dice di quanti metri si sale o si scende ogni 100 metri.",
-    "fa": "درصد می‌گوید در هر ۱۰۰ متر چند متر بالا یا پایین می‌روید."
+    "fa": "درصد می‌گوید در هر ۱۰۰ متر چند متر بالا یا پایین می‌روید.",
+    "en": "The percentage says how many metres you go up or down every 100 metres."
    },
    "source": "original",
    "status": "active"
@@ -1053,9 +1185,11 @@
    "answer": true,
    "it": "Il segnale raffigurato preannuncia un restringimento della carreggiata su entrambi i lati.",
    "fa": "تابلوی نشان‌داده‌شده باریک شدن سواره‌رو از هر دو طرف را خبر می‌دهد.",
+   "en": "The sign shown announces a narrowing of the carriageway on both sides.",
    "why": {
     "it": "È la strettoia simmetrica.",
-    "fa": "این باریک‌شدگی متقارن است."
+    "fa": "این باریک‌شدگی متقارن است.",
+    "en": "It is the symmetrical narrowing."
    },
    "fig": "per-strettoia-simmetrica",
    "source": "original",
@@ -1069,9 +1203,11 @@
    "answer": false,
    "it": "Il segnale raffigurato preannuncia un senso unico alternato con l'obbligo di dare la precedenza a chi arriva di fronte.",
    "fa": "تابلوی نشان‌داده‌شده یک‌طرفه نوبتی با اجبار حق تقدم دادن به خودروی روبه‌رو را خبر می‌دهد.",
+   "en": "The sign shown announces alternating one-way traffic, with the duty to give way to oncoming traffic.",
    "why": {
     "it": "Annuncia solo il restringimento; la precedenza è regolata da altri segnali.",
-    "fa": "فقط باریک‌شدگی را خبر می‌دهد؛ حق تقدم را تابلوهای دیگر تعیین می‌کنند."
+    "fa": "فقط باریک‌شدگی را خبر می‌دهد؛ حق تقدم را تابلوهای دیگر تعیین می‌کنند.",
+    "en": "It announces only the narrowing; right of way is set by other signs."
    },
    "fig": "per-strettoia-simmetrica",
    "source": "original",
@@ -1085,9 +1221,11 @@
    "answer": false,
    "it": "Il segnale raffigurato preannuncia una strettoia sul lato destro della carreggiata.",
    "fa": "تابلوی نشان‌داده‌شده باریک‌شدگی در سمت راست سواره‌رو را خبر می‌دهد.",
+   "en": "The sign shown announces a narrowing on the right side of the carriageway.",
    "why": {
     "it": "La linea che piega è quella di sinistra: strettoia asimmetrica a sinistra.",
-    "fa": "خطی که خم می‌شود سمت چپ است: باریک‌شدگی نامتقارن از چپ."
+    "fa": "خطی که خم می‌شود سمت چپ است: باریک‌شدگی نامتقارن از چپ.",
+    "en": "The line that bends is the left one: asymmetrical narrowing on the left."
    },
    "fig": "per-strettoia-sinistra",
    "source": "original",
@@ -1101,9 +1239,11 @@
    "answer": true,
    "it": "Il segnale raffigurato preannuncia una strettoia asimmetrica a destra.",
    "fa": "تابلوی نشان‌داده‌شده باریک‌شدگی نامتقارن از سمت راست را خبر می‌دهد.",
+   "en": "The sign shown announces an asymmetrical narrowing on the right.",
    "why": {
     "it": "Si restringe il lato destro.",
-    "fa": "سمت راست باریک می‌شود."
+    "fa": "سمت راست باریک می‌شود.",
+    "en": "The right side gets narrower."
    },
    "fig": "per-strettoia-destra",
    "source": "original",
@@ -1117,9 +1257,11 @@
    "answer": true,
    "it": "In presenza del segnale raffigurato è vietato il sorpasso.",
    "fa": "با این تابلو سبقت ممنوع است.",
+   "en": "With the sign shown overtaking is forbidden.",
    "why": {
     "it": "Nelle strettoie sorpasso, sosta, inversione di marcia e retromarcia sono vietati.",
-    "fa": "در باریک‌شدگی سبقت، پارک، دور زدن و دنده‌عقب ممنوع است."
+    "fa": "در باریک‌شدگی سبقت، پارک، دور زدن و دنده‌عقب ممنوع است.",
+    "en": "In narrowings overtaking, parking, U-turns and reversing are forbidden."
    },
    "fig": "per-strettoia-destra",
    "source": "original",
@@ -1133,9 +1275,11 @@
    "answer": false,
    "it": "In presenza del segnale raffigurato è consentita l'inversione di marcia, se la strada è libera.",
    "fa": "با این تابلو دور زدن مجاز است، اگر جاده خلوت باشد.",
+   "en": "With the sign shown a U-turn is allowed if the road is clear.",
    "why": {
     "it": "Nelle strettoie l'inversione di marcia è vietata.",
-    "fa": "در باریک‌شدگی دور زدن ممنوع است."
+    "fa": "در باریک‌شدگی دور زدن ممنوع است.",
+    "en": "In narrowings U-turns are forbidden."
    },
    "fig": "per-strettoia-sinistra",
    "source": "original",
@@ -1149,9 +1293,11 @@
    "answer": true,
    "it": "Il segnale raffigurato preannuncia un ponte mobile.",
    "fa": "تابلوی نشان‌داده‌شده یک پل متحرک را خبر می‌دهد.",
+   "en": "The sign shown announces a movable bridge.",
    "why": {
     "it": "Il disegno mostra un ponte con le due metà sollevate.",
-    "fa": "تصویر پلی را نشان می‌دهد که دو نیمه‌اش بالا رفته است."
+    "fa": "تصویر پلی را نشان می‌دهد که دو نیمه‌اش بالا رفته است.",
+    "en": "The drawing shows a bridge with its two halves raised."
    },
    "fig": "per-ponte-mobile",
    "source": "original",
@@ -1165,9 +1311,11 @@
    "answer": false,
    "it": "Il segnale raffigurato obbliga sempre a fermarsi prima di attraversare il ponte.",
    "fa": "تابلوی نشان‌داده‌شده همیشه ایستادن پیش از عبور از پل را اجباری می‌کند.",
+   "en": "The sign shown always obliges you to stop before crossing the bridge.",
    "why": {
     "it": "Ci si ferma solo se le luci rosse lampeggianti sono accese.",
-    "fa": "فقط وقتی چراغ‌های قرمز چشمک‌زن روشن‌اند می‌ایستید."
+    "fa": "فقط وقتی چراغ‌های قرمز چشمک‌زن روشن‌اند می‌ایستید.",
+    "en": "You stop only if the flashing red lights are on."
    },
    "fig": "per-ponte-mobile",
    "source": "original",
@@ -1181,9 +1329,11 @@
    "answer": true,
    "it": "Il segnale raffigurato può essere integrato con un pannello che indica gli orari di funzionamento del ponte.",
    "fa": "تابلوی نشان‌داده‌شده ممکن است تابلویی تکمیلی با ساعت‌های کار پل داشته باشد.",
+   "en": "The sign shown can be combined with a panel showing the bridge's operating times.",
    "why": {
     "it": "Il pannello dice quando il ponte può muoversi.",
-    "fa": "این تابلو می‌گوید پل چه زمانی ممکن است حرکت کند."
+    "fa": "این تابلو می‌گوید پل چه زمانی ممکن است حرکت کند.",
+    "en": "The panel says when the bridge may move."
    },
    "fig": "per-ponte-mobile",
    "source": "original",
@@ -1197,9 +1347,11 @@
    "answer": false,
    "it": "Il segnale raffigurato preannuncia un'area portuale.",
    "fa": "تابلوی نشان‌داده‌شده منطقه بندری را خبر می‌دهد.",
+   "en": "The sign shown announces a port area.",
    "why": {
     "it": "Annuncia un ponte mobile; per l'arrivo su un molo c'è un altro segnale.",
-    "fa": "پل متحرک را خبر می‌دهد؛ برای رسیدن به اسکله تابلوی دیگری هست."
+    "fa": "پل متحرک را خبر می‌دهد؛ برای رسیدن به اسکله تابلوی دیگری هست.",
+    "en": "It announces a movable bridge; there is a different sign for reaching a quay."
    },
    "fig": "per-ponte-mobile",
    "source": "original",
@@ -1213,9 +1365,11 @@
    "answer": true,
    "it": "Prima di un ponte mobile ci si deve fermare se le luci rosse lampeggianti sono accese.",
    "fa": "پیش از پل متحرک اگر چراغ‌های قرمز چشمک‌زن روشن باشند باید ایستاد.",
+   "en": "Before a movable bridge you must stop if the flashing red lights are on.",
    "why": {
     "it": "Le luci accese indicano che il ponte sta per muoversi o si sta muovendo.",
-    "fa": "چراغ‌های روشن یعنی پل در حال حرکت است یا به‌زودی حرکت می‌کند."
+    "fa": "چراغ‌های روشن یعنی پل در حال حرکت است یا به‌زودی حرکت می‌کند.",
+    "en": "The lights on show that the bridge is about to move or is moving."
    },
    "source": "original",
    "status": "active"
@@ -1228,9 +1382,11 @@
    "answer": true,
    "it": "Il segnale raffigurato preannuncia una banchina cedevole, con il pericolo di finire nel fosso laterale.",
    "fa": "تابلوی نشان‌داده‌شده شانه سست جاده را با خطر افتادن در جوی کنار جاده خبر می‌دهد.",
+   "en": "The sign shown announces a soft verge, with the danger of ending up in the side ditch.",
    "why": {
     "it": "È la banchina pericolosa: non è praticabile.",
-    "fa": "این شانه خطرناک است: نمی‌شود از آن عبور کرد."
+    "fa": "این شانه خطرناک است: نمی‌شود از آن عبور کرد.",
+    "en": "It is the dangerous verge: it cannot be driven on."
    },
    "fig": "per-banchina-pericolosa",
    "source": "original",
@@ -1244,9 +1400,11 @@
    "answer": false,
    "it": "Il segnale raffigurato preannuncia la presenza di pietrisco sulla carreggiata.",
    "fa": "تابلوی نشان‌داده‌شده وجود سنگ‌ریزه روی سواره‌رو را خبر می‌دهد.",
+   "en": "The sign shown announces loose chippings on the carriageway.",
    "why": {
     "it": "Per il pietrisco c'è il segnale materiale instabile; questo riguarda la banchina.",
-    "fa": "برای سنگ‌ریزه تابلوی مصالح ناپایدار هست؛ این یکی مربوط به شانه جاده است."
+    "fa": "برای سنگ‌ریزه تابلوی مصالح ناپایدار هست؛ این یکی مربوط به شانه جاده است.",
+    "en": "For chippings there is the loose material sign; this one concerns the verge."
    },
    "fig": "per-banchina-pericolosa",
    "source": "original",
@@ -1260,9 +1418,11 @@
    "answer": true,
    "it": "In presenza del segnale raffigurato è consigliabile non avvicinarsi troppo al margine destro.",
    "fa": "با این تابلو توصیه می‌شود زیاد به لبه راست نزدیک نشوید.",
+   "en": "With the sign shown it is advisable not to get too close to the right edge.",
    "why": {
     "it": "Sulla banchina cedevole le ruote possono scivolare nel fosso.",
-    "fa": "روی شانه سست، چرخ‌ها ممکن است به داخل جوی بلغزند."
+    "fa": "روی شانه سست، چرخ‌ها ممکن است به داخل جوی بلغزند.",
+    "en": "On a soft verge the wheels may slide into the ditch."
    },
    "fig": "per-banchina-pericolosa",
    "source": "original",
@@ -1276,9 +1436,11 @@
    "answer": false,
    "it": "Il segnale raffigurato deve essere sempre integrato con un limite di velocità.",
    "fa": "تابلوی نشان‌داده‌شده همیشه باید همراه محدودیت سرعت باشد.",
+   "en": "The sign shown must always come with a speed limit.",
    "why": {
     "it": "Non c'è questo obbligo.",
-    "fa": "چنین اجباری وجود ندارد."
+    "fa": "چنین اجباری وجود ندارد.",
+    "en": "There is no such obligation."
    },
    "fig": "per-banchina-pericolosa",
    "source": "original",
@@ -1292,9 +1454,11 @@
    "answer": true,
    "it": "Il segnale raffigurato preannuncia lo sbocco su un molo o sull'argine di un fiume, con il pericolo di cadere in acqua.",
    "fa": "تابلوی نشان‌داده‌شده رسیدن جاده به اسکله یا خاکریز رودخانه را با خطر افتادن در آب خبر می‌دهد.",
+   "en": "The sign shown announces that the road leads onto a quay or a river embankment, with the danger of falling into the water.",
    "why": {
     "it": "Il disegno mostra un'auto che cade in acqua.",
-    "fa": "تصویر خودرویی را نشان می‌دهد که در آب می‌افتد."
+    "fa": "تصویر خودرویی را نشان می‌دهد که در آب می‌افتد.",
+    "en": "The drawing shows a car falling into the water."
    },
    "fig": "per-sbocco-molo",
    "source": "original",
@@ -1308,9 +1472,11 @@
    "answer": false,
    "it": "Il segnale raffigurato si riferisce soltanto alle autovetture.",
    "fa": "تابلوی نشان‌داده‌شده فقط به خودروهای سواری مربوط است.",
+   "en": "The sign shown concerns only cars.",
    "why": {
     "it": "Vale per tutti i veicoli.",
-    "fa": "برای همه وسایل نقلیه است."
+    "fa": "برای همه وسایل نقلیه است.",
+    "en": "It applies to all vehicles."
    },
    "fig": "per-sbocco-molo",
    "source": "original",
@@ -1324,9 +1490,11 @@
    "answer": true,
    "it": "In presenza del segnale raffigurato bisogna usare particolare prudenza, soprattutto di notte.",
    "fa": "با این تابلو باید احتیاط ویژه داشت، به‌ویژه در شب.",
+   "en": "With the sign shown you must take particular care, especially at night.",
    "why": {
     "it": "Di notte l'acqua e il bordo del molo si vedono poco.",
-    "fa": "در شب آب و لبه اسکله کم دیده می‌شوند."
+    "fa": "در شب آب و لبه اسکله کم دیده می‌شوند.",
+    "en": "At night the water and the edge of the quay are hard to see."
    },
    "fig": "per-sbocco-molo",
    "source": "original",
@@ -1340,9 +1508,11 @@
    "answer": true,
    "it": "Il segnale raffigurato preannuncia un tratto di strada che può diventare sdrucciolevole.",
    "fa": "تابلوی نشان‌داده‌شده بخشی از جاده را خبر می‌دهد که ممکن است لغزنده شود.",
+   "en": "The sign shown announces a stretch of road that can become slippery.",
    "why": {
     "it": "Le tracce a zigzag mostrano un veicolo che slitta.",
-    "fa": "ردهای زیگزاگ خودرویی را نشان می‌دهند که لیز می‌خورد."
+    "fa": "ردهای زیگزاگ خودرویی را نشان می‌دهند که لیز می‌خورد.",
+    "en": "The zigzag tracks show a vehicle skidding."
    },
    "fig": "per-strada-sdrucciolevole",
    "source": "original",
@@ -1356,9 +1526,11 @@
    "answer": false,
    "it": "Il segnale raffigurato preannuncia la possibilità di sbandamenti per forte vento laterale.",
    "fa": "تابلوی نشان‌داده‌شده احتمال منحرف شدن به خاطر باد شدید از پهلو را خبر می‌دهد.",
+   "en": "The sign shown announces possible skidding because of strong side wind.",
    "why": {
     "it": "Per il vento c'è il segnale con la manica a vento.",
-    "fa": "برای باد، تابلوی بادنما وجود دارد."
+    "fa": "برای باد، تابلوی بادنما وجود دارد.",
+    "en": "For wind there is the sign with the windsock."
    },
    "fig": "per-strada-sdrucciolevole",
    "source": "original",
@@ -1372,9 +1544,11 @@
    "answer": false,
    "it": "In presenza del segnale raffigurato è obbligatorio montare le catene da neve.",
    "fa": "با این تابلو بستن زنجیر چرخ اجباری است.",
+   "en": "With the sign shown you must fit snow chains.",
    "why": {
     "it": "Il segnale non impone le catene: chiede velocità moderata e manovre dolci.",
-    "fa": "این تابلو زنجیر را اجباری نمی‌کند: سرعت کم و حرکات نرم می‌خواهد."
+    "fa": "این تابلو زنجیر را اجباری نمی‌کند: سرعت کم و حرکات نرم می‌خواهد.",
+    "en": "The sign does not require chains: it asks for moderate speed and gentle manoeuvres."
    },
    "fig": "per-strada-sdrucciolevole",
    "source": "original",
@@ -1388,9 +1562,11 @@
    "answer": true,
    "it": "In presenza del segnale raffigurato bisogna aumentare la distanza di sicurezza, perché aumenta lo spazio di frenatura.",
    "fa": "با این تابلو باید فاصله ایمنی را بیشتر کرد، چون مسافت ترمز بیشتر می‌شود.",
+   "en": "With the sign shown you must increase the safe distance, because the braking distance increases.",
    "why": {
     "it": "Con meno aderenza servono più metri per fermarsi.",
-    "fa": "با چسبندگی کمتر، برای ایستادن متر بیشتری لازم است."
+    "fa": "با چسبندگی کمتر، برای ایستادن متر بیشتری لازم است.",
+    "en": "With less grip you need more metres to stop."
    },
    "fig": "per-strada-sdrucciolevole",
    "source": "original",
@@ -1404,9 +1580,11 @@
    "answer": true,
    "it": "Il segnale di strada sdrucciolevole può avere un pannello che indica la causa, per esempio il ghiaccio.",
    "fa": "تابلوی جاده لغزنده ممکن است تابلویی تکمیلی داشته باشد که علت را نشان می‌دهد، مثلاً یخ.",
+   "en": "The slippery road sign can have a panel showing the cause, for example ice.",
    "why": {
     "it": "I pannelli integrativi specificano le condizioni: ghiaccio o pioggia.",
-    "fa": "تابلوهای تکمیلی شرایط را مشخص می‌کنند: یخ یا باران."
+    "fa": "تابلوهای تکمیلی شرایط را مشخص می‌کنند: یخ یا باران.",
+    "en": "Supplementary panels state the conditions: ice or rain."
    },
    "source": "original",
    "status": "active"
@@ -1419,9 +1597,11 @@
    "answer": true,
    "it": "Il segnale raffigurato preannuncia un tratto di strada dove può esserci del pietrisco.",
    "fa": "تابلوی نشان‌داده‌شده بخشی از جاده را خبر می‌دهد که ممکن است در آن سنگ‌ریزه باشد.",
+   "en": "The sign shown announces a stretch of road where there may be loose chippings.",
    "why": {
     "it": "È il segnale materiale instabile sulla strada.",
-    "fa": "این تابلوی مصالح ناپایدار روی جاده است."
+    "fa": "این تابلوی مصالح ناپایدار روی جاده است.",
+    "en": "It is the loose material on the road sign."
    },
    "fig": "per-materiale-instabile",
    "source": "original",
@@ -1435,9 +1615,11 @@
    "answer": false,
    "it": "Il segnale raffigurato preannuncia un tratto di strada soggetto a frane.",
    "fa": "تابلوی نشان‌داده‌شده بخشی از جاده را خبر می‌دهد که در معرض رانش زمین است.",
+   "en": "The sign shown announces a stretch of road at risk of landslides.",
    "why": {
     "it": "Annuncia pietrisco sull'asfalto, non frane o caduta massi.",
-    "fa": "سنگ‌ریزه روی آسفالت را خبر می‌دهد، نه رانش زمین یا ریزش سنگ."
+    "fa": "سنگ‌ریزه روی آسفالت را خبر می‌دهد، نه رانش زمین یا ریزش سنگ.",
+    "en": "It announces chippings on the asphalt, not landslides or falling rocks."
    },
    "fig": "per-materiale-instabile",
    "source": "original",
@@ -1451,9 +1633,11 @@
    "answer": true,
    "it": "In presenza del segnale raffigurato bisogna fare attenzione ai pedoni, anche se sono fuori dalla carreggiata.",
    "fa": "با این تابلو باید مراقب عابران بود، حتی اگر بیرون از سواره‌رو باشند.",
+   "en": "With the sign shown you must watch out for pedestrians, even if they are off the carriageway.",
    "why": {
     "it": "Le ruote possono lanciare i sassolini lontano.",
-    "fa": "چرخ‌ها ممکن است سنگ‌ریزه‌ها را به دور پرتاب کنند."
+    "fa": "چرخ‌ها ممکن است سنگ‌ریزه‌ها را به دور پرتاب کنند.",
+    "en": "The wheels can throw small stones a long way."
    },
    "fig": "per-materiale-instabile",
    "source": "original",
@@ -1467,9 +1651,11 @@
    "answer": true,
    "it": "Il segnale raffigurato preannuncia il pericolo di caduta di pietre da destra.",
    "fa": "تابلوی نشان‌داده‌شده خطر ریزش سنگ از سمت راست را خبر می‌دهد.",
+   "en": "The sign shown announces the danger of rocks falling from the right.",
    "why": {
     "it": "La parete rocciosa è disegnata a destra.",
-    "fa": "دیواره سنگی در سمت راست کشیده شده است."
+    "fa": "دیواره سنگی در سمت راست کشیده شده است.",
+    "en": "The rock face is drawn on the right."
    },
    "fig": "per-caduta-massi-destra",
    "source": "original",
@@ -1483,9 +1669,11 @@
    "answer": false,
    "it": "Il segnale raffigurato preannuncia il pericolo di caduta di pietre da destra.",
    "fa": "تابلوی نشان‌داده‌شده خطر ریزش سنگ از سمت راست را خبر می‌دهد.",
+   "en": "The sign shown announces the danger of rocks falling from the right.",
    "why": {
     "it": "La parete rocciosa è a sinistra: i massi cadono da sinistra.",
-    "fa": "دیواره سنگی در سمت چپ است: سنگ‌ها از چپ می‌ریزند."
+    "fa": "دیواره سنگی در سمت چپ است: سنگ‌ها از چپ می‌ریزند.",
+    "en": "The rock face is on the left: rocks fall from the left."
    },
    "fig": "per-caduta-massi-sinistra",
    "source": "original",
@@ -1499,9 +1687,11 @@
    "answer": false,
    "it": "In presenza del segnale raffigurato il sorpasso è vietato.",
    "fa": "با این تابلو سبقت ممنوع است.",
+   "en": "With the sign shown overtaking is forbidden.",
    "why": {
     "it": "La caduta massi non comporta il divieto di sorpasso.",
-    "fa": "ریزش سنگ ممنوعیت سبقت به همراه ندارد."
+    "fa": "ریزش سنگ ممنوعیت سبقت به همراه ندارد.",
+    "en": "Falling rocks do not mean overtaking is forbidden."
    },
    "fig": "per-caduta-massi-sinistra",
    "source": "original",
@@ -1515,9 +1705,11 @@
    "answer": true,
    "it": "In presenza del segnale raffigurato è opportuno evitare soste lunghe.",
    "fa": "با این تابلو بهتر است از توقف طولانی پرهیز کرد.",
+   "en": "With the sign shown it is best to avoid long stops.",
    "why": {
     "it": "Le pietre possono cadere in qualsiasi momento.",
-    "fa": "سنگ‌ها ممکن است هر لحظه بریزند."
+    "fa": "سنگ‌ها ممکن است هر لحظه بریزند.",
+    "en": "Rocks can fall at any moment."
    },
    "fig": "per-caduta-massi-destra",
    "source": "original",
@@ -1531,9 +1723,11 @@
    "answer": false,
    "it": "Il segnale raffigurato vieta di circolare a più di 30 km/h.",
    "fa": "تابلوی نشان‌داده‌شده رانندگی با سرعت بیش از ۳۰ کیلومتر بر ساعت را ممنوع می‌کند.",
+   "en": "The sign shown forbids driving faster than 30 km/h.",
    "why": {
     "it": "Non impone un limite preciso: chiede di moderare la velocità.",
-    "fa": "محدودیت مشخصی نمی‌گذارد: می‌خواهد سرعت را کم کنید."
+    "fa": "محدودیت مشخصی نمی‌گذارد: می‌خواهد سرعت را کم کنید.",
+    "en": "It does not impose a specific limit: it asks you to moderate your speed."
    },
    "fig": "per-caduta-massi-destra",
    "source": "original",
@@ -1547,9 +1741,11 @@
    "answer": true,
    "it": "Il segnale raffigurato preannuncia un tratto di strada con probabile attraversamento di animali domestici.",
    "fa": "تابلوی نشان‌داده‌شده بخشی از جاده را خبر می‌دهد که احتمالاً حیوانات اهلی از آن عبور می‌کنند.",
+   "en": "The sign shown announces a stretch of road where domestic animals are likely to cross.",
    "why": {
     "it": "La mucca rappresenta gli animali domestici.",
-    "fa": "گاو نماینده حیوانات اهلی است."
+    "fa": "گاو نماینده حیوانات اهلی است.",
+    "en": "The cow stands for domestic animals."
    },
    "fig": "per-animali-domestici",
    "source": "original",
@@ -1563,9 +1759,11 @@
    "answer": false,
    "it": "In presenza del segnale raffigurato, se gli animali non si spostano, conviene suonare il clacson.",
    "fa": "با این تابلو، اگر حیوانات کنار نمی‌روند، بهتر است بوق زد.",
+   "en": "With the sign shown, if the animals do not move, it is best to sound the horn.",
    "why": {
     "it": "Il clacson li spaventa: bisogna rallentare o fermarsi.",
-    "fa": "بوق آن‌ها را می‌ترساند: باید آهسته کرد یا ایستاد."
+    "fa": "بوق آن‌ها را می‌ترساند: باید آهسته کرد یا ایستاد.",
+    "en": "The horn frightens them: you must slow down or stop."
    },
    "fig": "per-animali-domestici",
    "source": "original",
@@ -1579,9 +1777,11 @@
    "answer": true,
    "it": "In presenza del segnale raffigurato bisogna fermarsi se gli animali danno segni di spavento.",
    "fa": "با این تابلو اگر حیوانات نشانه ترس نشان دهند باید ایستاد.",
+   "en": "With the sign shown you must stop if the animals show signs of fear.",
    "why": {
     "it": "Un animale spaventato può muoversi all'improvviso.",
-    "fa": "حیوان ترسیده ممکن است ناگهان حرکت کند."
+    "fa": "حیوان ترسیده ممکن است ناگهان حرکت کند.",
+    "en": "A frightened animal may move suddenly."
    },
    "fig": "per-animali-domestici",
    "source": "original",
@@ -1595,9 +1795,11 @@
    "answer": true,
    "it": "Il segnale raffigurato preannuncia un probabile e improvviso attraversamento di animali selvatici.",
    "fa": "تابلوی نشان‌داده‌شده عبور احتمالی و ناگهانی حیوانات وحشی را خبر می‌دهد.",
+   "en": "The sign shown announces that wild animals may cross, possibly suddenly.",
    "why": {
     "it": "Il cervo rappresenta gli animali selvatici.",
-    "fa": "گوزن نماینده حیوانات وحشی است."
+    "fa": "گوزن نماینده حیوانات وحشی است.",
+    "en": "The deer stands for wild animals."
    },
    "fig": "per-animali-selvatici",
    "source": "original",
@@ -1611,9 +1813,11 @@
    "answer": false,
    "it": "Il segnale raffigurato preannuncia un recinto per animali selvatici in cui è vietato fermarsi.",
    "fa": "تابلوی نشان‌داده‌شده محوطه‌ای حصارکشی‌شده برای حیوانات وحشی را خبر می‌دهد که توقف در آن ممنوع است.",
+   "en": "The sign shown announces an enclosure for wild animals where stopping is forbidden.",
    "why": {
     "it": "Annuncia animali che possono attraversare la strada, non un recinto.",
-    "fa": "حیواناتی را خبر می‌دهد که ممکن است از جاده عبور کنند، نه یک محوطه حصارکشی‌شده."
+    "fa": "حیواناتی را خبر می‌دهد که ممکن است از جاده عبور کنند، نه یک محوطه حصارکشی‌شده.",
+    "en": "It announces animals that may cross the road, not an enclosure."
    },
    "fig": "per-animali-selvatici",
    "source": "original",
@@ -1627,9 +1831,11 @@
    "answer": true,
    "it": "In presenza del segnale raffigurato bisogna rallentare e, se gli animali attraversano, fermarsi.",
    "fa": "با این تابلو باید آهسته کرد و اگر حیوانات عبور می‌کنند، ایستاد.",
+   "en": "With the sign shown you must slow down and, if the animals cross, stop.",
    "why": {
     "it": "Gli animali selvatici sono imprevedibili.",
-    "fa": "حیوانات وحشی غیرقابل پیش‌بینی‌اند."
+    "fa": "حیوانات وحشی غیرقابل پیش‌بینی‌اند.",
+    "en": "Wild animals are unpredictable."
    },
    "fig": "per-animali-selvatici",
    "source": "original",
@@ -1643,9 +1849,11 @@
    "answer": true,
    "it": "Il segnale raffigurato preannuncia che la carreggiata a senso unico diventa a doppio senso di circolazione.",
    "fa": "تابلوی نشان‌داده‌شده خبر می‌دهد که سواره‌روی یک‌طرفه، دوطرفه می‌شود.",
+   "en": "The sign shown announces that the one-way carriageway becomes two-way.",
    "why": {
     "it": "Da quel punto arrivano veicoli anche di fronte.",
-    "fa": "از آنجا خودروها از روبه‌رو هم می‌آیند."
+    "fa": "از آنجا خودروها از روبه‌رو هم می‌آیند.",
+    "en": "From that point vehicles also come towards you."
    },
    "fig": "per-doppio-senso",
    "source": "original",
@@ -1659,9 +1867,11 @@
    "answer": false,
    "it": "Il segnale raffigurato preannuncia un senso unico alternato.",
    "fa": "تابلوی نشان‌داده‌شده یک‌طرفه نوبتی را خبر می‌دهد.",
+   "en": "The sign shown announces alternating one-way traffic.",
    "why": {
     "it": "Annuncia il doppio senso di circolazione, non il senso unico alternato.",
-    "fa": "جاده دوطرفه را خبر می‌دهد، نه یک‌طرفه نوبتی."
+    "fa": "جاده دوطرفه را خبر می‌دهد، نه یک‌طرفه نوبتی.",
+    "en": "It announces two-way traffic, not alternating one-way traffic."
    },
    "fig": "per-doppio-senso",
    "source": "original",
@@ -1675,9 +1885,11 @@
    "answer": false,
    "it": "Il segnale raffigurato impone di dare la precedenza ai veicoli che arrivano in senso contrario.",
    "fa": "تابلوی نشان‌داده‌شده حق تقدم دادن به وسایلی را که از جهت مقابل می‌آیند اجباری می‌کند.",
+   "en": "The sign shown requires you to give way to vehicles coming in the opposite direction.",
    "why": {
     "it": "Non regola la precedenza: avverte solo che arrivano veicoli di fronte.",
-    "fa": "حق تقدم را تعیین نمی‌کند: فقط هشدار می‌دهد که از روبه‌رو خودرو می‌آید."
+    "fa": "حق تقدم را تعیین نمی‌کند: فقط هشدار می‌دهد که از روبه‌رو خودرو می‌آید.",
+    "en": "It does not set right of way: it only warns that vehicles are coming towards you."
    },
    "fig": "per-doppio-senso",
    "source": "original",
@@ -1691,9 +1903,11 @@
    "answer": true,
    "it": "In presenza del segnale raffigurato il sorpasso, se consentito, va fatto con particolare prudenza.",
    "fa": "با این تابلو سبقت، اگر مجاز باشد، باید با احتیاط ویژه انجام شود.",
+   "en": "With the sign shown, overtaking, if allowed, must be done with particular care.",
    "why": {
     "it": "Possono arrivare veicoli di fronte.",
-    "fa": "ممکن است از روبه‌رو خودرو بیاید."
+    "fa": "ممکن است از روبه‌رو خودرو بیاید.",
+    "en": "Vehicles may come towards you."
    },
    "fig": "per-doppio-senso",
    "source": "original",
@@ -1707,9 +1921,11 @@
    "answer": true,
    "it": "Il segnale di doppio senso di circolazione a fondo giallo si usa in presenza di lavori in corso.",
    "fa": "تابلوی جاده دوطرفه با زمینه زرد هنگام کارهای در حال انجام به کار می‌رود.",
+   "en": "The two-way traffic sign with a yellow background is used when there are roadworks.",
    "why": {
     "it": "Il fondo giallo indica un segnale temporaneo di cantiere.",
-    "fa": "زمینه زرد یعنی تابلوی موقت کارگاه."
+    "fa": "زمینه زرد یعنی تابلوی موقت کارگاه.",
+    "en": "The yellow background shows a temporary roadworks sign."
    },
    "source": "original",
    "status": "active"
@@ -1722,9 +1938,11 @@
    "answer": true,
    "it": "Il segnale raffigurato preannuncia un incrocio regolato con circolazione rotatoria.",
    "fa": "تابلوی نشان‌داده‌شده تقاطعی را خبر می‌دهد که با میدان (حرکت دورانی) اداره می‌شود.",
+   "en": "The sign shown announces a junction controlled by a roundabout.",
    "why": {
     "it": "Le frecce in cerchio indicano la rotatoria.",
-    "fa": "پیکان‌های دایره‌ای یعنی میدان."
+    "fa": "پیکان‌های دایره‌ای یعنی میدان.",
+    "en": "The arrows in a circle show the roundabout."
    },
    "fig": "per-rotatoria",
    "source": "original",
@@ -1738,9 +1956,11 @@
    "answer": false,
    "it": "Il segnale raffigurato si trova solo sulle strade extraurbane.",
    "fa": "تابلوی نشان‌داده‌شده فقط در جاده‌های برون‌شهری است.",
+   "en": "The sign shown is found only on extra-urban roads.",
    "why": {
     "it": "La rotatoria può essere sia in città sia fuori città.",
-    "fa": "میدان هم در شهر و هم بیرون شهر می‌تواند باشد."
+    "fa": "میدان هم در شهر و هم بیرون شهر می‌تواند باشد.",
+    "en": "A roundabout can be in town or outside town."
    },
    "fig": "per-rotatoria",
    "source": "original",
@@ -1754,9 +1974,11 @@
    "answer": false,
    "it": "Le frecce del segnale raffigurato indicano che nella rotatoria si gira in senso orario.",
    "fa": "پیکان‌های تابلوی نشان‌داده‌شده نشان می‌دهند که در میدان در جهت عقربه‌های ساعت می‌چرخند.",
+   "en": "The arrows on the sign shown indicate that you go round the roundabout clockwise.",
    "why": {
     "it": "Si gira in senso antiorario, con il centro della rotatoria a sinistra.",
-    "fa": "خلاف عقربه‌های ساعت می‌چرخند و وسط میدان در سمت چپ است."
+    "fa": "خلاف عقربه‌های ساعت می‌چرخند و وسط میدان در سمت چپ است.",
+    "en": "You go round anticlockwise, with the centre of the roundabout on your left."
    },
    "fig": "per-rotatoria",
    "source": "original",
@@ -1770,9 +1992,11 @@
    "answer": true,
    "it": "Il segnale raffigurato preannuncia un semaforo con le luci disposte in verticale.",
    "fa": "تابلوی نشان‌داده‌شده چراغ راهنمایی‌ای را خبر می‌دهد که چراغ‌هایش عمودی چیده شده‌اند.",
+   "en": "The sign shown announces a traffic light with the lights arranged vertically.",
    "why": {
     "it": "Le luci sono una sopra l'altra.",
-    "fa": "چراغ‌ها زیر هم هستند."
+    "fa": "چراغ‌ها زیر هم هستند.",
+    "en": "The lights are one above the other."
    },
    "fig": "per-semaforo-verticale",
    "source": "original",
@@ -1786,9 +2010,11 @@
    "answer": true,
    "it": "In presenza del segnale raffigurato bisogna moderare la velocità per potersi fermare, se necessario.",
    "fa": "با این تابلو باید سرعت را کم کرد تا در صورت لزوم بتوان ایستاد.",
+   "en": "With the sign shown you must moderate your speed so you can stop if necessary.",
    "why": {
     "it": "Il semaforo potrebbe diventare giallo o rosso.",
-    "fa": "چراغ ممکن است زرد یا قرمز شود."
+    "fa": "چراغ ممکن است زرد یا قرمز شود.",
+    "en": "The light could turn yellow or red."
    },
    "fig": "per-semaforo-verticale",
    "source": "original",
@@ -1802,9 +2028,11 @@
    "answer": true,
    "it": "Il segnale raffigurato è obbligatorio sulle strade extraurbane prima di un semaforo.",
    "fa": "تابلوی نشان‌داده‌شده در جاده‌های برون‌شهری پیش از چراغ راهنمایی اجباری است.",
+   "en": "The sign shown is compulsory on extra-urban roads before a traffic light.",
    "why": {
     "it": "Fuori città un semaforo è meno atteso e va annunciato.",
-    "fa": "بیرون شهر چراغ راهنمایی کمتر انتظار می‌رود و باید از قبل اعلام شود."
+    "fa": "بیرون شهر چراغ راهنمایی کمتر انتظار می‌رود و باید از قبل اعلام شود.",
+    "en": "Outside town a traffic light is less expected and must be announced."
    },
    "fig": "per-semaforo-orizzontale",
    "source": "original",
@@ -1818,9 +2046,11 @@
    "answer": true,
    "it": "Nel segnale raffigurato il disco giallo può essere sostituito da una luce gialla lampeggiante.",
    "fa": "در تابلوی نشان‌داده‌شده، دایره زرد ممکن است با چراغ زرد چشمک‌زن جایگزین شود.",
+   "en": "On the sign shown the yellow disc can be replaced by a flashing yellow light.",
    "why": {
     "it": "La luce lampeggiante rende il segnale più visibile.",
-    "fa": "چراغ چشمک‌زن تابلو را بیشتر به چشم می‌آورد."
+    "fa": "چراغ چشمک‌زن تابلو را بیشتر به چشم می‌آورد.",
+    "en": "The flashing light makes the sign more visible."
    },
    "fig": "per-semaforo-orizzontale",
    "source": "original",
@@ -1834,9 +2064,11 @@
    "answer": false,
    "it": "Nel segnale raffigurato il disco rosso può essere sostituito da una luce rossa lampeggiante.",
    "fa": "در تابلوی نشان‌داده‌شده، دایره قرمز ممکن است با چراغ قرمز چشمک‌زن جایگزین شود.",
+   "en": "On the sign shown the red disc can be replaced by a flashing red light.",
    "why": {
     "it": "Solo il disco giallo può essere sostituito, da una luce gialla lampeggiante.",
-    "fa": "فقط دایره زرد می‌تواند جایگزین شود، آن هم با چراغ زرد چشمک‌زن."
+    "fa": "فقط دایره زرد می‌تواند جایگزین شود، آن هم با چراغ زرد چشمک‌زن.",
+    "en": "Only the yellow disc can be replaced, by a flashing yellow light."
    },
    "fig": "per-semaforo-verticale",
    "source": "original",
@@ -1850,9 +2082,11 @@
    "answer": false,
    "it": "Il segnale raffigurato può avere al centro una luce gialla fissa.",
    "fa": "تابلوی نشان‌داده‌شده ممکن است در وسط یک چراغ زرد ثابت داشته باشد.",
+   "en": "The sign shown can have a steady yellow light in the middle.",
    "why": {
     "it": "Al centro può esserci solo una luce gialla lampeggiante, mai fissa.",
-    "fa": "در وسط فقط چراغ زرد چشمک‌زن ممکن است باشد، هرگز ثابت."
+    "fa": "در وسط فقط چراغ زرد چشمک‌زن ممکن است باشد، هرگز ثابت.",
+    "en": "In the middle there can only be a flashing yellow light, never a steady one."
    },
    "fig": "per-semaforo-orizzontale",
    "source": "original",
@@ -1866,9 +2100,11 @@
    "answer": true,
    "it": "Il preavviso di semaforo a fondo giallo si trova prima di un cantiere stradale.",
    "fa": "پیش‌اخطار چراغ راهنمایی با زمینه زرد پیش از کارگاه جاده‌ای نصب می‌شود.",
+   "en": "The traffic light ahead sign with a yellow background is found before roadworks.",
    "why": {
     "it": "I cantieri hanno spesso un semaforo provvisorio.",
-    "fa": "کارگاه‌ها اغلب چراغ راهنمایی موقت دارند."
+    "fa": "کارگاه‌ها اغلب چراغ راهنمایی موقت دارند.",
+    "en": "Roadworks often have a temporary traffic light."
    },
    "source": "original",
    "status": "active"
@@ -1881,9 +2117,11 @@
    "answer": true,
    "it": "Il segnale raffigurato si trova vicino ad aeroporti e piste di decollo e atterraggio.",
    "fa": "تابلوی نشان‌داده‌شده نزدیک فرودگاه‌ها و باندهای برخاست و فرود است.",
+   "en": "The sign shown is found near airports and take-off and landing runways.",
    "why": {
     "it": "Annuncia aerei che volano a bassa quota.",
-    "fa": "هواپیماهایی را خبر می‌دهد که در ارتفاع پایین پرواز می‌کنند."
+    "fa": "هواپیماهایی را خبر می‌دهد که در ارتفاع پایین پرواز می‌کنند.",
+    "en": "It announces aircraft flying low."
    },
    "fig": "per-aeromobili",
    "source": "original",
@@ -1897,9 +2135,11 @@
    "answer": true,
    "it": "Il segnale raffigurato avverte della possibilità di un improvviso abbagliamento o di un forte rumore.",
    "fa": "تابلوی نشان‌داده‌شده درباره احتمال خیره شدن ناگهانی چشم یا صدای بلند هشدار می‌دهد.",
+   "en": "The sign shown warns of possible sudden dazzle or a loud noise.",
    "why": {
     "it": "Un aereo che passa basso può sorprendere chi guida.",
-    "fa": "هواپیمایی که پایین می‌گذرد ممکن است راننده را غافلگیر کند."
+    "fa": "هواپیمایی که پایین می‌گذرد ممکن است راننده را غافلگیر کند.",
+    "en": "A plane passing low can surprise drivers."
    },
    "fig": "per-aeromobili",
    "source": "original",
@@ -1913,9 +2153,11 @@
    "answer": false,
    "it": "Il segnale raffigurato vieta la sosta nei parcheggi degli aeroporti.",
    "fa": "تابلوی نشان‌داده‌شده پارک در پارکینگ‌های فرودگاه را ممنوع می‌کند.",
+   "en": "The sign shown forbids parking in airport car parks.",
    "why": {
     "it": "È un segnale di pericolo, non di divieto.",
-    "fa": "تابلوی خطر است، نه ممنوعیت."
+    "fa": "تابلوی خطر است، نه ممنوعیت.",
+    "en": "It is a danger sign, not a prohibition sign."
    },
    "fig": "per-aeromobili",
    "source": "original",
@@ -1929,9 +2171,11 @@
    "answer": true,
    "it": "Il segnale raffigurato preannuncia un tratto di strada con possibili forti raffiche di vento laterale.",
    "fa": "تابلوی نشان‌داده‌شده بخشی از جاده را با احتمال تندبادهای شدید از پهلو خبر می‌دهد.",
+   "en": "The sign shown announces a stretch of road with possible strong gusts of side wind.",
    "why": {
     "it": "La manica a vento indica il pericolo di vento.",
-    "fa": "بادنما خطر باد را نشان می‌دهد."
+    "fa": "بادنما خطر باد را نشان می‌دهد.",
+    "en": "The windsock shows the danger of wind."
    },
    "fig": "per-vento-laterale",
    "source": "original",
@@ -1945,9 +2189,11 @@
    "answer": false,
    "it": "Il pericolo indicato dal segnale raffigurato è maggiore all'entrata delle gallerie.",
    "fa": "خطری که تابلوی نشان‌داده‌شده نشان می‌دهد در ورودی تونل‌ها بیشتر است.",
+   "en": "The danger shown by the sign is greater at tunnel entrances.",
    "why": {
     "it": "È maggiore all'uscita: si passa all'improvviso dal riparo al vento.",
-    "fa": "در خروجی بیشتر است: ناگهان از جای بی‌باد وارد باد می‌شوید."
+    "fa": "در خروجی بیشتر است: ناگهان از جای بی‌باد وارد باد می‌شوید.",
+    "en": "It is greater at the exit: you suddenly go from shelter into the wind."
    },
    "fig": "per-vento-laterale",
    "source": "original",
@@ -1961,9 +2207,11 @@
    "answer": false,
    "it": "Il segnale raffigurato indica la direzione da cui proviene il vento.",
    "fa": "تابلوی نشان‌داده‌شده جهتی را که باد از آن می‌وزد نشان می‌دهد.",
+   "en": "The sign shown indicates the direction the wind is coming from.",
    "why": {
     "it": "La manica a vento disegnata non indica la direzione del vento.",
-    "fa": "بادنمای روی تابلو جهت باد را نشان نمی‌دهد."
+    "fa": "بادنمای روی تابلو جهت باد را نشان نمی‌دهد.",
+    "en": "The windsock drawn on it does not show the wind direction."
    },
    "fig": "per-vento-laterale",
    "source": "original",
@@ -1977,9 +2225,11 @@
    "answer": true,
    "it": "Il pericolo indicato dal segnale raffigurato è maggiore per i veicoli con ampia superficie laterale, soprattutto se viaggiano scarichi.",
    "fa": "خطری که تابلوی نشان‌داده‌شده نشان می‌دهد برای وسایل با بدنه بزرگ، به‌ویژه وقتی خالی‌اند، بیشتر است.",
+   "en": "The danger shown by the sign is greater for vehicles with large sides, especially when they are empty.",
    "why": {
     "it": "Il vento spinge su una superficie più grande e il veicolo vuoto è più leggero.",
-    "fa": "باد به سطح بزرگ‌تری فشار می‌آورد و وسیله خالی سبک‌تر است."
+    "fa": "باد به سطح بزرگ‌تری فشار می‌آورد و وسیله خالی سبک‌تر است.",
+    "en": "The wind pushes on a bigger surface and an empty vehicle is lighter."
    },
    "fig": "per-vento-laterale",
    "source": "original",
@@ -1993,9 +2243,11 @@
    "answer": true,
    "it": "Il segnale raffigurato è sempre integrato dal pannello ESTESA.",
    "fa": "تابلوی نشان‌داده‌شده همیشه همراه تابلوی ESTESA است.",
+   "en": "The sign shown always comes with the LENGTH panel.",
    "why": {
     "it": "Il pannello dice quanto è lungo il tratto a rischio di incendio.",
-    "fa": "این تابلو می‌گوید بخش در معرض آتش‌سوزی چقدر طول دارد."
+    "fa": "این تابلو می‌گوید بخش در معرض آتش‌سوزی چقدر طول دارد.",
+    "en": "The panel says how long the stretch at risk of fire is."
    },
    "fig": "per-pericolo-incendio",
    "source": "original",
@@ -2009,9 +2261,11 @@
    "answer": false,
    "it": "Il segnale raffigurato vieta il transito ai veicoli che trasportano materiali infiammabili.",
    "fa": "تابلوی نشان‌داده‌شده عبور وسایل حامل مواد آتش‌گیر را ممنوع می‌کند.",
+   "en": "The sign shown forbids vehicles carrying flammable materials.",
    "why": {
     "it": "Annuncia zone a rischio di incendio, non vieta il transito.",
-    "fa": "مناطق در معرض آتش‌سوزی را خبر می‌دهد و عبور را ممنوع نمی‌کند."
+    "fa": "مناطق در معرض آتش‌سوزی را خبر می‌دهد و عبور را ممنوع نمی‌کند.",
+    "en": "It announces areas at risk of fire; it does not forbid passage."
    },
    "fig": "per-pericolo-incendio",
    "source": "original",
@@ -2025,9 +2279,11 @@
    "answer": true,
    "it": "In presenza del segnale raffigurato è opportuno non fermarsi sulla sterpaglia con un veicolo che ha la marmitta catalitica.",
    "fa": "با این تابلو بهتر است با خودرویی که اگزوز کاتالیزوری دارد روی بوته‌های خشک توقف نکنید.",
+   "en": "With the sign shown it is best not to stop on dry brush with a vehicle that has a catalytic converter.",
    "why": {
     "it": "La marmitta catalitica diventa molto calda e può incendiare l'erba secca.",
-    "fa": "اگزوز کاتالیزوری بسیار داغ می‌شود و ممکن است علف خشک را آتش بزند."
+    "fa": "اگزوز کاتالیزوری بسیار داغ می‌شود و ممکن است علف خشک را آتش بزند.",
+    "en": "The catalytic converter gets very hot and can set dry grass on fire."
    },
    "fig": "per-pericolo-incendio",
    "source": "original",
@@ -2041,9 +2297,11 @@
    "answer": true,
    "it": "Il segnale raffigurato preannuncia un pericolo diverso da quelli indicati dagli altri segnali di pericolo.",
    "fa": "تابلوی نشان‌داده‌شده خطری غیر از آن‌هایی را خبر می‌دهد که تابلوهای خطر دیگر نشان می‌دهند.",
+   "en": "The sign shown announces a danger different from those shown by the other danger signs.",
    "why": {
     "it": "È il segnale «altri pericoli»: un pannello sotto spiega quale.",
-    "fa": "این تابلوی «خطرهای دیگر» است: تابلوی زیر آن توضیح می‌دهد کدام خطر."
+    "fa": "این تابلوی «خطرهای دیگر» است: تابلوی زیر آن توضیح می‌دهد کدام خطر.",
+    "en": "It is the \"other dangers\" sign: a panel below explains which one."
    },
    "fig": "per-altri-pericoli",
    "source": "original",
@@ -2057,9 +2315,11 @@
    "answer": false,
    "it": "Il segnale raffigurato non può mai essere usato senza pannello integrativo.",
    "fa": "تابلوی نشان‌داده‌شده هرگز بدون تابلوی تکمیلی به کار نمی‌رود.",
+   "en": "The sign shown can never be used without a supplementary panel.",
    "why": {
     "it": "In caso di emergenza può essere usato anche senza pannello.",
-    "fa": "در موقعیت اضطراری می‌تواند بدون تابلوی تکمیلی هم به کار رود."
+    "fa": "در موقعیت اضطراری می‌تواند بدون تابلوی تکمیلی هم به کار رود.",
+    "en": "In an emergency it can also be used without a panel."
    },
    "fig": "per-altri-pericoli",
    "source": "original",
@@ -2073,9 +2333,11 @@
    "answer": true,
    "it": "Sotto il segnale raffigurato un pannello può indicare, per esempio, «sgombraneve in azione».",
    "fa": "زیر تابلوی نشان‌داده‌شده ممکن است تابلویی تکمیلی مثلاً «برف‌روب در حال کار» را نشان دهد.",
+   "en": "Below the sign shown a panel may say, for example, \"snowploughs at work\".",
    "why": {
     "it": "Il pannello specifica il tipo di pericolo.",
-    "fa": "تابلوی تکمیلی نوع خطر را مشخص می‌کند."
+    "fa": "تابلوی تکمیلی نوع خطر را مشخص می‌کند.",
+    "en": "The panel states the type of danger."
    },
    "fig": "per-altri-pericoli",
    "source": "original",
