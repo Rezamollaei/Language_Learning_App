@@ -334,6 +334,11 @@
     { "id": "incrocio-a-t", "it": "incrocio a T", "alt": ["incroci a T"], "fa": "تقاطع T شکل", "en": "T-junction", "lesson": "s14-l05" },
     { "id": "insieme", "it": "insieme", "fa": "با هم", "en": "together", "lesson": "s14-l03" },
     { "id": "rientrare", "it": "rientrare", "alt": ["rientra", "rientro"], "fa": "برگشتن به خط راست", "en": "to move back in", "lesson": "s15-l01" },
-    { "id": "differenza-velocita", "it": "differenza di velocità", "fa": "اختلاف سرعت", "en": "speed difference", "lesson": "s15-l01" }
+    { "id": "differenza-velocita", "it": "differenza di velocità", "fa": "اختلاف سرعت", "en": "speed difference", "lesson": "s15-l01" },
+    { "id": "arresto", "it": "arresto", "fa": "توقف اجباری (به خاطر ترافیک)", "en": "halt (for traffic)", "lesson": "s16-l01" },
+    { "id": "disco-orario", "it": "disco orario", "fa": "دیسک زمان پارک", "en": "parking disc", "lesson": "s16-l03" },
+    { "id": "doppia-fila", "it": "doppia fila", "fa": "پارک دوبل", "en": "double parking", "lesson": "s16-l03" },
+    { "id": "triangolo", "it": "triangolo", "fa": "مثلث خطر", "en": "warning triangle", "lesson": "s16-l04" },
+    { "id": "giubbotto-alta-visibilita", "it": "giubbotto ad alta visibilità", "fa": "جلیقه شب‌رنگ", "en": "high-visibility vest", "lesson": "s16-l04" }
   ]
 }

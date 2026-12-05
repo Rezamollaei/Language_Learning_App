@@ -393,7 +393,12 @@
     "fa": "توقف کوتاه، پارک، ایست و حرکت",
     "en": "Stopping, parking, halting and moving off"
    },
-   "lessons": [],
+   "lessons": [
+    "s16-l01",
+    "s16-l02",
+    "s16-l03",
+    "s16-l04"
+   ],
    "test": {
     "questions": 20,
     "seconds": 900,

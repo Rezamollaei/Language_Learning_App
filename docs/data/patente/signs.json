@@ -2303,6 +2303,83 @@
       "meaning": { "it": "Lo spazio per sorpassare cresce quando la differenza di velocità tra i due veicoli è piccola e quando il veicolo da superare è lungo.", "fa": "فضای لازم برای سبقت وقتی بیشتر می‌شود که اختلاف سرعت دو وسیله کم باشد و وسیله جلویی بلند باشد.", "en": "The space needed to overtake grows when the speed difference between the two vehicles is small and when the vehicle to pass is long." },
       "applies": { "it": "Nello stesso tempo anche chi arriva di fronte percorre strada: si deve tenere conto di entrambi.", "fa": "در همان زمان کسی که از روبه‌رو می‌آید هم مسافت طی می‌کند: باید هر دو را در نظر گرفت.", "en": "In the same time oncoming traffic also covers ground: both must be taken into account." },
       "alt": { "it": "Due barre a confronto: con piccola differenza di velocità la barra dello spazio è lunga, con grande differenza è corta. Sotto, un camion lungo e un'auto.", "fa": "دو نوار برای مقایسه: با اختلاف سرعت کم نوار فضا بلند است و با اختلاف زیاد کوتاه. پایین، یک کامیون بلند و یک خودرو.", "en": "Two bars compared: with a small speed difference the space bar is long, with a large difference it is short. Below, a long truck and a car." }
+    },
+    {
+      "id": "fig-arresto-fermata-sosta", "img": "img/patente/fig-arresto-fermata-sosta.svg", "category": "figura", "season": 16,
+      "name": { "it": "Arresto, fermata e sosta", "fa": "توقف اجباری، ایست کوتاه و پارک", "en": "Halt, stop and parking" },
+      "meaning": { "it": "Arresto: ci si ferma per esigenze del traffico. Fermata: breve sosta con il conducente presente. Sosta: il veicolo resta fermo a lungo e il conducente può allontanarsi.", "fa": "توقف اجباری (arresto): به خاطر ترافیک می‌ایستید. ایست کوتاه (fermata): توقف کوتاه با حضور راننده. پارک (sosta): وسیله مدت طولانی می‌ماند و راننده می‌تواند دور شود.", "en": "Halt (arresto): you stop because of traffic. Stop (fermata): a brief stop with the driver present. Parking (sosta): the vehicle stays a long time and the driver may walk away." },
+      "applies": { "it": "Nei quiz conta la differenza tra le tre situazioni.", "fa": "در پرسش‌ها تفاوت این سه حالت مهم است.", "en": "In the quiz the difference between the three matters." },
+      "alt": { "it": "Tre auto in una via: la prima è ferma al semaforo rosso, la seconda è accostata con una persona che scende, la terza è parcheggiata con un orologio e senza conducente.", "fa": "سه خودرو در یک خیابان: اولی پشت چراغ قرمز ایستاده، دومی کنار کشیده و کسی پیاده می‌شود، سومی پارک شده با یک ساعت و بدون راننده.", "en": "Three cars in a street: the first is waiting at a red light, the second has pulled over with a person getting out, the third is parked with a clock and no driver." }
+    },
+    {
+      "id": "fig-sosta-incrocio", "img": "img/patente/fig-sosta-incrocio.svg", "category": "figura", "season": 16,
+      "name": { "it": "Niente sosta vicino agli incroci", "fa": "پارک ممنوع نزدیک تقاطع", "en": "No parking near junctions" },
+      "meaning": { "it": "Non si sosta nell'incrocio né a meno di 5 metri da esso: le auto ferme nasconderebbero chi arriva.", "fa": "در تقاطع و کمتر از ۵ متری آن پارک نمی‌کنید: خودروهای پارک‌شده دید را می‌گیرند.", "en": "Do not park in the junction or within 5 metres of it: parked cars would hide approaching traffic." },
+      "applies": { "it": "La distanza si misura dal prolungamento del bordo della strada laterale.", "fa": "فاصله از امتداد لبه خیابان فرعی اندازه گرفته می‌شود.", "en": "The distance is measured from the extension of the side road's edge." },
+      "alt": { "it": "Incrocio visto dall'alto: un'auto parcheggiata vicinissima all'angolo è barrata; un'auto più indietro, oltre la quota 5 m, ha una spunta verde.", "fa": "تقاطع از بالا: خودرویی که خیلی نزدیک گوشه پارک شده خط خورده؛ خودرویی عقب‌تر، بعد از اندازه ۵ متر، تیک سبز دارد.", "en": "Junction seen from above: a car parked right at the corner is crossed out; a car further back, beyond the 5 m mark, has a green tick." }
+    },
+    {
+      "id": "fig-sosta-vietata-casi", "img": "img/patente/fig-sosta-vietata-casi.svg", "category": "figura", "season": 16,
+      "name": { "it": "Dove non si sosta", "fa": "جاهایی که پارک ممنوع است", "en": "Where you must not park" },
+      "meaning": { "it": "È vietata la sosta in doppia fila, davanti ai passi carrabili, sulle strisce pedonali, sui marciapiedi e sulle piste ciclabili.", "fa": "پارک دوبل، جلوی ورودی پارکینگ، روی خط عابر، روی پیاده‌رو و روی مسیر دوچرخه ممنوع است.", "en": "Parking is forbidden in double file, in front of driveways, on zebra crossings, on pavements and on cycle lanes." },
+      "applies": { "it": "In molti di questi posti è vietata anche la fermata.", "fa": "در بسیاری از این جاها ایست کوتاه هم ممنوع است.", "en": "In many of these places stopping is also forbidden." },
+      "alt": { "it": "Via vista dall'alto: un'auto in doppia fila accanto a un'auto parcheggiata, un'auto davanti a un cancello e un'auto sulle strisce pedonali, tutte con una X rossa.", "fa": "خیابان از بالا: خودرویی دوبل کنار خودروی پارک‌شده، خودرویی جلوی یک در ورودی و خودرویی روی خط عابر، همه با ضربدر قرمز.", "en": "Street seen from above: a car double-parked beside a parked car, a car in front of a gate and a car on a zebra crossing, all with a red X." }
+    },
+    {
+      "id": "fig-sosta-bus", "img": "img/patente/fig-sosta-bus.svg", "category": "figura", "season": 16,
+      "name": { "it": "Sosta vicino alla fermata del bus", "fa": "پارک نزدیک ایستگاه اتوبوس", "en": "Parking near a bus stop" },
+      "meaning": { "it": "Non si sosta sulla fermata dell'autobus; senza segnaletica che dica altro, il divieto vale anche 15 metri prima e dopo.", "fa": "در ایستگاه اتوبوس پارک نمی‌کنید؛ اگر علامتی خلافش نگوید، ممنوعیت تا ۱۵ متر قبل و بعد آن هم هست.", "en": "Do not park at a bus stop; unless markings say otherwise, the ban also covers 15 metres before and after." },
+      "applies": { "it": "Il bus deve poter accostare al marciapiede.", "fa": "اتوبوس باید بتواند کنار پیاده‌رو بایستد.", "en": "The bus must be able to pull up to the kerb." },
+      "alt": { "it": "Via vista dall'alto con una zona gialla a zig-zag per il bus; quote di 15 m prima e dopo; un'auto parcheggiata dentro la zona è barrata.", "fa": "خیابان از بالا با محدوده زیگزاگ زرد برای اتوبوس؛ اندازه ۱۵ متر قبل و بعد؛ خودرویی که داخل محدوده پارک شده خط خورده.", "en": "Street seen from above with a yellow zig-zag bus zone; 15 m marks before and after; a car parked inside the zone is crossed out." }
+    },
+    {
+      "id": "fig-sosta-senso-unico", "img": "img/patente/fig-sosta-senso-unico.svg", "category": "figura", "season": 16,
+      "name": { "it": "Sosta nelle vie a senso unico", "fa": "پارک در خیابان یک‌طرفه", "en": "Parking in one-way streets" },
+      "meaning": { "it": "Di regola si sosta sul lato destro, parallelo al bordo. Nelle vie a senso unico si può sostare anche a sinistra, se restano almeno 3 metri liberi per il traffico.", "fa": "معمولاً در سمت راست و موازی لبه پارک می‌کنید. در خیابان یک‌طرفه می‌توان در چپ هم پارک کرد، اگر دست‌کم ۳ متر برای عبور بماند.", "en": "As a rule you park on the right, parallel to the edge. In one-way streets you may also park on the left if at least 3 metres remain free for traffic." },
+      "applies": { "it": "Si parcheggia nel senso di marcia.", "fa": "در جهت حرکت پارک می‌کنید.", "en": "Park facing the direction of travel." },
+      "alt": { "it": "Via a senso unico vista dall'alto con frecce verso l'alto; auto parcheggiate sui due lati; al centro una quota di almeno 3 m.", "fa": "خیابان یک‌طرفه از بالا با فلش‌های رو به بالا؛ خودروهای پارک‌شده در دو طرف؛ وسط اندازه دست‌کم ۳ متر.", "en": "One-way street seen from above with arrows pointing up; cars parked on both sides; in the middle a dimension of at least 3 m." }
+    },
+    {
+      "id": "fig-strisce-parcheggio", "img": "img/patente/fig-strisce-parcheggio.svg", "category": "figura", "season": 16,
+      "name": { "it": "Colori delle strisce di parcheggio", "fa": "رنگ خط‌های پارکینگ", "en": "Parking bay colours" },
+      "meaning": { "it": "Strisce bianche: sosta libera. Strisce blu: sosta a pagamento. Strisce gialle: posti riservati, per esempio a persone con disabilità o a mezzi autorizzati.", "fa": "خط سفید: پارک رایگان. خط آبی: پارک پولی. خط زرد: جاهای ویژه، مثلاً برای افراد دارای معلولیت یا وسایل مجاز.", "en": "White lines: free parking. Blue lines: paid parking. Yellow lines: reserved spaces, for example for people with disabilities or authorised vehicles." },
+      "applies": { "it": "Il segnale di parcheggio può indicare limiti di orario o di durata.", "fa": "تابلوی پارکینگ می‌تواند محدودیت ساعت یا مدت را نشان دهد.", "en": "The parking sign may show time or duration limits." },
+      "alt": { "it": "Tre stalli di parcheggio affiancati: uno bianco, uno blu con il simbolo dell'euro, uno giallo.", "fa": "سه جای پارک کنار هم: یکی سفید، یکی آبی با نماد یورو، یکی زرد.", "en": "Three parking bays side by side: one white, one blue with a euro symbol, one yellow." }
+    },
+    {
+      "id": "fig-disco-orario", "img": "img/patente/fig-disco-orario.svg", "category": "figura", "season": 16,
+      "name": { "it": "Disco orario", "fa": "دیسک زمان پارک", "en": "Parking disc" },
+      "meaning": { "it": "Dove il segnale lo richiede, si espone il disco orario indicando l'ora di arrivo; la sosta è consentita per il tempo indicato sul segnale.", "fa": "جایی که تابلو بخواهد، دیسک زمان را با ساعت رسیدن پشت شیشه می‌گذارید؛ پارک برای مدتی که تابلو نشان می‌دهد مجاز است.", "en": "Where the sign requires it, display the parking disc showing your arrival time; parking is allowed for the time shown on the sign." },
+      "applies": { "it": "Il disco va messo bene in vista dietro il parabrezza.", "fa": "دیسک باید پشت شیشه جلو به‌خوبی دیده شود.", "en": "The disc must be clearly visible behind the windscreen." },
+      "alt": { "it": "Un disco blu con una finestra che mostra l'ora 10:30 e la scritta ora di arrivo.", "fa": "یک دیسک آبی با پنجره‌ای که ساعت ۱۰:۳۰ و عبارت ساعت رسیدن را نشان می‌دهد.", "en": "A blue disc with a window showing the time 10:30 and the words arrival time." }
+    },
+    {
+      "id": "fig-portiera", "img": "img/patente/fig-portiera.svg", "category": "figura", "season": 16,
+      "name": { "it": "Aprire la portiera", "fa": "باز کردن در خودرو", "en": "Opening the door" },
+      "meaning": { "it": "Prima di aprire la portiera si controlla nello specchietto e voltandosi che non arrivi nessuno, specialmente biciclette e moto.", "fa": "پیش از باز کردن در، با آینه و برگشتن مطمئن می‌شوید کسی نمی‌آید، به‌ویژه دوچرخه و موتور.", "en": "Before opening the door check in the mirror and by turning round that nobody is coming, especially bicycles and motorbikes." },
+      "applies": { "it": "Si scende dal lato del marciapiede quando è possibile.", "fa": "در صورت امکان از سمت پیاده‌رو پیاده می‌شوید.", "en": "Get out on the pavement side when possible." },
+      "alt": { "it": "Auto parcheggiata vista dall'alto con la portiera sinistra aperta; un ciclista sta arrivando da dietro; un punto esclamativo segnala il pericolo.", "fa": "خودروی پارک‌شده از بالا با در چپ باز؛ دوچرخه‌سواری از پشت می‌آید؛ علامت تعجب خطر را نشان می‌دهد.", "en": "Parked car seen from above with the left door open; a cyclist is coming from behind; an exclamation mark shows the danger." }
+    },
+    {
+      "id": "fig-sosta-emergenza", "img": "img/patente/fig-sosta-emergenza.svg", "category": "figura", "season": 16,
+      "name": { "it": "Sosta di emergenza", "fa": "توقف اضطراری", "en": "Emergency stop" },
+      "meaning": { "it": "In caso di guasto si porta il veicolo fuori dalla carreggiata se possibile, si accendono le luci di emergenza e si mette il triangolo. Fuori dai centri abitati va messo ad almeno 50 metri e deve essere visibile da almeno 100 metri.", "fa": "در صورت خرابی، اگر ممکن است وسیله را از سواره‌رو بیرون می‌برید، چراغ‌های اضطراری را روشن می‌کنید و مثلث می‌گذارید. بیرون از شهر دست‌کم ۵۰ متر عقب‌تر و قابل دیدن از دست‌کم ۱۰۰ متر.", "en": "If you break down, move the vehicle off the carriageway if possible, switch on the hazard lights and place the warning triangle. Outside built-up areas put it at least 50 metres behind, visible from at least 100 metres." },
+      "applies": { "it": "Fuori dai centri abitati, quando si scende di notte o con scarsa visibilità, si indossa il giubbotto ad alta visibilità.", "fa": "بیرون از شهر، اگر شب یا در دید کم پیاده شوید، جلیقه شب‌رنگ می‌پوشید.", "en": "Outside built-up areas, if you get out at night or in poor visibility, wear the high-visibility vest." },
+      "alt": { "it": "Strada extraurbana vista dall'alto: un'auto ferma sul margine con le quattro frecce accese; più indietro un triangolo rosso con la quota 50 m; una persona con giubbotto giallo dietro il guardrail.", "fa": "جاده برون‌شهری از بالا: خودرویی کنار جاده با چهار راهنما روشن؛ عقب‌تر یک مثلث قرمز با اندازه ۵۰ متر؛ شخصی با جلیقه زرد پشت گاردریل.", "en": "Rural road seen from above: a car stopped at the edge with all four indicators on; further back a red triangle with a 50 m mark; a person in a yellow vest behind the guardrail." }
+    },
+    {
+      "id": "fig-ruote-discesa", "img": "img/patente/fig-ruote-discesa.svg", "category": "figura", "season": 16,
+      "name": { "it": "Parcheggiare in discesa", "fa": "پارک در سرازیری", "en": "Parking downhill" },
+      "meaning": { "it": "Quando si lascia il veicolo si tira il freno di stazionamento e si inserisce una marcia. In discesa si girano le ruote verso il marciapiede.", "fa": "وقتی وسیله را ترک می‌کنید ترمز دستی را می‌کشید و دنده می‌گذارید. در سرازیری چرخ‌ها را به سمت جدول می‌چرخانید.", "en": "When leaving the vehicle apply the parking brake and engage a gear. Downhill, turn the wheels towards the kerb." },
+      "applies": { "it": "Se il freno cede, il marciapiede ferma l'auto.", "fa": "اگر ترمز رها شود، جدول خودرو را نگه می‌دارد.", "en": "If the brake fails, the kerb stops the car." },
+      "alt": { "it": "Profilo di una strada in discesa con un'auto parcheggiata; un dettaglio dall'alto mostra le ruote anteriori girate verso il marciapiede.", "fa": "نیم‌رخ جاده سرازیر با خودروی پارک‌شده؛ نمای کوچک از بالا چرخ‌های جلو را رو به جدول نشان می‌دهد.", "en": "Side view of a downhill road with a parked car; a small top view shows the front wheels turned towards the kerb." }
+    },
+    {
+      "id": "fig-partenza-margine", "img": "img/patente/fig-partenza-margine.svg", "category": "figura", "season": 16,
+      "name": { "it": "Partire dal margine della strada", "fa": "حرکت از کنار جاده", "en": "Pulling away from the kerb" },
+      "meaning": { "it": "Per partire dal margine si guarda nello specchietto e si gira la testa per l'angolo cieco, si accende l'indicatore di direzione e si dà la precedenza a chi arriva.", "fa": "برای حرکت از کنار جاده در آینه نگاه می‌کنید و سر را برای نقطه کور می‌چرخانید، راهنما می‌زنید و به کسی که می‌آید حق تقدم می‌دهید.", "en": "To pull away from the kerb, check the mirror and turn your head for the blind spot, switch on the indicator and give way to approaching traffic." },
+      "applies": { "it": "Si parte gradualmente, senza costringere gli altri a frenare.", "fa": "به‌تدریج حرکت می‌کنید، بدون آنکه دیگران مجبور به ترمز شوند.", "en": "Move off gradually, without forcing others to brake." },
+      "alt": { "it": "Auto parcheggiata con l'indicatore sinistro acceso; un'area grigia mostra l'angolo cieco dove si trova una moto in arrivo.", "fa": "خودروی پارک‌شده با راهنمای چپ روشن؛ ناحیه‌ای خاکستری نقطه کور را نشان می‌دهد که موتوری در آن نزدیک می‌شود.", "en": "Parked car with the left indicator on; a grey area shows the blind spot where an approaching motorbike is." }
     }
   ]
 }
