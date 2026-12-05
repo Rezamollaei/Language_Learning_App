@@ -1582,6 +1582,181 @@
       "meaning": { "it": "Indica un posto della polizia stradale.", "fa": "یک پاسگاه پلیس راه را نشان می‌دهد.", "en": "It shows a traffic police station." },
       "applies": { "it": "Segnale di servizio.", "fa": "تابلوی خدمات.", "en": "Service sign." },
       "alt": { "it": "Pannello blu con riquadro bianco che contiene la scritta POLIZIA.", "fa": "تابلوی آبی با کادر سفید که نوشته POLIZIA در آن است.", "en": "Blue panel with a white square containing the word POLIZIA." }
+    },
+    {
+      "id": "pi-distanza", "img": "img/patente/pi-distanza.svg", "category": "pannello integrativo", "season": 9,
+      "name": { "it": "Pannello di distanza", "fa": "صفحه فاصله", "en": "Distance panel" },
+      "meaning": { "it": "Indica a quale distanza si trova il punto o il pericolo annunciato dal segnale.", "fa": "فاصله تا نقطه یا خطری را که تابلو اعلام می‌کند نشان می‌دهد.", "en": "It shows how far away the point or danger announced by the sign is." },
+      "applies": { "it": "Si usa con i segnali di pericolo, di prescrizione e di indicazione.", "fa": "با تابلوهای خطر، دستوری و راهنما به کار می‌رود.", "en": "It is used with danger, regulatory and information signs." },
+      "alt": { "it": "Pannello bianco con la scritta 150 m.", "fa": "صفحه سفید با نوشته ۱۵۰ متر.", "en": "White panel reading 150 m." }
+    },
+    {
+      "id": "pi-estesa", "img": "img/patente/pi-estesa.svg", "category": "pannello integrativo", "season": 9,
+      "name": { "it": "Pannello di estesa", "fa": "صفحه طول محدوده", "en": "Length panel" },
+      "meaning": { "it": "Indica per quanti metri o chilometri vale il segnale, a partire da dove si trova.", "fa": "نشان می‌دهد تابلو از محل خودش تا چند متر یا کیلومتر معتبر است.", "en": "It shows for how many metres or kilometres the sign applies, from where it stands." },
+      "applies": { "it": "Si riconosce dalla freccia verticale a due punte.", "fa": "از فلش عمودی دوسر شناخته می‌شود.", "en": "It is recognised by the vertical double-headed arrow." },
+      "alt": { "it": "Pannello bianco con una freccia verticale a due punte e la scritta 2 km.", "fa": "صفحه سفید با یک فلش عمودی دوسر و نوشته ۲ کیلومتر.", "en": "White panel with a vertical double-headed arrow and the words 2 km." }
+    },
+    {
+      "id": "pi-tutti-giorni", "img": "img/patente/pi-tutti-giorni.svg", "category": "pannello integrativo", "season": 9,
+      "name": { "it": "Fascia oraria di tutti i giorni", "fa": "بازه ساعتی همه روزها", "en": "Time band every day" },
+      "meaning": { "it": "Il segnale vale ogni giorno, solo nelle ore indicate.", "fa": "تابلو هر روز، فقط در ساعت‌های نوشته‌شده معتبر است.", "en": "The sign applies every day, only during the hours shown." },
+      "applies": { "it": "Fuori da quelle ore il segnale non vale.", "fa": "بیرون از آن ساعت‌ها تابلو معتبر نیست.", "en": "Outside those hours the sign does not apply." },
+      "alt": { "it": "Pannello bianco con la scritta 8 - 20.", "fa": "صفحه سفید با نوشته ۸ تا ۲۰.", "en": "White panel reading 8 - 20." }
+    },
+    {
+      "id": "pi-festivi", "img": "img/patente/pi-festivi.svg", "category": "pannello integrativo", "season": 9,
+      "name": { "it": "Fascia oraria dei giorni festivi", "fa": "بازه ساعتی روزهای تعطیل", "en": "Time band on public holidays" },
+      "meaning": { "it": "Il segnale vale solo nei giorni festivi, nelle ore indicate.", "fa": "تابلو فقط در روزهای تعطیل، در ساعت‌های نوشته‌شده معتبر است.", "en": "The sign applies only on Sundays and public holidays, during the hours shown." },
+      "applies": { "it": "Il simbolo dei festivi è una croce.", "fa": "نماد روزهای تعطیل یک صلیب است.", "en": "The holiday symbol is a cross." },
+      "alt": { "it": "Pannello bianco con una croce nera a sinistra e la scritta 8 - 20.", "fa": "صفحه سفید با یک صلیب سیاه در چپ و نوشته ۸ تا ۲۰.", "en": "White panel with a black cross on the left and the words 8 - 20." }
+    },
+    {
+      "id": "pi-lavorativi", "img": "img/patente/pi-lavorativi.svg", "category": "pannello integrativo", "season": 9,
+      "name": { "it": "Fascia oraria dei giorni lavorativi", "fa": "بازه ساعتی روزهای کاری", "en": "Time band on working days" },
+      "meaning": { "it": "Il segnale vale solo nei giorni lavorativi, nelle ore indicate.", "fa": "تابلو فقط در روزهای کاری، در ساعت‌های نوشته‌شده معتبر است.", "en": "The sign applies only on working days, during the hours shown." },
+      "applies": { "it": "Il simbolo dei giorni lavorativi sono due martelli incrociati.", "fa": "نماد روزهای کاری دو چکش ضربدری است.", "en": "The working-day symbol is two crossed hammers." },
+      "alt": { "it": "Pannello bianco con due martelli incrociati a sinistra e la scritta 8 - 20.", "fa": "صفحه سفید با دو چکش ضربدری در چپ و نوشته ۸ تا ۲۰.", "en": "White panel with two crossed hammers on the left and the words 8 - 20." }
+    },
+    {
+      "id": "pi-limitazione", "img": "img/patente/pi-limitazione.svg", "category": "pannello integrativo", "season": 9,
+      "name": { "it": "Pannello di limitazione", "fa": "صفحه محدودسازی", "en": "Limitation panel" },
+      "meaning": { "it": "Il segnale vale solo per la categoria di veicoli raffigurata.", "fa": "تابلو فقط برای دسته وسایلی که تصویرش هست معتبر است.", "en": "The sign applies only to the category of vehicle shown." },
+      "applies": { "it": "Per esempio un divieto di sosta con questo pannello vale solo per gli autocarri.", "fa": "مثلاً تابلوی پارک ممنوع با این صفحه فقط برای کامیون‌ها معتبر است.", "en": "For example a no-parking sign with this panel applies only to lorries." },
+      "alt": { "it": "Pannello bianco con il simbolo nero di un autocarro.", "fa": "صفحه سفید با نماد سیاه یک کامیون.", "en": "White panel with a black lorry symbol." }
+    },
+    {
+      "id": "pi-eccezione", "img": "img/patente/pi-eccezione.svg", "category": "pannello integrativo", "season": 9,
+      "name": { "it": "Pannello di eccezione", "fa": "صفحه استثنا", "en": "Exception panel" },
+      "meaning": { "it": "Il segnale vale per tutti tranne la categoria raffigurata dopo la parola eccetto.", "fa": "تابلو برای همه معتبر است جز دسته‌ای که بعد از کلمه eccetto تصویرش هست.", "en": "The sign applies to everyone except the category shown after the word eccetto." },
+      "applies": { "it": "Per esempio un divieto di transito eccetto autobus: gli autobus possono passare.", "fa": "مثلاً ورود ممنوع به جز اتوبوس: اتوبوس‌ها می‌توانند عبور کنند.", "en": "For example no entry except buses: buses may go through." },
+      "alt": { "it": "Pannello bianco con la parola ECCETTO e il simbolo di un autobus.", "fa": "صفحه سفید با کلمه ECCETTO و نماد یک اتوبوس.", "en": "White panel with the word ECCETTO and a bus symbol." }
+    },
+    {
+      "id": "pi-inizio", "img": "img/patente/pi-inizio.svg", "category": "pannello integrativo", "season": 9,
+      "name": { "it": "Pannello di inizio", "fa": "صفحه شروع", "en": "Start panel" },
+      "meaning": { "it": "Indica il punto dove inizia a valere il segnale, per esempio un divieto di sosta.", "fa": "محلی را نشان می‌دهد که تابلو، مثلاً پارک ممنوع، از آن‌جا معتبر می‌شود.", "en": "It shows the point where the sign starts to apply, for example a no-parking zone." },
+      "applies": { "it": "Il segnale è posto parallelo alla strada; la freccia indica il tratto in cui vale.", "fa": "تابلو موازی با خیابان نصب می‌شود؛ فلش بخشی را که معتبر است نشان می‌دهد.", "en": "The sign stands parallel to the road; the arrow shows the stretch where it applies." },
+      "alt": { "it": "Pannello bianco con una barra verticale a sinistra e una freccia che parte da essa verso destra.", "fa": "صفحه سفید با یک خط عمودی در چپ و فلشی که از آن به راست می‌رود.", "en": "White panel with a vertical bar on the left and an arrow leaving it to the right." }
+    },
+    {
+      "id": "pi-continuazione", "img": "img/patente/pi-continuazione.svg", "category": "pannello integrativo", "season": 9,
+      "name": { "it": "Pannello di continuazione", "fa": "صفحه ادامه", "en": "Continuation panel" },
+      "meaning": { "it": "Ricorda che il segnale continua a valere prima e dopo questo punto.", "fa": "یادآوری می‌کند که تابلو قبل و بعد از این نقطه هم معتبر است.", "en": "It reminds you that the sign keeps applying before and after this point." },
+      "applies": { "it": "Si riconosce dalla freccia orizzontale a due punte.", "fa": "از فلش افقی دوسر شناخته می‌شود.", "en": "It is recognised by the horizontal double-headed arrow." },
+      "alt": { "it": "Pannello bianco con una freccia orizzontale a due punte.", "fa": "صفحه سفید با یک فلش افقی دوسر.", "en": "White panel with a horizontal double-headed arrow." }
+    },
+    {
+      "id": "pi-fine", "img": "img/patente/pi-fine.svg", "category": "pannello integrativo", "season": 9,
+      "name": { "it": "Pannello di fine", "fa": "صفحه پایان", "en": "End panel" },
+      "meaning": { "it": "Indica il punto dove il segnale smette di valere.", "fa": "محلی را نشان می‌دهد که تابلو دیگر معتبر نیست.", "en": "It shows the point where the sign stops applying." },
+      "applies": { "it": "La freccia è rivolta verso il tratto già percorso, dove il segnale valeva.", "fa": "فلش به سمت بخشی است که طی شده و تابلو در آن معتبر بود.", "en": "The arrow points back to the stretch where the sign applied." },
+      "alt": { "it": "Pannello bianco con una freccia verso sinistra che termina contro una barra verticale a destra.", "fa": "صفحه سفید با فلشی به چپ که از یک خط عمودی در راست شروع می‌شود.", "en": "White panel with an arrow pointing left that starts from a vertical bar on the right." }
+    },
+    {
+      "id": "pi-corsia", "img": "img/patente/pi-corsia.svg", "category": "pannello integrativo", "season": 9,
+      "name": { "it": "Pannello di corsia", "fa": "صفحه خط", "en": "Lane panel" },
+      "meaning": { "it": "Il segnale vale solo per la corsia indicata dalla freccia.", "fa": "تابلو فقط برای خطی که فلش نشان می‌دهد معتبر است.", "en": "The sign applies only to the lane shown by the arrow." },
+      "applies": { "it": "Le altre corsie non sono interessate.", "fa": "خط‌های دیگر شامل نمی‌شوند.", "en": "The other lanes are not affected." },
+      "alt": { "it": "Pannello bianco con tre corsie disegnate e una freccia verso il basso sopra la corsia di destra.", "fa": "صفحه سفید با سه خط رسم‌شده و یک فلش رو به پایین بالای خط سمت راست.", "en": "White panel with three lanes drawn and a downward arrow over the right lane." }
+    },
+    {
+      "id": "pi-rifacimento", "img": "img/patente/pi-rifacimento.svg", "category": "pannello integrativo", "season": 9,
+      "name": { "it": "Segni orizzontali in rifacimento", "fa": "خط‌کشی در حال بازسازی", "en": "Road markings being renewed" },
+      "meaning": { "it": "Le strisce sulla strada sono in rifacimento: possono mancare o essere incomplete.", "fa": "خط‌کشی جاده در حال بازسازی است: ممکن است نباشد یا ناقص باشد.", "en": "The road markings are being renewed: they may be missing or incomplete." },
+      "applies": { "it": "Si usa sotto il segnale di altri pericoli; bisogna procedere con prudenza.", "fa": "زیر تابلوی خطرهای دیگر به کار می‌رود؛ باید با احتیاط حرکت کرد.", "en": "It is used under the other dangers sign; drive carefully." },
+      "alt": { "it": "Pannello bianco con una strada in prospettiva con strisce interrotte e un rullo per verniciare.", "fa": "صفحه سفید با جاده‌ای در پرسپکتیو با خط‌های ناقص و یک غلتک رنگ.", "en": "White panel with a road in perspective with broken-off lines and a paint roller." }
+    },
+    {
+      "id": "pi-incidente", "img": "img/patente/pi-incidente.svg", "category": "pannello integrativo", "season": 9,
+      "name": { "it": "Incidente", "fa": "تصادف", "en": "Accident" },
+      "meaning": { "it": "Più avanti c'è stato un incidente: bisogna rallentare ed essere pronti a fermarsi.", "fa": "جلوتر تصادفی رخ داده است: باید سرعت را کم کرد و آماده توقف بود.", "en": "There has been an accident ahead: slow down and be ready to stop." },
+      "applies": { "it": "Si usa sotto il segnale di altri pericoli.", "fa": "زیر تابلوی خطرهای دیگر به کار می‌رود.", "en": "It is used under the other dangers sign." },
+      "alt": { "it": "Pannello bianco con due automobili che si scontrano.", "fa": "صفحه سفید با دو خودرو که با هم برخورد کرده‌اند.", "en": "White panel with two cars colliding." }
+    },
+    {
+      "id": "pi-binari", "img": "img/patente/pi-binari.svg", "category": "pannello integrativo", "season": 9,
+      "name": { "it": "Attraversamento di binari", "fa": "عبور از روی ریل", "en": "Rails crossing the road" },
+      "meaning": { "it": "Sulla strada ci sono binari da attraversare, per esempio del tram.", "fa": "روی جاده ریل‌هایی برای عبور هست، مثلاً ریل تراموا.", "en": "There are rails across the road, for example tram tracks." },
+      "applies": { "it": "I binari bagnati sono scivolosi, soprattutto per moto e biciclette.", "fa": "ریل‌های خیس لغزنده‌اند، به‌ویژه برای موتور و دوچرخه.", "en": "Wet rails are slippery, especially for motorcycles and bicycles." },
+      "alt": { "it": "Pannello bianco con due rotaie e traversine che tagliano la strada.", "fa": "صفحه سفید با دو ریل و تراورس که جاده را قطع می‌کنند.", "en": "White panel with two rails and sleepers crossing the road." }
+    },
+    {
+      "id": "pi-sgombraneve", "img": "img/patente/pi-sgombraneve.svg", "category": "pannello integrativo", "season": 9,
+      "name": { "it": "Sgombraneve in azione", "fa": "برف‌روب در حال کار", "en": "Snowplough at work" },
+      "meaning": { "it": "Più avanti lavorano mezzi sgombraneve.", "fa": "جلوتر برف‌روب‌ها مشغول کارند.", "en": "Snowploughs are working ahead." },
+      "applies": { "it": "Bisogna rallentare e non sorpassarli se non è sicuro.", "fa": "باید سرعت را کم کرد و اگر امن نیست از آن‌ها سبقت نگرفت.", "en": "Slow down and do not overtake them unless it is safe." },
+      "alt": { "it": "Pannello bianco con un camion che spinge una lama sgombraneve.", "fa": "صفحه سفید با کامیونی که تیغه برف‌روب را هل می‌دهد.", "en": "White panel with a lorry pushing a snowplough blade." }
+    },
+    {
+      "id": "pi-mezzi-lavoro", "img": "img/patente/pi-mezzi-lavoro.svg", "category": "pannello integrativo", "season": 9,
+      "name": { "it": "Mezzi di lavoro in azione", "fa": "ماشین‌آلات راهسازی در حال کار", "en": "Works vehicles in action" },
+      "meaning": { "it": "Più avanti operano macchine per lavori stradali.", "fa": "جلوتر ماشین‌های راهسازی کار می‌کنند.", "en": "Road works machines are operating ahead." },
+      "applies": { "it": "Possono uscire o entrare in carreggiata lentamente.", "fa": "ممکن است آهسته وارد سواره‌رو شوند یا از آن خارج شوند.", "en": "They may slowly enter or leave the carriageway." },
+      "alt": { "it": "Pannello bianco con un escavatore.", "fa": "صفحه سفید با یک بیل مکانیکی.", "en": "White panel with an excavator." }
+    },
+    {
+      "id": "pi-allagamento", "img": "img/patente/pi-allagamento.svg", "category": "pannello integrativo", "season": 9,
+      "name": { "it": "Zona soggetta ad allagamento", "fa": "منطقه در معرض آب‌گرفتگی", "en": "Area liable to flooding" },
+      "meaning": { "it": "La strada può allagarsi, per esempio dopo forti piogge.", "fa": "جاده ممکن است آب بگیرد، مثلاً بعد از باران شدید.", "en": "The road may flood, for example after heavy rain." },
+      "applies": { "it": "Non si attraversa l'acqua se non si vede quanto è profonda.", "fa": "اگر عمق آب دیده نمی‌شود نباید از آن عبور کرد.", "en": "Do not drive through water if you cannot see how deep it is." },
+      "alt": { "it": "Pannello bianco con un'automobile immersa fino alle ruote in linee ondulate.", "fa": "صفحه سفید با خودرویی که تا چرخ‌ها در خطوط موج‌دار فرو رفته است.", "en": "White panel with a car sunk to its wheels in wavy lines." }
+    },
+    {
+      "id": "pi-coda", "img": "img/patente/pi-coda.svg", "category": "pannello integrativo", "season": 9,
+      "name": { "it": "Coda", "fa": "صف خودرو", "en": "Queue" },
+      "meaning": { "it": "Più avanti c'è una coda di veicoli.", "fa": "جلوتر صفی از وسایل نقلیه هست.", "en": "There is a queue of vehicles ahead." },
+      "applies": { "it": "Bisogna rallentare per tempo e, in autostrada, accendere le luci di emergenza per avvisare chi segue.", "fa": "باید به موقع سرعت را کم کرد و در آزادراه برای هشدار به پشت‌سری چراغ‌های اضطراری را روشن کرد.", "en": "Slow down in time and, on motorways, switch on the hazard lights to warn those behind." },
+      "alt": { "it": "Pannello bianco con tre automobili in fila.", "fa": "صفحه سفید با سه خودرو پشت سر هم.", "en": "White panel with three cars in a row." }
+    },
+    {
+      "id": "pi-ghiaccio", "img": "img/patente/pi-ghiaccio.svg", "category": "pannello integrativo", "season": 9,
+      "name": { "it": "Strada sdrucciolevole per ghiaccio", "fa": "جاده لغزنده به دلیل یخ", "en": "Road slippery with ice" },
+      "meaning": { "it": "La strada può essere scivolosa per il ghiaccio.", "fa": "جاده ممکن است به دلیل یخ لغزنده باشد.", "en": "The road may be slippery with ice." },
+      "applies": { "it": "Si usa sotto il segnale di strada sdrucciolevole: velocità ridotta, niente frenate brusche.", "fa": "زیر تابلوی جاده لغزنده به کار می‌رود: سرعت کم، بدون ترمز ناگهانی.", "en": "It is used under the slippery road sign: low speed, no harsh braking." },
+      "alt": { "it": "Pannello bianco con un fiocco di neve.", "fa": "صفحه سفید با یک دانه برف.", "en": "White panel with a snowflake." }
+    },
+    {
+      "id": "pi-pioggia", "img": "img/patente/pi-pioggia.svg", "category": "pannello integrativo", "season": 9,
+      "name": { "it": "Strada sdrucciolevole per pioggia", "fa": "جاده لغزنده به دلیل باران", "en": "Road slippery in rain" },
+      "meaning": { "it": "La strada diventa scivolosa quando piove.", "fa": "وقتی باران می‌بارد جاده لغزنده می‌شود.", "en": "The road becomes slippery when it rains." },
+      "applies": { "it": "Si usa sotto il segnale di strada sdrucciolevole.", "fa": "زیر تابلوی جاده لغزنده به کار می‌رود.", "en": "It is used under the slippery road sign." },
+      "alt": { "it": "Pannello bianco con una nuvola e gocce di pioggia.", "fa": "صفحه سفید با یک ابر و قطره‌های باران.", "en": "White panel with a cloud and raindrops." }
+    },
+    {
+      "id": "pi-autocarri-rallentamento", "img": "img/patente/pi-autocarri-rallentamento.svg", "category": "pannello integrativo", "season": 9,
+      "name": { "it": "Autocarri in rallentamento", "fa": "کامیون‌های کندرو", "en": "Slow-moving lorries" },
+      "meaning": { "it": "Più avanti gli autocarri procedono lentamente, per esempio in salita.", "fa": "جلوتر کامیون‌ها آهسته حرکت می‌کنند، مثلاً در سربالایی.", "en": "Lorries are moving slowly ahead, for example uphill." },
+      "applies": { "it": "Attenzione alle differenze di velocità e ai sorpassi.", "fa": "مراقب اختلاف سرعت و سبقت‌ها باشید.", "en": "Watch out for speed differences and overtaking." },
+      "alt": { "it": "Pannello bianco con un autocarro su una strada in salita.", "fa": "صفحه سفید با یک کامیون روی جاده سربالایی.", "en": "White panel with a lorry on an uphill road." }
+    },
+    {
+      "id": "pi-rimozione-coatta", "img": "img/patente/pi-rimozione-coatta.svg", "category": "pannello integrativo", "season": 9,
+      "name": { "it": "Zona di rimozione coatta", "fa": "منطقه حمل اجباری خودرو", "en": "Tow-away zone" },
+      "meaning": { "it": "I veicoli in sosta vietata vengono rimossi con il carro attrezzi.", "fa": "وسایلی که در محل ممنوع پارک کرده‌اند با جرثقیل برده می‌شوند.", "en": "Vehicles parked where it is not allowed are towed away." },
+      "applies": { "it": "Si usa sotto i segnali di divieto di sosta o di fermata.", "fa": "زیر تابلوهای پارک ممنوع یا توقف ممنوع به کار می‌رود.", "en": "It is used under no-parking or no-stopping signs." },
+      "alt": { "it": "Pannello bianco con un carro attrezzi che solleva un'automobile.", "fa": "صفحه سفید با جرثقیلی که یک خودرو را بلند می‌کند.", "en": "White panel with a tow truck lifting a car." }
+    },
+    {
+      "id": "pi-tornante", "img": "img/patente/pi-tornante.svg", "category": "pannello integrativo", "season": 9,
+      "name": { "it": "Pannello di tornante", "fa": "صفحه پیچ تند", "en": "Hairpin bend panel" },
+      "meaning": { "it": "Indica un tornante, una curva molto stretta a U.", "fa": "یک پیچ تند U شکل را نشان می‌دهد.", "en": "It shows a hairpin, a very tight U-shaped bend." },
+      "applies": { "it": "Si usa sotto il segnale di curva pericolosa.", "fa": "زیر تابلوی پیچ خطرناک به کار می‌رود.", "en": "It is used under the dangerous bend sign." },
+      "alt": { "it": "Pannello bianco con una freccia che sale, gira a U e torna giù.", "fa": "صفحه سفید با فلشی که بالا می‌رود، U می‌زند و پایین برمی‌گردد.", "en": "White panel with an arrow that goes up, makes a U and comes back down." }
+    },
+    {
+      "id": "pi-pulizia-meccanica", "img": "img/patente/pi-pulizia-meccanica.svg", "category": "pannello integrativo", "season": 9,
+      "name": { "it": "Pulizia meccanica della strada", "fa": "نظافت مکانیکی خیابان", "en": "Street cleaning" },
+      "meaning": { "it": "Nei giorni e nelle ore indicati la strada viene pulita con macchine spazzatrici.", "fa": "در روزها و ساعت‌های نوشته‌شده خیابان با ماشین جاروب نظافت می‌شود.", "en": "On the days and at the hours shown the street is cleaned by sweeper machines." },
+      "applies": { "it": "Si usa sotto il divieto di sosta: in quegli orari non si parcheggia.", "fa": "زیر تابلوی پارک ممنوع به کار می‌رود: در آن ساعت‌ها پارک نمی‌شود.", "en": "It is used under the no-parking sign: no parking at those times." },
+      "alt": { "it": "Pannello bianco con una spazzatrice con una spazzola rotonda.", "fa": "صفحه سفید با یک ماشین جاروب با برس گرد.", "en": "White panel with a sweeper machine with a round brush." }
+    },
+    {
+      "id": "pi-andamento-principale", "img": "img/patente/pi-andamento-principale.svg", "category": "pannello integrativo", "season": 9,
+      "name": { "it": "Andamento della strada principale", "fa": "مسیر جاده اصلی", "en": "Course of the main road" },
+      "meaning": { "it": "Mostra con una linea spessa da dove viene e dove va la strada con diritto di precedenza.", "fa": "با یک خط ضخیم نشان می‌دهد جاده دارای حق تقدم از کجا می‌آید و به کجا می‌رود.", "en": "It shows with a thick line where the priority road comes from and goes to." },
+      "applies": { "it": "Si usa sotto i segnali di precedenza: chi è sulla linea spessa ha la precedenza.", "fa": "زیر تابلوهای حق تقدم به کار می‌رود: کسی که روی خط ضخیم است حق تقدم دارد.", "en": "It is used under priority signs: whoever is on the thick line has priority." },
+      "alt": { "it": "Pannello bianco con una linea nera spessa che sale e piega a sinistra, e linee sottili per le altre strade.", "fa": "صفحه سفید با یک خط سیاه ضخیم که بالا می‌رود و به چپ خم می‌شود، و خط‌های نازک برای جاده‌های دیگر.", "en": "White panel with a thick black line that goes up and bends left, and thin lines for the other roads." }
     }
   ]
 }

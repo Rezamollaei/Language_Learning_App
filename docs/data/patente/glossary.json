@@ -271,6 +271,21 @@
     { "id": "svolta-indiretta", "it": "svolta a sinistra indiretta", "fa": "گردش به چپ غیرمستقیم", "en": "indirect left turn", "lesson": "s08-l08" },
     { "id": "uso-corsie", "it": "uso delle corsie", "fa": "استفاده از خط‌ها", "en": "lane use", "lesson": "s08-l08" },
     { "id": "rifornimento", "it": "rifornimento", "fa": "سوخت‌گیری", "en": "refuelling", "lesson": "s08-l09" },
-    { "id": "assistenza-meccanica", "it": "assistenza meccanica", "fa": "امداد مکانیکی", "en": "breakdown assistance", "lesson": "s08-l09" }
+    { "id": "assistenza-meccanica", "it": "assistenza meccanica", "fa": "امداد مکانیکی", "en": "breakdown assistance", "lesson": "s08-l09" },
+    { "id": "estesa", "it": "estesa", "fa": "طول محدوده (تابلو)", "en": "length (over which a sign applies)", "lesson": "s09-l01" },
+    { "id": "fascia-oraria", "it": "fasce orarie", "alt": ["fascia oraria"], "fa": "بازه ساعتی", "en": "time band", "lesson": "s09-l01" },
+    { "id": "giorni-festivi", "it": "festivi", "alt": ["giorni festivi"], "fa": "روزهای تعطیل", "en": "Sundays and public holidays", "lesson": "s09-l01" },
+    { "id": "giorni-lavorativi", "it": "lavorativi", "alt": ["giorni lavorativi"], "fa": "روزهای کاری", "en": "working days", "lesson": "s09-l01" },
+    { "id": "limitazione", "it": "limitazione", "fa": "محدودسازی", "en": "limitation", "lesson": "s09-l01" },
+    { "id": "eccezione", "it": "eccetto", "alt": ["eccezione"], "fa": "به جز، استثنا", "en": "except, exception", "lesson": "s09-l01" },
+    { "id": "continuazione", "it": "continuazione", "fa": "ادامه", "en": "continuation", "lesson": "s09-l01" },
+    { "id": "rifacimento", "it": "rifacimento", "fa": "بازسازی", "en": "renewal (of markings)", "lesson": "s09-l02" },
+    { "id": "incidente", "it": "incidente", "fa": "تصادف", "en": "accident", "lesson": "s09-l02" },
+    { "id": "allagamento", "it": "allagamento", "fa": "آب‌گرفتگی", "en": "flooding", "lesson": "s09-l02" },
+    { "id": "coda", "it": "coda", "fa": "صف (خودروها)", "en": "queue (of traffic)", "lesson": "s09-l02" },
+    { "id": "ghiaccio", "it": "ghiaccio", "fa": "یخ", "en": "ice", "lesson": "s09-l03" },
+    { "id": "rimozione-coatta", "it": "rimozione coatta", "fa": "حمل اجباری خودرو", "en": "towing away", "lesson": "s09-l03" },
+    { "id": "carro-attrezzi", "it": "carro attrezzi", "fa": "جرثقیل خودروبر", "en": "tow truck", "lesson": "s09-l03" },
+    { "id": "andamento", "it": "andamento", "fa": "مسیر، شکل جاده", "en": "course (of a road)", "lesson": "s09-l03" }
   ]
 }

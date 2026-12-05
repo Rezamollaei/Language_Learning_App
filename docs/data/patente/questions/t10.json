@@ -1,0 +1,561 @@
+{
+ "topic": 10,
+ "questions": [
+  {
+   "id": "s09-001",
+   "topic": 10,
+   "season": 9,
+   "lesson": "s09-l01",
+   "answer": true,
+   "it": "I pannelli integrativi precisano il significato del segnale sotto cui sono posti.",
+   "fa": "صفحه‌های تکمیلی معنی تابلویی را که زیر آن هستند دقیق می‌کنند.",
+   "en": "Supplementary panels clarify the meaning of the sign they are placed under.",
+   "why": {
+    "it": "Si leggono insieme al segnale.",
+    "fa": "با تابلو با هم خوانده می‌شوند.",
+    "en": "They are read together with the sign."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s09-002",
+   "topic": 10,
+   "season": 9,
+   "lesson": "s09-l01",
+   "answer": false,
+   "it": "I pannelli integrativi possono essere usati da soli, senza un segnale sopra.",
+   "fa": "صفحه‌های تکمیلی می‌توانند تنها و بدون تابلو بالای آن‌ها استفاده شوند.",
+   "en": "Supplementary panels can be used alone, without a sign above.",
+   "why": {
+    "it": "Completano sempre un segnale.",
+    "fa": "همیشه یک تابلو را کامل می‌کنند.",
+    "en": "They always complete a sign."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s09-003",
+   "topic": 10,
+   "season": 9,
+   "lesson": "s09-l01",
+   "answer": true,
+   "it": "Il pannello con 150 m indica la distanza dal punto annunciato dal segnale.",
+   "fa": "صفحه با ۱۵۰ متر فاصله تا نقطه‌ای را که تابلو اعلام می‌کند نشان می‌دهد.",
+   "en": "The panel with 150 m shows the distance to the point announced by the sign.",
+   "why": {
+    "it": "È il pannello di distanza.",
+    "fa": "صفحه فاصله است.",
+    "en": "It is the distance panel."
+   },
+   "fig": "pi-distanza",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s09-004",
+   "topic": 10,
+   "season": 9,
+   "lesson": "s09-l01",
+   "answer": true,
+   "it": "Il pannello con la freccia verticale a due punte indica l'estesa del segnale.",
+   "fa": "صفحه با فلش عمودی دوسر طول اعتبار تابلو را نشان می‌دهد.",
+   "en": "The panel with the vertical double-headed arrow shows the length over which the sign applies.",
+   "why": {
+    "it": "Per esempio 2 km.",
+    "fa": "مثلاً ۲ کیلومتر.",
+    "en": "For example 2 km."
+   },
+   "fig": "pi-estesa",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s09-005",
+   "topic": 10,
+   "season": 9,
+   "lesson": "s09-l01",
+   "answer": false,
+   "it": "Il pannello di estesa indica la distanza dall'inizio del pericolo.",
+   "fa": "صفحه طول فاصله تا شروع خطر را نشان می‌دهد.",
+   "en": "The length panel shows the distance to where the danger begins.",
+   "why": {
+    "it": "Indica per quanto vale il segnale.",
+    "fa": "نشان می‌دهد تابلو تا کجا معتبر است.",
+    "en": "It shows how far the sign applies."
+   },
+   "fig": "pi-estesa",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s09-006",
+   "topic": 10,
+   "season": 9,
+   "lesson": "s09-l01",
+   "answer": true,
+   "it": "Il pannello 8 - 20 senza simboli indica che il segnale vale tutti i giorni dalle 8 alle 20.",
+   "fa": "صفحه ۸ تا ۲۰ بدون نماد یعنی تابلو هر روز از ۸ تا ۲۰ معتبر است.",
+   "en": "The 8 - 20 panel with no symbols means the sign applies every day from 8 to 20.",
+   "why": {
+    "it": "Fuori da quelle ore non vale.",
+    "fa": "بیرون از آن ساعت‌ها معتبر نیست.",
+    "en": "Outside those hours it does not apply."
+   },
+   "fig": "pi-tutti-giorni",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s09-007",
+   "topic": 10,
+   "season": 9,
+   "lesson": "s09-l01",
+   "answer": true,
+   "it": "Il pannello con la croce indica che il segnale vale nei giorni festivi.",
+   "fa": "صفحه با صلیب یعنی تابلو در روزهای تعطیل معتبر است.",
+   "en": "The panel with the cross means the sign applies on Sundays and public holidays.",
+   "why": {
+    "it": "Nelle ore indicate.",
+    "fa": "در ساعت‌های نوشته‌شده.",
+    "en": "At the hours shown."
+   },
+   "fig": "pi-festivi",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s09-008",
+   "topic": 10,
+   "season": 9,
+   "lesson": "s09-l01",
+   "answer": false,
+   "it": "Il pannello con i due martelli incrociati indica che il segnale vale nei giorni festivi.",
+   "fa": "صفحه با دو چکش ضربدری یعنی تابلو در روزهای تعطیل معتبر است.",
+   "en": "The panel with two crossed hammers means the sign applies on holidays.",
+   "why": {
+    "it": "Indica i giorni lavorativi.",
+    "fa": "روزهای کاری را نشان می‌دهد.",
+    "en": "It shows working days."
+   },
+   "fig": "pi-lavorativi",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s09-009",
+   "topic": 10,
+   "season": 9,
+   "lesson": "s09-l01",
+   "answer": true,
+   "it": "Il pannello con il simbolo di un autocarro sotto un divieto lo limita agli autocarri.",
+   "fa": "صفحه با نماد کامیون زیر یک ممنوعیت آن را به کامیون‌ها محدود می‌کند.",
+   "en": "A panel with a lorry symbol under a ban limits it to lorries.",
+   "why": {
+    "it": "È il pannello di limitazione.",
+    "fa": "صفحه محدودسازی است.",
+    "en": "It is the limitation panel."
+   },
+   "fig": "pi-limitazione",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s09-010",
+   "topic": 10,
+   "season": 9,
+   "lesson": "s09-l01",
+   "answer": false,
+   "it": "Il pannello eccetto autobus indica che il segnale vale solo per gli autobus.",
+   "fa": "صفحه «به جز اتوبوس» یعنی تابلو فقط برای اتوبوس‌ها معتبر است.",
+   "en": "The except buses panel means the sign applies only to buses.",
+   "why": {
+    "it": "Vale per tutti tranne gli autobus.",
+    "fa": "برای همه جز اتوبوس‌ها معتبر است.",
+    "en": "It applies to everyone except buses."
+   },
+   "fig": "pi-eccezione",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s09-011",
+   "topic": 10,
+   "season": 9,
+   "lesson": "s09-l01",
+   "answer": true,
+   "it": "Il pannello con la freccia orizzontale a due punte indica la continuazione del segnale.",
+   "fa": "صفحه با فلش افقی دوسر ادامه تابلو را نشان می‌دهد.",
+   "en": "The panel with the horizontal double-headed arrow shows the sign continues.",
+   "why": {
+    "it": "Vale prima e dopo quel punto.",
+    "fa": "قبل و بعد از آن نقطه معتبر است.",
+    "en": "It applies before and after that point."
+   },
+   "fig": "pi-continuazione",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s09-012",
+   "topic": 10,
+   "season": 9,
+   "lesson": "s09-l01",
+   "answer": true,
+   "it": "Il pannello di corsia indica che il segnale vale solo per la corsia sotto la freccia.",
+   "fa": "صفحه خط نشان می‌دهد تابلو فقط برای خط زیر فلش معتبر است.",
+   "en": "The lane panel shows the sign applies only to the lane under the arrow.",
+   "why": {
+    "it": "Le altre corsie non sono interessate.",
+    "fa": "خط‌های دیگر شامل نمی‌شوند.",
+    "en": "Other lanes are not affected."
+   },
+   "fig": "pi-corsia",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s09-013",
+   "topic": 10,
+   "season": 9,
+   "lesson": "s09-l02",
+   "answer": true,
+   "it": "Il pannello con le strisce in rifacimento avverte che la segnaletica orizzontale può mancare.",
+   "fa": "صفحه خط‌کشی در حال بازسازی هشدار می‌دهد که ممکن است خط‌کشی نباشد.",
+   "en": "The markings-being-renewed panel warns that road markings may be missing.",
+   "why": {
+    "it": "Si guida con prudenza.",
+    "fa": "با احتیاط رانندگی می‌شود.",
+    "en": "Drive carefully."
+   },
+   "fig": "pi-rifacimento",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s09-014",
+   "topic": 10,
+   "season": 9,
+   "lesson": "s09-l02",
+   "answer": true,
+   "it": "Il pannello incidente invita a rallentare ed essere pronti a fermarsi.",
+   "fa": "صفحه تصادف به کم کردن سرعت و آمادگی برای توقف دعوت می‌کند.",
+   "en": "The accident panel tells you to slow down and be ready to stop.",
+   "why": {
+    "it": "Più avanti c'è stato un incidente.",
+    "fa": "جلوتر تصادفی رخ داده است.",
+    "en": "There has been an accident ahead."
+   },
+   "fig": "pi-incidente",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s09-015",
+   "topic": 10,
+   "season": 9,
+   "lesson": "s09-l02",
+   "answer": false,
+   "it": "Il pannello incidente indica un tratto dove è vietato fermarsi anche in caso di necessità.",
+   "fa": "صفحه تصادف بخشی را نشان می‌دهد که حتی در صورت نیاز توقف ممنوع است.",
+   "en": "The accident panel shows a stretch where stopping is forbidden even when necessary.",
+   "why": {
+    "it": "Indica un incidente più avanti.",
+    "fa": "تصادفی را در جلو نشان می‌دهد.",
+    "en": "It shows an accident ahead."
+   },
+   "fig": "pi-incidente",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s09-016",
+   "topic": 10,
+   "season": 9,
+   "lesson": "s09-l02",
+   "answer": true,
+   "it": "I binari bagnati possono far scivolare motocicli e biciclette.",
+   "fa": "ریل‌های خیس ممکن است موتور و دوچرخه را بلغزانند.",
+   "en": "Wet rails can make motorcycles and bicycles slip.",
+   "why": {
+    "it": "Le rotaie sono lisce.",
+    "fa": "ریل‌ها صاف هستند.",
+    "en": "The rails are smooth."
+   },
+   "fig": "pi-binari",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s09-017",
+   "topic": 10,
+   "season": 9,
+   "lesson": "s09-l02",
+   "answer": true,
+   "it": "Il pannello sgombraneve in azione invita a rallentare.",
+   "fa": "صفحه برف‌روب در حال کار به کم کردن سرعت دعوت می‌کند.",
+   "en": "The snowplough at work panel tells you to slow down.",
+   "why": {
+    "it": "Sono veicoli lenti.",
+    "fa": "وسایل کندی هستند.",
+    "en": "They are slow vehicles."
+   },
+   "fig": "pi-sgombraneve",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s09-018",
+   "topic": 10,
+   "season": 9,
+   "lesson": "s09-l02",
+   "answer": false,
+   "it": "Il pannello mezzi di lavoro in azione indica un'officina meccanica.",
+   "fa": "صفحه ماشین‌آلات راهسازی در حال کار یک تعمیرگاه را نشان می‌دهد.",
+   "en": "The works vehicles panel shows a repair garage.",
+   "why": {
+    "it": "Indica macchine che lavorano sulla strada.",
+    "fa": "ماشین‌هایی را نشان می‌دهد که روی جاده کار می‌کنند.",
+    "en": "It shows machines working on the road."
+   },
+   "fig": "pi-mezzi-lavoro",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s09-019",
+   "topic": 10,
+   "season": 9,
+   "lesson": "s09-l02",
+   "answer": true,
+   "it": "Nella zona soggetta ad allagamento non si attraversa l'acqua se non se ne vede la profondità.",
+   "fa": "در منطقه در معرض آب‌گرفتگی اگر عمق آب معلوم نیست از آن عبور نمی‌کنید.",
+   "en": "In an area liable to flooding do not drive through water if you cannot see its depth.",
+   "why": {
+    "it": "Il motore può spegnersi o l'auto può essere trascinata.",
+    "fa": "موتور ممکن است خاموش شود یا خودرو کشیده شود.",
+    "en": "The engine may stop or the car may be swept away."
+   },
+   "fig": "pi-allagamento",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s09-020",
+   "topic": 10,
+   "season": 9,
+   "lesson": "s09-l02",
+   "answer": true,
+   "it": "Con il pannello coda bisogna rallentare per tempo.",
+   "fa": "با صفحه صف باید به موقع سرعت را کم کرد.",
+   "en": "With the queue panel you must slow down in time.",
+   "why": {
+    "it": "I veicoli davanti sono fermi o lenti.",
+    "fa": "وسایل جلویی ایستاده یا کندند.",
+    "en": "Vehicles ahead are stopped or slow."
+   },
+   "fig": "pi-coda",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s09-021",
+   "topic": 10,
+   "season": 9,
+   "lesson": "s09-l02",
+   "answer": false,
+   "it": "Con il pannello coda conviene accelerare per raggiungere subito i veicoli fermi.",
+   "fa": "با صفحه صف بهتر است سرعت گرفت تا زود به وسایل ایستاده رسید.",
+   "en": "With the queue panel it is best to speed up to reach the stopped vehicles quickly.",
+   "why": {
+    "it": "Bisogna rallentare.",
+    "fa": "باید سرعت را کم کرد.",
+    "en": "You must slow down."
+   },
+   "fig": "pi-coda",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s09-022",
+   "topic": 10,
+   "season": 9,
+   "lesson": "s09-l03",
+   "answer": true,
+   "it": "Il pannello con il fiocco di neve indica strada sdrucciolevole per ghiaccio.",
+   "fa": "صفحه با دانه برف یعنی جاده به دلیل یخ لغزنده است.",
+   "en": "The panel with the snowflake shows the road is slippery with ice.",
+   "why": {
+    "it": "Si mette sotto il segnale di strada sdrucciolevole.",
+    "fa": "زیر تابلوی جاده لغزنده نصب می‌شود.",
+    "en": "It goes under the slippery road sign."
+   },
+   "fig": "pi-ghiaccio",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s09-023",
+   "topic": 10,
+   "season": 9,
+   "lesson": "s09-l03",
+   "answer": false,
+   "it": "Il pannello con la nuvola e la pioggia indica che è vietato circolare quando piove.",
+   "fa": "صفحه با ابر و باران یعنی هنگام باران تردد ممنوع است.",
+   "en": "The panel with the cloud and rain means driving is forbidden when it rains.",
+   "why": {
+    "it": "Indica che la strada diventa scivolosa con la pioggia.",
+    "fa": "نشان می‌دهد جاده با باران لغزنده می‌شود.",
+    "en": "It shows the road becomes slippery in rain."
+   },
+   "fig": "pi-pioggia",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s09-024",
+   "topic": 10,
+   "season": 9,
+   "lesson": "s09-l03",
+   "answer": true,
+   "it": "Il pannello autocarri in rallentamento avverte che più avanti gli autocarri vanno piano.",
+   "fa": "صفحه کامیون‌های کندرو هشدار می‌دهد که جلوتر کامیون‌ها آهسته می‌روند.",
+   "en": "The slow-moving lorries panel warns that lorries are going slowly ahead.",
+   "why": {
+    "it": "Spesso in salita.",
+    "fa": "اغلب در سربالایی.",
+    "en": "Often uphill."
+   },
+   "fig": "pi-autocarri-rallentamento",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s09-025",
+   "topic": 10,
+   "season": 9,
+   "lesson": "s09-l03",
+   "answer": true,
+   "it": "Nella zona di rimozione coatta i veicoli in sosta vietata vengono portati via.",
+   "fa": "در منطقه حمل اجباری وسایلی که در محل ممنوع پارک کرده‌اند برده می‌شوند.",
+   "en": "In a tow-away zone illegally parked vehicles are taken away.",
+   "why": {
+    "it": "Con il carro attrezzi.",
+    "fa": "با جرثقیل.",
+    "en": "By tow truck."
+   },
+   "fig": "pi-rimozione-coatta",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s09-026",
+   "topic": 10,
+   "season": 9,
+   "lesson": "s09-l03",
+   "answer": false,
+   "it": "Il pannello di rimozione coatta indica un'officina di soccorso stradale.",
+   "fa": "صفحه حمل اجباری یک مرکز امداد جاده‌ای را نشان می‌دهد.",
+   "en": "The tow-away panel shows a breakdown service.",
+   "why": {
+    "it": "Avverte che i veicoli in divieto vengono rimossi.",
+    "fa": "هشدار می‌دهد که وسایل در محل ممنوع برده می‌شوند.",
+    "en": "It warns that illegally parked vehicles are removed."
+   },
+   "fig": "pi-rimozione-coatta",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s09-027",
+   "topic": 10,
+   "season": 9,
+   "lesson": "s09-l03",
+   "answer": true,
+   "it": "Il pannello di tornante si mette sotto il segnale di curva pericolosa.",
+   "fa": "صفحه پیچ تند زیر تابلوی پیچ خطرناک نصب می‌شود.",
+   "en": "The hairpin panel is placed under the dangerous bend sign.",
+   "why": {
+    "it": "Indica una curva stretta a U.",
+    "fa": "یک پیچ تند U شکل را نشان می‌دهد.",
+    "en": "It shows a tight U-bend."
+   },
+   "fig": "pi-tornante",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s09-028",
+   "topic": 10,
+   "season": 9,
+   "lesson": "s09-l03",
+   "answer": true,
+   "it": "Il pannello di pulizia meccanica sotto il divieto di sosta vieta la sosta negli orari indicati.",
+   "fa": "صفحه نظافت مکانیکی زیر پارک ممنوع، پارک را در ساعت‌های نوشته‌شده ممنوع می‌کند.",
+   "en": "The street cleaning panel under the no-parking sign forbids parking at the times shown.",
+   "why": {
+    "it": "Così le spazzatrici possono pulire.",
+    "fa": "تا ماشین‌های جاروب بتوانند نظافت کنند.",
+    "en": "So the sweepers can clean."
+   },
+   "fig": "pi-pulizia-meccanica",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s09-029",
+   "topic": 10,
+   "season": 9,
+   "lesson": "s09-l03",
+   "answer": true,
+   "it": "Nel pannello di andamento della strada principale la linea spessa indica la strada con precedenza.",
+   "fa": "در صفحه مسیر جاده اصلی خط ضخیم جاده دارای حق تقدم را نشان می‌دهد.",
+   "en": "On the main road course panel the thick line shows the priority road.",
+   "why": {
+    "it": "Le linee sottili danno precedenza.",
+    "fa": "خط‌های نازک حق تقدم می‌دهند.",
+    "en": "The thin lines give way."
+   },
+   "fig": "pi-andamento-principale",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s09-030",
+   "topic": 10,
+   "season": 9,
+   "lesson": "s09-l03",
+   "answer": false,
+   "it": "Nel pannello di andamento della strada principale la strada con precedenza prosegue sempre diritta.",
+   "fa": "در صفحه مسیر جاده اصلی، جاده دارای حق تقدم همیشه مستقیم ادامه می‌یابد.",
+   "en": "On the main road course panel the priority road always goes straight on.",
+   "why": {
+    "it": "Può anche piegare nell'incrocio.",
+    "fa": "ممکن است در تقاطع خم هم بشود.",
+    "en": "It may also bend at the junction."
+   },
+   "fig": "pi-andamento-principale",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s09-031",
+   "topic": 10,
+   "season": 9,
+   "lesson": "s09-l03",
+   "answer": false,
+   "it": "Chi si trova su una linea sottile del pannello ha la precedenza su chi è sulla linea spessa.",
+   "fa": "کسی که روی خط نازک صفحه است بر کسی که روی خط ضخیم است حق تقدم دارد.",
+   "en": "Whoever is on a thin line of the panel has priority over whoever is on the thick line.",
+   "why": {
+    "it": "È il contrario.",
+    "fa": "برعکس است.",
+    "en": "It is the other way round."
+   },
+   "fig": "pi-andamento-principale",
+   "source": "original",
+   "status": "active"
+  }
+ ]
+}

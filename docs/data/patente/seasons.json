@@ -227,7 +227,11 @@
     "fa": "پلاک‌های تکمیلی تابلوها",
     "en": "Supplementary panels for signs"
    },
-   "lessons": [],
+   "lessons": [
+    "s09-l01",
+    "s09-l02",
+    "s09-l03"
+   ],
    "test": {
     "questions": 20,
     "seconds": 900,
