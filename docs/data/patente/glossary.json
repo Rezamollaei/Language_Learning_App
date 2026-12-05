@@ -196,6 +196,25 @@
     { "id": "dogana", "it": "dogana", "fa": "گمرک", "en": "customs", "lesson": "s04-l06" },
     { "id": "posto-di-blocco", "it": "posto di blocco", "fa": "ایست بازرسی", "en": "checkpoint", "lesson": "s04-l06" },
     { "id": "casello", "it": "casello", "fa": "عوارضی", "en": "toll booth", "lesson": "s04-l06" },
-    { "id": "pedaggio", "it": "pedaggio", "fa": "عوارض جاده", "en": "toll", "lesson": "s04-l06" }
+    { "id": "pedaggio", "it": "pedaggio", "fa": "عوارض جاده", "en": "toll", "lesson": "s04-l06" },
+    { "id": "dare-precedenza", "it": "dare precedenza", "alt": ["dà precedenza", "dare la precedenza"], "fa": "حق تقدم دادن", "en": "to give way", "lesson": "s05-l01" },
+    { "id": "immettersi", "it": "immette", "alt": ["immettono", "immettersi", "immettere"], "fa": "وارد شدن (به جاده)", "en": "to join (a road)", "lesson": "s05-l01" },
+    { "id": "linea-arresto", "it": "linea di arresto", "fa": "خط توقف", "en": "stop line", "lesson": "s05-l01" },
+    { "id": "fermarsi", "it": "fermarsi", "alt": ["ci si ferma"], "fa": "ایستادن، توقف کردن", "en": "to stop", "lesson": "s05-l01" },
+    { "id": "tratteggiata", "it": "tratteggiata", "fa": "بریده‌بریده (خط)", "en": "broken (line)", "lesson": "s05-l01" },
+    { "id": "ottagono", "it": "ottagono", "fa": "هشت‌ضلعی", "en": "octagon", "lesson": "s05-l01" },
+    { "id": "visibilita", "it": "visibilità", "fa": "دید", "en": "visibility", "lesson": "s05-l01" },
+    { "id": "intersezione", "it": "intersezione", "fa": "تقاطع", "en": "junction", "lesson": "s05-l02" },
+    { "id": "strada-secondaria", "it": "strada secondaria", "alt": ["strade laterali"], "fa": "جاده فرعی", "en": "side road", "lesson": "s05-l02" },
+    { "id": "inserzione", "it": "inserzione", "fa": "اتصال جاده فرعی", "en": "side road joining", "lesson": "s05-l02" },
+    { "id": "confluenza", "it": "confluenza", "alt": ["confluiscono", "confluisce"], "fa": "به‌هم‌پیوستن جاده‌ها", "en": "merge", "lesson": "s05-l03" },
+    { "id": "di-sbieco", "it": "di sbieco", "fa": "مورب، اریب", "en": "at an angle", "lesson": "s05-l03" },
+    { "id": "diritto-di-precedenza", "it": "diritto di precedenza", "fa": "حق تقدم داشتن", "en": "right of way, priority", "lesson": "s05-l03" },
+    { "id": "rombo", "it": "rombo", "fa": "لوزی", "en": "diamond", "lesson": "s05-l03" },
+    { "id": "di-fronte", "it": "di fronte", "fa": "روبه‌رو", "en": "oncoming, opposite", "lesson": "s05-l04" },
+    { "id": "svolta", "it": "svolta", "alt": ["svolta a sinistra"], "fa": "گردش، پیچیدن", "en": "turn", "lesson": "s05-l05" },
+    { "id": "area-privata", "it": "area privata", "fa": "محوطه خصوصی", "en": "private property", "lesson": "s05-l05" },
+    { "id": "indicatore-direzione", "it": "indicatore di direzione", "fa": "راهنما (چراغ)", "en": "indicator", "lesson": "s05-l05" },
+    { "id": "veicoli-soccorso", "it": "veicoli di soccorso", "fa": "وسایل امدادی", "en": "emergency vehicles", "lesson": "s05-l05" }
   ]
 }

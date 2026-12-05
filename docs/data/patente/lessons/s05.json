@@ -1,0 +1,123 @@
+{
+  "season": 5,
+  "lessons": [
+    {
+      "id": "s05-l01",
+      "sections": ["5.1", "5.2", "5.3", "5.4"],
+      "minutes": 10,
+      "title": { "it": "Dare precedenza e stop", "fa": "حق تقدم دادن و ایست", "en": "Give way and stop" },
+      "blocks": [
+        { "type": "text", "it": "I segnali di precedenza dicono chi deve passare per primo a un incrocio. Il più comune è il triangolo con la punta in basso, bianco con il bordo rosso: dare precedenza.", "fa": "تابلوهای حق تقدم می‌گویند در تقاطع چه کسی اول باید رد شود. رایج‌ترین آن‌ها مثلث رو به پایین، سفید با حاشیه قرمز است: حق تقدم بدهید.", "en": "Right-of-way signs say who must go first at a junction. The most common is the triangle pointing down, white with a red border: give way." },
+        { "type": "figure", "sign": "prec-dare-precedenza" },
+        { "type": "text", "it": "Dare precedenza: bisogna lasciar passare i veicoli che circolano sulla strada in cui ci si immette, sia da destra sia da sinistra. Se la strada è libera non è obbligatorio fermarsi, ma bisogna arrivare a velocità moderata, pronti a fermarsi. Sull'asfalto c'è una linea bianca trasversale tratteggiata, a volte con un triangolo disegnato.", "fa": "حق تقدم بدهید: باید اجازه دهید وسایلی که در جاده‌ای که وارد آن می‌شوید حرکت می‌کنند، چه از راست و چه از چپ، اول رد شوند. اگر جاده خالی باشد توقف اجباری نیست، اما باید با سرعت کم و آماده توقف نزدیک شوید. روی آسفالت یک خط سفید عرضی بریده‌بریده هست، گاهی با یک مثلث نقاشی‌شده.", "en": "Give way: you must let the vehicles on the road you are entering go first, from both the right and the left. If the road is clear you do not have to stop, but you must approach at a moderate speed, ready to stop. On the asphalt there is a broken white line across the lane, sometimes with a painted triangle." },
+        { "type": "figure", "sign": "prec-preavviso-dare-precedenza" },
+        { "type": "text", "it": "Preavviso di dare precedenza: lo stesso triangolo con un pannello che indica la distanza, per esempio 150 m. Annuncia che più avanti si dovrà dare precedenza.", "fa": "پیش‌آگاهی حق تقدم دادن: همان مثلث با یک تابلوی تکمیلی که فاصله را نشان می‌دهد، مثلاً ۱۵۰ متر. خبر می‌دهد که جلوتر باید حق تقدم بدهید.", "en": "Advance notice of give way: the same triangle with a panel giving the distance, for example 150 m. It announces that further on you will have to give way." },
+        { "type": "figure", "sign": "prec-stop" },
+        { "type": "text", "it": "Fermarsi e dare precedenza (STOP): un ottagono rosso con la scritta STOP. Bisogna fermarsi sempre alla linea di arresto, anche se non arriva nessuno, e poi dare precedenza a tutti i veicoli, da destra e da sinistra. Si usa dove la visibilità è scarsa. Sull'asfalto c'è una linea bianca continua e spesso la scritta STOP.", "fa": "ایست و حق تقدم (STOP): یک هشت‌ضلعی قرمز با نوشته STOP. همیشه باید پشت خط توقف ایستاد، حتی اگر کسی نیاید، و بعد به همه وسایل، از راست و چپ، حق تقدم داد. جایی استفاده می‌شود که دید کم است. روی آسفالت یک خط سفید ممتد و اغلب نوشته STOP هست.", "en": "Stop and give way (STOP): a red octagon with the word STOP. You must always stop at the stop line, even if nobody is coming, and then give way to all vehicles, from the right and the left. It is used where visibility is poor. On the asphalt there is a continuous white line and often the word STOP." },
+        { "type": "note", "kind": "trap", "it": "Con il dare precedenza ci si ferma solo se serve; con lo STOP ci si ferma sempre. Linea tratteggiata = dare precedenza; linea continua = stop.", "fa": "با حق تقدم بدهید فقط در صورت نیاز می‌ایستید؛ با STOP همیشه می‌ایستید. خط بریده‌بریده = حق تقدم بدهید؛ خط ممتد = ایست.", "en": "With give way you stop only if needed; with STOP you always stop. Broken line = give way; continuous line = stop." },
+        { "type": "figure", "sign": "prec-preavviso-stop" },
+        { "type": "text", "it": "Preavviso di stop: il triangolo del dare precedenza con un pannello con la scritta STOP e la distanza. Annuncia che più avanti c'è uno stop.", "fa": "پیش‌آگاهی ایست: مثلث حق تقدم با تابلوی تکمیلی که روی آن STOP و فاصله نوشته شده. خبر می‌دهد که جلوتر یک تابلوی ایست هست.", "en": "Advance notice of stop: the give way triangle with a panel showing STOP and the distance. It announces a stop sign further on." }
+      ],
+      "keyPoints": [
+        { "it": "Dare precedenza: triangolo con la punta in basso; precedenza a destra e a sinistra, fermarsi solo se serve.", "fa": "حق تقدم بدهید: مثلث رو به پایین؛ حق تقدم به راست و چپ، توقف فقط در صورت نیاز.", "en": "Give way: triangle pointing down; give way to right and left, stop only if needed." },
+        { "it": "STOP: ottagono rosso; fermarsi sempre alla linea continua, poi dare precedenza a tutti.", "fa": "ایست: هشت‌ضلعی قرمز؛ همیشه پشت خط ممتد بایستید، بعد به همه حق تقدم بدهید.", "en": "STOP: red octagon; always stop at the continuous line, then give way to everyone." },
+        { "it": "Preavvisi: lo stesso triangolo con il pannello della distanza (e la scritta STOP per lo stop).", "fa": "پیش‌آگاهی‌ها: همان مثلث با تابلوی فاصله (و نوشته STOP برای ایست).", "en": "Advance notices: the same triangle with the distance panel (and the word STOP for the stop)." }
+      ]
+    },
+    {
+      "id": "s05-l02",
+      "sections": ["5.5", "5.6", "5.7", "5.8"],
+      "minutes": 9,
+      "title": { "it": "Incroci: precedenza a destra e strade secondarie", "fa": "تقاطع‌ها: حق تقدم با راست و جاده‌های فرعی", "en": "Junctions: priority to the right and side roads" },
+      "blocks": [
+        { "type": "text", "it": "Questi segnali sono triangoli di pericolo con la punta in alto. Annunciano un incrocio, di solito 150 metri prima fuori città, e dicono chi ha la precedenza.", "fa": "این تابلوها مثلث‌های خطر رو به بالا هستند. یک تقاطع را اعلام می‌کنند، بیرون شهر معمولاً ۱۵۰ متر قبل از آن، و می‌گویند حق تقدم با کیست.", "en": "These signs are danger triangles pointing up. They announce a junction, usually 150 metres before it outside town, and say who has right of way." },
+        { "type": "figure", "sign": "prec-intersezione-destra" },
+        { "type": "text", "it": "Intersezione con precedenza a destra: una X nera. Più avanti c'è un incrocio dove vale la regola generale: si deve dare precedenza ai veicoli che arrivano da destra.", "fa": "تقاطع با حق تقدم راست: یک X سیاه. جلوتر تقاطعی هست که در آن قاعده کلی برقرار است: باید به وسایلی که از راست می‌آیند حق تقدم داد.", "en": "Junction with priority to the right: a black X. Ahead there is a junction where the general rule applies: you must give way to vehicles coming from the right." },
+        { "type": "figure", "sign": "prec-intersezione-diritto" },
+        { "type": "text", "it": "Intersezione con diritto di precedenza: una linea nera spessa verticale incrociata da una linea sottile. La strada che percorri (linea spessa) ha la precedenza: chi arriva dalle strade laterali, a destra e a sinistra, deve darla a te.", "fa": "تقاطع با حق تقدم: یک خط سیاه ضخیم عمودی که یک خط نازک آن را قطع کرده. جاده‌ای که در آن هستید (خط ضخیم) حق تقدم دارد: کسانی که از جاده‌های فرعی چپ و راست می‌آیند باید به شما حق تقدم بدهند.", "en": "Junction with right of way: a thick black vertical line crossed by a thin one. The road you are on (the thick line) has priority: those coming from the side roads, right and left, must give way to you." },
+        { "type": "figure", "sign": "prec-inserzione-t-destra" },
+        { "type": "text", "it": "Inserzione con diritto di precedenza: la linea sottile arriva solo da un lato, a destra o a sinistra. Una strada secondaria si immette in quella che percorri, che ha la precedenza. Fai comunque attenzione a chi si immette.", "fa": "اتصال جاده فرعی با حق تقدم: خط نازک فقط از یک طرف، راست یا چپ، می‌آید. یک جاده فرعی به جاده شما وصل می‌شود که حق تقدم دارد. با این حال مراقب کسی که وارد می‌شود باشید.", "en": "Side road joining, with right of way: the thin line comes from one side only, right or left. A side road joins the one you are on, which has priority. Still, watch out for those joining." },
+        { "type": "figure", "sign": "prec-inserzione-t-sinistra" },
+        { "type": "note", "kind": "tip", "it": "Linea spessa = la tua strada, con la precedenza. Linea sottile = la strada secondaria. La X = precedenza a destra.", "fa": "خط ضخیم = جاده شما، با حق تقدم. خط نازک = جاده فرعی. X = حق تقدم با راست.", "en": "Thick line = your road, with priority. Thin line = the side road. X = priority to the right." }
+      ],
+      "keyPoints": [
+        { "it": "X nera nel triangolo: incrocio con precedenza a chi arriva da destra.", "fa": "X سیاه در مثلث: تقاطع با حق تقدم برای کسی که از راست می‌آید.", "en": "Black X in the triangle: junction with priority to those coming from the right." },
+        { "it": "Linea spessa incrociata: la tua strada ha la precedenza su quelle laterali.", "fa": "خط ضخیمی که قطع شده: جاده شما بر جاده‌های فرعی حق تقدم دارد.", "en": "Thick line crossed: your road has priority over the side roads." },
+        { "it": "Linea sottile da un lato: strada secondaria che si immette da destra o da sinistra.", "fa": "خط نازک از یک طرف: جاده فرعی که از راست یا چپ وصل می‌شود.", "en": "Thin line from one side: a side road joining from the right or left." },
+        { "it": "Fuori città questi segnali sono di solito 150 m prima dell'incrocio.", "fa": "بیرون شهر این تابلوها معمولاً ۱۵۰ متر قبل از تقاطع هستند.", "en": "Outside town these signs are usually 150 m before the junction." }
+      ]
+    },
+    {
+      "id": "s05-l03",
+      "sections": ["5.9", "5.10", "5.11", "5.12"],
+      "minutes": 10,
+      "title": { "it": "Confluenze e strada con diritto di precedenza", "fa": "به‌هم‌پیوستن جاده‌ها و جاده دارای حق تقدم", "en": "Merging roads and priority road" },
+      "blocks": [
+        { "type": "figure", "sign": "prec-confluenza-destra" },
+        { "type": "text", "it": "Confluenza a destra: la linea sottile arriva di sbieco da destra e si unisce alla tua strada. I veicoli che confluiscono devono dare precedenza a te, ma bisogna fare attenzione: potrebbero immettersi senza guardare.", "fa": "به‌هم‌پیوستن از راست: خط نازک به‌صورت مورب از راست می‌آید و به جاده شما می‌پیوندد. وسایلی که وارد می‌شوند باید به شما حق تقدم بدهند، اما باید مراقب بود: ممکن است بدون نگاه کردن وارد شوند.", "en": "Merging from the right: the thin line comes in at an angle from the right and joins your road. The merging vehicles must give way to you, but take care: they might join without looking." },
+        { "type": "figure", "sign": "prec-confluenza-sinistra" },
+        { "type": "text", "it": "Confluenza a sinistra: lo stesso, con i veicoli che si uniscono da sinistra.", "fa": "به‌هم‌پیوستن از چپ: همان، با وسایلی که از چپ وارد می‌شوند.", "en": "Merging from the left: the same, with vehicles joining from the left." },
+        { "type": "note", "kind": "trap", "it": "La confluenza non è una strettoia e non annuncia un incrocio con precedenza a destra.", "fa": "به‌هم‌پیوستن جاده‌ها باریک‌شدگی نیست و تقاطع با حق تقدم راست را اعلام نمی‌کند.", "en": "A merge is not a road narrowing and does not announce a junction with priority to the right." },
+        { "type": "figure", "sign": "prec-diritto-precedenza" },
+        { "type": "text", "it": "Diritto di precedenza: un quadrato messo a rombo, giallo con il bordo bianco. Indica che si percorre una strada con diritto di precedenza: a tutti gli incroci chi arriva dalle altre strade deve dare la precedenza. Si trova all'inizio della strada e viene ripetuto dopo gli incroci.", "fa": "حق تقدم: یک مربع که به شکل لوزی قرار گرفته، زرد با حاشیه سفید. نشان می‌دهد در جاده‌ای با حق تقدم هستید: در همه تقاطع‌ها، کسانی که از جاده‌های دیگر می‌آیند باید حق تقدم بدهند. در ابتدای جاده نصب می‌شود و بعد از تقاطع‌ها تکرار می‌شود.", "en": "Priority road: a square turned into a diamond, yellow with a white border. It shows you are on a road with right of way: at every junction, those coming from other roads must give way. It is placed at the start of the road and repeated after junctions." },
+        { "type": "list", "it": "Sulla strada con diritto di precedenza:", "fa": "در جاده دارای حق تقدم:", "en": "On a priority road:", "items": [
+          { "it": "fuori dai centri abitati è vietata la sosta sulla carreggiata", "fa": "بیرون از شهر پارک کردن در سواره‌رو ممنوع است", "en": "outside built-up areas parking on the carriageway is forbidden" },
+          { "it": "bisogna comunque essere prudenti: qualcuno potrebbe non rispettare la precedenza", "fa": "باز هم باید محتاط بود: ممکن است کسی حق تقدم را رعایت نکند", "en": "you must still be careful: someone might not give way" },
+          { "it": "la precedenza vale fino al segnale di fine", "fa": "حق تقدم تا تابلوی پایان معتبر است", "en": "priority lasts until the end sign" }
+        ] },
+        { "type": "figure", "sign": "prec-fine-diritto-precedenza" },
+        { "type": "text", "it": "Fine del diritto di precedenza: lo stesso rombo attraversato da strisce nere. Da qui la strada non ha più la precedenza: agli incroci valgono di nuovo i segnali o la regola della precedenza a destra.", "fa": "پایان حق تقدم: همان لوزی با خط‌های سیاه مورب. از اینجا جاده دیگر حق تقدم ندارد: در تقاطع‌ها دوباره تابلوها یا قاعده حق تقدم با راست اعمال می‌شود.", "en": "End of priority road: the same diamond crossed by black stripes. From here the road no longer has priority: at junctions the signs or the priority-to-the-right rule apply again." }
+      ],
+      "keyPoints": [
+        { "it": "Confluenza: un'altra strada si unisce di sbieco; chi confluisce deve dare precedenza.", "fa": "به‌هم‌پیوستن: جاده دیگری به‌صورت مورب وصل می‌شود؛ کسی که وارد می‌شود باید حق تقدم بدهد.", "en": "Merge: another road joins at an angle; those merging must give way." },
+        { "it": "Rombo giallo: strada con diritto di precedenza a tutti gli incroci.", "fa": "لوزی زرد: جاده با حق تقدم در همه تقاطع‌ها.", "en": "Yellow diamond: road with priority at all junctions." },
+        { "it": "Fuori città, sulla strada con diritto di precedenza la sosta in carreggiata è vietata.", "fa": "بیرون شهر، در جاده دارای حق تقدم پارک در سواره‌رو ممنوع است.", "en": "Outside town, parking on the carriageway of a priority road is forbidden." },
+        { "it": "Rombo con strisce nere: fine del diritto di precedenza.", "fa": "لوزی با خط‌های سیاه: پایان حق تقدم.", "en": "Diamond with black stripes: end of the priority road." }
+      ]
+    },
+    {
+      "id": "s05-l04",
+      "sections": ["5.13", "5.14"],
+      "minutes": 7,
+      "title": { "it": "Precedenza nei sensi unici alternati", "fa": "حق تقدم در مسیرهای یک‌طرفه نوبتی", "en": "Priority on alternating one-way stretches" },
+      "blocks": [
+        { "type": "text", "it": "In una strettoia dove passa un solo veicolo alla volta c'è un senso unico alternato. Due segnali dicono chi passa per primo. In tutti e due, la freccia verso l'alto è il tuo senso di marcia.", "fa": "در یک باریک‌شدگی که هر بار فقط یک وسیله رد می‌شود، مسیر یک‌طرفه نوبتی وجود دارد. دو تابلو می‌گویند چه کسی اول رد می‌شود. در هر دو، پیکان رو به بالا جهت حرکت شماست.", "en": "In a narrowing where only one vehicle can pass at a time there is alternating one-way traffic. Two signs say who goes first. In both, the arrow pointing up is your direction of travel." },
+        { "type": "figure", "sign": "prec-senso-alternato-dare" },
+        { "type": "text", "it": "Dare precedenza nel senso unico alternato: rotondo, bianco con il bordo rosso, con una freccia rossa verso l'alto e una nera verso il basso. Bisogna dare precedenza ai veicoli che arrivano di fronte: se stanno già passando, ci si ferma e si aspetta.", "fa": "حق تقدم دادن در یک‌طرفه نوبتی: گرد، سفید با حاشیه قرمز، با یک پیکان قرمز رو به بالا و یک پیکان سیاه رو به پایین. باید به وسایلی که از روبه‌رو می‌آیند حق تقدم داد: اگر در حال عبورند، باید ایستاد و منتظر ماند.", "en": "Give way on an alternating one-way stretch: round, white with a red border, with a red arrow pointing up and a black arrow pointing down. You must give way to vehicles coming towards you: if they are already passing, you stop and wait." },
+        { "type": "figure", "sign": "prec-senso-alternato-diritto" },
+        { "type": "text", "it": "Diritto di precedenza nel senso unico alternato: quadrato blu con una freccia bianca verso l'alto e una rossa verso il basso. Hai la precedenza su chi arriva di fronte: sono loro che devono aspettare. Si passa comunque con prudenza.", "fa": "حق تقدم در یک‌طرفه نوبتی: مربع آبی با یک پیکان سفید رو به بالا و یک پیکان قرمز رو به پایین. شما بر کسی که از روبه‌رو می‌آید حق تقدم دارید: آن‌ها باید منتظر بمانند. با این حال با احتیاط عبور کنید.", "en": "Priority on an alternating one-way stretch: a blue square with a white arrow pointing up and a red arrow pointing down. You have priority over oncoming traffic: they must wait. Still, pass with care." },
+        { "type": "note", "kind": "tip", "it": "Rotondo con bordo rosso = dai tu la precedenza. Quadrato blu = hai tu la precedenza. La freccia rossa indica chi deve aspettare.", "fa": "گرد با حاشیه قرمز = شما حق تقدم می‌دهید. مربع آبی = شما حق تقدم دارید. پیکان قرمز نشان می‌دهد چه کسی باید منتظر بماند.", "en": "Round with a red border = you give way. Blue square = you have priority. The red arrow shows who must wait." }
+      ],
+      "keyPoints": [
+        { "it": "Senso unico alternato: passa un veicolo alla volta.", "fa": "یک‌طرفه نوبتی: هر بار یک وسیله رد می‌شود.", "en": "Alternating one-way: one vehicle passes at a time." },
+        { "it": "Cerchio con bordo rosso: precedenza a chi arriva di fronte.", "fa": "دایره با حاشیه قرمز: حق تقدم با کسی است که از روبه‌رو می‌آید.", "en": "Circle with a red border: give way to oncoming traffic." },
+        { "it": "Quadrato blu: precedenza a te; chi arriva di fronte aspetta.", "fa": "مربع آبی: حق تقدم با شماست؛ کسی که از روبه‌رو می‌آید منتظر می‌ماند.", "en": "Blue square: you have priority; oncoming traffic waits." }
+      ]
+    },
+    {
+      "id": "s05-l05",
+      "sections": ["5.15"],
+      "minutes": 8,
+      "title": { "it": "Il comportamento agli incroci", "fa": "رفتار در تقاطع‌ها", "en": "How to behave at junctions" },
+      "blocks": [
+        { "type": "text", "it": "Agli incroci avvengono molti incidenti. Bisogna arrivare a velocità moderata, guardare bene a destra e a sinistra ed essere pronti a fermarsi.", "fa": "در تقاطع‌ها تصادف‌های زیادی رخ می‌دهد. باید با سرعت کم نزدیک شد، به راست و چپ خوب نگاه کرد و آماده توقف بود.", "en": "Many accidents happen at junctions. You must approach at a moderate speed, look carefully right and left and be ready to stop." },
+        { "type": "list", "it": "Regole da ricordare:", "fa": "قواعدی که باید به خاطر سپرد:", "en": "Rules to remember:", "items": [
+          { "it": "se non ci sono segnali né semafori, si dà precedenza a chi arriva da destra", "fa": "اگر تابلو یا چراغ راهنمایی نباشد، به کسی که از راست می‌آید حق تقدم داده می‌شود", "en": "if there are no signs or traffic lights, you give way to those coming from the right" },
+          { "it": "chi esce da un'area privata, come un cortile, un garage o un parcheggio, deve dare precedenza a tutti", "fa": "کسی که از یک محوطه خصوصی، مثل حیاط، پارکینگ خانه یا پارکینگ، خارج می‌شود باید به همه حق تقدم بدهد", "en": "anyone leaving private property, such as a courtyard, a garage or a car park, must give way to everyone" },
+          { "it": "chi svolta a sinistra deve dare precedenza ai veicoli che arrivano di fronte", "fa": "کسی که به چپ می‌پیچد باید به وسایلی که از روبه‌رو می‌آیند حق تقدم بدهد", "en": "anyone turning left must give way to oncoming vehicles" },
+          { "it": "svoltando, bisogna dare precedenza ai pedoni che attraversano la strada in cui si entra", "fa": "هنگام گردش باید به عابرانی که از عرض خیابانِ مقصد عبور می‌کنند حق تقدم داد", "en": "when turning, you must give way to pedestrians crossing the road you are entering" },
+          { "it": "si dà sempre precedenza ai veicoli di soccorso con sirena e luce blu lampeggiante", "fa": "همیشه به وسایل امدادی با آژیر و چراغ آبی چشمک‌زن حق تقدم داده می‌شود", "en": "you always give way to emergency vehicles with siren and flashing blue light" },
+          { "it": "non si entra nell'incrocio se il traffico non permette di uscirne subito", "fa": "اگر ترافیک اجازه ندهد بلافاصله از تقاطع خارج شوید، نباید وارد آن شوید", "en": "you do not enter the junction if traffic does not let you leave it straight away" }
+        ] },
+        { "type": "note", "kind": "trap", "it": "Avere la precedenza non vuol dire passare senza guardare: bisogna sempre essere prudenti e prevedere gli errori degli altri.", "fa": "داشتن حق تقدم به معنای رد شدن بدون نگاه کردن نیست: همیشه باید محتاط بود و اشتباه دیگران را پیش‌بینی کرد.", "en": "Having right of way does not mean going through without looking: you must always be careful and expect other people's mistakes." },
+        { "type": "text", "it": "Per farsi capire, bisogna segnalare in anticipo la svolta con l'indicatore di direzione e mettersi per tempo nella posizione giusta: vicino al margine destro per svoltare a destra, vicino al centro della carreggiata per svoltare a sinistra.", "fa": "برای اینکه دیگران منظور شما را بفهمند، باید گردش را زودتر با راهنما اعلام کنید و به‌موقع در جای درست قرار بگیرید: نزدیک لبه راست برای گردش به راست، نزدیک وسط سواره‌رو برای گردش به چپ.", "en": "To make yourself understood, signal the turn in advance with the indicator and move into the right position in time: close to the right edge to turn right, close to the centre of the carriageway to turn left." }
+      ],
+      "keyPoints": [
+        { "it": "Senza segnali né semafori: precedenza a destra.", "fa": "بدون تابلو و چراغ: حق تقدم با راست.", "en": "No signs or lights: priority to the right." },
+        { "it": "Chi esce da un'area privata dà precedenza a tutti.", "fa": "کسی که از محوطه خصوصی خارج می‌شود به همه حق تقدم می‌دهد.", "en": "Anyone leaving private property gives way to everyone." },
+        { "it": "Svoltando a sinistra: precedenza a chi arriva di fronte e ai pedoni.", "fa": "هنگام گردش به چپ: حق تقدم با کسی که از روبه‌رو می‌آید و با عابران.", "en": "Turning left: give way to oncoming traffic and to pedestrians." },
+        { "it": "Non entrare nell'incrocio se non puoi uscirne subito.", "fa": "اگر نمی‌توانید بلافاصله خارج شوید، وارد تقاطع نشوید.", "en": "Do not enter the junction if you cannot leave it straight away." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1213 @@
+{
+ "topic": 5,
+ "questions": [
+  {
+   "id": "s05-001",
+   "topic": 5,
+   "season": 5,
+   "lesson": "s05-l01",
+   "answer": true,
+   "it": "Il segnale raffigurato obbliga a dare precedenza ai veicoli che arrivano sia da destra sia da sinistra.",
+   "fa": "تابلوی نشان‌داده‌شده الزام می‌کند به وسایلی که هم از راست و هم از چپ می‌آیند حق تقدم بدهید.",
+   "en": "The sign shown requires you to give way to vehicles coming from both the right and the left.",
+   "why": {
+    "it": "È il dare precedenza: vale verso entrambe le direzioni.",
+    "fa": "این تابلوی حق تقدم بدهید است: برای هر دو جهت معتبر است.",
+    "en": "It is the give way sign: it applies to both directions."
+   },
+   "fig": "prec-dare-precedenza",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s05-002",
+   "topic": 5,
+   "season": 5,
+   "lesson": "s05-l01",
+   "answer": false,
+   "it": "Il segnale raffigurato obbliga sempre a fermarsi, anche se non arriva nessuno.",
+   "fa": "تابلوی نشان‌داده‌شده همیشه الزام به توقف می‌کند، حتی اگر کسی نیاید.",
+   "en": "The sign shown always requires you to stop, even if nobody is coming.",
+   "why": {
+    "it": "Ci si ferma solo se serve; l'obbligo di fermarsi sempre è dello STOP.",
+    "fa": "فقط در صورت نیاز می‌ایستید؛ توقف همیشگی مال تابلوی ایست است.",
+    "en": "You stop only if needed; always stopping is the STOP sign's rule."
+   },
+   "fig": "prec-dare-precedenza",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s05-003",
+   "topic": 5,
+   "season": 5,
+   "lesson": "s05-l01",
+   "answer": true,
+   "it": "In presenza del segnale raffigurato bisogna arrivare all'incrocio a velocità moderata, pronti a fermarsi.",
+   "fa": "با تابلوی نشان‌داده‌شده باید با سرعت کم و آماده توقف به تقاطع رسید.",
+   "en": "With the sign shown you must approach the junction at a moderate speed, ready to stop.",
+   "why": {
+    "it": "Potrebbe essere necessario lasciar passare qualcuno.",
+    "fa": "ممکن است لازم باشد به کسی اجازه عبور بدهید.",
+    "en": "You may need to let someone through."
+   },
+   "fig": "prec-dare-precedenza",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s05-004",
+   "topic": 5,
+   "season": 5,
+   "lesson": "s05-l01",
+   "answer": false,
+   "it": "Il segnale raffigurato indica che si ha la precedenza all'incrocio.",
+   "fa": "تابلوی نشان‌داده‌شده یعنی در تقاطع شما حق تقدم دارید.",
+   "en": "The sign shown means you have right of way at the junction.",
+   "why": {
+    "it": "È il contrario: la precedenza va data agli altri.",
+    "fa": "برعکس است: باید به دیگران حق تقدم داد.",
+    "en": "The opposite: you must give way to others."
+   },
+   "fig": "prec-dare-precedenza",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s05-005",
+   "topic": 5,
+   "season": 5,
+   "lesson": "s05-l01",
+   "answer": true,
+   "it": "Il segnale di dare precedenza si può trovare anche all'ingresso di una rotatoria.",
+   "fa": "تابلوی حق تقدم بدهید ممکن است در ورودی میدان هم باشد.",
+   "en": "The give way sign can also be found at the entrance to a roundabout.",
+   "why": {
+    "it": "Chi entra dà precedenza a chi è già nella rotatoria.",
+    "fa": "کسی که وارد می‌شود به کسی که داخل میدان است حق تقدم می‌دهد.",
+    "en": "Those entering give way to those already on the roundabout."
+   },
+   "fig": "prec-dare-precedenza",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s05-006",
+   "topic": 5,
+   "season": 5,
+   "lesson": "s05-l01",
+   "answer": true,
+   "it": "Il segnale raffigurato annuncia che, alla distanza indicata, si dovrà dare precedenza.",
+   "fa": "تابلوی نشان‌داده‌شده اعلام می‌کند که در فاصله نشان‌داده‌شده باید حق تقدم داد.",
+   "en": "The sign shown announces that, at the distance shown, you will have to give way.",
+   "why": {
+    "it": "È il preavviso di dare precedenza.",
+    "fa": "این پیش‌آگاهی حق تقدم دادن است.",
+    "en": "It is the give way ahead sign."
+   },
+   "fig": "prec-preavviso-dare-precedenza",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s05-007",
+   "topic": 5,
+   "season": 5,
+   "lesson": "s05-l01",
+   "answer": false,
+   "it": "Il pannello sotto il segnale raffigurato indica la lunghezza del tratto in cui dare precedenza.",
+   "fa": "تابلوی تکمیلی زیر تابلوی نشان‌داده‌شده طول مسیری را که باید در آن حق تقدم داد نشان می‌دهد.",
+   "en": "The panel below the sign shown gives the length of the stretch where you must give way.",
+   "why": {
+    "it": "Indica la distanza dal punto in cui dare precedenza.",
+    "fa": "فاصله تا نقطه‌ای را نشان می‌دهد که باید حق تقدم داد.",
+    "en": "It gives the distance to the point where you must give way."
+   },
+   "fig": "prec-preavviso-dare-precedenza",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s05-008",
+   "topic": 5,
+   "season": 5,
+   "lesson": "s05-l01",
+   "answer": true,
+   "it": "Il segnale raffigurato obbliga a fermarsi alla linea di arresto anche se non arriva nessuno.",
+   "fa": "تابلوی نشان‌داده‌شده الزام می‌کند پشت خط توقف بایستید، حتی اگر کسی نیاید.",
+   "en": "The sign shown requires you to stop at the stop line even if nobody is coming.",
+   "why": {
+    "it": "Con lo STOP ci si ferma sempre.",
+    "fa": "با تابلوی ایست همیشه می‌ایستید.",
+    "en": "With STOP you always stop."
+   },
+   "fig": "prec-stop",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s05-009",
+   "topic": 5,
+   "season": 5,
+   "lesson": "s05-l01",
+   "answer": true,
+   "it": "Dopo essersi fermati allo STOP bisogna dare precedenza a tutti i veicoli, da destra e da sinistra.",
+   "fa": "بعد از توقف در تابلوی ایست باید به همه وسایل، از راست و چپ، حق تقدم داد.",
+   "en": "After stopping at the STOP sign you must give way to all vehicles, from the right and the left.",
+   "why": {
+    "it": "Si riparte solo quando la strada è libera.",
+    "fa": "فقط وقتی جاده خالی است دوباره حرکت می‌کنید.",
+    "en": "You move off only when the road is clear."
+   },
+   "fig": "prec-stop",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s05-010",
+   "topic": 5,
+   "season": 5,
+   "lesson": "s05-l01",
+   "answer": false,
+   "it": "Allo STOP basta rallentare se la strada è libera.",
+   "fa": "در تابلوی ایست اگر جاده خالی باشد کم کردن سرعت کافی است.",
+   "en": "At a STOP sign it is enough to slow down if the road is clear.",
+   "why": {
+    "it": "Bisogna fermarsi sempre, anche con la strada libera.",
+    "fa": "همیشه باید ایستاد، حتی وقتی جاده خالی است.",
+    "en": "You must always stop, even when the road is clear."
+   },
+   "fig": "prec-stop",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s05-011",
+   "topic": 5,
+   "season": 5,
+   "lesson": "s05-l01",
+   "answer": true,
+   "it": "Lo STOP si usa dove la visibilità sull'incrocio è scarsa.",
+   "fa": "تابلوی ایست جایی استفاده می‌شود که دید در تقاطع کم است.",
+   "en": "STOP is used where visibility at the junction is poor.",
+   "why": {
+    "it": "Fermandosi si può guardare bene prima di ripartire.",
+    "fa": "با توقف می‌توان قبل از حرکت خوب نگاه کرد.",
+    "en": "Stopping lets you look carefully before moving off."
+   },
+   "fig": "prec-stop",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s05-012",
+   "topic": 5,
+   "season": 5,
+   "lesson": "s05-l01",
+   "answer": false,
+   "it": "Allo STOP sull'asfalto c'è una linea bianca tratteggiata.",
+   "fa": "در تابلوی ایست روی آسفالت یک خط سفید بریده‌بریده هست.",
+   "en": "At a STOP sign there is a broken white line on the asphalt.",
+   "why": {
+    "it": "La linea dello STOP è continua; quella tratteggiata è del dare precedenza.",
+    "fa": "خط ایست ممتد است؛ خط بریده‌بریده مال حق تقدم بدهید است.",
+    "en": "The STOP line is continuous; the broken one is for give way."
+   },
+   "fig": "prec-stop",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s05-013",
+   "topic": 5,
+   "season": 5,
+   "lesson": "s05-l01",
+   "answer": true,
+   "it": "Sull'asfalto, al segnale di dare precedenza, c'è una linea bianca tratteggiata.",
+   "fa": "روی آسفالت، در تابلوی حق تقدم بدهید، یک خط سفید بریده‌بریده هست.",
+   "en": "At the give way sign there is a broken white line on the asphalt.",
+   "why": {
+    "it": "A volte c'è anche un triangolo disegnato.",
+    "fa": "گاهی یک مثلث نقاشی‌شده هم هست.",
+    "en": "Sometimes there is also a painted triangle."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s05-014",
+   "topic": 5,
+   "season": 5,
+   "lesson": "s05-l01",
+   "answer": true,
+   "it": "Il segnale raffigurato annuncia uno STOP più avanti.",
+   "fa": "تابلوی نشان‌داده‌شده یک تابلوی ایست را در جلو اعلام می‌کند.",
+   "en": "The sign shown announces a STOP sign ahead.",
+   "why": {
+    "it": "È il preavviso di stop: triangolo e pannello con STOP.",
+    "fa": "این پیش‌آگاهی ایست است: مثلث و تابلوی تکمیلی با STOP.",
+    "en": "It is the stop ahead sign: a triangle with a STOP panel."
+   },
+   "fig": "prec-preavviso-stop",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s05-015",
+   "topic": 5,
+   "season": 5,
+   "lesson": "s05-l01",
+   "answer": false,
+   "it": "Il segnale raffigurato obbliga a fermarsi subito, dove si trova il segnale.",
+   "fa": "تابلوی نشان‌داده‌شده الزام می‌کند همان‌جا که تابلو هست بایستید.",
+   "en": "The sign shown requires you to stop immediately, where the sign is.",
+   "why": {
+    "it": "Ci si ferma più avanti, alla distanza indicata, dove c'è lo STOP.",
+    "fa": "جلوتر، در فاصله نشان‌داده‌شده، جایی که تابلوی ایست هست می‌ایستید.",
+    "en": "You stop further on, at the distance shown, where the STOP is."
+   },
+   "fig": "prec-preavviso-stop",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s05-016",
+   "topic": 5,
+   "season": 5,
+   "lesson": "s05-l01",
+   "answer": false,
+   "it": "Il segnale raffigurato è un segnale di divieto.",
+   "fa": "تابلوی نشان‌داده‌شده یک تابلوی ممنوعیت است.",
+   "en": "The sign shown is a prohibition sign.",
+   "why": {
+    "it": "È un segnale di precedenza.",
+    "fa": "یک تابلوی حق تقدم است.",
+    "en": "It is a right-of-way sign."
+   },
+   "fig": "prec-dare-precedenza",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s05-017",
+   "topic": 5,
+   "season": 5,
+   "lesson": "s05-l01",
+   "answer": true,
+   "it": "Lo STOP ha la forma di un ottagono rosso.",
+   "fa": "تابلوی ایست به شکل هشت‌ضلعی قرمز است.",
+   "en": "STOP has the shape of a red octagon.",
+   "why": {
+    "it": "È l'unico segnale con questa forma.",
+    "fa": "تنها تابلویی است که این شکل را دارد.",
+    "en": "It is the only sign with that shape."
+   },
+   "fig": "prec-stop",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s05-018",
+   "topic": 5,
+   "season": 5,
+   "lesson": "s05-l02",
+   "answer": true,
+   "it": "Il segnale raffigurato annuncia un incrocio dove si deve dare precedenza a chi arriva da destra.",
+   "fa": "تابلوی نشان‌داده‌شده تقاطعی را اعلام می‌کند که باید به کسی که از راست می‌آید حق تقدم داد.",
+   "en": "The sign shown announces a junction where you must give way to those coming from the right.",
+   "why": {
+    "it": "È l'intersezione con precedenza a destra.",
+    "fa": "این تابلوی تقاطع با حق تقدم راست است.",
+    "en": "It is the junction with priority to the right sign."
+   },
+   "fig": "prec-intersezione-destra",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s05-019",
+   "topic": 5,
+   "season": 5,
+   "lesson": "s05-l02",
+   "answer": false,
+   "it": "Il segnale raffigurato annuncia un passaggio a livello.",
+   "fa": "تابلوی نشان‌داده‌شده یک تقاطع راه‌آهن را اعلام می‌کند.",
+   "en": "The sign shown announces a level crossing.",
+   "why": {
+    "it": "La X nel triangolo indica un incrocio con precedenza a destra.",
+    "fa": "X در مثلث یعنی تقاطع با حق تقدم راست.",
+    "en": "The X in the triangle means a junction with priority to the right."
+   },
+   "fig": "prec-intersezione-destra",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s05-020",
+   "topic": 5,
+   "season": 5,
+   "lesson": "s05-l02",
+   "answer": false,
+   "it": "In presenza del segnale raffigurato si ha la precedenza su chi arriva da destra.",
+   "fa": "با تابلوی نشان‌داده‌شده شما بر کسی که از راست می‌آید حق تقدم دارید.",
+   "en": "With the sign shown you have priority over those coming from the right.",
+   "why": {
+    "it": "Al contrario: chi arriva da destra passa prima.",
+    "fa": "برعکس: کسی که از راست می‌آید اول رد می‌شود.",
+    "en": "The opposite: those from the right go first."
+   },
+   "fig": "prec-intersezione-destra",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s05-021",
+   "topic": 5,
+   "season": 5,
+   "lesson": "s05-l02",
+   "answer": true,
+   "it": "Fuori città il segnale raffigurato si trova di solito 150 metri prima dell'incrocio.",
+   "fa": "بیرون شهر تابلوی نشان‌داده‌شده معمولاً ۱۵۰ متر قبل از تقاطع است.",
+   "en": "Outside town the sign shown is usually 150 metres before the junction.",
+   "why": {
+    "it": "È un segnale di pericolo, posto in anticipo.",
+    "fa": "تابلوی خطر است و از قبل نصب می‌شود.",
+    "en": "It is a danger sign, placed in advance."
+   },
+   "fig": "prec-intersezione-destra",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s05-022",
+   "topic": 5,
+   "season": 5,
+   "lesson": "s05-l02",
+   "answer": true,
+   "it": "Il segnale raffigurato indica che la strada che si percorre ha la precedenza all'incrocio.",
+   "fa": "تابلوی نشان‌داده‌شده یعنی جاده‌ای که در آن هستید در تقاطع حق تقدم دارد.",
+   "en": "The sign shown means the road you are on has priority at the junction.",
+   "why": {
+    "it": "La linea spessa è la tua strada, con la precedenza.",
+    "fa": "خط ضخیم جاده شماست، با حق تقدم.",
+    "en": "The thick line is your road, with priority."
+   },
+   "fig": "prec-intersezione-diritto",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s05-023",
+   "topic": 5,
+   "season": 5,
+   "lesson": "s05-l02",
+   "answer": false,
+   "it": "In presenza del segnale raffigurato bisogna dare precedenza a chi arriva da destra.",
+   "fa": "با تابلوی نشان‌داده‌شده باید به کسی که از راست می‌آید حق تقدم داد.",
+   "en": "With the sign shown you must give way to those coming from the right.",
+   "why": {
+    "it": "Chi arriva dalle strade laterali deve dare precedenza a te.",
+    "fa": "کسانی که از جاده‌های فرعی می‌آیند باید به شما حق تقدم بدهند.",
+    "en": "Those coming from the side roads must give way to you."
+   },
+   "fig": "prec-intersezione-diritto",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s05-024",
+   "topic": 5,
+   "season": 5,
+   "lesson": "s05-l02",
+   "answer": true,
+   "it": "In presenza del segnale raffigurato i veicoli che arrivano da sinistra devono dare precedenza.",
+   "fa": "با تابلوی نشان‌داده‌شده وسایلی که از چپ می‌آیند باید حق تقدم بدهند.",
+   "en": "With the sign shown, vehicles coming from the left must give way.",
+   "why": {
+    "it": "Le strade laterali, a destra e a sinistra, non hanno precedenza.",
+    "fa": "جاده‌های فرعی، راست و چپ، حق تقدم ندارند.",
+    "en": "The side roads, right and left, do not have priority."
+   },
+   "fig": "prec-intersezione-diritto",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s05-025",
+   "topic": 5,
+   "season": 5,
+   "lesson": "s05-l02",
+   "answer": true,
+   "it": "Il segnale raffigurato indica una strada secondaria che si immette da destra.",
+   "fa": "تابلوی نشان‌داده‌شده یک جاده فرعی را نشان می‌دهد که از راست وصل می‌شود.",
+   "en": "The sign shown indicates a side road joining from the right.",
+   "why": {
+    "it": "La linea sottile arriva da destra.",
+    "fa": "خط نازک از راست می‌آید.",
+    "en": "The thin line comes from the right."
+   },
+   "fig": "prec-inserzione-t-destra",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s05-026",
+   "topic": 5,
+   "season": 5,
+   "lesson": "s05-l02",
+   "answer": false,
+   "it": "In presenza del segnale raffigurato bisogna dare precedenza ai veicoli che si immettono da destra.",
+   "fa": "با تابلوی نشان‌داده‌شده باید به وسایلی که از راست وارد می‌شوند حق تقدم داد.",
+   "en": "With the sign shown you must give way to vehicles joining from the right.",
+   "why": {
+    "it": "La tua strada ha la precedenza; chi si immette deve darla a te.",
+    "fa": "جاده شما حق تقدم دارد؛ کسی که وارد می‌شود باید به شما حق تقدم بدهد.",
+    "en": "Your road has priority; those joining must give way to you."
+   },
+   "fig": "prec-inserzione-t-destra",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s05-027",
+   "topic": 5,
+   "season": 5,
+   "lesson": "s05-l02",
+   "answer": true,
+   "it": "Il segnale raffigurato indica una strada secondaria che si immette da sinistra.",
+   "fa": "تابلوی نشان‌داده‌شده یک جاده فرعی را نشان می‌دهد که از چپ وصل می‌شود.",
+   "en": "The sign shown indicates a side road joining from the left.",
+   "why": {
+    "it": "La linea sottile arriva da sinistra.",
+    "fa": "خط نازک از چپ می‌آید.",
+    "en": "The thin line comes from the left."
+   },
+   "fig": "prec-inserzione-t-sinistra",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s05-028",
+   "topic": 5,
+   "season": 5,
+   "lesson": "s05-l02",
+   "answer": false,
+   "it": "Il segnale raffigurato indica che la strada finisce e si deve svoltare a sinistra.",
+   "fa": "تابلوی نشان‌داده‌شده یعنی جاده تمام می‌شود و باید به چپ پیچید.",
+   "en": "The sign shown means the road ends and you must turn left.",
+   "why": {
+    "it": "La tua strada continua; da sinistra arriva una strada secondaria.",
+    "fa": "جاده شما ادامه دارد؛ از چپ یک جاده فرعی می‌آید.",
+    "en": "Your road continues; a side road comes in from the left."
+   },
+   "fig": "prec-inserzione-t-sinistra",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s05-029",
+   "topic": 5,
+   "season": 5,
+   "lesson": "s05-l02",
+   "answer": true,
+   "it": "Anche con il diritto di precedenza bisogna fare attenzione ai veicoli che si immettono.",
+   "fa": "حتی با داشتن حق تقدم باید مراقب وسایلی بود که وارد می‌شوند.",
+   "en": "Even with right of way you must watch out for vehicles joining.",
+   "why": {
+    "it": "Qualcuno potrebbe non rispettare la precedenza.",
+    "fa": "ممکن است کسی حق تقدم را رعایت نکند.",
+    "en": "Someone might not give way."
+   },
+   "fig": "prec-inserzione-t-sinistra",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s05-030",
+   "topic": 5,
+   "season": 5,
+   "lesson": "s05-l02",
+   "answer": false,
+   "it": "Il segnale raffigurato indica una curva pericolosa a destra.",
+   "fa": "تابلوی نشان‌داده‌شده یک پیچ خطرناک به راست را نشان می‌دهد.",
+   "en": "The sign shown indicates a dangerous bend to the right.",
+   "why": {
+    "it": "Indica una strada secondaria che si immette da destra.",
+    "fa": "یک جاده فرعی را نشان می‌دهد که از راست وصل می‌شود.",
+    "en": "It indicates a side road joining from the right."
+   },
+   "fig": "prec-inserzione-t-destra",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s05-031",
+   "topic": 5,
+   "season": 5,
+   "lesson": "s05-l03",
+   "answer": true,
+   "it": "Il segnale raffigurato indica che un'altra strada si unisce di sbieco da destra.",
+   "fa": "تابلوی نشان‌داده‌شده یعنی جاده دیگری به‌صورت مورب از راست وصل می‌شود.",
+   "en": "The sign shown means another road joins at an angle from the right.",
+   "why": {
+    "it": "È la confluenza a destra.",
+    "fa": "این تابلوی به‌هم‌پیوستن از راست است.",
+    "en": "It is the merging from the right sign."
+   },
+   "fig": "prec-confluenza-destra",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s05-032",
+   "topic": 5,
+   "season": 5,
+   "lesson": "s05-l03",
+   "answer": true,
+   "it": "In presenza del segnale raffigurato i veicoli che confluiscono devono dare precedenza.",
+   "fa": "با تابلوی نشان‌داده‌شده وسایلی که وارد می‌شوند باید حق تقدم بدهند.",
+   "en": "With the sign shown, the merging vehicles must give way.",
+   "why": {
+    "it": "La strada principale è quella con la linea spessa.",
+    "fa": "جاده اصلی همان خط ضخیم است.",
+    "en": "The main road is the one with the thick line."
+   },
+   "fig": "prec-confluenza-destra",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s05-033",
+   "topic": 5,
+   "season": 5,
+   "lesson": "s05-l03",
+   "answer": false,
+   "it": "Il segnale raffigurato annuncia una strettoia a destra.",
+   "fa": "تابلوی نشان‌داده‌شده باریک‌شدگی از راست را اعلام می‌کند.",
+   "en": "The sign shown announces a narrowing on the right.",
+   "why": {
+    "it": "Annuncia una confluenza, non una strettoia.",
+    "fa": "به‌هم‌پیوستن جاده‌ها را اعلام می‌کند، نه باریک‌شدگی.",
+    "en": "It announces a merge, not a narrowing."
+   },
+   "fig": "prec-confluenza-destra",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s05-034",
+   "topic": 5,
+   "season": 5,
+   "lesson": "s05-l03",
+   "answer": true,
+   "it": "Il segnale raffigurato indica veicoli che si uniscono alla tua strada da sinistra.",
+   "fa": "تابلوی نشان‌داده‌شده وسایلی را نشان می‌دهد که از چپ به جاده شما می‌پیوندند.",
+   "en": "The sign shown indicates vehicles joining your road from the left.",
+   "why": {
+    "it": "È la confluenza a sinistra.",
+    "fa": "این تابلوی به‌هم‌پیوستن از چپ است.",
+    "en": "It is the merging from the left sign."
+   },
+   "fig": "prec-confluenza-sinistra",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s05-035",
+   "topic": 5,
+   "season": 5,
+   "lesson": "s05-l03",
+   "answer": false,
+   "it": "In presenza del segnale raffigurato è obbligatorio spostarsi nella corsia di sinistra.",
+   "fa": "با تابلوی نشان‌داده‌شده رفتن به خط چپ اجباری است.",
+   "en": "With the sign shown you must move into the left lane.",
+   "why": {
+    "it": "Non c'è questo obbligo: bisogna solo fare attenzione a chi confluisce.",
+    "fa": "چنین الزامی نیست: فقط باید مراقب کسی بود که وارد می‌شود.",
+    "en": "There is no such obligation: just watch out for those merging."
+   },
+   "fig": "prec-confluenza-sinistra",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s05-036",
+   "topic": 5,
+   "season": 5,
+   "lesson": "s05-l03",
+   "answer": true,
+   "it": "Il segnale raffigurato indica una strada con diritto di precedenza.",
+   "fa": "تابلوی نشان‌داده‌شده جاده‌ای با حق تقدم را نشان می‌دهد.",
+   "en": "The sign shown indicates a priority road.",
+   "why": {
+    "it": "Rombo giallo con bordo bianco.",
+    "fa": "لوزی زرد با حاشیه سفید.",
+    "en": "A yellow diamond with a white border."
+   },
+   "fig": "prec-diritto-precedenza",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s05-037",
+   "topic": 5,
+   "season": 5,
+   "lesson": "s05-l03",
+   "answer": true,
+   "it": "In presenza del segnale raffigurato si ha la precedenza a tutti gli incroci.",
+   "fa": "با تابلوی نشان‌داده‌شده در همه تقاطع‌ها حق تقدم دارید.",
+   "en": "With the sign shown you have priority at every junction.",
+   "why": {
+    "it": "Chi arriva dalle altre strade deve dare precedenza.",
+    "fa": "کسانی که از جاده‌های دیگر می‌آیند باید حق تقدم بدهند.",
+    "en": "Those coming from other roads must give way."
+   },
+   "fig": "prec-diritto-precedenza",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s05-038",
+   "topic": 5,
+   "season": 5,
+   "lesson": "s05-l03",
+   "answer": true,
+   "it": "Fuori dai centri abitati, sulla strada con diritto di precedenza, è vietata la sosta sulla carreggiata.",
+   "fa": "بیرون از شهر، در جاده دارای حق تقدم، پارک در سواره‌رو ممنوع است.",
+   "en": "Outside built-up areas, parking on the carriageway of a priority road is forbidden.",
+   "why": {
+    "it": "Un veicolo fermo sarebbe un pericolo per chi passa veloce.",
+    "fa": "یک وسیله پارک‌شده برای کسانی که سریع رد می‌شوند خطرناک است.",
+    "en": "A parked vehicle would be a danger to fast traffic."
+   },
+   "fig": "prec-diritto-precedenza",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s05-039",
+   "topic": 5,
+   "season": 5,
+   "lesson": "s05-l03",
+   "answer": false,
+   "it": "Il segnale raffigurato vale solo per il primo incrocio dopo il segnale.",
+   "fa": "تابلوی نشان‌داده‌شده فقط برای اولین تقاطع بعد از آن معتبر است.",
+   "en": "The sign shown applies only to the first junction after it.",
+   "why": {
+    "it": "Vale fino al segnale di fine diritto di precedenza.",
+    "fa": "تا تابلوی پایان حق تقدم معتبر است.",
+    "en": "It applies until the end of priority road sign."
+   },
+   "fig": "prec-diritto-precedenza",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s05-040",
+   "topic": 5,
+   "season": 5,
+   "lesson": "s05-l03",
+   "answer": false,
+   "it": "Il segnale raffigurato è un segnale di pericolo.",
+   "fa": "تابلوی نشان‌داده‌شده یک تابلوی خطر است.",
+   "en": "The sign shown is a danger sign.",
+   "why": {
+    "it": "È un segnale di precedenza.",
+    "fa": "یک تابلوی حق تقدم است.",
+    "en": "It is a right-of-way sign."
+   },
+   "fig": "prec-diritto-precedenza",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s05-041",
+   "topic": 5,
+   "season": 5,
+   "lesson": "s05-l03",
+   "answer": true,
+   "it": "Anche su una strada con diritto di precedenza bisogna essere prudenti agli incroci.",
+   "fa": "حتی در جاده دارای حق تقدم باید در تقاطع‌ها محتاط بود.",
+   "en": "Even on a priority road you must be careful at junctions.",
+   "why": {
+    "it": "Qualcuno potrebbe non rispettare la precedenza.",
+    "fa": "ممکن است کسی حق تقدم را رعایت نکند.",
+    "en": "Someone might not give way."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s05-042",
+   "topic": 5,
+   "season": 5,
+   "lesson": "s05-l03",
+   "answer": true,
+   "it": "Il segnale raffigurato indica la fine della strada con diritto di precedenza.",
+   "fa": "تابلوی نشان‌داده‌شده پایان جاده دارای حق تقدم را نشان می‌دهد.",
+   "en": "The sign shown marks the end of the priority road.",
+   "why": {
+    "it": "Rombo con strisce nere.",
+    "fa": "لوزی با خط‌های سیاه.",
+    "en": "A diamond with black stripes."
+   },
+   "fig": "prec-fine-diritto-precedenza",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s05-043",
+   "topic": 5,
+   "season": 5,
+   "lesson": "s05-l03",
+   "answer": true,
+   "it": "Dopo il segnale raffigurato, agli incroci valgono di nuovo i segnali o la precedenza a destra.",
+   "fa": "بعد از تابلوی نشان‌داده‌شده، در تقاطع‌ها دوباره تابلوها یا حق تقدم با راست اعمال می‌شود.",
+   "en": "After the sign shown, at junctions the signs or priority to the right apply again.",
+   "why": {
+    "it": "La strada non ha più la precedenza.",
+    "fa": "جاده دیگر حق تقدم ندارد.",
+    "en": "The road no longer has priority."
+   },
+   "fig": "prec-fine-diritto-precedenza",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s05-044",
+   "topic": 5,
+   "season": 5,
+   "lesson": "s05-l03",
+   "answer": false,
+   "it": "Dopo il segnale raffigurato si ha la precedenza su tutti.",
+   "fa": "بعد از تابلوی نشان‌داده‌شده بر همه حق تقدم دارید.",
+   "en": "After the sign shown you have priority over everyone.",
+   "why": {
+    "it": "Al contrario: la precedenza finisce.",
+    "fa": "برعکس: حق تقدم تمام می‌شود.",
+    "en": "The opposite: the priority ends."
+   },
+   "fig": "prec-fine-diritto-precedenza",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s05-045",
+   "topic": 5,
+   "season": 5,
+   "lesson": "s05-l03",
+   "answer": false,
+   "it": "Il segnale raffigurato indica la fine di tutti i divieti.",
+   "fa": "تابلوی نشان‌داده‌شده پایان همه ممنوعیت‌ها را نشان می‌دهد.",
+   "en": "The sign shown marks the end of all prohibitions.",
+   "why": {
+    "it": "Indica solo la fine del diritto di precedenza.",
+    "fa": "فقط پایان حق تقدم را نشان می‌دهد.",
+    "en": "It marks only the end of the priority road."
+   },
+   "fig": "prec-fine-diritto-precedenza",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s05-046",
+   "topic": 5,
+   "season": 5,
+   "lesson": "s05-l04",
+   "answer": true,
+   "it": "Il segnale raffigurato obbliga a dare precedenza ai veicoli che arrivano di fronte.",
+   "fa": "تابلوی نشان‌داده‌شده الزام می‌کند به وسایلی که از روبه‌رو می‌آیند حق تقدم بدهید.",
+   "en": "The sign shown requires you to give way to oncoming vehicles.",
+   "why": {
+    "it": "È il dare precedenza nel senso unico alternato.",
+    "fa": "این تابلوی حق تقدم دادن در یک‌طرفه نوبتی است.",
+    "en": "It is the give way to oncoming traffic sign."
+   },
+   "fig": "prec-senso-alternato-dare",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s05-047",
+   "topic": 5,
+   "season": 5,
+   "lesson": "s05-l04",
+   "answer": true,
+   "it": "Il segnale raffigurato si trova prima di una strettoia dove passa un veicolo alla volta.",
+   "fa": "تابلوی نشان‌داده‌شده قبل از باریک‌شدگی‌ای است که هر بار یک وسیله از آن رد می‌شود.",
+   "en": "The sign shown is found before a narrowing where one vehicle passes at a time.",
+   "why": {
+    "it": "Regola il senso unico alternato.",
+    "fa": "یک‌طرفه نوبتی را تنظیم می‌کند.",
+    "en": "It regulates the alternating one-way traffic."
+   },
+   "fig": "prec-senso-alternato-dare",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s05-048",
+   "topic": 5,
+   "season": 5,
+   "lesson": "s05-l04",
+   "answer": false,
+   "it": "In presenza del segnale raffigurato hai la precedenza su chi arriva di fronte.",
+   "fa": "با تابلوی نشان‌داده‌شده شما بر کسی که از روبه‌رو می‌آید حق تقدم دارید.",
+   "en": "With the sign shown you have priority over oncoming traffic.",
+   "why": {
+    "it": "La freccia rossa indica il tuo senso: devi aspettare tu.",
+    "fa": "پیکان قرمز جهت شماست: شما باید منتظر بمانید.",
+    "en": "The red arrow is your direction: you must wait."
+   },
+   "fig": "prec-senso-alternato-dare",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s05-049",
+   "topic": 5,
+   "season": 5,
+   "lesson": "s05-l04",
+   "answer": false,
+   "it": "Il segnale raffigurato indica una strada a doppio senso di circolazione.",
+   "fa": "تابلوی نشان‌داده‌شده یک جاده دوطرفه را نشان می‌دهد.",
+   "en": "The sign shown indicates a two-way road.",
+   "why": {
+    "it": "È un segnale di precedenza nella strettoia, non un pericolo.",
+    "fa": "تابلوی حق تقدم در باریک‌شدگی است، نه تابلوی خطر.",
+    "en": "It is a right-of-way sign at a narrowing, not a danger sign."
+   },
+   "fig": "prec-senso-alternato-dare",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s05-050",
+   "topic": 5,
+   "season": 5,
+   "lesson": "s05-l04",
+   "answer": true,
+   "it": "Se i veicoli di fronte stanno già passando la strettoia, bisogna fermarsi e aspettare.",
+   "fa": "اگر وسایل روبه‌رو در حال عبور از باریک‌شدگی هستند، باید ایستاد و منتظر ماند.",
+   "en": "If oncoming vehicles are already passing through the narrowing, you must stop and wait.",
+   "why": {
+    "it": "Così si evita di incontrarsi a metà.",
+    "fa": "این‌طور از روبه‌رو شدن در وسط جلوگیری می‌شود.",
+    "en": "That way you avoid meeting in the middle."
+   },
+   "fig": "prec-senso-alternato-dare",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s05-051",
+   "topic": 5,
+   "season": 5,
+   "lesson": "s05-l04",
+   "answer": true,
+   "it": "Il segnale raffigurato dà la precedenza su chi arriva di fronte nella strettoia.",
+   "fa": "تابلوی نشان‌داده‌شده در باریک‌شدگی به شما بر کسی که از روبه‌رو می‌آید حق تقدم می‌دهد.",
+   "en": "The sign shown gives you priority over oncoming traffic in the narrowing.",
+   "why": {
+    "it": "È il diritto di precedenza nel senso unico alternato.",
+    "fa": "این تابلوی حق تقدم در یک‌طرفه نوبتی است.",
+    "en": "It is the priority over oncoming traffic sign."
+   },
+   "fig": "prec-senso-alternato-diritto",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s05-052",
+   "topic": 5,
+   "season": 5,
+   "lesson": "s05-l04",
+   "answer": false,
+   "it": "Il segnale raffigurato obbliga a fermarsi prima della strettoia.",
+   "fa": "تابلوی نشان‌داده‌شده الزام می‌کند قبل از باریک‌شدگی بایستید.",
+   "en": "The sign shown requires you to stop before the narrowing.",
+   "why": {
+    "it": "Hai la precedenza: sono gli altri ad aspettare.",
+    "fa": "شما حق تقدم دارید: دیگران منتظر می‌مانند.",
+    "en": "You have priority: the others wait."
+   },
+   "fig": "prec-senso-alternato-diritto",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s05-053",
+   "topic": 5,
+   "season": 5,
+   "lesson": "s05-l04",
+   "answer": true,
+   "it": "Anche con il segnale raffigurato si deve passare la strettoia con prudenza.",
+   "fa": "حتی با تابلوی نشان‌داده‌شده باید با احتیاط از باریک‌شدگی گذشت.",
+   "en": "Even with the sign shown you must pass the narrowing with care.",
+   "why": {
+    "it": "Chi arriva di fronte potrebbe non fermarsi.",
+    "fa": "کسی که از روبه‌رو می‌آید ممکن است نایستد.",
+    "en": "Oncoming drivers might not stop."
+   },
+   "fig": "prec-senso-alternato-diritto",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s05-054",
+   "topic": 5,
+   "season": 5,
+   "lesson": "s05-l04",
+   "answer": false,
+   "it": "Il segnale raffigurato indica un senso unico.",
+   "fa": "تابلوی نشان‌داده‌شده یک خیابان یک‌طرفه را نشان می‌دهد.",
+   "en": "The sign shown indicates a one-way street.",
+   "why": {
+    "it": "Le due frecce mostrano due sensi: regola chi passa per primo nella strettoia.",
+    "fa": "دو پیکان دو جهت را نشان می‌دهند: تعیین می‌کند چه کسی اول از باریک‌شدگی رد شود.",
+    "en": "The two arrows show two directions: it sets who goes first in the narrowing."
+   },
+   "fig": "prec-senso-alternato-diritto",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s05-055",
+   "topic": 5,
+   "season": 5,
+   "lesson": "s05-l04",
+   "answer": true,
+   "it": "Nei segnali del senso unico alternato la freccia verso l'alto indica il proprio senso di marcia.",
+   "fa": "در تابلوهای یک‌طرفه نوبتی پیکان رو به بالا جهت حرکت خود شماست.",
+   "en": "On the alternating one-way signs the arrow pointing up is your own direction.",
+   "why": {
+    "it": "La freccia rossa indica chi deve aspettare.",
+    "fa": "پیکان قرمز نشان می‌دهد چه کسی باید منتظر بماند.",
+    "en": "The red arrow shows who must wait."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s05-056",
+   "topic": 5,
+   "season": 5,
+   "lesson": "s05-l05",
+   "answer": true,
+   "it": "In un incrocio senza segnali né semafori si dà precedenza ai veicoli che arrivano da destra.",
+   "fa": "در تقاطعی بدون تابلو و چراغ به وسایلی که از راست می‌آیند حق تقدم داده می‌شود.",
+   "en": "At a junction without signs or traffic lights you give way to vehicles coming from the right.",
+   "why": {
+    "it": "È la regola generale della precedenza.",
+    "fa": "این قاعده کلی حق تقدم است.",
+    "en": "It is the general right-of-way rule."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s05-057",
+   "topic": 5,
+   "season": 5,
+   "lesson": "s05-l05",
+   "answer": false,
+   "it": "In un incrocio senza segnali si dà precedenza ai veicoli che arrivano da sinistra.",
+   "fa": "در تقاطع بدون تابلو به وسایلی که از چپ می‌آیند حق تقدم داده می‌شود.",
+   "en": "At a junction without signs you give way to vehicles coming from the left.",
+   "why": {
+    "it": "La regola è la precedenza a destra.",
+    "fa": "قاعده، حق تقدم با راست است.",
+    "en": "The rule is priority to the right."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s05-058",
+   "topic": 5,
+   "season": 5,
+   "lesson": "s05-l05",
+   "answer": true,
+   "it": "Chi esce da un garage o da un cortile deve dare precedenza a tutti i veicoli.",
+   "fa": "کسی که از پارکینگ خانه یا حیاط خارج می‌شود باید به همه وسایل حق تقدم بدهد.",
+   "en": "Anyone coming out of a garage or courtyard must give way to all vehicles.",
+   "why": {
+    "it": "Chi esce da un'area privata non ha mai la precedenza.",
+    "fa": "کسی که از محوطه خصوصی خارج می‌شود هیچ‌وقت حق تقدم ندارد.",
+    "en": "Anyone leaving private property never has priority."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s05-059",
+   "topic": 5,
+   "season": 5,
+   "lesson": "s05-l05",
+   "answer": false,
+   "it": "Chi esce da un parcheggio privato ha la precedenza sui veicoli che arrivano da sinistra.",
+   "fa": "کسی که از پارکینگ خصوصی خارج می‌شود بر وسایلی که از چپ می‌آیند حق تقدم دارد.",
+   "en": "Anyone leaving a private car park has priority over vehicles coming from the left.",
+   "why": {
+    "it": "Deve dare precedenza a tutti, da destra e da sinistra.",
+    "fa": "باید به همه، از راست و چپ، حق تقدم بدهد.",
+    "en": "They must give way to everyone, from the right and the left."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s05-060",
+   "topic": 5,
+   "season": 5,
+   "lesson": "s05-l05",
+   "answer": true,
+   "it": "Chi svolta a sinistra deve dare precedenza ai veicoli che arrivano di fronte.",
+   "fa": "کسی که به چپ می‌پیچد باید به وسایلی که از روبه‌رو می‌آیند حق تقدم بدهد.",
+   "en": "Anyone turning left must give way to oncoming vehicles.",
+   "why": {
+    "it": "Taglia la strada a chi arriva di fronte.",
+    "fa": "مسیر کسی را که از روبه‌رو می‌آید قطع می‌کند.",
+    "en": "They cut across the path of oncoming traffic."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s05-061",
+   "topic": 5,
+   "season": 5,
+   "lesson": "s05-l05",
+   "answer": true,
+   "it": "Svoltando, bisogna dare precedenza ai pedoni che attraversano la strada in cui si entra.",
+   "fa": "هنگام گردش باید به عابرانی که از عرض خیابان مقصد عبور می‌کنند حق تقدم داد.",
+   "en": "When turning, you must give way to pedestrians crossing the road you are entering.",
+   "why": {
+    "it": "I pedoni che attraversano hanno la precedenza.",
+    "fa": "عابرانی که در حال عبورند حق تقدم دارند.",
+    "en": "Pedestrians who are crossing have priority."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s05-062",
+   "topic": 5,
+   "season": 5,
+   "lesson": "s05-l05",
+   "answer": true,
+   "it": "Bisogna sempre dare precedenza ai veicoli di soccorso con sirena e luce blu lampeggiante.",
+   "fa": "همیشه باید به وسایل امدادی با آژیر و چراغ آبی چشمک‌زن حق تقدم داد.",
+   "en": "You must always give way to emergency vehicles with siren and flashing blue light.",
+   "why": {
+    "it": "Sono in servizio di emergenza.",
+    "fa": "در حال انجام مأموریت اضطراری هستند.",
+    "en": "They are on an emergency call."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s05-063",
+   "topic": 5,
+   "season": 5,
+   "lesson": "s05-l05",
+   "answer": false,
+   "it": "Si può entrare in un incrocio anche se il traffico non permette di uscirne subito.",
+   "fa": "حتی اگر ترافیک اجازه ندهد بلافاصله خارج شوید، می‌توان وارد تقاطع شد.",
+   "en": "You may enter a junction even if traffic does not let you leave it straight away.",
+   "why": {
+    "it": "Si rischia di bloccare l'incrocio.",
+    "fa": "ممکن است تقاطع را مسدود کنید.",
+    "en": "You risk blocking the junction."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s05-064",
+   "topic": 5,
+   "season": 5,
+   "lesson": "s05-l05",
+   "answer": false,
+   "it": "Chi ha la precedenza può attraversare l'incrocio senza guardare.",
+   "fa": "کسی که حق تقدم دارد می‌تواند بدون نگاه کردن از تقاطع رد شود.",
+   "en": "Anyone with right of way may go through the junction without looking.",
+   "why": {
+    "it": "Bisogna sempre essere prudenti e prevedere gli errori degli altri.",
+    "fa": "همیشه باید محتاط بود و اشتباه دیگران را پیش‌بینی کرد.",
+    "en": "You must always be careful and expect other people's mistakes."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s05-065",
+   "topic": 5,
+   "season": 5,
+   "lesson": "s05-l05",
+   "answer": true,
+   "it": "Per svoltare a destra bisogna avvicinarsi per tempo al margine destro della carreggiata.",
+   "fa": "برای گردش به راست باید به‌موقع به لبه راست سواره‌رو نزدیک شد.",
+   "en": "To turn right you must move close to the right edge of the carriageway in time.",
+   "why": {
+    "it": "Così si fa capire agli altri che cosa si vuole fare.",
+    "fa": "این‌طور به دیگران نشان می‌دهید چه قصدی دارید.",
+    "en": "That way others understand what you want to do."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s05-066",
+   "topic": 5,
+   "season": 5,
+   "lesson": "s05-l05",
+   "answer": true,
+   "it": "Per svoltare a sinistra bisogna avvicinarsi al centro della carreggiata.",
+   "fa": "برای گردش به چپ باید به وسط سواره‌رو نزدیک شد.",
+   "en": "To turn left you must move close to the centre of the carriageway.",
+   "why": {
+    "it": "Così chi segue può superare a destra.",
+    "fa": "این‌طور کسی که پشت سر است می‌تواند از راست عبور کند.",
+    "en": "That way those behind can pass on the right."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s05-067",
+   "topic": 5,
+   "season": 5,
+   "lesson": "s05-l05",
+   "answer": false,
+   "it": "La svolta si segnala con l'indicatore di direzione solo all'ultimo momento.",
+   "fa": "گردش فقط در آخرین لحظه با راهنما اعلام می‌شود.",
+   "en": "You signal a turn with the indicator only at the last moment.",
+   "why": {
+    "it": "Va segnalata in anticipo, perché gli altri capiscano.",
+    "fa": "باید زودتر اعلام شود تا دیگران متوجه شوند.",
+    "en": "It must be signalled in advance, so others understand."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s05-068",
+   "topic": 5,
+   "season": 5,
+   "lesson": "s05-l05",
+   "answer": true,
+   "it": "Agli incroci bisogna arrivare a velocità moderata e guardare bene a destra e a sinistra.",
+   "fa": "باید با سرعت کم به تقاطع رسید و به راست و چپ خوب نگاه کرد.",
+   "en": "You must approach junctions at a moderate speed and look carefully right and left.",
+   "why": {
+    "it": "Agli incroci avvengono molti incidenti.",
+    "fa": "در تقاطع‌ها تصادف‌های زیادی رخ می‌دهد.",
+    "en": "Many accidents happen at junctions."
+   },
+   "source": "original",
+   "status": "active"
+  }
+ ]
+}
