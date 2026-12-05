@@ -235,7 +235,9 @@ export async function deleteAccount() {
   pending = null;
   const { error } = await supabase.rpc("delete_my_account");
   if (error) { pending = unsaved; throw error; }
-  await supabase.auth.signOut({ scope: "local" }).catch(() => {});
+  // The login no longer exists, so asking the server to log it out would only fail (403).
+  // Forget it in this browser instead: stop refreshing it and remove the saved login.
+  supabase.auth.stopAutoRefresh?.();
   for (const k of Object.keys(localStorage)) if (/^sb-.*-auth-token/.test(k)) localStorage.removeItem(k);
   user = null;
   remoteReady = false;
