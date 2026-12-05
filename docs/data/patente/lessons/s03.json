@@ -1,0 +1,271 @@
+{
+  "season": 3,
+  "lessons": [
+    {
+      "id": "s03-l01",
+      "sections": ["3.1", "3.2", "3.3"],
+      "minutes": 9,
+      "title": { "it": "Segnali di divieto e divieto di transito", "fa": "تابلوهای ممنوعیت و ممنوعیت عبور" },
+      "blocks": [
+        { "type": "text", "it": "I segnali di divieto dicono che cosa non si può fare da quel punto in poi. Sono rotondi, quasi sempre con il bordo rosso e il fondo bianco; il disegno nero al centro mostra chi o che cosa è vietato.", "fa": "تابلوهای ممنوعیت می‌گویند از آن نقطه به بعد چه کاری مجاز نیست. گرد هستند، تقریباً همیشه با حاشیه قرمز و زمینه سفید؛ تصویر سیاه وسط نشان می‌دهد چه کسی یا چه چیزی ممنوع است." },
+        { "type": "list", "it": "Da ricordare:", "fa": "به خاطر بسپارید:", "items": [
+          { "it": "il divieto vale dal segnale in avanti, non prima", "fa": "ممنوعیت از تابلو به بعد است، نه قبل از آن" },
+          { "it": "se non c'è un pannello con orari, vale 24 ore su 24", "fa": "اگر تابلوی تکمیلی با ساعت نباشد، شبانه‌روزی است" },
+          { "it": "un pannello integrativo può limitare il divieto a certe ore, giorni o veicoli", "fa": "تابلوی تکمیلی ممکن است ممنوعیت را به ساعت‌ها، روزها یا وسایل خاصی محدود کند" },
+          { "it": "i segnali di fine divieto hanno strisce nere diagonali e indicano dove il divieto termina", "fa": "تابلوهای پایان ممنوعیت خط‌های مورب سیاه دارند و نشان می‌دهند ممنوعیت کجا تمام می‌شود" }
+        ] },
+        { "type": "figure", "sign": "div-transito" },
+        { "type": "text", "it": "Divieto di transito: il cerchio è vuoto. Nessun veicolo può percorrere quella strada, in entrambi i sensi. Il divieto vale anche per biciclette e auto elettriche, ma non per i pedoni. Il segnale è posto a entrambi gli ingressi della strada.", "fa": "ممنوعیت عبور: وسط دایره خالی است. هیچ وسیله نقلیه‌ای در هیچ‌کدام از دو جهت نمی‌تواند از آن خیابان بگذرد. ممنوعیت شامل دوچرخه و خودروی برقی هم می‌شود، اما شامل عابران پیاده نمی‌شود. تابلو در هر دو ورودی خیابان نصب می‌شود." },
+        { "type": "note", "kind": "trap", "it": "Il divieto di transito non permette di entrare per parcheggiare o per operazioni di carico e scarico. Non vuol dire nemmeno senso unico: è chiuso da tutte e due le parti.", "fa": "ممنوعیت عبور اجازه نمی‌دهد برای پارک یا بار زدن و خالی کردن بار وارد شوید. معنای یک‌طرفه هم نمی‌دهد: از هر دو طرف بسته است." },
+        { "type": "figure", "sign": "div-autotreni" },
+        { "type": "text", "it": "Lo stesso cerchio con un disegno dentro vieta il transito solo ai veicoli disegnati. Con autocarro e rimorchio sono vietati gli autotreni e gli autoarticolati; le altre auto possono passare.", "fa": "همین دایره با تصویری داخلش، عبور را فقط برای وسایلی که کشیده شده ممنوع می‌کند. با تصویر کامیون و یدک، عبور کامیون‌های یدک‌دار و تریلی‌ها ممنوع است؛ خودروهای دیگر می‌توانند عبور کنند." },
+        { "type": "figure", "sign": "senso-vietato" },
+        { "type": "text", "it": "Senso vietato: cerchio rosso con una fascia bianca. Non si può entrare, perché la strada si percorre solo dall'altra parte: è un senso unico visto dalla parte sbagliata. Vale per tutti i veicoli, anche biciclette e taxi, di giorno e di notte.", "fa": "ورود ممنوع: دایره قرمز با یک نوار سفید. نمی‌توانید وارد شوید، چون خیابان فقط از طرف دیگر قابل استفاده است: یک خیابان یک‌طرفه که از سمت اشتباه به آن رسیده‌اید. برای همه وسایل، حتی دوچرخه و تاکسی، در روز و شب معتبر است." },
+        { "type": "note", "kind": "tip", "it": "Divieto di transito = chiuso da entrambe le parti. Senso vietato = chiuso solo da questa parte.", "fa": "ممنوعیت عبور = از هر دو طرف بسته. ورود ممنوع = فقط از این طرف بسته." }
+      ],
+      "keyPoints": [
+        { "it": "I segnali di divieto sono rotondi con bordo rosso; valgono dal segnale in poi, 24 ore su 24 se non c'è un pannello.", "fa": "تابلوهای ممنوعیت گرد با حاشیه قرمزند؛ از تابلو به بعد و اگر تابلوی تکمیلی نباشد شبانه‌روزی‌اند." },
+        { "it": "Divieto di transito: nessun veicolo in entrambi i sensi, nemmeno biciclette; i pedoni sì.", "fa": "ممنوعیت عبور: هیچ وسیله‌ای در هیچ جهتی، حتی دوچرخه؛ عابران پیاده مجازند." },
+        { "it": "Non si entra nemmeno per sostare o per il carico e scarico.", "fa": "حتی برای پارک یا بار زدن هم نمی‌شود وارد شد." },
+        { "it": "Senso vietato: non si entra da questa parte; vale anche per biciclette e taxi.", "fa": "ورود ممنوع: از این طرف نمی‌شود وارد شد؛ برای دوچرخه و تاکسی هم هست." }
+      ]
+    },
+    {
+      "id": "s03-l02",
+      "sections": ["3.4", "3.5", "3.6", "3.7"],
+      "minutes": 10,
+      "title": { "it": "Divieto di sorpasso", "fa": "سبقت ممنوع" },
+      "blocks": [
+        { "type": "figure", "sign": "div-sorpasso" },
+        { "type": "text", "it": "Divieto di sorpasso: un'auto rossa e una nera. È vietato sorpassare i veicoli a motore, tranne motocicli e ciclomotori a due ruote. Si possono quindi superare biciclette, carri, veicoli a braccia, moto e ciclomotori.", "fa": "سبقت ممنوع: یک خودروی قرمز و یک خودروی سیاه. سبقت از وسایل نقلیه موتوری ممنوع است، به جز موتورسیکلت و موتور گازی دوچرخ. پس می‌توان از دوچرخه، گاری، گاری دستی، موتورسیکلت و موتور گازی سبقت گرفت." },
+        { "type": "list", "it": "Attenzione:", "fa": "دقت کنید:", "items": [
+          { "it": "il divieto vale per chi guida qualsiasi veicolo a motore, anche moto e ciclomotori: possono essere sorpassati, ma non possono sorpassare", "fa": "ممنوعیت برای راننده هر وسیله موتوری است، حتی موتورسیکلت و موتور گازی: می‌شود از آن‌ها سبقت گرفت، اما خودشان نمی‌توانند سبقت بگیرند" },
+          { "it": "vale anche se il sorpasso si potrebbe fare restando nella propria semicarreggiata, senza superare la striscia continua", "fa": "حتی اگر بتوان بدون عبور از خط ممتد و در نیمه خود سبقت گرفت، باز هم ممنوع است" },
+          { "it": "vale 24 ore su 24, in città e fuori città", "fa": "شبانه‌روزی است، در شهر و بیرون از شهر" },
+          { "it": "dopo un incrocio può essere ripetuto con il pannello CONTINUA, per dire che il divieto prosegue", "fa": "بعد از تقاطع ممکن است با تابلوی تکمیلی CONTINUA تکرار شود، یعنی ممنوعیت ادامه دارد" }
+        ] },
+        { "type": "figure", "sign": "fine-div-sorpasso" },
+        { "type": "text", "it": "Fine del divieto di sorpasso: le due auto sono grigie e il segnale è attraversato da strisce nere. Da qui si può di nuovo sorpassare, ma senza superare una striscia bianca continua e rispettando le altre regole.", "fa": "پایان ممنوعیت سبقت: دو خودرو خاکستری‌اند و خط‌های سیاه از روی تابلو می‌گذرند. از اینجا می‌توان دوباره سبقت گرفت، اما بدون عبور از خط سفید ممتد و با رعایت قوانین دیگر." },
+        { "type": "note", "kind": "trap", "it": "Il segnale di fine divieto di sorpasso non impone un limite di velocità e non obbliga a sorpassare.", "fa": "تابلوی پایان ممنوعیت سبقت محدودیت سرعت نمی‌گذارد و سبقت را اجباری نمی‌کند." },
+        { "type": "figure", "sign": "div-sorpasso-autocarri" },
+        { "type": "text", "it": "Divieto di sorpasso per autocarri oltre 3,5 t: a sinistra c'è un camion rosso. Il divieto riguarda solo i veicoli per il trasporto di merci con massa a pieno carico oltre 3,5 tonnellate (autocarri, autotreni, autoarticolati): non possono sorpassare nessun veicolo a motore, nemmeno le moto.", "fa": "سبقت ممنوع برای کامیون‌های بیش از ۳٫۵ تن: در سمت چپ یک کامیون قرمز است. ممنوعیت فقط برای وسایل حمل بار با جرم کامل بیش از ۳٫۵ تن است (کامیون، کامیون یدک‌دار، تریلی): آن‌ها از هیچ وسیله موتوری، حتی موتورسیکلت، نمی‌توانند سبقت بگیرند." },
+        { "type": "note", "kind": "trap", "it": "Autovetture, autobus, autosnodati e camper possono sorpassare anche se pesano più di 3,5 t, perché trasportano persone e non merci.", "fa": "خودروی سواری، اتوبوس، اتوبوس مفصلی و کمپر حتی اگر بیش از ۳٫۵ تن باشند می‌توانند سبقت بگیرند، چون مسافر حمل می‌کنند نه بار." },
+        { "type": "figure", "sign": "fine-div-sorpasso-autocarri" },
+        { "type": "text", "it": "Fine del divieto di sorpasso per autocarri oltre 3,5 t: da qui anche i mezzi pesanti per merci possono di nuovo sorpassare.", "fa": "پایان ممنوعیت سبقت برای کامیون‌های بیش از ۳٫۵ تن: از اینجا وسایل سنگین باری هم دوباره می‌توانند سبقت بگیرند." }
+      ],
+      "keyPoints": [
+        { "it": "Con il divieto di sorpasso si possono superare solo veicoli senza motore, moto e ciclomotori.", "fa": "با تابلوی سبقت ممنوع فقط از وسایل بدون موتور، موتورسیکلت و موتور گازی می‌شود سبقت گرفت." },
+        { "it": "Il divieto vale anche restando nella propria semicarreggiata.", "fa": "حتی اگر در نیمه خود بمانید هم ممنوعیت برقرار است." },
+        { "it": "Fine divieto: sorpasso di nuovo possibile, ma mai oltre la striscia continua.", "fa": "پایان ممنوعیت: سبقت دوباره ممکن است، اما هرگز از روی خط ممتد." },
+        { "it": "Divieto per autocarri oltre 3,5 t: solo i mezzi per merci; autobus e camper no.", "fa": "ممنوعیت برای کامیون‌های بیش از ۳٫۵ تن: فقط وسایل باری؛ اتوبوس و کمپر نه." }
+      ]
+    },
+    {
+      "id": "s03-l03",
+      "sections": ["3.8", "3.9", "3.10", "3.11", "3.12"],
+      "minutes": 9,
+      "title": { "it": "Distanza, velocità e clacson", "fa": "فاصله، سرعت و بوق" },
+      "blocks": [
+        { "type": "figure", "sign": "div-distanza-70" },
+        { "type": "text", "it": "Distanziamento minimo obbligatorio: bisogna tenere dal veicolo che precede (quello davanti, non quello dietro) almeno la distanza scritta, qui 70 metri. Vale per tutti, anche per le moto e anche a bassa velocità.", "fa": "حداقل فاصله اجباری: باید با وسیله جلویی (نه وسیله پشتی) دست‌کم فاصله نوشته‌شده، اینجا ۷۰ متر، را نگه دارید. برای همه است، حتی موتورسیکلت و حتی با سرعت کم." },
+        { "type": "figure", "sign": "limite-80" },
+        { "type": "text", "it": "Limite massimo di velocità: il numero è la velocità massima in km/h, qui 80. Vale subito dopo il segnale, 24 ore su 24, per tutti i veicoli, e può trovarsi anche in autostrada.", "fa": "حداکثر سرعت مجاز: عدد، بیشترین سرعت به کیلومتر بر ساعت است، اینجا ۸۰. بلافاصله بعد از تابلو، به‌طور شبانه‌روزی و برای همه وسایل معتبر است و ممکن است در آزادراه هم باشد." },
+        { "type": "note", "kind": "trap", "it": "Il limite vale anche durante il sorpasso: non si può superarlo per sorpassare più in fretta. Il segnale non indica una velocità consigliata né una velocità minima.", "fa": "محدودیت هنگام سبقت هم برقرار است: نمی‌شود برای سبقت سریع‌تر از آن بیشتر رفت. تابلو سرعت توصیه‌شده یا حداقل سرعت را نشان نمی‌دهد." },
+        { "type": "figure", "sign": "fine-limite-80" },
+        { "type": "text", "it": "Fine del limite massimo di velocità: il numero è grigio e barrato. Da qui si può andare più veloci di 80, ma sempre entro il limite generale previsto per quel tipo di strada (per esempio 50 km/h in città).", "fa": "پایان محدودیت حداکثر سرعت: عدد خاکستری و خط‌خورده است. از اینجا می‌توان سریع‌تر از ۸۰ رفت، اما همیشه در حد سرعت مجاز عمومی آن نوع جاده (مثلاً ۵۰ کیلومتر بر ساعت در شهر)." },
+        { "type": "figure", "sign": "div-clacson" },
+        { "type": "text", "it": "Divieto di segnalazioni acustiche: è vietato usare il clacson e qualsiasi altro avvisatore acustico. Si può suonare solo in caso di pericolo immediato, oppure quando si trasportano feriti o malati gravi.", "fa": "بوق زدن ممنوع: استفاده از بوق و هر هشداردهنده صوتی دیگری ممنوع است. فقط در خطر فوری یا هنگام حمل مجروح یا بیمار بدحال می‌توان بوق زد." },
+        { "type": "note", "kind": "tip", "it": "Strisce nere diagonali = fine di un divieto. Il divieto è finito, ma le regole generali restano.", "fa": "خط‌های مورب سیاه = پایان یک ممنوعیت. ممنوعیت تمام شده، اما قوانین عمومی سر جایشان هستند." }
+      ],
+      "keyPoints": [
+        { "it": "Distanziamento minimo: almeno i metri indicati dal veicolo davanti, per tutti.", "fa": "حداقل فاصله: دست‌کم متر نوشته‌شده تا وسیله جلویی، برای همه." },
+        { "it": "Il limite di velocità vale subito dopo il segnale, per tutti, anche durante il sorpasso.", "fa": "محدودیت سرعت بلافاصله بعد از تابلو، برای همه و حتی هنگام سبقت معتبر است." },
+        { "it": "Fine limite: si torna al limite generale della strada, non alla velocità libera.", "fa": "پایان محدودیت: سرعت مجاز عمومی جاده برمی‌گردد، نه سرعت آزاد." },
+        { "it": "Clacson vietato, tranne per pericolo immediato o trasporto di feriti o malati gravi.", "fa": "بوق ممنوع است، مگر در خطر فوری یا حمل مجروح یا بیمار بدحال." }
+      ]
+    },
+    {
+      "id": "s03-l04",
+      "sections": ["3.13", "3.14", "3.15", "3.16", "3.17"],
+      "minutes": 9,
+      "title": { "it": "Pedoni, carretti, biciclette e moto", "fa": "عابران، گاری‌ها، دوچرخه و موتورسیکلت" },
+      "blocks": [
+        { "type": "text", "it": "Molti segnali di divieto mostrano un solo tipo di utente della strada: è vietato soltanto quello. Tutti gli altri possono passare.", "fa": "بسیاری از تابلوهای ممنوعیت فقط یک نوع کاربر جاده را نشان می‌دهند: فقط همان ممنوع است. بقیه می‌توانند عبور کنند." },
+        { "type": "figure", "sign": "div-pedoni" },
+        { "type": "text", "it": "Divieto di transito ai pedoni: le persone a piedi non possono percorrere quella strada; i veicoli sì. Vale 24 ore su 24.", "fa": "عبور عابر پیاده ممنوع: افراد پیاده نمی‌توانند از آن خیابان بگذرند؛ وسایل نقلیه می‌توانند. شبانه‌روزی است." },
+        { "type": "figure", "sign": "div-veicoli-braccia" },
+        { "type": "text", "it": "Divieto di transito ai veicoli a braccia: vietati i carretti spinti o tirati a mano. Pedoni, veicoli a trazione animale e veicoli a motore possono passare.", "fa": "عبور گاری دستی ممنوع: گاری‌هایی که با دست هل داده یا کشیده می‌شوند ممنوع‌اند. عابران، وسایل کشیده‌شده با حیوان و وسایل موتوری می‌توانند عبور کنند." },
+        { "type": "figure", "sign": "div-trazione-animale" },
+        { "type": "text", "it": "Divieto di transito ai veicoli a trazione animale: vietati carri e carrozze tirati da cavalli, asini o altri animali, anche se hanno le ruote con pneumatici. Gli altri veicoli, compresi quelli a braccia, possono passare.", "fa": "عبور وسایل کشیده‌شده با حیوان ممنوع: گاری و درشکه‌هایی که اسب، الاغ یا حیوان دیگری آن‌ها را می‌کشد ممنوع‌اند، حتی اگر چرخ‌هایشان لاستیک داشته باشد. وسایل دیگر، حتی گاری دستی، می‌توانند عبور کنند." },
+        { "type": "figure", "sign": "div-velocipedi" },
+        { "type": "text", "it": "Divieto di transito ai velocipedi: vietati biciclette, tandem e quadricicli a pedali. I ciclomotori, i motocicli e i quadricicli a motore possono passare.", "fa": "عبور دوچرخه ممنوع: دوچرخه، دوچرخه دونفره (tandem) و چهارچرخ پدالی ممنوع‌اند. موتور گازی، موتورسیکلت و چهارچرخ موتوری می‌توانند عبور کنند." },
+        { "type": "figure", "sign": "div-motocicli" },
+        { "type": "text", "it": "Divieto di transito ai motocicli: vietate tutte le moto, anche piccole (fino a 125 cm³) o con cellula di sicurezza. Possono passare biciclette, ciclomotori, tricicli, quadricicli e autovetture.", "fa": "عبور موتورسیکلت ممنوع: همه موتورسیکلت‌ها، حتی کوچک (تا ۱۲۵ سی‌سی) یا با اتاقک ایمنی، ممنوع‌اند. دوچرخه، موتور گازی، سه‌چرخ، چهارچرخ و خودروی سواری می‌توانند عبور کنند." },
+        { "type": "note", "kind": "trap", "it": "Non confondere motocicli e ciclomotori: il segnale con la moto non vieta i ciclomotori.", "fa": "موتورسیکلت را با موتور گازی اشتباه نگیرید: تابلوی موتورسیکلت، موتور گازی را ممنوع نمی‌کند." }
+      ],
+      "keyPoints": [
+        { "it": "Il disegno nel cerchio indica chi non può passare; gli altri sì.", "fa": "تصویر داخل دایره نشان می‌دهد چه کسی نمی‌تواند عبور کند؛ بقیه می‌توانند." },
+        { "it": "Divieto ai pedoni: i veicoli possono passare.", "fa": "ممنوعیت عابر: وسایل نقلیه می‌توانند عبور کنند." },
+        { "it": "Trazione animale vietata anche con pneumatici; i carretti a mano possono passare.", "fa": "وسیله کشیده‌شده با حیوان حتی با لاستیک ممنوع است؛ گاری دستی مجاز است." },
+        { "it": "Divieto ai velocipedi: vietate le bici, non i ciclomotori.", "fa": "ممنوعیت دوچرخه: دوچرخه ممنوع است، نه موتور گازی." },
+        { "it": "Divieto ai motocicli: vietate tutte le moto, non i ciclomotori.", "fa": "ممنوعیت موتورسیکلت: همه موتورسیکلت‌ها ممنوع‌اند، نه موتور گازی." }
+      ]
+    },
+    {
+      "id": "s03-l05",
+      "sections": ["3.18", "3.19", "3.20", "3.21", "3.22", "3.23"],
+      "minutes": 12,
+      "title": { "it": "Auto, autobus, camion, rimorchi e trattori", "fa": "خودرو، اتوبوس، کامیون، یدک و تراکتور" },
+      "blocks": [
+        { "type": "figure", "sign": "div-autoveicoli" },
+        { "type": "text", "it": "Divieto di transito ai veicoli a motore con 3 o più ruote: vietati autovetture (anche taxi), autocarri, autobus, tricicli e quadricicli a motore. Possono passare i veicoli senza motore, i motocicli e i ciclomotori a due ruote.", "fa": "عبور وسایل موتوری سه‌چرخ و بیشتر ممنوع: خودروی سواری (حتی تاکسی)، کامیون، اتوبوس، سه‌چرخ و چهارچرخ موتوری ممنوع‌اند. وسایل بدون موتور، موتورسیکلت و موتور گازی دوچرخ می‌توانند عبور کنند." },
+        { "type": "figure", "sign": "div-autobus" },
+        { "type": "text", "it": "Divieto di transito agli autobus: vietati tutti gli autobus, anche turistici e scolastici, tutti i giorni (non solo i feriali). Pedoni e altri veicoli possono passare.", "fa": "عبور اتوبوس ممنوع: همه اتوبوس‌ها، حتی گردشگری و مدرسه، در همه روزها (نه فقط روزهای کاری) ممنوع‌اند. عابران و وسایل دیگر می‌توانند عبور کنند." },
+        { "type": "figure", "sign": "div-autocarri-35" },
+        { "type": "text", "it": "Divieto di transito agli autocarri oltre 3,5 t: vietati i veicoli per merci (autocarri, autotreni, autoarticolati) con massa a pieno carico oltre 3,5 tonnellate. Un pannello integrativo può indicare una massa diversa.", "fa": "عبور کامیون‌های بیش از ۳٫۵ تن ممنوع: وسایل باری (کامیون، کامیون یدک‌دار، تریلی) با جرم کامل بیش از ۳٫۵ تن ممنوع‌اند. تابلوی تکمیلی ممکن است جرم دیگری را نشان دهد." },
+        { "type": "figure", "sign": "div-autocarri-65" },
+        { "type": "text", "it": "Se nel segnale c'è scritta una massa, per esempio 6,5 t, sono vietati i veicoli per merci e i veicoli per uso speciale, come le betoniere, che superano quella massa.", "fa": "اگر روی تابلو جرمی نوشته شده باشد، مثلاً ۶٫۵ تن، وسایل باری و وسایل ویژه مثل میکسر بتن که از آن جرم سنگین‌ترند ممنوع‌اند." },
+        { "type": "note", "kind": "trap", "it": "Questi divieti per autocarri non valgono per autobus e camper, anche se pesano di più: trasportano persone, non merci.", "fa": "این ممنوعیت‌های کامیون شامل اتوبوس و کمپر نمی‌شود، حتی اگر سنگین‌تر باشند: آن‌ها مسافر حمل می‌کنند، نه بار." },
+        { "type": "figure", "sign": "div-rimorchio" },
+        { "type": "text", "it": "Divieto di transito ai veicoli che trainano un rimorchio: vietato a qualsiasi veicolo a motore con rimorchio, per merci o per persone: auto con caravan o con carrello per barche, autotreni, autoarticolati. Un pannello può permettere i rimorchi fino a una certa massa.", "fa": "عبور وسایل یدک‌کش ممنوع: برای هر وسیله موتوری با یدک، باری یا مسافری، ممنوع است: خودرو با کاروان یا یدک قایق، کامیون یدک‌دار، تریلی. تابلوی تکمیلی ممکن است یدک تا جرم مشخصی را مجاز کند." },
+        { "type": "note", "kind": "tip", "it": "Il carrello appendice conta come parte del veicolo, e l'autosnodato è un unico veicolo: tutti e due possono passare.", "fa": "یدک کوچک متصل (carrello appendice) جزئی از خودرو حساب می‌شود و اتوبوس مفصلی یک وسیله واحد است: هر دو می‌توانند عبور کنند." },
+        { "type": "figure", "sign": "div-macchine-agricole" },
+        { "type": "text", "it": "Divieto di transito alle macchine agricole: vietati trattori e macchine agricole, gommati o cingolati, con i loro rimorchi. Vale 24 ore su 24, anche durante le fiere, e su tutte le strade, non solo vicino alle aziende agricole.", "fa": "عبور ماشین‌آلات کشاورزی ممنوع: تراکتور و ماشین‌های کشاورزی، چرخ‌لاستیکی یا زنجیری، با یدک‌هایشان ممنوع‌اند. شبانه‌روزی است، حتی در روزهای نمایشگاه، و در همه جاده‌ها، نه فقط نزدیک مزرعه‌ها." },
+        { "type": "text", "it": "Possono passare le macchine operatrici, come lo sgombraneve, e i trattori stradali, cioè la motrice dell'autoarticolato.", "fa": "ماشین‌های راهسازی مثل برف‌روب و کشنده‌های جاده‌ای، یعنی سر تریلی، می‌توانند عبور کنند." }
+      ],
+      "keyPoints": [
+        { "it": "Divieto con l'auto: vietati tutti i veicoli a motore con 3 o più ruote, taxi compresi.", "fa": "ممنوعیت با تصویر خودرو: همه وسایل موتوری سه‌چرخ و بیشتر، حتی تاکسی، ممنوع‌اند." },
+        { "it": "Divieto agli autobus: tutti i giorni e per ogni tipo di autobus.", "fa": "ممنوعیت اتوبوس: همه روزها و برای هر نوع اتوبوس." },
+        { "it": "Divieti per autocarri: solo veicoli per merci; autobus e camper possono passare.", "fa": "ممنوعیت‌های کامیون: فقط وسایل باری؛ اتوبوس و کمپر مجازند." },
+        { "it": "Divieto con il rimorchio: vietati caravan e autotreni; ammessi carrello appendice e autosnodato.", "fa": "ممنوعیت یدک: کاروان و کامیون یدک‌دار ممنوع؛ یدک کوچک متصل و اتوبوس مفصلی مجاز." },
+        { "it": "Macchine agricole vietate; sgombraneve e trattori stradali no.", "fa": "ماشین کشاورزی ممنوع؛ برف‌روب و کشنده جاده‌ای نه." }
+      ]
+    },
+    {
+      "id": "s03-l06",
+      "sections": ["3.24", "3.25", "3.26"],
+      "minutes": 7,
+      "title": { "it": "Merci pericolose, esplosivi e acqua", "fa": "کالای خطرناک، مواد منفجره و آب" },
+      "blocks": [
+        { "type": "text", "it": "Tre segnali vietano il transito ai veicoli in base a che cosa trasportano. Il veicolo può essere un camion, ma anche un rimorchio.", "fa": "سه تابلو عبور وسایل را بر اساس باری که حمل می‌کنند ممنوع می‌کنند. وسیله ممکن است کامیون باشد، اما یدک هم می‌تواند باشد." },
+        { "type": "figure", "sign": "div-merci-pericolose" },
+        { "type": "text", "it": "Merci pericolose (camion con pannello arancione): vietato ai veicoli che trasportano sostanze pericolose, per esempio tossiche, radioattive o acidi corrosivi.", "fa": "کالای خطرناک (کامیون با تابلوی نارنجی): برای وسایلی که مواد خطرناک حمل می‌کنند ممنوع است، مثلاً مواد سمی، رادیواکتیو یا اسیدهای خورنده." },
+        { "type": "figure", "sign": "div-esplosivi" },
+        { "type": "text", "it": "Esplosivi o materiali infiammabili (camion con un'esplosione): vietato ai veicoli, anche rimorchi, che trasportano esplosivi o prodotti che prendono fuoco facilmente.", "fa": "مواد منفجره یا آتش‌گیر (کامیون با یک انفجار): برای وسایل، حتی یدک‌ها، که مواد منفجره یا محصولاتی که به‌آسانی آتش می‌گیرند حمل می‌کنند ممنوع است." },
+        { "type": "note", "kind": "trap", "it": "È un divieto, non un avvertimento: non dice di fare attenzione ai camion con esplosivi, ma vieta loro di passare.", "fa": "این یک ممنوعیت است، نه هشدار: نمی‌گوید مراقب کامیون‌های حامل مواد منفجره باشید، بلکه عبور آن‌ها را ممنوع می‌کند." },
+        { "type": "figure", "sign": "div-inquinanti-acqua" },
+        { "type": "text", "it": "Prodotti che possono inquinare l'acqua (camion con gocce): vietato ai veicoli, anche rimorchi, che trasportano sostanze capaci di contaminare l'acqua. Non riguarda le cisterne vuote né i veicoli che trasportano acqua, come le innaffiatrici stradali.", "fa": "مواد آلاینده آب (کامیون با قطره‌ها): برای وسایل، حتی یدک‌ها، که موادی حمل می‌کنند که می‌تواند آب را آلوده کند ممنوع است. شامل تانکر خالی و وسایل حامل آب، مثل آب‌پاش‌های خیابان، نمی‌شود." },
+        { "type": "note", "kind": "tip", "it": "Nessuno di questi tre segnali riguarda il carburante nel serbatoio del veicolo (benzina, gasolio, metano, GPL).", "fa": "هیچ‌کدام از این سه تابلو به سوخت داخل باک خود خودرو (بنزین، گازوئیل، گاز طبیعی، گاز مایع) مربوط نیست." }
+      ],
+      "keyPoints": [
+        { "it": "Pannello arancione = merci pericolose (tossiche, radioattive, corrosive).", "fa": "تابلوی نارنجی = کالای خطرناک (سمی، رادیواکتیو، خورنده)." },
+        { "it": "Esplosione = esplosivi o materiali infiammabili; vale anche per i rimorchi.", "fa": "انفجار = مواد منفجره یا آتش‌گیر؛ برای یدک‌ها هم هست." },
+        { "it": "Gocce = prodotti che inquinano l'acqua; non cisterne vuote o innaffiatrici.", "fa": "قطره‌ها = مواد آلاینده آب؛ نه تانکر خالی یا آب‌پاش." },
+        { "it": "Il carburante nel serbatoio non conta.", "fa": "سوخت داخل باک حساب نمی‌شود." }
+      ]
+    },
+    {
+      "id": "s03-l07",
+      "sections": ["3.27", "3.28", "3.29", "3.30", "3.31"],
+      "minutes": 10,
+      "title": { "it": "Larghezza, altezza, lunghezza e massa", "fa": "عرض، ارتفاع، طول و جرم" },
+      "blocks": [
+        { "type": "text", "it": "Questi segnali vietano il transito ai veicoli troppo grandi o troppo pesanti. Il numero indica la misura massima del veicolo, non della strada.", "fa": "این تابلوها عبور وسایلی را که بیش از حد بزرگ یا سنگین‌اند ممنوع می‌کنند. عدد، بیشترین اندازه وسیله را نشان می‌دهد، نه جاده را." },
+        { "type": "figure", "sign": "div-larghezza" },
+        { "type": "text", "it": "Larghezza: vietato ai veicoli, con o senza motore, più larghi della misura scritta, qui 2,30 m. Si trova spesso prima di una strettoia, in città o fuori.", "fa": "عرض: برای وسایل، موتوری یا بدون موتور، که از اندازه نوشته‌شده، اینجا ۲٫۳۰ متر، عریض‌ترند ممنوع است. اغلب پیش از یک باریک‌شدگی، در شهر یا بیرون شهر، نصب می‌شود." },
+        { "type": "figure", "sign": "div-altezza" },
+        { "type": "text", "it": "Altezza: vietato ai veicoli più alti della misura scritta, qui 3,50 m, misurata dal piano stradale e con il carico. Si trova per esempio prima di un ponte sotto cui passa la strada.", "fa": "ارتفاع: برای وسایلی که از اندازه نوشته‌شده، اینجا ۳٫۵۰ متر، بلندترند ممنوع است؛ ارتفاع از سطح جاده و با بار حساب می‌شود. مثلاً پیش از پلی است که جاده از زیرش می‌گذرد." },
+        { "type": "note", "kind": "trap", "it": "Il numero non è la larghezza della strada o l'altezza del passaggio: è il limite per il veicolo.", "fa": "عدد، عرض جاده یا ارتفاع گذرگاه نیست: حد مجاز برای وسیله است." },
+        { "type": "figure", "sign": "div-lunghezza" },
+        { "type": "text", "it": "Lunghezza: vietato ai veicoli più lunghi della misura scritta, qui 10 m. Vale anche per i complessi di veicoli, per esempio un'auto con caravan, e per gli autobus. Si trova spesso su strade di montagna con tornanti.", "fa": "طول: برای وسایلی که از اندازه نوشته‌شده، اینجا ۱۰ متر، درازترند ممنوع است. برای مجموعه وسایل، مثلاً خودرو با کاروان، و برای اتوبوس هم هست. اغلب در جاده‌های کوهستانی با پیچ‌های تند است." },
+        { "type": "figure", "sign": "div-massa" },
+        { "type": "text", "it": "Massa: vietato ai veicoli che pesano effettivamente più della massa scritta, qui 7 t. Di solito si trova prima di un ponte che potrebbe crollare; un pannello può anche limitare quanti veicoli possono stare sul ponte nello stesso momento.", "fa": "جرم: برای وسایلی که وزن واقعی‌شان از جرم نوشته‌شده، اینجا ۷ تن، بیشتر است ممنوع است. معمولاً پیش از پلی است که ممکن است فرو بریزد؛ تابلوی تکمیلی ممکن است تعداد وسایلی را که هم‌زمان روی پل باشند هم محدود کند." },
+        { "type": "figure", "sign": "div-massa-asse" },
+        { "type": "text", "it": "Massa per asse: vietato ai veicoli che sull'asse più caricato hanno una massa effettiva superiore a quella scritta, qui 6,5 t. Anche questo di solito protegge un ponte.", "fa": "جرم روی محور: برای وسایلی که روی پربارترین محورشان جرم واقعی بیش از عدد نوشته‌شده، اینجا ۶٫۵ تن، دارند ممنوع است. این تابلو هم معمولاً از یک پل محافظت می‌کند." }
+      ],
+      "keyPoints": [
+        { "it": "Larghezza, altezza e lunghezza: il numero è la misura massima del veicolo, carico compreso.", "fa": "عرض، ارتفاع و طول: عدد، بیشترین اندازه وسیله با بار است." },
+        { "it": "Altezza: spesso prima di un ponte o sottopasso; non è l'altezza del passaggio.", "fa": "ارتفاع: اغلب پیش از پل یا زیرگذر؛ ارتفاع گذرگاه نیست." },
+        { "it": "Lunghezza: vale anche per un'auto con caravan; frequente con i tornanti.", "fa": "طول: برای خودرو با کاروان هم هست؛ در جاده‌های پرپیچ رایج است." },
+        { "it": "Massa e massa per asse: di solito prima di un ponte, contano i chili effettivi.", "fa": "جرم و جرم روی محور: معمولاً پیش از پل؛ وزن واقعی حساب می‌شود." }
+      ]
+    },
+    {
+      "id": "s03-l08",
+      "sections": ["3.32", "3.33", "3.34"],
+      "minutes": 11,
+      "title": { "it": "Via libera, divieto di fermata e di sosta", "fa": "پایان ممنوعیت‌ها، توقف ممنوع و پارک ممنوع" },
+      "blocks": [
+        { "type": "figure", "sign": "via-libera" },
+        { "type": "text", "it": "Via libera: cerchio bianco con strisce nere. Finiscono tutti i divieti e gli obblighi indicati prima dai segnali.", "fa": "پایان همه ممنوعیت‌ها: دایره سفید با خط‌های سیاه. همه ممنوعیت‌ها و الزام‌هایی که پیش‌تر تابلوها گفته بودند تمام می‌شود." },
+        { "type": "note", "kind": "trap", "it": "La via libera non annuncia la fine di un pericolo: riguarda solo divieti e obblighi.", "fa": "این تابلو پایان یک خطر را خبر نمی‌دهد: فقط به ممنوعیت‌ها و الزام‌ها مربوط است." },
+        { "type": "text", "it": "Fermata e sosta non sono la stessa cosa. La fermata è una sosta breve per far salire o scendere qualcuno, con il conducente pronto a ripartire. La sosta è quando il veicolo resta fermo più a lungo, anche senza conducente.", "fa": "توقف کوتاه (fermata) و پارک (sosta) یکی نیستند. توقف کوتاه برای سوار یا پیاده کردن کسی است و راننده آماده حرکت است. پارک وقتی است که خودرو مدت طولانی‌تری، حتی بدون راننده، می‌ماند." },
+        { "type": "figure", "sign": "div-fermata" },
+        { "type": "text", "it": "Divieto di fermata: fondo blu e una X rossa. Sono vietate sia la fermata sia la sosta, per qualsiasi veicolo, anche autobus e taxi. Vale solo sul lato della strada dove è posto e, se non ci sono pannelli, 24 ore su 24 e tutti i giorni, anche in città.", "fa": "توقف ممنوع: زمینه آبی و یک ضربدر قرمز. هم توقف کوتاه و هم پارک برای هر وسیله‌ای، حتی اتوبوس و تاکسی، ممنوع است. فقط در همان سمت خیابان که تابلو هست معتبر است و اگر تابلوی تکمیلی نباشد، شبانه‌روزی و هر روز، حتی در شهر." },
+        { "type": "list", "it": "Con il divieto di fermata:", "fa": "با تابلوی توقف ممنوع:", "items": [
+          { "it": "fermarsi per forza maggiore, per esempio al semaforo rosso o in coda, è permesso", "fa": "ایستادن اجباری، مثلاً پشت چراغ قرمز یا در ترافیک، مجاز است" },
+          { "it": "chi non rispetta il divieto rischia la rimozione forzata del veicolo", "fa": "کسی که ممنوعیت را رعایت نکند ممکن است خودرویش با جرثقیل برده شود" },
+          { "it": "con il pannello FINE, il divieto finisce in quel punto (e vale nel tratto prima)", "fa": "با تابلوی FINE، ممنوعیت در همان نقطه تمام می‌شود (و در بخش قبلی برقرار بوده)" }
+        ] },
+        { "type": "figure", "sign": "div-sosta" },
+        { "type": "text", "it": "Divieto di sosta: fondo blu e una sola barra rossa. È vietata la sosta, ma la fermata è permessa. Vale sul lato dove è posto e finisce al primo incrocio, se non viene ripetuto.", "fa": "پارک ممنوع: زمینه آبی و فقط یک خط قرمز. پارک ممنوع است، اما توقف کوتاه مجاز است. در همان سمتی که نصب شده معتبر است و اگر تکرار نشود، در اولین تقاطع تمام می‌شود." },
+        { "type": "list", "it": "Orari, se non ci sono pannelli:", "fa": "ساعت‌ها، اگر تابلوی تکمیلی نباشد:", "items": [
+          { "it": "fuori dai centri abitati: 24 ore su 24", "fa": "بیرون از شهر: شبانه‌روزی" },
+          { "it": "nei centri abitati: dalle 8 alle 20", "fa": "در شهر: از ساعت ۸ تا ۲۰" }
+        ] },
+        { "type": "figure", "sign": "fig-sosta-pannelli" },
+        { "type": "list", "it": "Pannelli integrativi sotto il divieto di sosta:", "fa": "تابلوهای تکمیلی زیر پارک ممنوع:", "items": [
+          { "it": "INIZIO: il divieto comincia nel tratto dopo il segnale", "fa": "INIZIO: ممنوعیت از بخش بعد از تابلو شروع می‌شود" },
+          { "it": "CONTINUA: il divieto vale prima e dopo il segnale (non vuol dire divieto permanente)", "fa": "CONTINUA: ممنوعیت قبل و بعد از تابلو برقرار است (به معنای ممنوعیت دائمی نیست)" },
+          { "it": "FINE: il divieto finisce qui", "fa": "FINE: ممنوعیت اینجا تمام می‌شود" },
+          { "it": "un'eccezione: la sosta è permessa ai veicoli indicati, per esempio gli autobus", "fa": "استثنا: پارک برای وسایل نشان‌داده‌شده، مثلاً اتوبوس، مجاز است" },
+          { "it": "un orario dei giorni feriali: il divieto vale solo nei giorni lavorativi, in quelle ore", "fa": "ساعت روزهای کاری: ممنوعیت فقط در روزهای کاری و در آن ساعت‌هاست" },
+          { "it": "ZONA RIMOZIONE COATTA: chi sosta rischia la rimozione del veicolo", "fa": "ZONA RIMOZIONE COATTA: کسی که پارک کند ممکن است خودرویش با جرثقیل برده شود" }
+        ] }
+      ],
+      "keyPoints": [
+        { "it": "Via libera = fine di tutti i divieti e obblighi, non di un pericolo.", "fa": "تابلوی پایان = پایان همه ممنوعیت‌ها و الزام‌ها، نه پایان خطر." },
+        { "it": "Divieto di fermata (X): vietate fermata e sosta; l'arresto per forza maggiore è permesso.", "fa": "توقف ممنوع (ضربدر): توقف کوتاه و پارک ممنوع؛ ایستادن اجباری مجاز است." },
+        { "it": "Divieto di sosta (una barra): fermata permessa; in città vale 8-20, fuori città sempre.", "fa": "پارک ممنوع (یک خط): توقف کوتاه مجاز؛ در شهر ۸ تا ۲۰، بیرون شهر همیشه." },
+        { "it": "Entrambi valgono solo sul lato della strada dove sono posti.", "fa": "هر دو فقط در همان سمت خیابان که نصب شده‌اند معتبرند." },
+        { "it": "CONTINUA = il divieto vale prima e dopo il segnale.", "fa": "CONTINUA = ممنوعیت قبل و بعد از تابلو برقرار است." }
+      ]
+    },
+    {
+      "id": "s03-l09",
+      "sections": ["3.35", "3.36", "3.37", "3.38", "3.39", "3.40"],
+      "minutes": 11,
+      "title": { "it": "Sosta regolata, passo carrabile e parcheggi", "fa": "پارک ساعتی، ورودی پارکینگ و پارکینگ‌ها" },
+      "blocks": [
+        { "type": "figure", "sign": "div-sosta-temporaneo" },
+        { "type": "text", "it": "Divieto di sosta temporaneo: nei centri abitati vieta la sosta in certi giorni e ore, di solito per permettere alle macchine operatrici di pulire la strada. Fuori da quegli orari si può sostare.", "fa": "پارک ممنوع موقت: در شهر پارک را در روزها و ساعت‌های مشخص ممنوع می‌کند، معمولاً تا ماشین‌های نظافت بتوانند خیابان را تمیز کنند. بیرون از آن ساعت‌ها می‌شود پارک کرد." },
+        { "type": "figure", "sign": "sosta-regolata" },
+        { "type": "text", "it": "Regolazione flessibile della sosta: è un segnale composto che dice in quali ore la sosta è permessa e in quali è vietata. Nell'esempio si può sostare dalle 9 alle 17 e dalle 20 alle 7, non dalle 7 alle 9 e dalle 17 alle 20. La fermata è sempre permessa.", "fa": "پارک با ساعت‌بندی: تابلویی ترکیبی است که می‌گوید در چه ساعت‌هایی پارک مجاز و در چه ساعت‌هایی ممنوع است. در این نمونه از ۹ تا ۱۷ و از ۲۰ تا ۷ می‌شود پارک کرد، نه از ۷ تا ۹ و از ۱۷ تا ۲۰. توقف کوتاه همیشه مجاز است." },
+        { "type": "figure", "sign": "passo-carrabile" },
+        { "type": "text", "it": "Passo carrabile: indica l'uscita dei veicoli da una proprietà, come un garage o un cortile. Davanti è vietata la sosta 24 ore su 24; la fermata è permessa se non si crea intralcio. Si trova in città e fuori città.", "fa": "ورودی پارکینگ (passo carrabile): محل خروج خودروها از یک ملک، مثل گاراژ یا حیاط، را نشان می‌دهد. جلوی آن پارک به‌طور شبانه‌روزی ممنوع است؛ توقف کوتاه اگر مزاحمت ایجاد نکند مجاز است. در شهر و بیرون شهر دیده می‌شود." },
+        { "type": "note", "kind": "tip", "it": "Il cartello di passo carrabile è valido solo se riporta l'ente che ha dato l'autorizzazione, il numero e l'anno.", "fa": "تابلوی ورودی پارکینگ فقط وقتی معتبر است که نام اداره صادرکننده مجوز، شماره و سال آن رویش باشد." },
+        { "type": "figure", "sign": "sosta-invalidi" },
+        { "type": "text", "it": "Sosta consentita a particolari categorie: la sosta è riservata solo ai veicoli indicati, qui quelli al servizio delle persone con disabilità, con l'apposito contrassegno. Per tutti gli altri è vietata.", "fa": "پارک ویژه گروه‌های خاص: پارک فقط برای وسایل نشان‌داده‌شده است، اینجا خودروهای در خدمت افراد دارای معلولیت با برچسب ویژه. برای بقیه ممنوع است." },
+        { "type": "figure", "sign": "parcheggio" },
+        { "type": "text", "it": "Parcheggio: P bianca su fondo blu. Indica un'area attrezzata dove si può sostare senza limiti di tempo, salvo diversa indicazione.", "fa": "پارکینگ: حرف P سفید روی زمینه آبی. محوطه‌ای مجهز را نشان می‌دهد که می‌توان بدون محدودیت زمانی در آن پارک کرد، مگر خلافش نوشته شده باشد." },
+        { "type": "list", "it": "Un pannello sotto il segnale può indicare:", "fa": "تابلوی تکمیلی زیر آن ممکن است این‌ها را نشان دهد:", "items": [
+          { "it": "la distanza dal parcheggio", "fa": "فاصله تا پارکینگ" },
+          { "it": "per quanto tempo si può sostare", "fa": "تا چه مدت می‌شود پارک کرد" },
+          { "it": "i veicoli ammessi o esclusi", "fa": "وسایل مجاز یا غیرمجاز" },
+          { "it": "gli orari e le tariffe", "fa": "ساعت‌ها و هزینه" },
+          { "it": "come disporre i veicoli", "fa": "طرز قرار دادن خودروها" }
+        ] },
+        { "type": "note", "kind": "trap", "it": "Il segnale di parcheggio non indica per forza un'area con parchimetro, e il pannello non indica la superficie del parcheggio.", "fa": "تابلوی پارکینگ لزوماً محوطه‌ای با پارکومتر را نشان نمی‌دهد و تابلوی تکمیلی مساحت پارکینگ را نشان نمی‌دهد." },
+        { "type": "figure", "sign": "preavviso-parcheggio" },
+        { "type": "text", "it": "Preavviso di parcheggio: annuncia un parcheggio nella direzione della freccia, alla distanza indicata, qui 300 metri.", "fa": "پیش‌آگاهی پارکینگ: پارکینگی را در جهت پیکان و در فاصله نوشته‌شده، اینجا ۳۰۰ متر، خبر می‌دهد." }
+      ],
+      "keyPoints": [
+        { "it": "Divieto di sosta temporaneo: sosta vietata solo nei giorni e nelle ore indicati, per esempio per la pulizia.", "fa": "پارک ممنوع موقت: پارک فقط در روزها و ساعت‌های نوشته‌شده، مثلاً برای نظافت، ممنوع است." },
+        { "it": "Regolazione flessibile: orari in cui la sosta è permessa e orari in cui è vietata; fermata sempre possibile.", "fa": "پارک ساعتی: ساعت‌های مجاز و ممنوع پارک؛ توقف کوتاه همیشه ممکن." },
+        { "it": "Passo carrabile: sosta vietata 24 ore su 24; valido solo con ente, numero e anno.", "fa": "ورودی پارکینگ: پارک شبانه‌روزی ممنوع؛ فقط با نام اداره، شماره و سال معتبر است." },
+        { "it": "Sosta riservata: solo i veicoli indicati, per esempio con contrassegno per disabili.", "fa": "پارک ویژه: فقط وسایل نشان‌داده‌شده، مثلاً با برچسب معلولان." },
+        { "it": "Parcheggio: sosta senza limiti di tempo, salvo pannelli; il preavviso indica direzione e distanza.", "fa": "پارکینگ: پارک بدون محدودیت زمانی مگر تابلوی تکمیلی؛ پیش‌آگاهی جهت و فاصله را نشان می‌دهد." }
+      ]
+    }
+  ]
+}

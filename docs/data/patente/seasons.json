@@ -67,7 +67,17 @@
     "it": "Segnali di divieto",
     "fa": "تابلوهای ممنوعیت"
    },
-   "lessons": [],
+   "lessons": [
+    "s03-l01",
+    "s03-l02",
+    "s03-l03",
+    "s03-l04",
+    "s03-l05",
+    "s03-l06",
+    "s03-l07",
+    "s03-l08",
+    "s03-l09"
+   ],
    "test": {
     "questions": 20,
     "seconds": 900,

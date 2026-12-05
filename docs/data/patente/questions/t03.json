@@ -1,0 +1,1906 @@
+{
+ "topic": 3,
+ "questions": [
+  {
+   "id": "s03-001",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l01",
+   "answer": true,
+   "it": "Il segnale raffigurato vieta il transito a tutti i veicoli, in entrambi i sensi di marcia.",
+   "fa": "تابلوی نشان‌داده‌شده عبور همه وسایل نقلیه را در هر دو جهت ممنوع می‌کند.",
+   "why": {
+    "it": "È il divieto di transito: la strada è chiusa ai veicoli da tutte e due le parti.",
+    "fa": "این تابلوی ممنوعیت عبور است: خیابان از هر دو طرف برای وسایل نقلیه بسته است."
+   },
+   "fig": "div-transito",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-002",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l01",
+   "answer": false,
+   "it": "Il segnale raffigurato consente di entrare nella strada per effettuare operazioni di carico e scarico.",
+   "fa": "تابلوی نشان‌داده‌شده اجازه می‌دهد برای بار زدن و خالی کردن بار وارد خیابان شوید.",
+   "why": {
+    "it": "Il divieto vale anche per chi vuole sostare o caricare e scaricare.",
+    "fa": "ممنوعیت برای کسی که می‌خواهد پارک کند یا بار بزند هم هست."
+   },
+   "fig": "div-transito",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-003",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l01",
+   "answer": true,
+   "it": "Il segnale raffigurato vale anche per le biciclette.",
+   "fa": "تابلوی نشان‌داده‌شده برای دوچرخه‌ها هم معتبر است.",
+   "why": {
+    "it": "Il divieto di transito riguarda tutti i veicoli, anche quelli senza motore.",
+    "fa": "ممنوعیت عبور شامل همه وسایل، حتی بدون موتور، می‌شود."
+   },
+   "fig": "div-transito",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-004",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l01",
+   "answer": false,
+   "it": "Il segnale raffigurato vieta il transito anche ai pedoni.",
+   "fa": "تابلوی نشان‌داده‌شده عبور عابران پیاده را هم ممنوع می‌کند.",
+   "why": {
+    "it": "I pedoni possono passare: il divieto riguarda i veicoli.",
+    "fa": "عابران پیاده می‌توانند عبور کنند: ممنوعیت برای وسایل نقلیه است."
+   },
+   "fig": "div-transito",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-005",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l01",
+   "answer": true,
+   "it": "Il segnale raffigurato è posto su entrambi gli ingressi della strada.",
+   "fa": "تابلوی نشان‌داده‌شده در هر دو ورودی خیابان نصب می‌شود.",
+   "why": {
+    "it": "La strada è chiusa da tutte e due le parti, quindi il segnale c'è a entrambi gli ingressi.",
+    "fa": "خیابان از هر دو طرف بسته است، پس تابلو در هر دو ورودی هست."
+   },
+   "fig": "div-transito",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-006",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l01",
+   "answer": true,
+   "it": "Il segnale raffigurato vieta il transito agli autotreni e agli autoarticolati.",
+   "fa": "تابلوی نشان‌داده‌شده عبور کامیون‌های یدک‌دار و تریلی‌ها را ممنوع می‌کند.",
+   "why": {
+    "it": "Il disegno mostra un autocarro con rimorchio.",
+    "fa": "تصویر کامیونی با یدک را نشان می‌دهد."
+   },
+   "fig": "div-autotreni",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-007",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l01",
+   "answer": false,
+   "it": "Il segnale raffigurato vieta il transito a tutti i veicoli a motore.",
+   "fa": "تابلوی نشان‌داده‌شده عبور همه وسایل موتوری را ممنوع می‌کند.",
+   "why": {
+    "it": "Sono vietati solo autotreni e autoarticolati; le auto possono passare.",
+    "fa": "فقط کامیون یدک‌دار و تریلی ممنوع‌اند؛ خودروهای سواری می‌توانند عبور کنند."
+   },
+   "fig": "div-autotreni",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-008",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l01",
+   "answer": true,
+   "it": "Il segnale raffigurato vieta di entrare in una strada a senso unico dalla parte sbagliata.",
+   "fa": "تابلوی نشان‌داده‌شده ورود به خیابان یک‌طرفه از سمت اشتباه را ممنوع می‌کند.",
+   "why": {
+    "it": "È il senso vietato: la strada si percorre solo dall'altra parte.",
+    "fa": "این تابلوی ورود ممنوع است: خیابان فقط از طرف دیگر قابل استفاده است."
+   },
+   "fig": "senso-vietato",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-009",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l01",
+   "answer": false,
+   "it": "Il segnale raffigurato non vale nelle ore notturne.",
+   "fa": "تابلوی نشان‌داده‌شده در ساعات شب معتبر نیست.",
+   "why": {
+    "it": "Il senso vietato vale 24 ore su 24.",
+    "fa": "ورود ممنوع شبانه‌روزی است."
+   },
+   "fig": "senso-vietato",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-010",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l01",
+   "answer": false,
+   "it": "Il segnale raffigurato consente l'ingresso ai taxi.",
+   "fa": "تابلوی نشان‌داده‌شده اجازه ورود به تاکسی‌ها را می‌دهد.",
+   "why": {
+    "it": "Vale per tutti i veicoli, taxi e biciclette compresi.",
+    "fa": "برای همه وسایل، از جمله تاکسی و دوچرخه، معتبر است."
+   },
+   "fig": "senso-vietato",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-011",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l01",
+   "answer": true,
+   "it": "Un segnale di divieto, se non c'è un pannello integrativo con orari, vale 24 ore su 24.",
+   "fa": "تابلوی ممنوعیت، اگر تابلوی تکمیلی با ساعت نداشته باشد، شبانه‌روزی است.",
+   "why": {
+    "it": "Gli orari diversi sono indicati da un pannello sotto il segnale.",
+    "fa": "ساعت‌های دیگر را تابلوی تکمیلی زیر تابلو نشان می‌دهد."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-012",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l02",
+   "answer": true,
+   "it": "In presenza del segnale raffigurato si può sorpassare una bicicletta.",
+   "fa": "با این تابلو می‌توان از دوچرخه سبقت گرفت.",
+   "why": {
+    "it": "Il divieto riguarda il sorpasso di veicoli a motore; la bicicletta non lo è.",
+    "fa": "ممنوعیت مربوط به سبقت از وسایل موتوری است؛ دوچرخه موتوری نیست."
+   },
+   "fig": "div-sorpasso",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-013",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l02",
+   "answer": true,
+   "it": "In presenza del segnale raffigurato si può sorpassare un motociclo.",
+   "fa": "با این تابلو می‌توان از موتورسیکلت سبقت گرفت.",
+   "why": {
+    "it": "Motocicli e ciclomotori a due ruote possono essere sorpassati.",
+    "fa": "از موتورسیکلت و موتور گازی دوچرخ می‌توان سبقت گرفت."
+   },
+   "fig": "div-sorpasso",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-014",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l02",
+   "answer": false,
+   "it": "In presenza del segnale raffigurato si può sorpassare un'autovettura se si resta nella propria semicarreggiata.",
+   "fa": "با این تابلو می‌توان از خودروی سواری سبقت گرفت اگر در نیمه خود بمانید.",
+   "why": {
+    "it": "Il divieto vale anche se la manovra si potrebbe fare senza invadere l'altra metà.",
+    "fa": "ممنوعیت حتی وقتی که بشود بدون ورود به نیمه دیگر سبقت گرفت، برقرار است."
+   },
+   "fig": "div-sorpasso",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-015",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l02",
+   "answer": false,
+   "it": "In presenza del segnale raffigurato i motociclisti possono sorpassare le autovetture.",
+   "fa": "با این تابلو موتورسوارها می‌توانند از خودروهای سواری سبقت بگیرند.",
+   "why": {
+    "it": "Anche moto e ciclomotori devono rispettare il divieto: possono essere sorpassati, ma non sorpassare.",
+    "fa": "موتورسیکلت و موتور گازی هم باید ممنوعیت را رعایت کنند: می‌شود از آن‌ها سبقت گرفت، اما خودشان سبقت نمی‌گیرند."
+   },
+   "fig": "div-sorpasso",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-016",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l02",
+   "answer": true,
+   "it": "Il segnale raffigurato può essere ripetuto dopo un incrocio con il pannello CONTINUA.",
+   "fa": "تابلوی نشان‌داده‌شده ممکن است بعد از تقاطع با تابلوی تکمیلی CONTINUA تکرار شود.",
+   "why": {
+    "it": "CONTINUA indica che il divieto prosegue.",
+    "fa": "CONTINUA یعنی ممنوعیت ادامه دارد."
+   },
+   "fig": "div-sorpasso",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-017",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l02",
+   "answer": false,
+   "it": "Il segnale raffigurato vale solo sulle strade extraurbane.",
+   "fa": "تابلوی نشان‌داده‌شده فقط در جاده‌های برون‌شهری معتبر است.",
+   "why": {
+    "it": "Si trova sia in città sia fuori città.",
+    "fa": "هم در شهر و هم بیرون شهر دیده می‌شود."
+   },
+   "fig": "div-sorpasso",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-018",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l02",
+   "answer": true,
+   "it": "Il segnale raffigurato indica la fine del divieto di sorpasso.",
+   "fa": "تابلوی نشان‌داده‌شده پایان ممنوعیت سبقت را نشان می‌دهد.",
+   "why": {
+    "it": "Auto grigie e strisce nere: è un segnale di fine divieto.",
+    "fa": "خودروهای خاکستری و خط‌های سیاه: تابلوی پایان ممنوعیت است."
+   },
+   "fig": "fine-div-sorpasso",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-019",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l02",
+   "answer": false,
+   "it": "In presenza del segnale raffigurato è consentito sorpassare oltrepassando la striscia bianca continua.",
+   "fa": "با این تابلو سبقت با عبور از خط سفید ممتد مجاز است.",
+   "why": {
+    "it": "La striscia continua non si supera mai, nemmeno dopo la fine del divieto.",
+    "fa": "از خط ممتد هرگز نمی‌شود عبور کرد، حتی بعد از پایان ممنوعیت."
+   },
+   "fig": "fine-div-sorpasso",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-020",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l02",
+   "answer": false,
+   "it": "Il segnale raffigurato impone un limite di velocità.",
+   "fa": "تابلوی نشان‌داده‌شده محدودیت سرعت می‌گذارد.",
+   "why": {
+    "it": "Indica solo che il divieto di sorpasso è finito.",
+    "fa": "فقط نشان می‌دهد که ممنوعیت سبقت تمام شده است."
+   },
+   "fig": "fine-div-sorpasso",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-021",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l02",
+   "answer": true,
+   "it": "Il segnale raffigurato vieta di sorpassare ai veicoli per il trasporto di merci con massa a pieno carico oltre 3,5 t.",
+   "fa": "تابلوی نشان‌داده‌شده سبقت را برای وسایل باری با جرم کامل بیش از ۳٫۵ تن ممنوع می‌کند.",
+   "why": {
+    "it": "Il camion rosso indica a chi è vietato sorpassare.",
+    "fa": "کامیون قرمز نشان می‌دهد سبقت برای چه کسی ممنوع است."
+   },
+   "fig": "div-sorpasso-autocarri",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-022",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l02",
+   "answer": false,
+   "it": "Il segnale raffigurato vieta il sorpasso anche agli autobus che superano 3,5 t.",
+   "fa": "تابلوی نشان‌داده‌شده سبقت را برای اتوبوس‌های بیش از ۳٫۵ تن هم ممنوع می‌کند.",
+   "why": {
+    "it": "Gli autobus trasportano persone, non merci: per loro il divieto non vale.",
+    "fa": "اتوبوس مسافر حمل می‌کند، نه بار: ممنوعیت برایش نیست."
+   },
+   "fig": "div-sorpasso-autocarri",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-023",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l02",
+   "answer": true,
+   "it": "In presenza del segnale raffigurato un autocarro di 7 t non può sorpassare nemmeno un motociclo.",
+   "fa": "با این تابلو کامیون ۷ تنی حتی از موتورسیکلت هم نمی‌تواند سبقت بگیرد.",
+   "why": {
+    "it": "Per i mezzi pesanti per merci è vietato il sorpasso di qualsiasi veicolo a motore.",
+    "fa": "برای وسایل سنگین باری، سبقت از هر وسیله موتوری ممنوع است."
+   },
+   "fig": "div-sorpasso-autocarri",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-024",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l02",
+   "answer": true,
+   "it": "Il segnale raffigurato indica che anche gli autocarri oltre 3,5 t possono di nuovo sorpassare.",
+   "fa": "تابلوی نشان‌داده‌شده نشان می‌دهد که کامیون‌های بیش از ۳٫۵ تن هم دوباره می‌توانند سبقت بگیرند.",
+   "why": {
+    "it": "È la fine del divieto di sorpasso per gli autocarri.",
+    "fa": "این پایان ممنوعیت سبقت برای کامیون‌هاست."
+   },
+   "fig": "fine-div-sorpasso-autocarri",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-025",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l03",
+   "answer": true,
+   "it": "Il segnale raffigurato impone di tenere almeno 70 metri di distanza dal veicolo che precede.",
+   "fa": "تابلوی نشان‌داده‌شده نگه داشتن دست‌کم ۷۰ متر فاصله با وسیله جلویی را اجباری می‌کند.",
+   "why": {
+    "it": "È il distanziamento minimo obbligatorio.",
+    "fa": "این حداقل فاصله اجباری است."
+   },
+   "fig": "div-distanza-70",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-026",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l03",
+   "answer": false,
+   "it": "Il segnale raffigurato impone di tenere 70 metri di distanza dal veicolo che segue.",
+   "fa": "تابلوی نشان‌داده‌شده نگه داشتن ۷۰ متر فاصله با وسیله پشت سر را اجباری می‌کند.",
+   "why": {
+    "it": "La distanza si tiene dal veicolo davanti, non da quello dietro.",
+    "fa": "فاصله را با وسیله جلویی نگه می‌دارند، نه با وسیله پشت سر."
+   },
+   "fig": "div-distanza-70",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-027",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l03",
+   "answer": true,
+   "it": "Il segnale raffigurato vale anche per i motocicli e anche a bassa velocità.",
+   "fa": "تابلوی نشان‌داده‌شده برای موتورسیکلت‌ها و حتی با سرعت کم هم معتبر است.",
+   "why": {
+    "it": "Il distanziamento vale per tutti i veicoli e a qualunque velocità.",
+    "fa": "حداقل فاصله برای همه وسایل و با هر سرعتی معتبر است."
+   },
+   "fig": "div-distanza-70",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-028",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l03",
+   "answer": true,
+   "it": "Il segnale raffigurato indica la velocità massima consentita, valida subito dopo il segnale.",
+   "fa": "تابلوی نشان‌داده‌شده حداکثر سرعت مجاز را نشان می‌دهد که بلافاصله بعد از تابلو معتبر است.",
+   "why": {
+    "it": "Il limite comincia dal segnale in poi.",
+    "fa": "محدودیت از تابلو به بعد شروع می‌شود."
+   },
+   "fig": "limite-80",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-029",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l03",
+   "answer": false,
+   "it": "In presenza del segnale raffigurato si può superare la velocità indicata per completare rapidamente un sorpasso.",
+   "fa": "با این تابلو می‌توان برای تمام کردن سریع سبقت از سرعت نوشته‌شده بیشتر رفت.",
+   "why": {
+    "it": "Il limite vale sempre, anche durante il sorpasso.",
+    "fa": "محدودیت همیشه معتبر است، حتی هنگام سبقت."
+   },
+   "fig": "limite-80",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-030",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l03",
+   "answer": true,
+   "it": "Il segnale raffigurato può trovarsi anche in autostrada.",
+   "fa": "تابلوی نشان‌داده‌شده ممکن است در آزادراه هم باشد.",
+   "why": {
+    "it": "Un limite più basso può essere imposto anche in autostrada, per esempio nei cantieri.",
+    "fa": "محدودیت پایین‌تر ممکن است در آزادراه هم گذاشته شود، مثلاً در محل کارگاه."
+   },
+   "fig": "limite-80",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-031",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l03",
+   "answer": false,
+   "it": "Il segnale raffigurato indica la velocità minima consigliata.",
+   "fa": "تابلوی نشان‌داده‌شده حداقل سرعت توصیه‌شده را نشان می‌دهد.",
+   "why": {
+    "it": "Il cerchio rosso con il numero è un limite massimo obbligatorio.",
+    "fa": "دایره قرمز با عدد، حداکثر سرعت اجباری است."
+   },
+   "fig": "limite-80",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-032",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l03",
+   "answer": true,
+   "it": "Dopo il segnale raffigurato non si deve comunque superare il limite generale previsto per quel tipo di strada.",
+   "fa": "بعد از تابلوی نشان‌داده‌شده باز هم نباید از سرعت مجاز عمومی آن نوع جاده بیشتر رفت.",
+   "why": {
+    "it": "Finisce solo il limite indicato prima; quello generale resta.",
+    "fa": "فقط محدودیت قبلی تمام می‌شود؛ محدودیت عمومی می‌ماند."
+   },
+   "fig": "fine-limite-80",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-033",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l03",
+   "answer": false,
+   "it": "Il segnale raffigurato indica che da quel punto non ci sono più limiti di velocità.",
+   "fa": "تابلوی نشان‌داده‌شده نشان می‌دهد که از آنجا دیگر هیچ محدودیت سرعتی نیست.",
+   "why": {
+    "it": "Valgono sempre i limiti generali della strada.",
+    "fa": "محدودیت‌های عمومی جاده همیشه برقرارند."
+   },
+   "fig": "fine-limite-80",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-034",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l03",
+   "answer": true,
+   "it": "Il segnale raffigurato vieta l'uso del clacson.",
+   "fa": "تابلوی نشان‌داده‌شده استفاده از بوق را ممنوع می‌کند.",
+   "why": {
+    "it": "È il divieto di segnalazioni acustiche.",
+    "fa": "این تابلوی ممنوعیت هشدار صوتی است."
+   },
+   "fig": "div-clacson",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-035",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l03",
+   "answer": true,
+   "it": "In presenza del segnale raffigurato si può usare il clacson in caso di pericolo immediato.",
+   "fa": "با این تابلو در خطر فوری می‌توان بوق زد.",
+   "why": {
+    "it": "Il pericolo immediato è una delle eccezioni.",
+    "fa": "خطر فوری یکی از استثناهاست."
+   },
+   "fig": "div-clacson",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-036",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l03",
+   "answer": false,
+   "it": "In presenza del segnale raffigurato il clacson si può usare per salutare un conoscente.",
+   "fa": "با این تابلو می‌توان برای سلام کردن به یک آشنا بوق زد.",
+   "why": {
+    "it": "Si può suonare solo per un pericolo immediato o se si trasportano feriti o malati gravi.",
+    "fa": "فقط برای خطر فوری یا هنگام حمل مجروح یا بیمار بدحال می‌توان بوق زد."
+   },
+   "fig": "div-clacson",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-037",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l03",
+   "answer": true,
+   "it": "In presenza del segnale raffigurato chi trasporta un ferito grave può usare il clacson.",
+   "fa": "با این تابلو کسی که مجروح بدحالی را حمل می‌کند می‌تواند بوق بزند.",
+   "why": {
+    "it": "Il trasporto di feriti o malati gravi è un'eccezione al divieto.",
+    "fa": "حمل مجروح یا بیمار بدحال استثنای این ممنوعیت است."
+   },
+   "fig": "div-clacson",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-038",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l04",
+   "answer": true,
+   "it": "Il segnale raffigurato vieta il transito ai pedoni.",
+   "fa": "تابلوی نشان‌داده‌شده عبور عابران پیاده را ممنوع می‌کند.",
+   "why": {
+    "it": "Il disegno mostra una persona a piedi.",
+    "fa": "تصویر یک آدم پیاده را نشان می‌دهد."
+   },
+   "fig": "div-pedoni",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-039",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l04",
+   "answer": false,
+   "it": "Il segnale raffigurato vieta il transito ai veicoli.",
+   "fa": "تابلوی نشان‌داده‌شده عبور وسایل نقلیه را ممنوع می‌کند.",
+   "why": {
+    "it": "Sono vietati solo i pedoni; i veicoli possono passare.",
+    "fa": "فقط عابران پیاده ممنوع‌اند؛ وسایل نقلیه می‌توانند عبور کنند."
+   },
+   "fig": "div-pedoni",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-040",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l04",
+   "answer": true,
+   "it": "Il segnale raffigurato vieta il transito ai carretti spinti a mano.",
+   "fa": "تابلوی نشان‌داده‌شده عبور گاری‌هایی را که با دست هل داده می‌شوند ممنوع می‌کند.",
+   "why": {
+    "it": "È il divieto ai veicoli a braccia.",
+    "fa": "این ممنوعیت گاری دستی است."
+   },
+   "fig": "div-veicoli-braccia",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-041",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l04",
+   "answer": false,
+   "it": "Il segnale raffigurato vieta il transito ai pedoni.",
+   "fa": "تابلوی نشان‌داده‌شده عبور عابران پیاده را ممنوع می‌کند.",
+   "why": {
+    "it": "Riguarda solo i veicoli a braccia: i pedoni possono passare.",
+    "fa": "فقط مربوط به گاری دستی است: عابران پیاده می‌توانند عبور کنند."
+   },
+   "fig": "div-veicoli-braccia",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-042",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l04",
+   "answer": true,
+   "it": "Il segnale raffigurato vieta il transito ai veicoli tirati da animali.",
+   "fa": "تابلوی نشان‌داده‌شده عبور وسایلی را که حیوان می‌کشد ممنوع می‌کند.",
+   "why": {
+    "it": "Il disegno mostra un carro tirato da un cavallo.",
+    "fa": "تصویر گاری‌ای را نشان می‌دهد که اسب آن را می‌کشد."
+   },
+   "fig": "div-trazione-animale",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-043",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l04",
+   "answer": false,
+   "it": "Il segnale raffigurato consente il transito ai veicoli a trazione animale se hanno ruote con pneumatici.",
+   "fa": "تابلوی نشان‌داده‌شده اجازه عبور به وسایل کشیده‌شده با حیوان را می‌دهد اگر چرخ‌هایشان لاستیک داشته باشد.",
+   "why": {
+    "it": "Sono vietati in ogni caso, con o senza pneumatici.",
+    "fa": "در هر حال ممنوع‌اند، با یا بدون لاستیک."
+   },
+   "fig": "div-trazione-animale",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-044",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l04",
+   "answer": true,
+   "it": "In presenza del segnale raffigurato i veicoli a braccia possono passare.",
+   "fa": "با این تابلو گاری‌های دستی می‌توانند عبور کنند.",
+   "why": {
+    "it": "Il divieto riguarda solo i veicoli a trazione animale.",
+    "fa": "ممنوعیت فقط برای وسایل کشیده‌شده با حیوان است."
+   },
+   "fig": "div-trazione-animale",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-045",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l04",
+   "answer": true,
+   "it": "Il segnale raffigurato vieta il transito ai velocipedi.",
+   "fa": "تابلوی نشان‌داده‌شده عبور دوچرخه‌ها را ممنوع می‌کند.",
+   "why": {
+    "it": "Il disegno mostra una bicicletta.",
+    "fa": "تصویر یک دوچرخه را نشان می‌دهد."
+   },
+   "fig": "div-velocipedi",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-046",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l04",
+   "answer": false,
+   "it": "Il segnale raffigurato vieta il transito ai ciclomotori.",
+   "fa": "تابلوی نشان‌داده‌شده عبور موتورهای گازی را ممنوع می‌کند.",
+   "why": {
+    "it": "Riguarda solo biciclette, tandem e quadricicli a pedali.",
+    "fa": "فقط مربوط به دوچرخه، دوچرخه دونفره و چهارچرخ پدالی است."
+   },
+   "fig": "div-velocipedi",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-047",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l04",
+   "answer": true,
+   "it": "Il segnale raffigurato vale anche per i tandem.",
+   "fa": "تابلوی نشان‌داده‌شده برای دوچرخه‌های دونفره هم معتبر است.",
+   "why": {
+    "it": "Il tandem è un velocipede.",
+    "fa": "دوچرخه دونفره هم نوعی دوچرخه است."
+   },
+   "fig": "div-velocipedi",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-048",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l04",
+   "answer": true,
+   "it": "Il segnale raffigurato vieta il transito ai motocicli.",
+   "fa": "تابلوی نشان‌داده‌شده عبور موتورسیکلت‌ها را ممنوع می‌کند.",
+   "why": {
+    "it": "Il disegno mostra una moto con il pilota.",
+    "fa": "تصویر یک موتورسیکلت با راکبش را نشان می‌دهد."
+   },
+   "fig": "div-motocicli",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-049",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l04",
+   "answer": false,
+   "it": "Il segnale raffigurato consente il transito ai motocicli fino a 125 cm³.",
+   "fa": "تابلوی نشان‌داده‌شده اجازه عبور به موتورسیکلت‌های تا ۱۲۵ سی‌سی را می‌دهد.",
+   "why": {
+    "it": "Sono vietati tutti i motocicli, anche quelli piccoli.",
+    "fa": "همه موتورسیکلت‌ها، حتی کوچک‌ها، ممنوع‌اند."
+   },
+   "fig": "div-motocicli",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-050",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l04",
+   "answer": true,
+   "it": "In presenza del segnale raffigurato i ciclomotori possono passare.",
+   "fa": "با این تابلو موتورهای گازی می‌توانند عبور کنند.",
+   "why": {
+    "it": "Il divieto riguarda i motocicli, non i ciclomotori.",
+    "fa": "ممنوعیت برای موتورسیکلت است، نه موتور گازی."
+   },
+   "fig": "div-motocicli",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-051",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l05",
+   "answer": true,
+   "it": "Il segnale raffigurato vieta il transito alle autovetture.",
+   "fa": "تابلوی نشان‌داده‌شده عبور خودروهای سواری را ممنوع می‌کند.",
+   "why": {
+    "it": "Vieta tutti i veicoli a motore con 3 o più ruote.",
+    "fa": "همه وسایل موتوری سه‌چرخ و بیشتر را ممنوع می‌کند."
+   },
+   "fig": "div-autoveicoli",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-052",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l05",
+   "answer": false,
+   "it": "Il segnale raffigurato consente il transito ai taxi.",
+   "fa": "تابلوی نشان‌داده‌شده اجازه عبور به تاکسی‌ها را می‌دهد.",
+   "why": {
+    "it": "Anche i taxi sono autovetture, quindi sono vietati.",
+    "fa": "تاکسی هم خودروی سواری است، پس ممنوع است."
+   },
+   "fig": "div-autoveicoli",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-053",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l05",
+   "answer": true,
+   "it": "In presenza del segnale raffigurato i ciclomotori a due ruote possono passare.",
+   "fa": "با این تابلو موتورهای گازی دوچرخ می‌توانند عبور کنند.",
+   "why": {
+    "it": "Moto, ciclomotori a due ruote e veicoli senza motore non sono vietati.",
+    "fa": "موتورسیکلت، موتور گازی دوچرخ و وسایل بدون موتور ممنوع نیستند."
+   },
+   "fig": "div-autoveicoli",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-054",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l05",
+   "answer": true,
+   "it": "Il segnale raffigurato vieta il transito anche agli autobus scolastici.",
+   "fa": "تابلوی نشان‌داده‌شده عبور اتوبوس‌های مدرسه را هم ممنوع می‌کند.",
+   "why": {
+    "it": "Vale per tutti gli autobus.",
+    "fa": "برای همه اتوبوس‌ها معتبر است."
+   },
+   "fig": "div-autobus",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-055",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l05",
+   "answer": false,
+   "it": "Il segnale raffigurato vale solo nei giorni feriali.",
+   "fa": "تابلوی نشان‌داده‌شده فقط در روزهای کاری معتبر است.",
+   "why": {
+    "it": "Vale tutti i giorni, se non c'è un pannello diverso.",
+    "fa": "اگر تابلوی تکمیلی دیگری نباشد، همه روزها معتبر است."
+   },
+   "fig": "div-autobus",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-056",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l05",
+   "answer": true,
+   "it": "Il segnale raffigurato vieta il transito ai veicoli per il trasporto di merci con massa a pieno carico superiore a 3,5 t.",
+   "fa": "تابلوی نشان‌داده‌شده عبور وسایل باری با جرم کامل بیش از ۳٫۵ تن را ممنوع می‌کند.",
+   "why": {
+    "it": "È il divieto di transito agli autocarri.",
+    "fa": "این ممنوعیت عبور کامیون‌هاست."
+   },
+   "fig": "div-autocarri-35",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-057",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l05",
+   "answer": false,
+   "it": "Il segnale raffigurato vieta il transito agli autobus.",
+   "fa": "تابلوی نشان‌داده‌شده عبور اتوبوس‌ها را ممنوع می‌کند.",
+   "why": {
+    "it": "Gli autobus trasportano persone e possono passare.",
+    "fa": "اتوبوس مسافر حمل می‌کند و می‌تواند عبور کند."
+   },
+   "fig": "div-autocarri-35",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-058",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l05",
+   "answer": true,
+   "it": "Il segnale raffigurato può avere un pannello integrativo con una massa diversa.",
+   "fa": "تابلوی نشان‌داده‌شده ممکن است تابلوی تکمیلی با جرم دیگری داشته باشد.",
+   "why": {
+    "it": "Il pannello indica il valore di massa ammesso.",
+    "fa": "تابلوی تکمیلی جرم مجاز را نشان می‌دهد."
+   },
+   "fig": "div-autocarri-35",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-059",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l05",
+   "answer": true,
+   "it": "Il segnale raffigurato vieta il transito alle betoniere che superano 6,5 t.",
+   "fa": "تابلوی نشان‌داده‌شده عبور میکسرهای بتن سنگین‌تر از ۶٫۵ تن را ممنوع می‌کند.",
+   "why": {
+    "it": "Vale per i veicoli per merci e per uso speciale oltre la massa indicata.",
+    "fa": "برای وسایل باری و ویژه سنگین‌تر از جرم نوشته‌شده است."
+   },
+   "fig": "div-autocarri-65",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-060",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l05",
+   "answer": false,
+   "it": "Il segnale raffigurato vieta il transito a un camper di 7 t.",
+   "fa": "تابلوی نشان‌داده‌شده عبور یک کمپر ۷ تنی را ممنوع می‌کند.",
+   "why": {
+    "it": "Il camper trasporta persone, non merci.",
+    "fa": "کمپر مسافر حمل می‌کند، نه بار."
+   },
+   "fig": "div-autocarri-65",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-061",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l05",
+   "answer": true,
+   "it": "Il segnale raffigurato vieta il transito a un'autovettura che traina un caravan.",
+   "fa": "تابلوی نشان‌داده‌شده عبور خودروی سواری‌ای که کاروان می‌کشد را ممنوع می‌کند.",
+   "why": {
+    "it": "Vale per qualsiasi veicolo a motore che traina un rimorchio.",
+    "fa": "برای هر وسیله موتوری که یدک می‌کشد معتبر است."
+   },
+   "fig": "div-rimorchio",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-062",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l05",
+   "answer": false,
+   "it": "Il segnale raffigurato vieta il transito agli autosnodati.",
+   "fa": "تابلوی نشان‌داده‌شده عبور اتوبوس‌های مفصلی را ممنوع می‌کند.",
+   "why": {
+    "it": "L'autosnodato è un unico veicolo, non un veicolo con rimorchio.",
+    "fa": "اتوبوس مفصلی یک وسیله واحد است، نه وسیله با یدک."
+   },
+   "fig": "div-rimorchio",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-063",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l05",
+   "answer": true,
+   "it": "In presenza del segnale raffigurato un'auto con carrello appendice può passare.",
+   "fa": "با این تابلو خودرو با یدک کوچک متصل می‌تواند عبور کند.",
+   "why": {
+    "it": "Il carrello appendice si considera parte del veicolo.",
+    "fa": "یدک کوچک متصل جزئی از خودرو حساب می‌شود."
+   },
+   "fig": "div-rimorchio",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-064",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l05",
+   "answer": true,
+   "it": "Il segnale raffigurato vieta il transito alle macchine agricole.",
+   "fa": "تابلوی نشان‌داده‌شده عبور ماشین‌آلات کشاورزی را ممنوع می‌کند.",
+   "why": {
+    "it": "Il disegno mostra un trattore agricolo.",
+    "fa": "تصویر یک تراکتور کشاورزی را نشان می‌دهد."
+   },
+   "fig": "div-macchine-agricole",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-065",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l05",
+   "answer": false,
+   "it": "Il segnale raffigurato si trova soltanto sulle strade delle aziende agricole.",
+   "fa": "تابلوی نشان‌داده‌شده فقط در جاده‌های داخل مزرعه‌ها است.",
+   "why": {
+    "it": "Si trova sulle strade normali, per vietare il transito ai mezzi agricoli.",
+    "fa": "در جاده‌های معمولی است تا عبور ماشین‌های کشاورزی را ممنوع کند."
+   },
+   "fig": "div-macchine-agricole",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-066",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l05",
+   "answer": true,
+   "it": "In presenza del segnale raffigurato lo sgombraneve può passare.",
+   "fa": "با این تابلو برف‌روب می‌تواند عبور کند.",
+   "why": {
+    "it": "Le macchine operatrici non sono macchine agricole.",
+    "fa": "ماشین‌های راهسازی ماشین کشاورزی نیستند."
+   },
+   "fig": "div-macchine-agricole",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-067",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l05",
+   "answer": false,
+   "it": "In presenza del segnale raffigurato le macchine agricole possono passare durante le fiere.",
+   "fa": "با این تابلو ماشین‌های کشاورزی در روزهای نمایشگاه می‌توانند عبور کنند.",
+   "why": {
+    "it": "Il divieto vale 24 ore su 24, anche durante le fiere.",
+    "fa": "ممنوعیت شبانه‌روزی است، حتی در روزهای نمایشگاه."
+   },
+   "fig": "div-macchine-agricole",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-068",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l06",
+   "answer": true,
+   "it": "Il segnale raffigurato vieta il transito ai veicoli che trasportano merci pericolose.",
+   "fa": "تابلوی نشان‌داده‌شده عبور وسایل حامل کالای خطرناک را ممنوع می‌کند.",
+   "why": {
+    "it": "Il pannello arancione indica le merci pericolose.",
+    "fa": "تابلوی نارنجی نشان‌دهنده کالای خطرناک است."
+   },
+   "fig": "div-merci-pericolose",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-069",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l06",
+   "answer": false,
+   "it": "Il segnale raffigurato vieta il transito alle auto con il serbatoio pieno di benzina.",
+   "fa": "تابلوی نشان‌داده‌شده عبور خودروهایی با باک پر از بنزین را ممنوع می‌کند.",
+   "why": {
+    "it": "Il carburante nel serbatoio del veicolo non conta.",
+    "fa": "سوخت داخل باک خود خودرو حساب نمی‌شود."
+   },
+   "fig": "div-merci-pericolose",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-070",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l06",
+   "answer": true,
+   "it": "In presenza del segnale raffigurato è vietato il transito a un camion che trasporta acidi corrosivi.",
+   "fa": "با این تابلو عبور کامیونی که اسید خورنده حمل می‌کند ممنوع است.",
+   "why": {
+    "it": "Gli acidi corrosivi sono merci pericolose.",
+    "fa": "اسیدهای خورنده کالای خطرناک‌اند."
+   },
+   "fig": "div-merci-pericolose",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-071",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l06",
+   "answer": true,
+   "it": "Il segnale raffigurato vieta il transito ai veicoli che trasportano esplosivi.",
+   "fa": "تابلوی نشان‌داده‌شده عبور وسایل حامل مواد منفجره را ممنوع می‌کند.",
+   "why": {
+    "it": "Riguarda esplosivi e materiali facilmente infiammabili.",
+    "fa": "مربوط به مواد منفجره و به‌آسانی آتش‌گیر است."
+   },
+   "fig": "div-esplosivi",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-072",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l06",
+   "answer": false,
+   "it": "Il segnale raffigurato invita a fare attenzione ai veicoli che trasportano esplosivi.",
+   "fa": "تابلوی نشان‌داده‌شده توصیه می‌کند مراقب وسایل حامل مواد منفجره باشید.",
+   "why": {
+    "it": "Non è un avvertimento: vieta a quei veicoli di passare.",
+    "fa": "هشدار نیست: عبور آن وسایل را ممنوع می‌کند."
+   },
+   "fig": "div-esplosivi",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-073",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l06",
+   "answer": true,
+   "it": "Il segnale raffigurato vale anche per i rimorchi.",
+   "fa": "تابلوی نشان‌داده‌شده برای یدک‌ها هم معتبر است.",
+   "why": {
+    "it": "Conta il carico, anche se è su un rimorchio.",
+    "fa": "بار مهم است، حتی اگر روی یدک باشد."
+   },
+   "fig": "div-esplosivi",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-074",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l06",
+   "answer": true,
+   "it": "Il segnale raffigurato vieta il transito ai veicoli che trasportano prodotti che possono inquinare l'acqua.",
+   "fa": "تابلوی نشان‌داده‌شده عبور وسایل حامل موادی را که می‌تواند آب را آلوده کند ممنوع می‌کند.",
+   "why": {
+    "it": "Le gocce indicano il pericolo per l'acqua.",
+    "fa": "قطره‌ها نشان‌دهنده خطر برای آب‌اند."
+   },
+   "fig": "div-inquinanti-acqua",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-075",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l06",
+   "answer": false,
+   "it": "Il segnale raffigurato vieta il transito alle cisterne vuote.",
+   "fa": "تابلوی نشان‌داده‌شده عبور تانکرهای خالی را ممنوع می‌کند.",
+   "why": {
+    "it": "Le cisterne vuote non trasportano sostanze inquinanti.",
+    "fa": "تانکر خالی ماده آلاینده حمل نمی‌کند."
+   },
+   "fig": "div-inquinanti-acqua",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-076",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l06",
+   "answer": false,
+   "it": "Il segnale raffigurato vieta il transito alle innaffiatrici stradali.",
+   "fa": "تابلوی نشان‌داده‌شده عبور آب‌پاش‌های خیابان را ممنوع می‌کند.",
+   "why": {
+    "it": "Chi trasporta acqua non inquina l'acqua.",
+    "fa": "کسی که آب حمل می‌کند آب را آلوده نمی‌کند."
+   },
+   "fig": "div-inquinanti-acqua",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-077",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l06",
+   "answer": true,
+   "it": "I segnali di divieto per merci pericolose non riguardano il carburante contenuto nel serbatoio del veicolo.",
+   "fa": "تابلوهای ممنوعیت کالای خطرناک به سوخت داخل باک خود وسیله مربوط نیستند.",
+   "why": {
+    "it": "Contano solo le merci trasportate.",
+    "fa": "فقط باری که حمل می‌شود حساب است."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-078",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l07",
+   "answer": true,
+   "it": "Il segnale raffigurato vieta il transito ai veicoli con larghezza superiore a 2,30 m.",
+   "fa": "تابلوی نشان‌داده‌شده عبور وسایل با عرض بیش از ۲٫۳۰ متر را ممنوع می‌کند.",
+   "why": {
+    "it": "I triangoli ai lati indicano la larghezza.",
+    "fa": "مثلث‌های دو طرف عرض را نشان می‌دهند."
+   },
+   "fig": "div-larghezza",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-079",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l07",
+   "answer": false,
+   "it": "Il segnale raffigurato indica la larghezza della strada.",
+   "fa": "تابلوی نشان‌داده‌شده عرض جاده را نشان می‌دهد.",
+   "why": {
+    "it": "Indica la larghezza massima dei veicoli ammessi.",
+    "fa": "بیشترین عرض وسایل مجاز را نشان می‌دهد."
+   },
+   "fig": "div-larghezza",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-080",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l07",
+   "answer": true,
+   "it": "Il segnale raffigurato può trovarsi prima di una strettoia.",
+   "fa": "تابلوی نشان‌داده‌شده ممکن است پیش از یک باریک‌شدگی باشد.",
+   "why": {
+    "it": "Dove la strada si restringe, i veicoli troppo larghi non passano.",
+    "fa": "جایی که جاده باریک می‌شود، وسایل خیلی عریض نمی‌گذرند."
+   },
+   "fig": "div-larghezza",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-081",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l07",
+   "answer": false,
+   "it": "Il segnale raffigurato vale solo per i veicoli a motore.",
+   "fa": "تابلوی نشان‌داده‌شده فقط برای وسایل موتوری معتبر است.",
+   "why": {
+    "it": "Vale per tutti i veicoli, anche senza motore.",
+    "fa": "برای همه وسایل، حتی بدون موتور، معتبر است."
+   },
+   "fig": "div-larghezza",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-082",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l07",
+   "answer": true,
+   "it": "Il segnale raffigurato vieta il transito ai veicoli più alti di 3,50 m, carico compreso.",
+   "fa": "تابلوی نشان‌داده‌شده عبور وسایل بلندتر از ۳٫۵۰ متر، با بار، را ممنوع می‌کند.",
+   "why": {
+    "it": "L'altezza si misura dal piano stradale.",
+    "fa": "ارتفاع از سطح جاده اندازه گرفته می‌شود."
+   },
+   "fig": "div-altezza",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-083",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l07",
+   "answer": false,
+   "it": "Il segnale raffigurato indica l'altezza del sottopassaggio.",
+   "fa": "تابلوی نشان‌داده‌شده ارتفاع زیرگذر را نشان می‌دهد.",
+   "why": {
+    "it": "Indica l'altezza massima dei veicoli, non quella del passaggio.",
+    "fa": "بیشترین ارتفاع وسیله را نشان می‌دهد، نه ارتفاع گذرگاه."
+   },
+   "fig": "div-altezza",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-084",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l07",
+   "answer": true,
+   "it": "Il segnale raffigurato può trovarsi dove la strada passa sotto un ponte.",
+   "fa": "تابلوی نشان‌داده‌شده ممکن است جایی باشد که جاده از زیر پل می‌گذرد.",
+   "why": {
+    "it": "Lì i veicoli troppo alti potrebbero urtare il ponte.",
+    "fa": "آنجا وسایل خیلی بلند ممکن است به پل بخورند."
+   },
+   "fig": "div-altezza",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-085",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l07",
+   "answer": true,
+   "it": "Il segnale raffigurato vale anche per un'autovettura che traina un caravan, se insieme superano 10 m.",
+   "fa": "تابلوی نشان‌داده‌شده برای خودرویی که کاروان می‌کشد هم معتبر است، اگر روی هم بیش از ۱۰ متر باشند.",
+   "why": {
+    "it": "Conta la lunghezza complessiva del complesso di veicoli.",
+    "fa": "طول کل مجموعه وسایل حساب می‌شود."
+   },
+   "fig": "div-lunghezza",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-086",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l07",
+   "answer": false,
+   "it": "Il segnale raffigurato non vale per gli autobus.",
+   "fa": "تابلوی نشان‌داده‌شده برای اتوبوس‌ها معتبر نیست.",
+   "why": {
+    "it": "Vale per tutti i veicoli più lunghi della misura indicata, autobus compresi.",
+    "fa": "برای همه وسایل درازتر از اندازه نوشته‌شده، از جمله اتوبوس، معتبر است."
+   },
+   "fig": "div-lunghezza",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-087",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l07",
+   "answer": true,
+   "it": "Il segnale raffigurato si trova spesso su strade di montagna con tornanti.",
+   "fa": "تابلوی نشان‌داده‌شده اغلب در جاده‌های کوهستانی با پیچ‌های تند است.",
+   "why": {
+    "it": "I veicoli troppo lunghi non riescono a girare nei tornanti.",
+    "fa": "وسایل خیلی دراز نمی‌توانند در پیچ‌های تند بپیچند."
+   },
+   "fig": "div-lunghezza",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-088",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l07",
+   "answer": true,
+   "it": "Il segnale raffigurato vieta il transito ai veicoli con massa effettiva superiore a 7 t.",
+   "fa": "تابلوی نشان‌داده‌شده عبور وسایل با جرم واقعی بیش از ۷ تن را ممنوع می‌کند.",
+   "why": {
+    "it": "Conta il peso reale del veicolo in quel momento.",
+    "fa": "وزن واقعی وسیله در همان لحظه حساب است."
+   },
+   "fig": "div-massa",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-089",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l07",
+   "answer": false,
+   "it": "Il segnale raffigurato indica che la strada è riservata ai veicoli con massa superiore a 7 t.",
+   "fa": "تابلوی نشان‌داده‌شده نشان می‌دهد که جاده مخصوص وسایل سنگین‌تر از ۷ تن است.",
+   "why": {
+    "it": "È il contrario: sono vietati i veicoli più pesanti di 7 t.",
+    "fa": "برعکس است: وسایل سنگین‌تر از ۷ تن ممنوع‌اند."
+   },
+   "fig": "div-massa",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-090",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l07",
+   "answer": true,
+   "it": "Il segnale raffigurato si trova di solito prima di un ponte.",
+   "fa": "تابلوی نشان‌داده‌شده معمولاً پیش از یک پل است.",
+   "why": {
+    "it": "Protegge un ponte che potrebbe crollare sotto un peso eccessivo.",
+    "fa": "از پلی محافظت می‌کند که ممکن است زیر وزن زیاد فرو بریزد."
+   },
+   "fig": "div-massa",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-091",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l07",
+   "answer": true,
+   "it": "Il segnale raffigurato riguarda la massa sull'asse più caricato del veicolo.",
+   "fa": "تابلوی نشان‌داده‌شده مربوط به جرم روی پربارترین محور وسیله است.",
+   "why": {
+    "it": "È il divieto per massa per asse.",
+    "fa": "این ممنوعیت جرم روی محور است."
+   },
+   "fig": "div-massa-asse",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-092",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l08",
+   "answer": true,
+   "it": "Il segnale raffigurato indica la fine di tutti i divieti e gli obblighi imposti prima.",
+   "fa": "تابلوی نشان‌داده‌شده پایان همه ممنوعیت‌ها و الزام‌هایی را که پیش‌تر اعمال شده بود نشان می‌دهد.",
+   "why": {
+    "it": "È il segnale di via libera.",
+    "fa": "این تابلوی پایان همه ممنوعیت‌هاست."
+   },
+   "fig": "via-libera",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-093",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l08",
+   "answer": false,
+   "it": "Il segnale raffigurato indica la fine del pericolo segnalato prima.",
+   "fa": "تابلوی نشان‌داده‌شده پایان خطری را که پیش‌تر اعلام شده بود نشان می‌دهد.",
+   "why": {
+    "it": "Riguarda divieti e obblighi, non i pericoli.",
+    "fa": "مربوط به ممنوعیت‌ها و الزام‌هاست، نه خطرها."
+   },
+   "fig": "via-libera",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-094",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l08",
+   "answer": true,
+   "it": "Il segnale raffigurato vieta sia la fermata sia la sosta.",
+   "fa": "تابلوی نشان‌داده‌شده هم توقف کوتاه و هم پارک را ممنوع می‌کند.",
+   "why": {
+    "it": "È il divieto di fermata, con la X rossa.",
+    "fa": "این تابلوی توقف ممنوع با ضربدر قرمز است."
+   },
+   "fig": "div-fermata",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-095",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l08",
+   "answer": true,
+   "it": "In presenza del segnale raffigurato ci si può fermare al semaforo rosso.",
+   "fa": "با این تابلو می‌توان پشت چراغ قرمز ایستاد.",
+   "why": {
+    "it": "L'arresto per forza maggiore è consentito.",
+    "fa": "ایستادن اجباری مجاز است."
+   },
+   "fig": "div-fermata",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-096",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l08",
+   "answer": false,
+   "it": "In presenza del segnale raffigurato i taxi possono fermarsi per far scendere i clienti.",
+   "fa": "با این تابلو تاکسی‌ها می‌توانند برای پیاده کردن مسافر توقف کنند.",
+   "why": {
+    "it": "Il divieto vale per qualsiasi veicolo, anche taxi e autobus.",
+    "fa": "ممنوعیت برای هر وسیله‌ای، حتی تاکسی و اتوبوس، است."
+   },
+   "fig": "div-fermata",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-097",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l08",
+   "answer": false,
+   "it": "Il segnale raffigurato vale su entrambi i lati della strada.",
+   "fa": "تابلوی نشان‌داده‌شده در هر دو سمت خیابان معتبر است.",
+   "why": {
+    "it": "Vale solo sul lato dove è posto.",
+    "fa": "فقط در همان سمتی که نصب شده معتبر است."
+   },
+   "fig": "div-fermata",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-098",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l08",
+   "answer": true,
+   "it": "In presenza del segnale raffigurato chi non rispetta il divieto rischia la rimozione forzata del veicolo.",
+   "fa": "با این تابلو کسی که ممنوعیت را رعایت نکند ممکن است خودرویش با جرثقیل برده شود.",
+   "why": {
+    "it": "Per il divieto di fermata è prevista la rimozione.",
+    "fa": "برای توقف ممنوع، بردن خودرو با جرثقیل پیش‌بینی شده است."
+   },
+   "fig": "div-fermata",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-099",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l08",
+   "answer": true,
+   "it": "Il segnale raffigurato vieta la sosta ma consente la fermata.",
+   "fa": "تابلوی نشان‌داده‌شده پارک را ممنوع می‌کند اما توقف کوتاه را مجاز می‌داند.",
+   "why": {
+    "it": "Una sola barra rossa: divieto di sosta.",
+    "fa": "یک خط قرمز: پارک ممنوع."
+   },
+   "fig": "div-sosta",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-100",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l08",
+   "answer": true,
+   "it": "Il segnale raffigurato, nei centri abitati e senza pannelli, vale dalle 8 alle 20.",
+   "fa": "تابلوی نشان‌داده‌شده در شهر و بدون تابلوی تکمیلی از ساعت ۸ تا ۲۰ معتبر است.",
+   "why": {
+    "it": "Fuori dai centri abitati vale invece 24 ore su 24.",
+    "fa": "بیرون از شهر شبانه‌روزی است."
+   },
+   "fig": "div-sosta",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-101",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l08",
+   "answer": false,
+   "it": "Il segnale raffigurato fuori dai centri abitati vale solo di giorno.",
+   "fa": "تابلوی نشان‌داده‌شده بیرون از شهر فقط در روز معتبر است.",
+   "why": {
+    "it": "Fuori dai centri abitati vale 24 ore su 24.",
+    "fa": "بیرون از شهر شبانه‌روزی است."
+   },
+   "fig": "div-sosta",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-102",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l08",
+   "answer": true,
+   "it": "Il segnale raffigurato, se non è ripetuto, cessa di valere dopo il primo incrocio.",
+   "fa": "تابلوی نشان‌داده‌شده اگر تکرار نشود، بعد از اولین تقاطع اعتبارش تمام می‌شود.",
+   "why": {
+    "it": "Dopo l'incrocio serve un nuovo segnale.",
+    "fa": "بعد از تقاطع تابلوی جدید لازم است."
+   },
+   "fig": "div-sosta",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-103",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l08",
+   "answer": false,
+   "it": "Il pannello CONTINUA sotto il divieto di sosta indica un divieto di sosta permanente.",
+   "fa": "تابلوی تکمیلی CONTINUA زیر پارک ممنوع، ممنوعیت دائمی پارک را نشان می‌دهد.",
+   "why": {
+    "it": "Indica che il divieto vale prima e dopo il segnale.",
+    "fa": "نشان می‌دهد ممنوعیت قبل و بعد از تابلو برقرار است."
+   },
+   "fig": "fig-sosta-pannelli",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-104",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l08",
+   "answer": true,
+   "it": "Il pannello FINE sotto il divieto di sosta indica che il divieto termina in quel punto.",
+   "fa": "تابلوی تکمیلی FINE زیر پارک ممنوع نشان می‌دهد ممنوعیت در همان نقطه تمام می‌شود.",
+   "why": {
+    "it": "Nel tratto prima del segnale il divieto valeva ancora.",
+    "fa": "در بخش قبل از تابلو ممنوعیت هنوز برقرار بود."
+   },
+   "fig": "fig-sosta-pannelli",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-105",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l08",
+   "answer": true,
+   "it": "Il pannello con l'orario dei giorni feriali sotto il divieto di sosta limita il divieto ai giorni lavorativi in quelle ore.",
+   "fa": "تابلوی تکمیلی با ساعت روزهای کاری زیر پارک ممنوع، ممنوعیت را به روزهای کاری و آن ساعت‌ها محدود می‌کند.",
+   "why": {
+    "it": "Nei festivi e fuori orario la sosta è permessa.",
+    "fa": "در روزهای تعطیل و بیرون از آن ساعت‌ها پارک مجاز است."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-106",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l09",
+   "answer": true,
+   "it": "Il segnale raffigurato vieta la sosta in certe ore per permettere la pulizia della strada.",
+   "fa": "تابلوی نشان‌داده‌شده پارک را در ساعت‌های مشخصی برای تمیز کردن خیابان ممنوع می‌کند.",
+   "why": {
+    "it": "È il divieto di sosta temporaneo.",
+    "fa": "این تابلوی پارک ممنوع موقت است."
+   },
+   "fig": "div-sosta-temporaneo",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-107",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l09",
+   "answer": false,
+   "it": "Il segnale raffigurato vieta la sosta tutti i giorni a qualsiasi ora.",
+   "fa": "تابلوی نشان‌داده‌شده پارک را هر روز و در هر ساعتی ممنوع می‌کند.",
+   "why": {
+    "it": "Vale solo nei giorni e nelle ore indicati sul pannello.",
+    "fa": "فقط در روزها و ساعت‌هایی که روی تابلو نوشته شده معتبر است."
+   },
+   "fig": "div-sosta-temporaneo",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-108",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l09",
+   "answer": true,
+   "it": "In presenza del segnale raffigurato la sosta è permessa dalle 9 alle 17.",
+   "fa": "با این تابلو پارک از ساعت ۹ تا ۱۷ مجاز است.",
+   "why": {
+    "it": "La P blu indica gli orari in cui si può sostare.",
+    "fa": "حرف P آبی ساعت‌هایی را نشان می‌دهد که می‌شود پارک کرد."
+   },
+   "fig": "sosta-regolata",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-109",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l09",
+   "answer": false,
+   "it": "In presenza del segnale raffigurato la sosta è permessa dalle 17 alle 20.",
+   "fa": "با این تابلو پارک از ساعت ۱۷ تا ۲۰ مجاز است.",
+   "why": {
+    "it": "Dalle 17 alle 20 la sosta è vietata.",
+    "fa": "از ۱۷ تا ۲۰ پارک ممنوع است."
+   },
+   "fig": "sosta-regolata",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-110",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l09",
+   "answer": true,
+   "it": "In presenza del segnale raffigurato la fermata è consentita a qualsiasi ora.",
+   "fa": "با این تابلو توقف کوتاه در هر ساعتی مجاز است.",
+   "why": {
+    "it": "Il segnale regola solo la sosta.",
+    "fa": "تابلو فقط پارک را تنظیم می‌کند."
+   },
+   "fig": "sosta-regolata",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-111",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l09",
+   "answer": true,
+   "it": "Il segnale raffigurato vieta la sosta davanti all'accesso dei veicoli a una proprietà.",
+   "fa": "تابلوی نشان‌داده‌شده پارک جلوی ورودی ماشین‌رو یک ملک را ممنوع می‌کند.",
+   "why": {
+    "it": "È il passo carrabile.",
+    "fa": "این تابلوی ورودی پارکینگ است."
+   },
+   "fig": "passo-carrabile",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-112",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l09",
+   "answer": true,
+   "it": "In presenza del segnale raffigurato la fermata è consentita se il veicolo non è d'intralcio.",
+   "fa": "با این تابلو توقف کوتاه مجاز است اگر خودرو مانع نشود.",
+   "why": {
+    "it": "Il divieto riguarda la sosta, non la fermata breve.",
+    "fa": "ممنوعیت مربوط به پارک است، نه توقف کوتاه."
+   },
+   "fig": "passo-carrabile",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-113",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l09",
+   "answer": false,
+   "it": "Il segnale raffigurato vale solo di notte.",
+   "fa": "تابلوی نشان‌داده‌شده فقط در شب معتبر است.",
+   "why": {
+    "it": "Il passo carrabile vale 24 ore su 24.",
+    "fa": "ورودی پارکینگ شبانه‌روزی معتبر است."
+   },
+   "fig": "passo-carrabile",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-114",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l09",
+   "answer": true,
+   "it": "Il segnale raffigurato per essere valido deve riportare l'ente che l'ha autorizzato, il numero e l'anno.",
+   "fa": "تابلوی نشان‌داده‌شده برای معتبر بودن باید نام اداره صادرکننده، شماره و سال مجوز را داشته باشد.",
+   "why": {
+    "it": "Senza questi dati il cartello non è valido.",
+    "fa": "بدون این اطلاعات تابلو معتبر نیست."
+   },
+   "fig": "passo-carrabile",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-115",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l09",
+   "answer": true,
+   "it": "Il segnale raffigurato riserva la sosta ai veicoli al servizio di persone con disabilità, con il contrassegno.",
+   "fa": "تابلوی نشان‌داده‌شده پارک را مخصوص خودروهای در خدمت افراد دارای معلولیت با برچسب ویژه می‌کند.",
+   "why": {
+    "it": "Per gli altri veicoli la sosta è vietata.",
+    "fa": "برای وسایل دیگر پارک ممنوع است."
+   },
+   "fig": "sosta-invalidi",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-116",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l09",
+   "answer": true,
+   "it": "Il segnale raffigurato indica un'area dove si può sostare senza limiti di tempo, salvo diversa indicazione.",
+   "fa": "تابلوی نشان‌داده‌شده محوطه‌ای را نشان می‌دهد که می‌شود بدون محدودیت زمانی پارک کرد، مگر خلافش نوشته شده باشد.",
+   "why": {
+    "it": "È il segnale di parcheggio.",
+    "fa": "این تابلوی پارکینگ است."
+   },
+   "fig": "parcheggio",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-117",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l09",
+   "answer": false,
+   "it": "Il segnale raffigurato indica sempre un parcheggio a pagamento con parchimetro.",
+   "fa": "تابلوی نشان‌داده‌شده همیشه پارکینگ پولی با پارکومتر را نشان می‌دهد.",
+   "why": {
+    "it": "Orari e tariffe, se ci sono, sono indicati da un pannello.",
+    "fa": "ساعت و هزینه، اگر باشد، روی تابلوی تکمیلی نوشته می‌شود."
+   },
+   "fig": "parcheggio",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-118",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l09",
+   "answer": false,
+   "it": "Il segnale raffigurato può avere un pannello che indica la superficie del parcheggio in metri quadrati.",
+   "fa": "تابلوی نشان‌داده‌شده ممکن است تابلوی تکمیلی‌ای داشته باشد که مساحت پارکینگ را به متر مربع نشان می‌دهد.",
+   "why": {
+    "it": "Il pannello può indicare distanza, durata, orari, tariffe e veicoli ammessi, non la superficie.",
+    "fa": "تابلوی تکمیلی ممکن است فاصله، مدت، ساعت، هزینه و وسایل مجاز را نشان دهد، نه مساحت."
+   },
+   "fig": "parcheggio",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s03-119",
+   "topic": 3,
+   "season": 3,
+   "lesson": "s03-l09",
+   "answer": true,
+   "it": "Il segnale raffigurato preannuncia un parcheggio a 300 metri nella direzione della freccia.",
+   "fa": "تابلوی نشان‌داده‌شده پارکینگی را در ۳۰۰ متری و در جهت پیکان خبر می‌دهد.",
+   "why": {
+    "it": "È il preavviso di parcheggio.",
+    "fa": "این تابلوی پیش‌آگاهی پارکینگ است."
+   },
+   "fig": "preavviso-parcheggio",
+   "source": "original",
+   "status": "active"
+  }
+ ]
+}

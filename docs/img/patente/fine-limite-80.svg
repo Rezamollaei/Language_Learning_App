@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+<defs><clipPath id="endclip"><circle cx="120" cy="120" r="112"/></clipPath></defs>
+<circle cx="120" cy="120" r="112" fill="#fff" stroke="#111" stroke-width="4"/>
+<text x="120" y="150" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="92" text-anchor="middle" fill="#8a8a8a">80</text>
+<g clip-path="url(#endclip)"><line x1="179.2" y1="27.200000000000003" x2="27.200000000000003" y2="179.2" stroke="#111" stroke-width="4"/><line x1="187.6" y1="35.6" x2="35.6" y2="187.6" stroke="#111" stroke-width="4"/><line x1="196" y1="44" x2="44" y2="196" stroke="#111" stroke-width="4"/><line x1="204.4" y1="52.4" x2="52.4" y2="204.4" stroke="#111" stroke-width="4"/><line x1="212.8" y1="60.8" x2="60.8" y2="212.8" stroke="#111" stroke-width="4"/></g>
+</svg>

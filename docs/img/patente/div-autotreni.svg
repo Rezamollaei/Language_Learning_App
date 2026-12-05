@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+<circle cx="120" cy="120" r="104" fill="#fff" stroke="#d52b1e" stroke-width="24"/>
+<g transform="translate(84 132) scale(0.62)" fill="#111"><path d="M-62 8 V-14 L-54 -30 H-32 V8 Z" fill="#111"/><path d="M-52 -26 H-38 V-14 H-58 Z" fill="#fff"/><rect x="-28" y="-44" width="90" height="52" fill="#111"/><circle cx="-46" cy="10" r="10" fill="#111"/><circle cx="26" cy="10" r="10" fill="#111"/><circle cx="48" cy="10" r="10" fill="#111"/><circle cx="-46" cy="10" r="4" fill="#fff"/><circle cx="26" cy="10" r="4" fill="#fff"/><circle cx="48" cy="10" r="4" fill="#fff"/></g>
+<rect x="128" y="104" width="62" height="32" fill="#111"/>
+<line x1="118" y1="134" x2="130" y2="134" stroke="#111" stroke-width="4"/>
+<circle cx="146" cy="140" r="6" fill="#111"/><circle cx="172" cy="140" r="6" fill="#111"/>
+</svg>
