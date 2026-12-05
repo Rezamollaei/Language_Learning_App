@@ -3,7 +3,9 @@
 //   english | spanish | italian | french | german | turkish | persian | russian
 // In sentences, {curly braces} mark the word that is blanked out in "complete the sentence".
 
-const ORDER = ["en", "es", "it", "fr", "de", "tr", "fa", "ru"];
+// This order is only how the texts are stored; the languages shown to learners, and their order, are in ../languages.js.
+export const TEXT_ORDER = ["en", "es", "it", "fr", "de", "tr", "fa", "ru"];
+const ORDER = TEXT_ORDER;
 
 export function L(text) {
   const parts = text.split("|").map((p) => p.trim());
