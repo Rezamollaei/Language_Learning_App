@@ -226,6 +226,22 @@ export async function signOut() {
   localStorage.removeItem(LOCAL_KEY);
 }
 
+// Delete this user's account and saved progress for good (supabase/schema.sql: delete_my_account).
+// Pending saves are dropped first, so nothing is written back after the account is gone.
+export async function deleteAccount() {
+  if (!supabase || !user) throw new Error("not logged in");
+  clearTimeout(saveTimer);
+  const unsaved = pending;
+  pending = null;
+  const { error } = await supabase.rpc("delete_my_account");
+  if (error) { pending = unsaved; throw error; }
+  await supabase.auth.signOut({ scope: "local" }).catch(() => {});
+  for (const k of Object.keys(localStorage)) if (/^sb-.*-auth-token/.test(k)) localStorage.removeItem(k);
+  user = null;
+  remoteReady = false;
+  localStorage.removeItem(LOCAL_KEY);
+}
+
 export function clearLocal() {
   localStorage.removeItem(LOCAL_KEY);
 }

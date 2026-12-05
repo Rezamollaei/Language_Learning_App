@@ -31,3 +31,24 @@ create policy "Users can update their own profile"
 drop policy if exists "Users can delete their own profile" on public.profiles;
 create policy "Users can delete their own profile"
   on public.profiles for delete using (auth.uid() = id);
+
+-- "Delete account" in the app: a logged-in user can delete their own login (and, through the
+-- "on delete cascade" above, their profile row). Nobody can delete another user's account with it.
+-- Runs with the rights of its owner because the website itself may not touch auth.users.
+create or replace function public.delete_my_account()
+returns void
+language plpgsql
+security definer
+set search_path = ''
+as $$
+begin
+  if auth.uid() is null then
+    raise exception 'not logged in';
+  end if;
+  delete from public.profiles where id = auth.uid();
+  delete from auth.users where id = auth.uid();
+end;
+$$;
+
+revoke all on function public.delete_my_account() from public, anon;
+grant execute on function public.delete_my_account() to authenticated;
