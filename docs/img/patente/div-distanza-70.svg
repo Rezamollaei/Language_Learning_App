@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+<circle cx="120" cy="120" r="104" fill="#fff" stroke="#d52b1e" stroke-width="24"/>
+<g transform="translate(120 100) scale(0.95)" fill="#111"><path d="M-62 8 V-14 L-54 -30 H-32 V8 Z" fill="#111"/><path d="M-52 -26 H-38 V-14 H-58 Z" fill="#fff"/><rect x="-28" y="-44" width="90" height="52" fill="#111"/><circle cx="-46" cy="10" r="10" fill="#111"/><circle cx="26" cy="10" r="10" fill="#111"/><circle cx="48" cy="10" r="10" fill="#111"/><circle cx="-46" cy="10" r="4" fill="#fff"/><circle cx="26" cy="10" r="4" fill="#fff"/><circle cx="48" cy="10" r="4" fill="#fff"/></g>
+<line x1="68" y1="140" x2="172" y2="140" stroke="#111" stroke-width="5"/><polygon points="58,140 72,132 72,148" fill="#111"/><polygon points="182,140 168,132 168,148" fill="#111"/>
+<text x="120" y="178" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="34" text-anchor="middle" fill="#111">70 m</text>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 190">
+<circle cx="70" cy="70" r="52" fill="#1f5aa8" stroke="#d52b1e" stroke-width="11.44"/><line x1="35.68" y1="35.68" x2="104.32" y2="104.32" stroke="#d52b1e" stroke-width="10.4"/>
+<rect x="8" y="134" width="124" height="38" rx="6" fill="#fff" stroke="#111" stroke-width="3"/><text x="70" y="162" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#111">INIZIO</text>
+<circle cx="210" cy="70" r="52" fill="#1f5aa8" stroke="#d52b1e" stroke-width="11.44"/><line x1="175.68" y1="35.68" x2="244.32" y2="104.32" stroke="#d52b1e" stroke-width="10.4"/>
+<rect x="148" y="134" width="124" height="38" rx="6" fill="#fff" stroke="#111" stroke-width="3"/><text x="210" y="162" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#111">CONTINUA</text>
+<circle cx="350" cy="70" r="52" fill="#1f5aa8" stroke="#d52b1e" stroke-width="11.44"/><line x1="315.68" y1="35.68" x2="384.32" y2="104.32" stroke="#d52b1e" stroke-width="10.4"/>
+<rect x="288" y="134" width="124" height="38" rx="6" fill="#fff" stroke="#111" stroke-width="3"/><text x="350" y="162" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#111">FINE</text>
+</svg>

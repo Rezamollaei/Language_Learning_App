@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 340">
+<rect x="6" y="6" width="228" height="328" rx="12" fill="#fff" stroke="#111" stroke-width="4"/>
+<circle cx="120" cy="108" r="80" fill="#1f5aa8" stroke="#d52b1e" stroke-width="17.6"/><line x1="67.19999999999999" y1="55.199999999999996" x2="172.8" y2="160.8" stroke="#d52b1e" stroke-width="16"/>
+<text x="120" y="228" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="30" text-anchor="middle" fill="#111">PASSO</text>
+<text x="120" y="264" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="30" text-anchor="middle" fill="#111">CARRABILE</text>
+<text x="120" y="310" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="20" text-anchor="middle" fill="#111">AUT. N. 123 / 2024</text>
+</svg>
