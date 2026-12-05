@@ -311,7 +311,7 @@ tests/patente/        Node's built-in test runner (`node --test`), no new librar
                       generator (30 statements, topic distribution, no duplicates), timer and auto-submit, pass/fail rule
 ```
 
-All new interface text goes through `T()` in all 7 languages. Persian pages use right-to-left layout and Italian left-to-right, switchable per user. Keyboard support: V / F keys, arrow keys between statements, number keys 1–3 for the groups of 10.
+All new interface text goes through `T()` in all 8 languages. Persian pages use right-to-left layout and Italian left-to-right, switchable per user. Keyboard support: V / F keys, arrow keys between statements, number keys 1–3 for the groups of 10.
 
 ## 5. Screens
 

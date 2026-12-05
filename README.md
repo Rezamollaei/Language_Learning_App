@@ -4,7 +4,7 @@ A friendly website for learning a new language a few minutes a day.
 Learners choose the language they speak and the one they want to learn. A short
 placement test finds their level, and then they follow a path of bite-sized lessons.
 
-**Languages:** English, Italian, Spanish, Turkish, Persian, French and German. Learners can learn any of them from any other.
+**Languages:** English, Italian, Spanish, Turkish, Persian, French, German and Russian. Learners can learn any of them from any other.
 The whole interface, including instructions and translations, appears in the learner's own language. Persian uses a right-to-left layout.
 
 ## How it works
@@ -34,7 +34,7 @@ docs/                 ← the website (this folder is what Vercel serves)
   js/exercises.js     ← lesson builder and all exercise types
   js/content.js       ← languages, onboarding questions, the first 14 units and the unit order
   js/units/           ← the other 46 units, one file per level (a1.js … c2.js)
-  js/i18n.js          ← interface text in all 7 languages
+  js/i18n.js          ← interface text in all 8 languages
   js/store.js         ← saving data (Supabase account or browser storage)
   js/config.js        ← your Supabase keys go here
 supabase/schema.sql   ← database table + security rules (run once in Supabase)
@@ -78,32 +78,32 @@ You can see every user and their saved data in Supabase under **Authentication �
 Course content is in `docs/js/content.js` and `docs/js/units/`, and all interface text is in `docs/js/i18n.js`.
 
 **How much content:** 60 units (10 per level), with 8 words, 4 sentences and 2 conversations each.
-That is 80 words, 40 sentences and 20 conversations per level, or 480 words in total. Every text is in all 7 languages.
+That is 80 words, 40 sentences and 20 conversations per level, or 480 words in total. Every text is in all 8 languages.
 The order of topics loosely follows a classic course-book progression (such as the *Espresso* series): it starts with greetings, numbers and food, and ends with academic, legal and literary language.
 All texts were written for this app; nothing is copied from those books.
 
 In `content.js` each content text has one translation per language, in this order:
 
 ```js
-t("I drink {water}", "Bebo {agua}", "Bevo {acqua}", "Je bois de l'{eau}", "Ich trinke {Wasser}", "{Su} içiyorum", "من {آب} می‌نوشم")
-//  English           Spanish        Italian        French                German                Turkish          Persian
+t("I drink {water}", "Bebo {agua}", "Bevo {acqua}", "Je bois de l'{eau}", "Ich trinke {Wasser}", "{Su} içiyorum", "من {آب} می‌نوشم", "Я пью {воду}")
+//  English           Spanish        Italian        French                German                Turkish          Persian            Russian
 ```
 
-The B1–C2 content and the Turkish and Persian translations were written for this app.
+The B1–C2 content and the Turkish, Persian and Russian translations were written for this app.
 It's worth having a native speaker of each language review them before a big launch.
 
 - **Words** have an emoji picture (`img`) and include the article, for example `"la mela"`. Learners may leave the article out when typing.
 - **Sentences:** the `{word}` in curly braces is the gap in "complete the sentence".
 - **Dialogs:** each has a line, the correct reply, and two wrong replies.
-- **Unit files** in `docs/js/units/` use a shorter format, with the 7 translations in one string separated by `|`,
-  in the order English | Spanish | Italian | French | German | Turkish | Persian:
+- **Unit files** in `docs/js/units/` use a shorter format, with the 8 translations in one string separated by `|`,
+  in the order English | Spanish | Italian | French | German | Turkish | Persian | Russian:
   ```js
-  W("bread", "🍞", "bread|el pan|il pane|le pain|das Brot|ekmek|نان")
+  W("bread", "🍞", "bread|el pan|il pane|le pain|das Brot|ekmek|نان|хлеб")
   ```
   Conversations there only need the line and the right reply. The wrong replies are taken from other units of the same level.
 - **New unit:** copy one block in a file in `docs/js/units/`, change the texts, and add its `id` to `UNIT_ORDER` in `content.js`.
 - **Levels:** every unit has a `level` (A1–C2). The placement test draws its questions from the units of the level it is testing.
-- **New language:** add it to `LANGUAGE_CODES` and `LANGUAGES`, add one more translation to every `t(...)`, and add its interface text to `i18n.js`.
+- **New language:** add it to `LANGUAGE_CODES` and `LANGUAGES`, add one more translation to every `t(...)` and every `|` string in `docs/js/units/` (and to `ORDER` in `units/helpers.js`), and add its interface text to `i18n.js`, `dialog.js` and `patente/strings.js`.
 
 ## Open-source pieces
 

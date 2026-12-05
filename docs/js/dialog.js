@@ -10,7 +10,8 @@ addStrings({
   tr: { dlg_ok: "Tamam", dlg_cancel: "İptal", dlg_leave: "Çık" },
   fa: { dlg_ok: "باشه", dlg_cancel: "انصراف", dlg_leave: "خروج" },
   fr: { dlg_ok: "OK", dlg_cancel: "Annuler", dlg_leave: "Quitter" },
-  de: { dlg_ok: "OK", dlg_cancel: "Abbrechen", dlg_leave: "Verlassen" }
+  de: { dlg_ok: "OK", dlg_cancel: "Abbrechen", dlg_leave: "Verlassen" },
+  ru: { dlg_ok: "ОК", dlg_cancel: "Отмена", dlg_leave: "Выйти" }
 });
 
 let close = null; // closes the open dialog (answer: false)
