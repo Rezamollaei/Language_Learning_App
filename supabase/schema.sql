@@ -52,3 +52,6 @@ $$;
 
 revoke all on function public.delete_my_account() from public, anon;
 grant execute on function public.delete_my_account() to authenticated;
+
+-- Make the API see the function straight away.
+notify pgrst, 'reload schema';
