@@ -2,7 +2,7 @@
 // app.js passes in what is shared with the language course (saved data, profile parts, navigation) through initPatente().
 import { h, langAttrs, today, speak, flag } from "../util.js";
 import { T, setUiLang, addStrings } from "../i18n.js";
-import { LANGUAGES, LANGUAGE_CODES } from "../content.js";
+import { LANGUAGE_LIST } from "../languages.js";
 import * as store from "../store.js";
 import { PATENTE_STRINGS } from "./strings.js";
 import { emptyPatente, MAX_FULL_SHEETS } from "./progress.js";
@@ -27,6 +27,9 @@ const P = () => ctx.data().patente;
 const S = () => P().settings;
 const btn = (label, onclick, cls = "btn primary", attrs = {}) => h("button", { class: cls, type: "button", onclick, ...attrs }, label);
 const IT = langAttrs("it"), FA = langAttrs("fa");
+// The Patente content is written in Italian with a Persian translation, so these are the ways to read it.
+const MODES = ["both", "it", "fa"];
+const modeFlags = (m) => (m === "both" ? ["it", "fa"] : [m]);
 const NOTE_ICONS = { trap: "⚠️", tip: "💡", updated: "🆕" };
 const mainLang = () => (S().mode === "fa" ? "fa" : "it");
 
@@ -181,7 +184,7 @@ export function startPatenteOnboarding() {
     ctx.mount(h("div", { class: "onboard" },
       h("header", { class: "onboard-top" },
         btn("←", () => (i === 0 ? ctx.showTrackChoice() : show(i - 1)), "icon-btn back-btn", { "aria-label": T("back") }),
-        h("div", { class: "progress" }, h("div", { class: "progress-fill", style: { width: ((i + 1) / steps.length) * 100 + "%" } }))),
+        h("div", { class: "progress" }, h("div", { class: "progress-fill", style: { width: ((i + 1) / steps.length) * 100 + "%" } })), ctx.stepBadge(3)),
       h("main", { class: "onboard-body" },
         h("div", { class: "guide" }, h("span", { class: "guide-face" }, "🦊"), h("div", { class: "guide-bubble" }, h("strong", {}, title), sub ? h("span", {}, sub) : null)),
         body),
@@ -199,7 +202,7 @@ export function startPatenteOnboarding() {
     const step = steps[i];
     const next = () => (i + 1 < steps.length ? show(i + 1) : finish());
     if (step === "lang") {
-      const opts = LANGUAGE_CODES.map((c) => ({ value: c, label: LANGUAGES[c].self, labelLang: c, iconEl: flag(c, 44) }));
+      const opts = LANGUAGE_LIST.map((l) => ({ value: l.code, label: l.native, labelLang: l.code, iconEl: flag(l.code, 44) }));
       return frame(i, T("pt_uiLangQ"), T("pt_uiLangSub"), grid(opts, draft.uiLang, (v) => { draft.uiLang = v; show(i); }, "option lang"), { onContinue: next });
     }
     if (step === "name") {
@@ -219,12 +222,10 @@ export function startPatenteOnboarding() {
           btn(T("pt_noDate"), () => { draft.examDate = null; next(); }, "btn secondary")),
         { onContinue: () => { draft.examDate = input.value || null; next(); } });
     }
-    const pair = h("span", { class: "pt-flags" }, flag("it", 30), flag("fa", 30));
-    const opts = [
-      { value: "both", label: T("pt_mode_both"), hint: T("pt_mode_both_hint"), iconEl: pair },
-      { value: "it", label: T("pt_mode_it"), iconEl: flag("it", 30) },
-      { value: "fa", label: T("pt_mode_fa"), iconEl: flag("fa", 30) }
-    ];
+    const opts = MODES.map((m) => ({
+      value: m, label: T("pt_mode_" + m), hint: m === "both" ? T("pt_mode_both_hint") : null,
+      iconEl: h("span", { class: "pt-flags" }, modeFlags(m).map((c) => flag(c, 30)))
+    }));
     frame(i, T("pt_modeQ"), T("pt_modeSub"), grid(opts, draft.mode, (v) => { draft.mode = v; show(i); }), { onContinue: next });
   }
 
@@ -235,7 +236,7 @@ export function startPatenteOnboarding() {
     d.track = "patente";
     ctx.save();
     tab = "path";
-    if (store.accountsEnabled() && !store.currentUser()) ctx.showAuth("signup", true);
+    if (store.accountsEnabled() && !store.currentUser()) ctx.showAuth("signup");
     else showPatente();
   }
 
@@ -444,10 +445,10 @@ function profileView() {
       h("h2", {}, T("pt_settings")),
       h("label", { class: "kv" }, h("span", {}, T("pt_uiLang")),
         h("select", { class: "select", onchange: (e) => change("uiLang", e.target.value) },
-          LANGUAGE_CODES.map((c) => h("option", { value: c, selected: c === s.uiLang }, LANGUAGES[c].self)))),
+          LANGUAGE_LIST.map((l) => h("option", { value: l.code, selected: l.code === s.uiLang }, l.native)))),
       h("label", { class: "kv" }, h("span", {}, T("pt_mode")),
         h("select", { class: "select", onchange: (e) => change("mode", e.target.value) },
-          ["both", "it", "fa"].map((m) => h("option", { value: m, selected: m === s.mode }, T("pt_mode_" + m))))),
+          MODES.map((m) => h("option", { value: m, selected: m === s.mode }, T("pt_mode_" + m))))),
       h("label", { class: "kv" }, h("span", {}, T("pt_examDate")),
         h("input", { class: "select", type: "date", dir: "ltr", value: s.examDate || "", onchange: (e) => change("examDate", e.target.value || null) }))),
     ...parts.personal,

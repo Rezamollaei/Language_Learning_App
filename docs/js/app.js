@@ -1,11 +1,16 @@
-import { UNITS, LANGUAGES, LANGUAGE_CODES, LEVEL_IDS, ONBOARDING, LESSONS_PER_UNIT, START_LEVEL } from "./content.js";
+import { UNITS, LEVEL_IDS, ONBOARDING, LESSONS_PER_UNIT, START_LEVEL } from "./content.js";
 import { APP_NAME } from "./config.js";
+import { LANGUAGE_LIST, isLanguage } from "./languages.js";
 import { h, flag, today, speak, langAttrs } from "./util.js";
 import { buildLesson, createPlacement, buildPractice, renderExercise } from "./exercises.js";
-import { T, setUiLang, langName, praise } from "./i18n.js";
+import { T, setUiLang, langName, praise, addStrings } from "./i18n.js";
 import * as store from "./store.js";
 import { initPatente, showPatente, startPatenteOnboarding } from "./patente/views.js";
 import { ask, notify, dialogOpen, closeDialog } from "./dialog.js";
+import { onboardingStage, langReady as courseReady, patenteReady as hasPatente, emailProblem, passwordProblem, confirmProblem, nameProblem, SETUP_STEPS, MIN_PASSWORD } from "./onboarding.js";
+import { ONBOARDING_STRINGS } from "./onboarding-strings.js";
+
+addStrings(ONBOARDING_STRINGS);
 
 const app = document.getElementById("app");
 let data = null;
@@ -106,7 +111,7 @@ const btn = (label, onclick, cls = "btn primary", attrs = {}) => h("button", { c
 
 function guessUiLang() {
   const nav = (navigator.language || "en").slice(0, 2).toLowerCase();
-  return LANGUAGE_CODES.includes(nav) ? nav : "en";
+  return isLanguage(nav) ? nav : "en";
 }
 
 // ---------- Welcome ----------
@@ -126,22 +131,32 @@ function showWelcome() {
         h("p", { class: "muted" }, T("taglineSub")),
         h("div", { class: "level-strip", "aria-hidden": "true" }, LEVEL_IDS.map((id) => h("span", {}, id))),
         h("div", { class: "stack" },
-          btn(T("getStarted"), () => showTrackChoice(), "btn primary big"),
+          btn(T("getStarted"), () => (store.accountsEnabled() ? showSignup() : showTrackChoice()), "btn primary big"),
           store.accountsEnabled() ? btn(T("haveAccount"), () => showAuth("login"), "btn secondary big") : null)))));
 }
 
 // ---------- Courses: language or Italian driving licence (Patente) ----------
-const langReady = () => Boolean(data?.profile?.target && data.courses?.[data.profile.target]?.placementDone);
-const patenteReady = () => Boolean(data?.patente);
+const langReady = () => courseReady(data);
+const patenteReady = () => hasPatente(data);
+// True while a new learner is still in the 3 set-up steps (not when adding a second language later).
+const inSetup = () => !langReady() && !patenteReady();
+// "Step 2 of 3" for the top bar, only during set-up.
+const stepBadge = (n) => (inSetup() ? h("span", { class: "step-badge" }, T("ob_step", { n, t: SETUP_STEPS })) : null);
 
-// Open whichever course the learner is following (data.track), or ask them to choose one.
+// Open whichever course the learner is following (data.track), or the set-up step they stopped at.
 function enterApp() {
+  const u = store.currentUser();
+  if (u) {
+    data = data || store.emptyData();
+    if (!data.profile.name && u.user_metadata?.name) { data.profile.name = u.user_metadata.name; save(); }
+  }
   if (!data) return showWelcome();
+  const stage = onboardingStage(data, { accounts: store.accountsEnabled(), user: u });
+  // Guests (no account) who already follow a course keep using it in this browser.
+  if (stage === "account" && !langReady() && !patenteReady()) return showWelcome();
+  if (stage === "track" || (stage === "account" && !data.track)) return showTrackChoice();
   if (data.track === "patente") return patenteReady() ? showPatente() : startPatenteOnboarding();
-  if (data.track === "lang") return langReady() ? showHome() : startOnboarding(data.profile.name && data.profile.native ? 2 : 0);
-  // No course chosen yet: new learners, and learners from before the Patente course existed (asked once).
-  if (langReady() || patenteReady() || data.profile.name || store.currentUser()) return showTrackChoice();
-  showWelcome();
+  return langReady() ? showHome() : startOnboarding(0);
 }
 
 function switchTrack(track) {
@@ -154,11 +169,11 @@ function showTrackChoice() {
   if (!data) data = store.emptyData();
   setUiLang(data.profile.native || guessUiLang());
   const prev = langReady() ? "lang" : patenteReady() ? "patente" : null;
-  const back = prev ? () => switchTrack(prev) : !store.currentUser() ? showWelcome : null;
+  const back = prev ? () => switchTrack(prev) : store.currentUser() ? () => showSignup() : showWelcome;
   const option = (track, icon, label, hint) => h("button", { class: "option tall" + (data.track === track ? " selected" : ""), type: "button", onclick: () => switchTrack(track) },
     h("span", { class: "option-icon big", "aria-hidden": "true" }, icon), h("span", { class: "option-label" }, label), h("span", { class: "option-hint" }, hint));
   mount(h("div", { class: "onboard" },
-    h("header", { class: "onboard-top" }, back ? btn("←", back, "icon-btn back-btn", { "aria-label": T("back") }) : null, logo()),
+    h("header", { class: "onboard-top" }, back ? btn("←", back, "icon-btn back-btn", { "aria-label": T("back") }) : null, logo(), h("span", { class: "grow" }), stepBadge(2)),
     h("main", { class: "onboard-body" },
       h("div", { class: "guide" }, h("span", { class: "guide-face" }, "🦊"),
         h("div", { class: "guide-bubble" }, h("strong", {}, T("pt_trackTitle")), h("span", {}, T("pt_trackSub")))),
@@ -168,7 +183,7 @@ function showTrackChoice() {
 }
 
 // ---------- Onboarding ----------
-// Steps: 0 native language, 1 name, 2 language to learn, 3.. questions, last: placement choice.
+// Steps: 0 native language, 1 name (skipped when the account already gave it), 2 language to learn, 3.. questions, last: placement choice.
 const QUESTION_START = 3;
 const TOTAL_STEPS = QUESTION_START + ONBOARDING.length + 1;
 
@@ -177,11 +192,12 @@ function startOnboarding(fromStep = 0) {
   if (!data.profile.native) data.profile.native = guessUiLang();
   const u = store.currentUser();
   if (u && !data.profile.name) data.profile.name = u.user_metadata?.name || "";
-  showStep(fromStep);
+  showStep(fromStep === 1 && nameKnown() ? 2 : fromStep);
 }
+const nameKnown = () => Boolean(store.currentUser() && data.profile.name);
 
 function placedCourses() {
-  return Object.keys(data.courses).filter((c) => data.courses[c].placementDone && LANGUAGES[c] && c !== native());
+  return Object.keys(data.courses).filter((c) => data.courses[c].placementDone && isLanguage(c) && c !== native());
 }
 
 function goBack(step) {
@@ -192,7 +208,7 @@ function goBack(step) {
     save();
     return showHome();
   }
-  showStep(step - 1);
+  showStep(step === 2 && nameKnown() ? 0 : step - 1);
 }
 
 function onboardingFrame(step, title, sub, body, { canContinue = true, onContinue, continueLabel = T("continue") } = {}) {
@@ -200,7 +216,7 @@ function onboardingFrame(step, title, sub, body, { canContinue = true, onContinu
   const frame = h("div", { class: "onboard" },
     h("header", { class: "onboard-top" },
       btn("←", () => goBack(step), "icon-btn back-btn", { "aria-label": T("back") }),
-      h("div", { class: "progress" }, h("div", { class: "progress-fill", style: { width: ((step + 1) / TOTAL_STEPS) * 100 + "%" } }))),
+      h("div", { class: "progress" }, h("div", { class: "progress-fill", style: { width: ((step + 1) / TOTAL_STEPS) * 100 + "%" } })), stepBadge(3)),
     h("main", { class: "onboard-body" },
       h("div", { class: "guide" }, h("span", { class: "guide-face" }, "🦊"), h("div", { class: "guide-bubble" }, h("strong", {}, title), sub ? h("span", {}, sub) : null)),
       body),
@@ -221,13 +237,13 @@ function showStep(step) {
   const p = data.profile;
   setUiLang(p.native);
   if (step === 0) {
-    const opts = LANGUAGE_CODES.map((c) => ({ value: c, label: LANGUAGES[c].self, labelLang: c, iconEl: flag(c, 44) }));
+    const opts = LANGUAGE_LIST.map((l) => ({ value: l.code, label: l.native, labelLang: l.code, iconEl: flag(l.code, 44) }));
     return mount(onboardingFrame(step, T("guideHi"), T("whichSpeak"), optionGrid(opts, p.native, (v) => {
       p.native = v;
       if (p.target === v) p.target = null;
       save();
       showStep(0);
-    }, "option lang"), { canContinue: Boolean(p.native), onContinue: () => showStep(1) }));
+    }, "option lang"), { canContinue: Boolean(p.native), onContinue: () => showStep(nameKnown() ? 2 : 1) }));
   }
   if (step === 1) {
     const input = h("input", { class: "text-answer", type: "text", value: p.name, placeholder: T("namePh"), maxlength: "40", autocomplete: "given-name" });
@@ -242,8 +258,8 @@ function showStep(step) {
     return;
   }
   if (step === 2) {
-    const opts = LANGUAGE_CODES.filter((c) => c !== p.native).map((c) => ({
-      value: c, label: langName(c), hint: LANGUAGES[c].self, hintLang: c, iconEl: flag(c, 56)
+    const opts = LANGUAGE_LIST.filter((l) => l.code !== p.native).map((l) => ({
+      value: l.code, label: langName(l.code), hint: l.native, hintLang: l.code, iconEl: flag(l.code, 56)
     }));
     return mount(onboardingFrame(step, T("niceMeet", { name: p.name }), T("whatLearn") + " " + T("addLater"),
       optionGrid(opts, p.target, (v) => { p.target = v; save(); showStep(2); }, "option lang"),
@@ -308,60 +324,159 @@ function finishPlacement(passed) {
 }
 
 function afterPlacement() {
-  if (store.accountsEnabled() && !store.currentUser()) showAuth("signup", true);
+  if (store.accountsEnabled() && !store.currentUser()) showAuth("signup");
   else showHome("learn");
 }
 
-// ---------- Log in / sign up ----------
-function showAuth(mode = "login", fromOnboarding = false) {
-  const isSignup = mode === "signup";
+// ---------- Log in ----------
+// showAuth("signup") opens the account step instead (showSignup).
+function showAuth(mode = "login") {
+  if (mode === "signup") return showSignup();
   const msg = h("p", { class: "form-msg", role: "status" });
-  const name = h("input", { type: "text", required: true, placeholder: T("name"), autocomplete: "given-name", value: data?.profile.name || "" });
   const email = h("input", { type: "email", required: true, placeholder: T("email"), autocomplete: "email", dir: "ltr" });
-  const pass = h("input", { type: "password", required: true, minlength: "6", placeholder: T("password"), autocomplete: isSignup ? "new-password" : "current-password", dir: "ltr" });
-  const submit = h("button", { class: "btn primary big", type: "submit" }, isSignup ? T("createProfile") : T("login"));
+  const pass = h("input", { type: "password", required: true, placeholder: T("ob_password"), autocomplete: "current-password", dir: "ltr" });
+  const submit = h("button", { class: "btn primary big", type: "submit" }, T("login"));
   const setMsg = (text, cls = "") => { msg.className = "form-msg " + cls; msg.textContent = text; };
   const form = h("form", { class: "auth-form", onsubmit: async (e) => {
     e.preventDefault();
     submit.disabled = true;
     setMsg(T("oneMoment"));
     try {
-      if (isSignup) {
-        if (data) data.profile.name = name.value.trim() || data.profile.name;
-        const { needsConfirmation } = await store.signUp(email.value.trim(), pass.value, name.value.trim());
-        if (data) save();
-        if (needsConfirmation) { setMsg(T("confirmEmail"), "good"); submit.disabled = false; return; }
-        enterApp();
-      } else {
-        await store.signIn(email.value.trim(), pass.value);
-        try { data = await store.loadData(); }
-        catch (loadErr) { console.error(loadErr); setMsg(T("loadFailed") + (loadErr?.message ? ` (${loadErr.message})` : ""), "bad"); submit.disabled = false; return; }
-        data = data || store.emptyData();
-        if (data.profile?.native) setUiLang(data.profile.native);
-        enterApp();
-      }
+      await store.signIn(email.value.trim(), pass.value);
+      try { data = await store.loadData(); }
+      catch (loadErr) { console.error(loadErr); setMsg(T("loadFailed") + (loadErr?.message ? ` (${loadErr.message})` : ""), "bad"); submit.disabled = false; return; }
+      data = data || store.emptyData();
+      if (data.profile?.native) setUiLang(data.profile.native);
+      enterApp(); // carries on at the set-up step the learner stopped at, or opens their course
     } catch (err) {
       setMsg(friendlyAuthError(err), "bad");
       submit.disabled = false;
     }
-  } }, isSignup ? name : null, email, pass, msg, submit);
+  } }, email, pass, msg, submit);
 
   mount(h("div", { class: "auth" },
     h("header", { class: "welcome-top" }, btn("←", () => (langReady() || patenteReady() ? enterApp() : showWelcome()), "icon-btn back-btn", { "aria-label": T("back") }), logo()),
     h("main", { class: "auth-card" },
-      h("h1", {}, isSignup ? T("saveProgress") : T("welcomeBack")),
-      h("p", { class: "muted" }, isSignup ? T("saveProgressSub") : T("welcomeBackSub")),
+      h("h1", {}, T("welcomeBack")),
+      h("p", { class: "muted" }, T("welcomeBackSub")),
       form,
-      !isSignup ? h("button", { class: "link-btn", type: "button", onclick: async () => {
+      h("button", { class: "link-btn", type: "button", onclick: async () => {
         if (!email.value) return setMsg(T("typeEmailFirst"), "bad");
         try { await store.resetPassword(email.value.trim()); setMsg(T("resetSent"), "good"); }
         catch (err) { setMsg(friendlyAuthError(err), "bad"); }
-      } }, T("forgot")) : null,
+      } }, T("forgot")),
       h("div", { class: "auth-switch" },
-        isSignup ? h("span", {}, T("alreadyAccount") + " ", h("button", { class: "link-btn", type: "button", onclick: () => showAuth("login", fromOnboarding) }, T("login")))
-          : h("span", {}, T("newHere") + " ", h("button", { class: "link-btn", type: "button", onclick: () => (langReady() || patenteReady() ? showAuth("signup") : showTrackChoice()) }, T("getStarted")))),
-      isSignup && fromOnboarding ? h("button", { class: "btn ghost", type: "button", onclick: () => enterApp() }, T("later")) : null)));
-  (isSignup ? name : email).focus();
+        h("span", {}, T("newHere") + " ", h("button", { class: "link-btn", type: "button", onclick: () => showSignup() }, T("getStarted")))))));
+  email.focus();
+}
+
+// ---------- Set-up step 1: create the account ----------
+// New learners start here (then step 2: what to study, step 3: that course's questions).
+// Guests who already study in this browser also come here to save their progress; their data is kept.
+function showSignup() {
+  if (!data) data = store.emptyData();
+  setUiLang(data.profile.native || guessUiLang());
+  const u = store.currentUser();
+  const header = h("header", { class: "welcome-top" },
+    btn("←", () => (langReady() || patenteReady() ? enterApp() : showWelcome()), "icon-btn back-btn", { "aria-label": T("back") }), logo(), stepBadge(1));
+
+  // Already signed in (came back from step 2): show the account, allow fixing the name, never ask again.
+  if (u) {
+    const name = h("input", { type: "text", required: true, maxlength: "40", autocomplete: "given-name", value: data.profile.name || u.user_metadata?.name || "", "aria-label": T("name") });
+    const err = h("span", { class: "field-error", role: "alert" });
+    return mount(h("div", { class: "auth" }, header,
+      h("main", { class: "auth-card" },
+        h("h1", {}, T("ob_accountReady")),
+        h("p", { class: "signed-in", dir: "auto" }, T("ob_signedInAs", { email: u.email || "" })),
+        h("form", { class: "auth-form", onsubmit: (e) => {
+          e.preventDefault();
+          const problem = nameProblem(name.value);
+          err.textContent = problem ? T(problem) : "";
+          if (problem) return name.focus();
+          data.profile.name = name.value.trim();
+          save();
+          enterApp();
+        } }, h("label", { class: "field-block" }, h("span", { class: "field-hint" }, T("name")), name, err),
+          h("button", { class: "btn primary big", type: "submit" }, T("continue"))),
+        h("button", { class: "link-btn", type: "button", onclick: async () => { await store.signOut(); data = null; showWelcome(); } }, T("ob_notYou")))));
+  }
+
+  const field = (input, label, hint) => {
+    const err = h("span", { class: "field-error", role: "alert" });
+    return { input, err, el: h("label", { class: "field-block" }, h("span", { class: "field-hint" }, label), input, hint ? h("span", { class: "field-hint" }, hint) : null, err) };
+  };
+  const f = {
+    name: field(h("input", { type: "text", required: true, maxlength: "40", autocomplete: "given-name", value: data.profile.name || "" }), T("name")),
+    email: field(h("input", { type: "email", required: true, autocomplete: "email", dir: "ltr" }), T("email")),
+    pass: field(h("input", { type: "password", required: true, minlength: String(MIN_PASSWORD), autocomplete: "new-password", dir: "ltr" }), T("ob_password"), T("ob_rule")),
+    confirm: field(h("input", { type: "password", required: true, autocomplete: "new-password", dir: "ltr" }), T("ob_confirm"))
+  };
+  const problems = () => ({
+    name: nameProblem(f.name.input.value),
+    email: emailProblem(f.email.input.value),
+    pass: passwordProblem(f.pass.input.value),
+    confirm: confirmProblem(f.pass.input.value, f.confirm.input.value)
+  });
+  const touched = new Set();
+  const show = (only) => {
+    const p = problems();
+    for (const k of Object.keys(f)) {
+      if (only && !touched.has(k)) continue;
+      f[k].err.textContent = p[k] ? T(p[k]) : "";
+      f[k].input.setAttribute("aria-invalid", String(Boolean(p[k])));
+    }
+    return p;
+  };
+  for (const [k, x] of Object.entries(f)) {
+    x.input.addEventListener("blur", () => { if (x.input.value) touched.add(k); show(true); });
+    x.input.addEventListener("input", () => { if (k === "pass" && f.confirm.input.value) touched.add("confirm"); if (touched.has(k)) show(true); });
+  }
+
+  const msg = h("p", { class: "form-msg", role: "status" });
+  const setMsg = (text, cls = "") => { msg.className = "form-msg " + cls; msg.textContent = text; };
+  const submit = h("button", { class: "btn primary big", type: "submit" }, T("ob_createAccount"));
+  const form = h("form", { class: "auth-form", novalidate: true, onsubmit: async (e) => {
+    e.preventDefault();
+    Object.keys(f).forEach((k) => touched.add(k));
+    const p = show();
+    const first = Object.keys(f).find((k) => p[k]);
+    if (first) return f[first].input.focus();
+    submit.disabled = true;
+    setMsg(T("oneMoment"));
+    const name = f.name.input.value.trim();
+    try {
+      data.profile.name = name;
+      const { needsConfirmation } = await store.signUp(f.email.input.value.trim(), f.pass.input.value, name);
+      save();
+      // With "Confirm email" on in Supabase there is no session yet: the next log-in carries on at step 2.
+      if (needsConfirmation) {
+        setMsg(T("confirmEmail"), "good");
+        form.replaceChildren(msg, btn(T("login"), () => showAuth("login"), "btn primary big"));
+        return;
+      }
+      enterApp();
+    } catch (err) {
+      submit.disabled = false;
+      if (/already|registered|exists/i.test(err?.message || "")) {
+        setMsg("");
+        f.email.err.replaceChildren(T("err_exists") + " ", h("button", { class: "link-btn", type: "button", onclick: () => showAuth("login") }, T("login")));
+        f.email.input.setAttribute("aria-invalid", "true");
+        return f.email.input.focus();
+      }
+      setMsg(friendlyAuthError(err), "bad");
+    }
+  } }, f.name.el, f.email.el, f.pass.el, f.confirm.el, msg, submit);
+
+  const saving = langReady() || patenteReady(); // a guest saving progress they already have
+  mount(h("div", { class: "auth" }, header,
+    h("main", { class: "auth-card" },
+      h("h1", {}, saving ? T("saveProgress") : T("ob_createTitle")),
+      h("p", { class: "muted" }, saving ? T("saveProgressSub") : T("ob_createSub")),
+      form,
+      h("div", { class: "auth-switch" },
+        h("span", {}, T("alreadyAccount") + " ", h("button", { class: "link-btn", type: "button", onclick: () => showAuth("login") }, T("login")))),
+      saving ? h("button", { class: "btn ghost", type: "button", onclick: () => enterApp() }, T("later")) : null)));
+  f.name.input.value ? f.email.input.focus() : f.name.input.focus();
 }
 
 function friendlyAuthError(err) {
@@ -623,7 +738,7 @@ function profileView() {
     p.native = e.target.value;
     if (!placedCourses().includes(p.target)) { save(); return startOnboarding(2); }
     save(); showHome();
-  } }, LANGUAGE_CODES.map((c) => h("option", { value: c, selected: c === p.native }, LANGUAGES[c].self)));
+  } }, LANGUAGE_LIST.map((l) => h("option", { value: l.code, selected: l.code === p.native }, l.native)));
   const totalLessons = UNITS.length * LESSONS_PER_UNIT;
   return h("div", { class: "panel-page" },
     parts.head,
@@ -842,7 +957,7 @@ function runSession({ mode, title, exercises, adaptive, onFinish, onExit }) {
 // ---------- Start ----------
 initPatente({
   data: () => data,
-  save, mount, logo, avatarEl, accountParts, showAuth, showTrackChoice,
+  save, mount, logo, avatarEl, accountParts, showAuth, showTrackChoice, stepBadge,
   setKeys: (fn) => { keyHandler = fn; },
   openLanguage: () => switchTrack("lang")
 });

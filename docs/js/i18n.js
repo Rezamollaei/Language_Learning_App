@@ -1,3 +1,5 @@
+import { LANGUAGES, LANGUAGE_LIST, textDir } from "./languages.js";
+
 // Interface text in every language the learner can speak.
 // Use T("key", { param: value }) — {param} in the text is replaced.
 
@@ -557,7 +559,7 @@ const UI = {
 
 // Language names written in each interface language.
 const NAMES = {
-  en: { en: "English", it: "Italian", es: "Spanish", tr: "Turkish", fa: "Persian", fr: "French", de: "German", ru: "Russian" },
+  en: Object.fromEntries(LANGUAGE_LIST.map((l) => [l.code, l.name])),
   es: { en: "Inglés", it: "Italiano", es: "Español", tr: "Turco", fa: "Persa", fr: "Francés", de: "Alemán", ru: "Ruso" },
   it: { en: "Inglese", it: "Italiano", es: "Spagnolo", tr: "Turco", fa: "Persiano", fr: "Francese", de: "Tedesco", ru: "Russo" },
   fr: { en: "Anglais", it: "Italien", es: "Espagnol", tr: "Turc", fa: "Persan", fr: "Français", de: "Allemand", ru: "Russe" },
@@ -571,7 +573,7 @@ let ui = "en";
 export const setUiLang = (code) => {
   ui = UI[code] ? code : "en";
   document.documentElement.lang = ui;
-  document.documentElement.dir = ui === "fa" ? "rtl" : "ltr";
+  document.documentElement.dir = textDir(ui);
 };
 export const uiLang = () => ui;
 
@@ -586,10 +588,10 @@ export function T(key, params = {}) {
   return s;
 }
 
-// Language name for display. In running text, Spanish, Italian, French and Russian write language names in lower case.
+// Language name for display. In running text, some interface languages write language names in lower case (see languages.js).
 export function langName(code, { inText = false } = {}) {
-  const n = NAMES[ui][code] || code;
-  return inText && ["es", "it", "fr", "ru"].includes(ui) ? n.toLowerCase() : n;
+  const n = NAMES[ui]?.[code] || LANGUAGES[code]?.name || code;
+  return inText && LANGUAGES[ui]?.lowercaseNames ? n.toLowerCase() : n;
 }
 
 export const praise = () => {

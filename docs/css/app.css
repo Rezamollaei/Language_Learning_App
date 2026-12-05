@@ -188,6 +188,14 @@ p { margin: 0; }
 .form-msg.good { color: var(--good-dark); }
 .form-msg.bad { color: var(--bad); }
 .auth-switch { color: var(--muted); }
+.field-block { display: grid; gap: 4px; text-align: start; }
+.auth-form input[aria-invalid="true"] { border-color: var(--bad); }
+.field-error { min-height: 1.1em; font-size: 0.85rem; font-weight: 700; color: var(--bad); }
+.field-hint { font-size: 0.85rem; color: var(--muted); }
+.signed-in { padding: 14px 16px; border-radius: 14px; background: var(--surface-2); font-weight: 700; overflow-wrap: anywhere; }
+/* "Step 1 of 3" in the top bar while a new learner sets up their account and course. */
+.step-badge { flex: none; padding: 4px 12px; border-radius: 999px; background: var(--surface-2); color: var(--muted); font-size: 0.85rem; font-weight: 800; white-space: nowrap; }
+.welcome-top .step-badge { margin-inline-start: auto; }
 
 /* ---------- Home layout ---------- */
 /* Wide screens: side cards on the left, menu on the right, in every language (as in the Persian layout). */

@@ -1,7 +1,8 @@
 // Course content. Every text has a translation in each of the 8 languages:
 //   t(english, spanish, italian, french, german, turkish, persian, russian)
 // In sentences, {curly braces} mark the word that is blanked out in "complete the sentence".
-// To add a language: add it to LANGUAGE_CODES / LANGUAGES and one more argument to every t(...).
+// To add a language: add it to languages.js and one more argument to every t(...).
+// (The argument order of t() is only the storage format of these texts; the order shown to learners is in languages.js.)
 // The first 14 units are below; the other 46 are in js/units/ (one file per level).
 
 import { A1 } from "./units/a1.js";
@@ -13,18 +14,8 @@ import { C2 } from "./units/c2.js";
 
 const t = (en, es, it, fr, de, tr, fa, ru) => ({ en, es, it, fr, de, tr, fa, ru });
 
-export const LANGUAGE_CODES = ["en", "it", "es", "tr", "fa", "fr", "de", "ru"];
-
-export const LANGUAGES = {
-  en: { code: "en", self: "English", speech: "en-GB", dir: "ltr" },
-  it: { code: "it", self: "Italiano", speech: "it-IT", dir: "ltr" },
-  es: { code: "es", self: "Español", speech: "es-ES", dir: "ltr" },
-  tr: { code: "tr", self: "Türkçe", speech: "tr-TR", dir: "ltr" },
-  fa: { code: "fa", self: "فارسی", speech: "fa-IR", dir: "rtl" },
-  fr: { code: "fr", self: "Français", speech: "fr-FR", dir: "ltr" },
-  de: { code: "de", self: "Deutsch", speech: "de-DE", dir: "ltr" },
-  ru: { code: "ru", self: "Русский", speech: "ru-RU", dir: "ltr" }
-};
+// The languages themselves (order, names, flags, direction) are in languages.js.
+export { LANGUAGE_CODES, LANGUAGES, LANGUAGE_LIST } from "./languages.js";
 
 // Leading articles that may be left out when typing an answer.
 export const ARTICLES = {

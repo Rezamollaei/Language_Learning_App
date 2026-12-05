@@ -1,4 +1,5 @@
-import { ARTICLES, LANGUAGES } from "./content.js";
+import { ARTICLES } from "./content.js";
+import { LANGUAGES, textDir } from "./languages.js";
 
 // Create an element: h("div", { class: "x", onclick: fn }, child, "text", ...)
 export function h(tag, attrs = {}, ...children) {
@@ -21,7 +22,7 @@ export function h(tag, attrs = {}, ...children) {
 }
 
 // Attributes for an element holding text in a given language (handles right-to-left Persian).
-export const langAttrs = (code) => ({ lang: code, dir: LANGUAGES[code]?.dir || "ltr" });
+export const langAttrs = (code) => ({ lang: code, dir: textDir(code) });
 
 export function shuffle(list) {
   const a = list.slice();
@@ -118,7 +119,7 @@ if ("speechSynthesis" in window) {
 }
 export function canSpeak(lang) {
   if (!("speechSynthesis" in window)) return false;
-  if (!voicesLoaded) return ["en", "es", "it", "fr", "de"].includes(lang);
+  if (!voicesLoaded) return Boolean(LANGUAGES[lang]?.commonVoice);
   return Boolean(voices[lang]);
 }
 export function speak(text, lang, slow = false) {
@@ -132,18 +133,8 @@ export function speak(text, lang, slow = false) {
 }
 
 // ---- Flags (SVG, because Windows has no flag emoji) ----
-const FLAGS = {
-  it: '<rect width="20" height="30" fill="#009246"/><rect x="20" width="20" height="30" fill="#fff"/><rect x="40" width="20" height="30" fill="#CE2B37"/>',
-  fr: '<rect width="20" height="30" fill="#0055A4"/><rect x="20" width="20" height="30" fill="#fff"/><rect x="40" width="20" height="30" fill="#EF4135"/>',
-  de: '<rect width="60" height="10" fill="#000"/><rect y="10" width="60" height="10" fill="#DD0000"/><rect y="20" width="60" height="10" fill="#FFCE00"/>',
-  es: '<rect width="60" height="30" fill="#AA151B"/><rect y="7.5" width="60" height="15" fill="#F1BF00"/>',
-  en: '<rect width="60" height="30" fill="#012169"/><path d="M0,0 60,30 M60,0 0,30" stroke="#fff" stroke-width="6"/><path d="M0,0 60,30 M60,0 0,30" stroke="#C8102E" stroke-width="2"/><path d="M30,0 v30 M0,15 h60" stroke="#fff" stroke-width="10"/><path d="M30,0 v30 M0,15 h60" stroke="#C8102E" stroke-width="6"/>',
-  tr: '<rect width="60" height="30" fill="#E30A17"/><circle cx="22" cy="15" r="7.5" fill="#fff"/><circle cx="24" cy="15" r="6" fill="#E30A17"/><polygon fill="#fff" points="30.5,15 34.6,13.7 34.6,9.4 37.1,12.9 41.2,11.6 38.7,15 41.2,18.4 37.1,17.1 34.6,20.6 34.6,16.3"/>',
-  fa: '<rect width="60" height="10" fill="#239F40"/><rect y="10" width="60" height="10" fill="#fff"/><rect y="20" width="60" height="10" fill="#DA0000"/>',
-  ru: '<rect width="60" height="10" fill="#fff"/><rect y="10" width="60" height="10" fill="#0039A6"/><rect y="20" width="60" height="10" fill="#D52B1E"/>'
-};
 export function flag(code, size = 32) {
   const span = h("span", { class: "flag", style: { width: size + "px", height: size * 0.7 + "px" } });
-  span.innerHTML = `<svg viewBox="0 0 60 30" preserveAspectRatio="none" aria-hidden="true">${FLAGS[code] || '<rect width="60" height="30" fill="#E9D8C4"/>'}</svg>`;
+  span.innerHTML = `<svg viewBox="0 0 60 30" preserveAspectRatio="none" aria-hidden="true">${LANGUAGES[code]?.flag || '<rect width="60" height="30" fill="#E9D8C4"/>'}</svg>`;
   return span;
 }
