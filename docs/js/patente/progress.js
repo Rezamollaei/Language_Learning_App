@@ -5,7 +5,7 @@ export const MAX_FULL_SHEETS = 50; // older attempts keep only their summary
 
 export function emptyPatente() {
   return {
-    settings: { uiLang: "fa", mode: "both", examDate: null },
+    settings: { uiLang: "en", mode: "both", examDate: null },
     lessons: {}, // lessonId: { done: true, at, quizBest }
     seasons: {}, // seasonId: { best: errors, passed: true, at }
     attempts: [], // { id, at, kind: "exam" | "season", season, seconds, total, errors, passed, perTopic, sheet }
