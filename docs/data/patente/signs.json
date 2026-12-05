@@ -2233,6 +2233,76 @@
       "meaning": { "it": "Ordine di passaggio: A, B, C.", "fa": "ترتیب عبور: A, B, C.", "en": "Order: A, B, C." },
       "applies": { "it": "A ha la destra libera e svolta a destra: passa per primo. B aveva A alla sua destra; ora passa. C svolta a sinistra: deve aspettare A, che arrivava di fronte, e B, che è alla sua destra.", "fa": "راست A خالی است و به راست می‌پیچد: اول عبور می‌کند. A در راست B بود؛ حالا B عبور می‌کند. C به چپ می‌پیچد: باید منتظر A که از روبه‌رو می‌آمد و B که در راستش است بماند.", "en": "A has a clear right and turns right: it goes first. B had A on its right; now B goes. C turns left: it must wait for A, which was oncoming, and B, which is on its right." },
       "alt": { "it": "Incrocio visto dall'alto. A da sud, a destra; B da ovest, diritto; C da nord, a sinistra.", "fa": "تقاطع از بالا. A از جنوب, به راست; B از غرب, مستقیم; C از شمال, به چپ.", "en": "Junction seen from above. A from the south, right; B from the west, straight on; C from the north, left." }
+    },
+    {
+      "id": "fig-sorpasso-fasi", "img": "img/patente/fig-sorpasso-fasi.svg", "category": "figura", "season": 15,
+      "name": { "it": "Le tre fasi del sorpasso", "fa": "سه مرحله سبقت", "en": "The three phases of overtaking" },
+      "meaning": { "it": "Prima si segnala e ci si sposta a sinistra, poi si supera, infine si rientra a destra senza tagliare la strada.", "fa": "اول راهنما می‌زنید و به چپ می‌روید، سپس جلو می‌زنید، در آخر بدون بریدن راه به راست برمی‌گردید.", "en": "First signal and move left, then pass, finally move back to the right without cutting in." },
+      "applies": { "it": "Si usa l'indicatore di direzione sia per spostarsi a sinistra sia per rientrare.", "fa": "راهنما هم برای رفتن به چپ و هم برای برگشتن لازم است.", "en": "Use the indicator both to move left and to move back in." },
+      "alt": { "it": "Strada a doppio senso vista dall'alto. Un'auto blu dietro un'auto grigia si sposta a sinistra, la supera e rientra a destra; frecce gialle mostrano il percorso.", "fa": "جاده دوطرفه از بالا. خودروی آبی پشت خودروی خاکستری به چپ می‌رود، از آن جلو می‌زند و به راست برمی‌گردد؛ فلش‌های زرد مسیر را نشان می‌دهند.", "en": "Two-way road seen from above. A blue car behind a grey car moves left, passes it and moves back right; yellow arrows show the path." }
+    },
+    {
+      "id": "fig-sorpasso-destra-svolta", "img": "img/patente/fig-sorpasso-destra-svolta.svg", "category": "figura", "season": 15,
+      "name": { "it": "Sorpasso a destra di chi svolta a sinistra", "fa": "سبقت از راست کسی که به چپ می‌پیچد", "en": "Overtaking on the right of a left-turner" },
+      "meaning": { "it": "Se il veicolo davanti ha segnalato la svolta a sinistra e si è spostato verso il centro, lo si sorpassa a destra.", "fa": "اگر وسیله جلویی گردش به چپ را اعلام کرده و به وسط رفته، از راستش سبقت گرفته می‌شود.", "en": "If the vehicle ahead has signalled a left turn and moved towards the centre, you overtake it on the right." },
+      "applies": { "it": "Bisogna avere spazio sufficiente sulla destra.", "fa": "باید در راست جای کافی باشد.", "en": "There must be enough space on the right." },
+      "alt": { "it": "Incrocio visto dall'alto. Un'auto grigia con la freccia a sinistra è ferma vicino al centro della strada; un'auto blu passa alla sua destra e va diritto.", "fa": "تقاطع از بالا. خودروی خاکستری با راهنمای چپ نزدیک وسط جاده ایستاده؛ خودروی آبی از راست آن عبور می‌کند و مستقیم می‌رود.", "en": "Junction seen from above. A grey car with its left indicator on waits near the centre of the road; a blue car passes on its right and goes straight." }
+    },
+    {
+      "id": "fig-sorpasso-tram", "img": "img/patente/fig-sorpasso-tram.svg", "category": "figura", "season": 15,
+      "name": { "it": "Sorpasso del tram", "fa": "سبقت از تراموا", "en": "Overtaking a tram" },
+      "meaning": { "it": "Il tram che viaggia al centro della strada si sorpassa a destra, se c'è spazio.", "fa": "تراموایی که در وسط خیابان حرکت می‌کند، اگر جا باشد، از راست سبقت گرفته می‌شود.", "en": "A tram running in the middle of the road is overtaken on the right, if there is space." },
+      "applies": { "it": "Se il tram è fermo a una fermata senza salvagente, ci si ferma per far salire e scendere i passeggeri.", "fa": "اگر تراموا در ایستگاه بدون سکوی ایمنی ایستاده، می‌ایستید تا مسافران سوار و پیاده شوند.", "en": "If the tram is stopped at a stop without a safety island, you stop to let passengers get on and off." },
+      "alt": { "it": "Strada vista dall'alto con binari al centro e un tram giallo; un'auto blu lo supera sulla destra.", "fa": "خیابان از بالا با ریل در وسط و تراموای زرد؛ خودروی آبی از راست از آن جلو می‌زند.", "en": "Road seen from above with rails in the centre and a yellow tram; a blue car passes it on the right." }
+    },
+    {
+      "id": "fig-sorpasso-ciclista", "img": "img/patente/fig-sorpasso-ciclista.svg", "category": "figura", "season": 15,
+      "name": { "it": "Sorpasso di un ciclista", "fa": "سبقت از دوچرخه‌سوار", "en": "Overtaking a cyclist" },
+      "meaning": { "it": "Nel sorpassare un ciclista si lascia una distanza laterale adeguata; dove la strada lo permette, almeno 1,5 metri.", "fa": "هنگام سبقت از دوچرخه‌سوار فاصله جانبی کافی می‌گذارید؛ جایی که جاده اجازه دهد، دست‌کم ۱٫۵ متر.", "en": "When overtaking a cyclist leave enough lateral distance; where the road allows, at least 1.5 metres." },
+      "applies": { "it": "Se non c'è spazio, si resta dietro al ciclista e si aspetta.", "fa": "اگر جا نباشد، پشت دوچرخه‌سوار می‌مانید و صبر می‌کنید.", "en": "If there is no space, stay behind the cyclist and wait." },
+      "alt": { "it": "Strada vista dall'alto: un'auto supera un ciclista; tra i due una quota indica 1,5 m.", "fa": "جاده از بالا: خودرویی از دوچرخه‌سوار سبقت می‌گیرد؛ بین آن دو اندازه ۱٫۵ متر نشان داده شده.", "en": "Road seen from above: a car overtakes a cyclist; a dimension between them shows 1.5 m." }
+    },
+    {
+      "id": "fig-sorpasso-dosso", "img": "img/patente/fig-sorpasso-dosso.svg", "category": "figura", "season": 15,
+      "name": { "it": "Niente sorpasso su un dosso", "fa": "سبقت ممنوع روی برآمدگی", "en": "No overtaking on a crest" },
+      "meaning": { "it": "Vicino alla cima di un dosso non si vede chi arriva: è vietato sorpassare.", "fa": "نزدیک بالای برآمدگی دیده نمی‌شود چه کسی می‌آید: سبقت ممنوع است.", "en": "Near the top of a crest you cannot see who is coming: overtaking is forbidden." },
+      "applies": { "it": "Il divieto vale anche se non c'è la linea continua o il segnale.", "fa": "این ممنوعیت حتی بدون خط ممتد یا تابلو هم معتبر است.", "en": "The ban applies even without a continuous line or a sign." },
+      "alt": { "it": "Profilo di una strada in salita con un dosso: un'auto dietro un'altra prova a sorpassare mentre un'auto nascosta arriva dall'altra parte; una X rossa vieta la manovra.", "fa": "نیم‌رخ جاده سربالا با برآمدگی: خودرویی پشت خودروی دیگر می‌خواهد سبقت بگیرد در حالی که خودرویی پنهان از آن طرف می‌آید؛ ضربدر قرمز این کار را ممنوع می‌کند.", "en": "Side view of an uphill road with a crest: a car behind another tries to overtake while a hidden car comes from the other side; a red X forbids the manoeuvre." }
+    },
+    {
+      "id": "fig-sorpasso-curva", "img": "img/patente/fig-sorpasso-curva.svg", "category": "figura", "season": 15,
+      "name": { "it": "Niente sorpasso in curva", "fa": "سبقت ممنوع در پیچ", "en": "No overtaking on a bend" },
+      "meaning": { "it": "In curva, se la visibilità non è sufficiente, è vietato sorpassare.", "fa": "در پیچ، اگر دید کافی نباشد، سبقت ممنوع است.", "en": "On a bend, if visibility is not enough, overtaking is forbidden." },
+      "applies": { "it": "Chi arriva in senso opposto può comparire all'improvviso.", "fa": "کسی که از روبه‌رو می‌آید ممکن است ناگهان ظاهر شود.", "en": "Oncoming traffic can appear suddenly." },
+      "alt": { "it": "Strada in curva vista dall'alto con alberi all'interno; un'auto blu inizia a sorpassare un camion, un'auto rossa arriva dalla curva; X rossa.", "fa": "جاده پیچ‌دار از بالا با درخت در داخل پیچ؛ خودروی آبی شروع به سبقت از کامیون می‌کند، خودروی قرمز از پیچ می‌آید؛ ضربدر قرمز.", "en": "Bending road seen from above with trees on the inside; a blue car starts to overtake a truck, a red car comes round the bend; red X." }
+    },
+    {
+      "id": "fig-sorpasso-pedoni", "img": "img/patente/fig-sorpasso-pedoni.svg", "category": "figura", "season": 15,
+      "name": { "it": "Niente sorpasso vicino alle strisce", "fa": "سبقت ممنوع نزدیک خط عابر", "en": "No overtaking at a pedestrian crossing" },
+      "meaning": { "it": "È vietato sorpassare un veicolo che si è fermato o ha rallentato per far attraversare i pedoni.", "fa": "سبقت از وسیله‌ای که برای عبور عابران ایستاده یا آهسته کرده ممنوع است.", "en": "It is forbidden to overtake a vehicle that has stopped or slowed to let pedestrians cross." },
+      "applies": { "it": "Il veicolo fermo nasconde i pedoni a chi arriva da dietro.", "fa": "وسیله ایستاده عابران را از دید کسی که از پشت می‌آید پنهان می‌کند.", "en": "The stopped vehicle hides pedestrians from those coming from behind." },
+      "alt": { "it": "Strada a due corsie nello stesso senso con strisce pedonali; un'auto grigia è ferma, un pedone attraversa davanti a lei; un'auto blu nella corsia accanto non deve superarla; X rossa.", "fa": "جاده دوخطه یک‌طرفه با خط عابر؛ خودروی خاکستری ایستاده و عابری جلویش رد می‌شود؛ خودروی آبی در خط کناری نباید از آن جلو بزند؛ ضربدر قرمز.", "en": "Two-lane road in the same direction with a zebra crossing; a grey car has stopped, a pedestrian crosses in front of it; a blue car in the next lane must not pass it; red X." }
+    },
+    {
+      "id": "fig-sorpasso-incrocio", "img": "img/patente/fig-sorpasso-incrocio.svg", "category": "figura", "season": 15,
+      "name": { "it": "Sorpasso all'incrocio", "fa": "سبقت در تقاطع", "en": "Overtaking at a junction" },
+      "meaning": { "it": "Negli incroci di regola non si sorpassa; è consentito se si è sulla strada con diritto di precedenza, se c'è un semaforo o un agente, o se il veicolo davanti svolta a sinistra.", "fa": "در تقاطع‌ها معمولاً سبقت گرفته نمی‌شود؛ اگر در جاده دارای حق تقدم باشید، چراغ یا مأمور باشد، یا وسیله جلویی به چپ بپیچد، مجاز است.", "en": "At junctions you normally do not overtake; it is allowed if you are on the priority road, if there is a traffic light or an officer, or if the vehicle ahead is turning left." },
+      "applies": { "it": "Chi sbuca da una strada laterale non si aspetta un veicolo sulla corsia opposta.", "fa": "کسی که از خیابان فرعی بیرون می‌آید انتظار وسیله‌ای در خط مقابل را ندارد.", "en": "Someone emerging from a side road does not expect a vehicle in the opposite lane." },
+      "alt": { "it": "Incrocio senza segnali visto dall'alto: un'auto blu prova a superare un'auto grigia proprio nell'incrocio, mentre un'auto rossa arriva da destra; X rossa.", "fa": "تقاطع بدون تابلو از بالا: خودروی آبی درست در تقاطع می‌خواهد از خودروی خاکستری جلو بزند، در حالی که خودروی قرمز از راست می‌آید؛ ضربدر قرمز.", "en": "Junction without signs seen from above: a blue car tries to pass a grey car right in the junction, while a red car comes from the right; red X." }
+    },
+    {
+      "id": "fig-sorpasso-autostrada", "img": "img/patente/fig-sorpasso-autostrada.svg", "category": "figura", "season": 15,
+      "name": { "it": "Sorpasso in autostrada", "fa": "سبقت در آزادراه", "en": "Overtaking on the motorway" },
+      "meaning": { "it": "In autostrada si sorpassa a sinistra e poi si torna nella corsia più a destra libera.", "fa": "در آزادراه از چپ سبقت می‌گیرید و سپس به راست‌ترین خط خالی برمی‌گردید.", "en": "On the motorway you overtake on the left and then return to the rightmost free lane." },
+      "applies": { "it": "Il sorpasso a destra è vietato; la corsia di emergenza non si usa mai per sorpassare.", "fa": "سبقت از راست ممنوع است؛ خط اضطراری هرگز برای سبقت استفاده نمی‌شود.", "en": "Overtaking on the right is forbidden; the emergency lane is never used for overtaking." },
+      "alt": { "it": "Carreggiata autostradale a tre corsie più la corsia di emergenza: un'auto blu sorpassa a sinistra un'auto grigia (spunta verde); una freccia sulla destra verso la corsia di emergenza è barrata.", "fa": "سواره‌روی آزادراه با سه خط و خط اضطراری: خودروی آبی از چپ از خودروی خاکستری سبقت می‌گیرد (تیک سبز)؛ فلشی در راست به سمت خط اضطراری خط خورده است.", "en": "Motorway carriageway with three lanes plus the emergency lane: a blue car overtakes a grey car on the left (green tick); an arrow on the right into the emergency lane is crossed out." }
+    },
+    {
+      "id": "fig-spazio-sorpasso", "img": "img/patente/fig-spazio-sorpasso.svg", "category": "figura", "season": 15,
+      "name": { "it": "Spazio necessario per sorpassare", "fa": "فضای لازم برای سبقت", "en": "Space needed to overtake" },
+      "meaning": { "it": "Lo spazio per sorpassare cresce quando la differenza di velocità tra i due veicoli è piccola e quando il veicolo da superare è lungo.", "fa": "فضای لازم برای سبقت وقتی بیشتر می‌شود که اختلاف سرعت دو وسیله کم باشد و وسیله جلویی بلند باشد.", "en": "The space needed to overtake grows when the speed difference between the two vehicles is small and when the vehicle to pass is long." },
+      "applies": { "it": "Nello stesso tempo anche chi arriva di fronte percorre strada: si deve tenere conto di entrambi.", "fa": "در همان زمان کسی که از روبه‌رو می‌آید هم مسافت طی می‌کند: باید هر دو را در نظر گرفت.", "en": "In the same time oncoming traffic also covers ground: both must be taken into account." },
+      "alt": { "it": "Due barre a confronto: con piccola differenza di velocità la barra dello spazio è lunga, con grande differenza è corta. Sotto, un camion lungo e un'auto.", "fa": "دو نوار برای مقایسه: با اختلاف سرعت کم نوار فضا بلند است و با اختلاف زیاد کوتاه. پایین، یک کامیون بلند و یک خودرو.", "en": "Two bars compared: with a small speed difference the space bar is long, with a large difference it is short. Below, a long truck and a car." }
     }
   ]
 }

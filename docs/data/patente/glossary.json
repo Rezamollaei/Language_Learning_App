@@ -332,6 +332,8 @@
     { "id": "traiettoria", "it": "traiettorie", "alt": ["traiettoria"], "fa": "مسیر حرکت", "en": "path (of a vehicle)", "lesson": "s14-l03" },
     { "id": "veicolo-su-rotaia", "it": "veicoli su rotaia", "fa": "وسایل ریلی", "en": "rail vehicles", "lesson": "s14-l01" },
     { "id": "incrocio-a-t", "it": "incrocio a T", "alt": ["incroci a T"], "fa": "تقاطع T شکل", "en": "T-junction", "lesson": "s14-l05" },
-    { "id": "insieme", "it": "insieme", "fa": "با هم", "en": "together", "lesson": "s14-l03" }
+    { "id": "insieme", "it": "insieme", "fa": "با هم", "en": "together", "lesson": "s14-l03" },
+    { "id": "rientrare", "it": "rientrare", "alt": ["rientra", "rientro"], "fa": "برگشتن به خط راست", "en": "to move back in", "lesson": "s15-l01" },
+    { "id": "differenza-velocita", "it": "differenza di velocità", "fa": "اختلاف سرعت", "en": "speed difference", "lesson": "s15-l01" }
   ]
 }

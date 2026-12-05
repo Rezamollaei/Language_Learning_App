@@ -1,0 +1,81 @@
+{
+  "season": 15,
+  "lessons": [
+    {
+      "id": "s15-l01",
+      "sections": ["15.1", "15.2", "15.3", "15.4"],
+      "minutes": 15,
+      "title": { "it": "Come si sorpassa", "fa": "چگونه سبقت بگیریم", "en": "How to overtake" },
+      "blocks": [
+        { "type": "text", "it": "Sorpassare significa superare un veicolo, un pedone o un ostacolo che si trova sulla stessa corsia, spostandosi per un tratto sulla sinistra. Di regola si sorpassa a sinistra.", "fa": "سبقت یعنی رد شدن از وسیله، عابر یا مانعی که در همان خط است، با رفتن موقت به سمت چپ. معمولاً از چپ سبقت گرفته می‌شود.", "en": "Overtaking means passing a vehicle, pedestrian or obstacle in the same lane by moving to the left for a stretch. As a rule you overtake on the left." },
+        { "type": "figure", "sign": "fig-sorpasso-fasi" },
+        { "type": "list", "it": "Prima di sorpassare il conducente deve controllare che:", "fa": "پیش از سبقت راننده باید مطمئن شود که:", "en": "Before overtaking the driver must check that:", "items": [
+          { "it": "la visibilità sia buona e la strada libera per uno spazio sufficiente;", "fa": "دید خوب و جاده به اندازه کافی خالی باشد؛", "en": "visibility is good and the road is clear for a sufficient distance;" },
+          { "it": "il veicolo davanti non abbia già segnalato di voler sorpassare;", "fa": "وسیله جلویی قصد سبقت را اعلام نکرده باشد؛", "en": "the vehicle ahead has not already signalled that it is overtaking;" },
+          { "it": "nessuno dietro abbia già iniziato a sorpassarlo;", "fa": "کسی از پشت شروع به سبقت از او نکرده باشد؛", "en": "nobody behind has already started to overtake him;" },
+          { "it": "la manovra non intralci chi arriva in senso opposto.", "fa": "این کار مانع کسی که از روبه‌رو می‌آید نشود.", "en": "the manoeuvre does not obstruct oncoming traffic." }
+        ] },
+        { "type": "text", "it": "Durante il sorpasso si usa l'indicatore di direzione, si mantiene una distanza laterale adeguata e si rientra a destra appena possibile, senza tagliare la strada al veicolo superato. Fuori dai centri abitati si può avvisare con il clacson, se serve.", "fa": "هنگام سبقت راهنما می‌زنید، فاصله جانبی کافی نگه می‌دارید و هرچه زودتر بدون بریدن راه وسیله سبقت‌گرفته‌شده به راست برمی‌گردید. بیرون از شهر در صورت نیاز می‌توانید با بوق خبر دهید.", "en": "While overtaking use the indicator, keep enough lateral distance and move back to the right as soon as possible, without cutting in front of the vehicle passed. Outside built-up areas you may warn with the horn if needed." },
+        { "type": "figure", "sign": "fig-sorpasso-ciclista" },
+        { "type": "note", "kind": "updated", "it": "Con la riforma del 2024 il sorpasso di una bicicletta richiede, dove possibile, una distanza laterale di almeno 1,5 metri.", "fa": "با اصلاحیه ۲۰۲۴، سبقت از دوچرخه در صورت امکان دست‌کم ۱٫۵ متر فاصله جانبی می‌خواهد.", "en": "Since the 2024 reform, overtaking a bicycle requires, where possible, a lateral distance of at least 1.5 metres." },
+        { "type": "text", "it": "Chi viene sorpassato deve facilitare la manovra: tenersi a destra e non accelerare.", "fa": "کسی که از او سبقت گرفته می‌شود باید کار را آسان کند: به راست بماند و گاز ندهد.", "en": "The driver being overtaken must make it easier: keep right and not speed up." },
+        { "type": "text", "it": "Si sorpassa a destra solo chi ha segnalato la svolta a sinistra e si è spostato verso il centro, e il tram che viaggia al centro della strada.", "fa": "فقط از کسی که گردش به چپ را اعلام کرده و به وسط رفته، و از تراموایی که در وسط خیابان حرکت می‌کند، از راست سبقت گرفته می‌شود.", "en": "You overtake on the right only a vehicle that has signalled a left turn and moved towards the centre, and a tram running in the middle of the road." },
+        { "type": "figure", "sign": "fig-sorpasso-destra-svolta" },
+        { "type": "figure", "sign": "fig-sorpasso-tram" },
+        { "type": "text", "it": "Lo spazio necessario per sorpassare è maggiore quando la differenza di velocità tra i due veicoli è piccola e quando il veicolo da superare è lungo, per esempio un autotreno.", "fa": "فضای لازم برای سبقت وقتی بیشتر است که اختلاف سرعت دو وسیله کم باشد و وسیله جلویی بلند باشد، مثلاً یک تریلی.", "en": "The space needed to overtake is greater when the speed difference between the two vehicles is small and when the vehicle to pass is long, for example an articulated lorry." },
+        { "type": "figure", "sign": "fig-spazio-sorpasso" },
+        { "type": "note", "kind": "trap", "it": "Se l'altro veicolo va quasi alla stessa velocità, il sorpasso dura molto e diventa pericoloso: meglio rinunciare.", "fa": "اگر وسیله دیگر تقریباً با همان سرعت برود، سبقت خیلی طول می‌کشد و خطرناک می‌شود: بهتر است منصرف شوید.", "en": "If the other vehicle is going at almost the same speed, overtaking takes a long time and becomes dangerous: better to give up." }
+      ],
+      "keyPoints": [
+        { "it": "Si sorpassa a sinistra; a destra solo chi svolta a sinistra e il tram al centro.", "fa": "سبقت از چپ؛ از راست فقط کسی که به چپ می‌پیچد و تراموای وسط.", "en": "Overtake on the left; on the right only left-turners and a tram in the centre." },
+        { "it": "Chi è sorpassato si tiene a destra e non accelera.", "fa": "کسی که از او سبقت گرفته می‌شود به راست می‌ماند و گاز نمی‌دهد.", "en": "The one being overtaken keeps right and does not speed up." },
+        { "it": "Ciclisti: almeno 1,5 m di distanza laterale dove possibile.", "fa": "دوچرخه‌سوار: در صورت امکان دست‌کم ۱٫۵ متر فاصله جانبی.", "en": "Cyclists: at least 1.5 m lateral distance where possible." }
+      ]
+    },
+    {
+      "id": "s15-l02",
+      "sections": ["15.5"],
+      "minutes": 12,
+      "title": { "it": "Quando il sorpasso è vietato", "fa": "چه زمانی سبقت ممنوع است", "en": "When overtaking is forbidden" },
+      "blocks": [
+        { "type": "text", "it": "Si può sorpassare solo quando si vede bene la strada davanti e la manovra non mette in pericolo nessuno. In molti casi il sorpasso è vietato anche senza segnali.", "fa": "فقط وقتی می‌توان سبقت گرفت که جاده جلو به‌خوبی دیده شود و کار کسی را به خطر نیندازد. در بسیاری از موارد سبقت حتی بدون تابلو ممنوع است.", "en": "You may overtake only when you can see the road ahead well and nobody is put at risk. In many cases overtaking is forbidden even without signs." },
+        { "type": "list", "it": "È vietato sorpassare:", "fa": "سبقت ممنوع است:", "en": "Overtaking is forbidden:", "items": [
+          { "it": "vicino alle curve e ai dossi con scarsa visibilità;", "fa": "نزدیک پیچ‌ها و برآمدگی‌ها با دید کم؛", "en": "near bends and crests with poor visibility;" },
+          { "it": "negli incroci, salvo eccezioni;", "fa": "در تقاطع‌ها، جز در موارد استثنا؛", "en": "at junctions, with some exceptions;" },
+          { "it": "vicino ai passaggi a livello senza barriere;", "fa": "نزدیک گذرگاه‌های راه‌آهن بدون مانع؛", "en": "near level crossings without barriers;" },
+          { "it": "un veicolo fermo o che rallenta davanti alle strisce pedonali per far passare i pedoni;", "fa": "وسیله‌ای که جلوی خط عابر برای عبور عابران ایستاده یا آهسته می‌کند؛", "en": "a vehicle stopped or slowing at a zebra crossing to let pedestrians cross;" },
+          { "it": "quando c'è la linea continua o il segnale di divieto di sorpasso;", "fa": "وقتی خط ممتد یا تابلوی سبقت ممنوع هست؛", "en": "when there is a continuous line or a no-overtaking sign;" },
+          { "it": "con nebbia o altra scarsa visibilità.", "fa": "در مه یا دید کم دیگر.", "en": "in fog or other poor visibility." }
+        ] },
+        { "type": "figure", "sign": "fig-sorpasso-dosso" },
+        { "type": "figure", "sign": "fig-sorpasso-curva" },
+        { "type": "figure", "sign": "fig-sorpasso-pedoni" },
+        { "type": "text", "it": "Negli incroci il sorpasso è consentito se si percorre una strada con diritto di precedenza, se l'incrocio è regolato da semaforo o da agente, o se il veicolo davanti svolta a sinistra.", "fa": "در تقاطع سبقت مجاز است اگر در جاده دارای حق تقدم باشید، تقاطع با چراغ یا مأمور کنترل شود، یا وسیله جلویی به چپ بپیچد.", "en": "At junctions overtaking is allowed if you are on a road with priority, if the junction is controlled by lights or an officer, or if the vehicle ahead is turning left." },
+        { "type": "figure", "sign": "fig-sorpasso-incrocio" },
+        { "type": "note", "kind": "tip", "it": "Sulle strade a tre corsie a doppio senso, la corsia centrale serve per sorpassare in entrambi i sensi: si guarda bene chi arriva di fronte.", "fa": "در جاده‌های سه‌خطه دوطرفه، خط وسط برای سبقت در هر دو جهت است: به کسی که از روبه‌رو می‌آید خوب نگاه کنید.", "en": "On three-lane two-way roads the centre lane is for overtaking in both directions: watch oncoming traffic carefully." }
+      ],
+      "keyPoints": [
+        { "it": "Curve e dossi senza visibilità: niente sorpasso.", "fa": "پیچ و برآمدگی بدون دید: سبقت نکنید.", "en": "Bends and crests without visibility: no overtaking." },
+        { "it": "Non si supera chi è fermo per i pedoni.", "fa": "از کسی که برای عابران ایستاده جلو نزنید.", "en": "Do not pass a vehicle stopped for pedestrians." },
+        { "it": "Incroci: sorpasso solo con precedenza, semaforo, agente o chi svolta a sinistra.", "fa": "تقاطع: سبقت فقط با حق تقدم، چراغ، مأمور یا کسی که به چپ می‌پیچد.", "en": "Junctions: overtake only with priority, lights, an officer or a left-turner." }
+      ]
+    },
+    {
+      "id": "s15-l03",
+      "sections": ["15.6", "15.7"],
+      "minutes": 5,
+      "title": { "it": "Sorpasso in autostrada", "fa": "سبقت در آزادراه", "en": "Overtaking on the motorway" },
+      "blocks": [
+        { "type": "text", "it": "In autostrada si sorpassa a sinistra. Finito il sorpasso si torna nella corsia libera più a destra; non si resta nelle corsie di sinistra se quelle a destra sono libere.", "fa": "در آزادراه از چپ سبقت گرفته می‌شود. پس از سبقت به راست‌ترین خط خالی برمی‌گردید؛ اگر خط‌های راست خالی‌اند در خط‌های چپ نمی‌مانید.", "en": "On the motorway you overtake on the left. After overtaking return to the rightmost free lane; do not stay in the left lanes if those on the right are free." },
+        { "type": "figure", "sign": "fig-sorpasso-autostrada" },
+        { "type": "text", "it": "Il sorpasso a destra è vietato. Quando c'è traffico intenso e le file procedono parallele, se la fila di destra va più veloce non è sorpasso.", "fa": "سبقت از راست ممنوع است. وقتی ترافیک سنگین است و صف‌ها موازی حرکت می‌کنند، اگر صف راست سریع‌تر برود سبقت حساب نمی‌شود.", "en": "Overtaking on the right is forbidden. In heavy traffic with parallel queues, if the right queue moves faster it is not overtaking." },
+        { "type": "note", "kind": "trap", "it": "La corsia di emergenza non si usa mai per sorpassare né per superare una coda.", "fa": "خط اضطراری هرگز برای سبقت یا رد شدن از صف استفاده نمی‌شود.", "en": "The emergency lane is never used to overtake or to pass a queue." },
+        { "type": "text", "it": "Sulle autostrade con tre o più corsie per senso, i veicoli pesanti con massa oltre 5 t e lunghezza oltre 7 m non possono usare la corsia più a sinistra.", "fa": "در آزادراه‌هایی با سه خط یا بیشتر در هر جهت، وسایل سنگین با جرم بیش از ۵ تن و طول بیش از ۷ متر نمی‌توانند از چپ‌ترین خط استفاده کنند.", "en": "On motorways with three or more lanes per direction, heavy vehicles over 5 t and over 7 m long may not use the leftmost lane." }
+      ],
+      "keyPoints": [
+        { "it": "In autostrada: sorpasso a sinistra, poi si torna a destra.", "fa": "آزادراه: سبقت از چپ، سپس برگشت به راست.", "en": "Motorway: overtake on the left, then go back right." },
+        { "it": "Mai sorpassare usando la corsia di emergenza.", "fa": "هرگز با خط اضطراری سبقت نگیرید.", "en": "Never overtake using the emergency lane." }
+      ]
+    }
+  ]
+}

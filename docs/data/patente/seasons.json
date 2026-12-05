@@ -371,7 +371,11 @@
     "fa": "قوانین سبقت",
     "en": "Overtaking rules"
    },
-   "lessons": [],
+   "lessons": [
+    "s15-l01",
+    "s15-l02",
+    "s15-l03"
+   ],
    "test": {
     "questions": 20,
     "seconds": 900,
