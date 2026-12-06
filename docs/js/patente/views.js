@@ -287,7 +287,7 @@ export async function showPatente(newTab) {
     const nx = nextStep();
     if (openSeason === null) openSeason = nx?.season.id || seasons[0].id;
     await Promise.all([lessonsOf(nx?.season), lessonsOf(seasons.find((s) => s.id === openSeason))]);
-    main = tab === "practice" ? practiceView() : tab === "profile" ? profileView() : tab === "support" ? supportView({ name: ctx.data().profile.name, course: "Patente B" }) : pathView(nx);
+    main = tab === "practice" ? practiceView() : tab === "profile" ? profileView() : tab === "support" ? supportView({ name: ctx.data().profile.name, course: "Patente B", onDone: () => showPatente("path") }) : pathView(nx);
   } catch (err) {
     console.error(err);
     return mount(h("div", { class: "loading" }, ctx.logo(), h("p", { class: "muted" }, T("pt_loadError")),
