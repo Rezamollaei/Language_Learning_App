@@ -1,7 +1,7 @@
-// Building lessons (lists of exercises), the adaptive placement test, and drawing each exercise type.
+// Building lessons (lists of exercises) and drawing each exercise type (the placement test is in placement.js).
 // `lang` = language being learned, `native` = language the learner speaks.
 
-import { UNITS, ARTICLES, LEVEL_IDS } from "./content.js";
+import { UNITS, ARTICLES } from "./content.js";
 import { h, shuffle, pick, tokens, plainSentence, blankWord, grade, normalize, speak, canSpeak, langAttrs } from "./util.js";
 import { T, langName } from "./i18n.js";
 
@@ -113,55 +113,6 @@ export function buildPractice(course, lang) {
   const list = words.map((w, i) => makers[i % makers.length](w, lang));
   if (words.length >= 4) list.splice(4, 0, mk.match(words.slice(0, 4)));
   return list;
-}
-
-// ---------- Adaptive placement test ----------
-// Start at the learner's own estimate. Two right answers at a level = level passed, move up.
-// Two wrong answers = level failed: step down once if the level below hasn't been checked, otherwise stop.
-export function createPlacement(lang, startLevel = 0) {
-  let level = startLevel, right = 0, wrong = 0, passed = -1, asked = 0, done = false;
-  const tested = new Set([level]);
-  const used = new Set();
-  const counts = {};
-
-  function question(lv) {
-    const units = UNITS.filter((u) => u.level === LEVEL_IDS[lv]);
-    const n = counts[lv] = (counts[lv] || 0) + 1;
-    // Lower levels start with vocabulary; higher levels go straight to grammar in context.
-    const order = lv <= 1 ? ["choose", "fill", "dialog"] : ["fill", "dialog", "fill"];
-    const kind = order[(n - 1) % order.length];
-    const pool = kind === "choose" ? units.flatMap((u) => u.words) : kind === "fill" ? units.flatMap((u) => u.sentences) : units.flatMap((u) => u.dialogs);
-    const item = shuffle(pool).find((x) => !used.has(x)) || pick(pool);
-    used.add(item);
-    asked++;
-    const ex = kind === "choose" ? mk.choose(item, lang) : kind === "fill" ? mk.fill(item, lang) : mk.dialog(item, lang);
-    return { ...ex, level: LEVEL_IDS[lv] };
-  }
-
-  return {
-    first: () => question(level),
-    next(result) {
-      if (done) return null;
-      result.ok ? right++ : wrong++;
-      if (right >= 2) {
-        passed = Math.max(passed, level);
-        right = wrong = 0;
-        if (level === LEVEL_IDS.length - 1 || tested.has(level + 1)) { done = true; return null; }
-        level++;
-        tested.add(level);
-      } else if (wrong >= 2) {
-        right = wrong = 0;
-        if (level > 0 && level - 1 > passed && !tested.has(level - 1)) {
-          level--;
-          tested.add(level);
-        } else { done = true; return null; }
-      }
-      return question(level);
-    },
-    result: () => passed, // -1 = Pre-A1, 0 = A1 … 5 = C2
-    progress: () => (done ? 1 : Math.min(0.92, asked / (asked + 2 * (LEVEL_IDS.length - level)))),
-    currentLevel: () => LEVEL_IDS[level]
-  };
 }
 
 // ---------- Rendering ----------
@@ -344,6 +295,27 @@ const renderers = {
       check() {
         list.mark(correct);
         return { ok: list.selected === correct, correct: plainSentence(s), speakText: s };
+      }
+    };
+  },
+
+  // Placement test: a grammar question in the learned language only, with no translation to lean on.
+  grammar(ex, ctx) {
+    const { lang } = ctx;
+    const [before, after] = ex.q.split("___");
+    const blank = h("span", { class: "blank" }, " ");
+    const list = choiceList(ex.options, ctx, (o) => textIn(lang, o, ""), "chip");
+    ctx.onSelect = (o) => { blank.textContent = o; blank.classList.add("filled"); };
+    const full = ex.q.replace("___", ex.answer);
+    return {
+      el: h("div", {},
+        h("h2", { class: "ex-title" }, T("completeSentence")),
+        h("p", { class: "fill-sentence", ...langAttrs(lang) }, before, blank, after),
+        h("div", { class: "chip-row" }, list.buttons)),
+      onKey: list.onKey,
+      check() {
+        list.mark(ex.answer);
+        return { ok: list.selected === ex.answer, correct: full, speakText: full };
       }
     };
   },
