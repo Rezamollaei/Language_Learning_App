@@ -10,6 +10,7 @@ import { EXAM, SEASON_TEST } from "./exam-config.js";
 import { generateExam, generateSeasonTest, practiceSet, scoreSheet, createCountdown, formatClock } from "./exam.js";
 import { recordAnswer, reviewItem, mistakeIds, dueItems } from "./srs.js";
 import { loadSeasons, loadSigns, loadGlossary, loadLessons, loadBank, loadTranslations } from "./data.js";
+import { setPage } from "../heartbeat.js";
 import { ask, notify } from "../dialog.js";
 import { supportView } from "../support.js";
 
@@ -191,6 +192,7 @@ function figureEl(sign, { compact = false } = {}) {
 
 // ---------- Onboarding ----------
 export async function startPatenteOnboarding() {
+  setPage("Patente · set-up");
   const d = ctx.data();
   let available = ["fa"];
   try { available = await loadTranslations(); } catch (err) { console.error(err); }
@@ -278,6 +280,7 @@ export async function showPatente(newTab) {
   const d = ctx.data();
   if (!d.patente) return startPatenteOnboarding();
   if (d.track !== "patente") { d.track = "patente"; ctx.save(); }
+  setPage(`Patente · ${tab}`);
   setUiLang(S().uiLang);
   refreshStreak(P());
   if (!seasons.length) mount(h("div", { class: "loading" }, ctx.logo(), h("p", { class: "muted" }, T("loading"))));
@@ -627,6 +630,7 @@ function doneScreen({ emoji, title, lines = [], xp, onContinue }) {
 
 const QUIZ_SIZE = 10;
 const openLesson = guard(async (season, lesson, index) => {
+  setPage(`Patente · season ${season.n} lesson ${index + 1}`);
   const bank = await loadBank([season.topic]);
   const questions = practiceSet(bank, bank.filter((q) => q.lesson === lesson.id).map((q) => q.id), QUIZ_SIZE);
   const replay = lessonDone(lesson.id);
@@ -666,6 +670,7 @@ async function allBank() {
 }
 
 async function startMistakes() {
+  setPage("Patente · mistakes");
   const qs = practiceSet(await allBank(), mistakeIds(P()), 20);
   const back = () => showPatente("practice");
   const sh = shell(T("pt_mistakes"), back);
@@ -676,6 +681,7 @@ async function startMistakes() {
 }
 
 async function startReview() {
+  setPage("Patente · review");
   const due = dueItems(P());
   const bank = await allBank();
   const all = new Map([
@@ -712,6 +718,7 @@ async function startFullExam() {
 // ---------- Timed test (season tests and the exam simulation) ----------
 // Like the Ministry's quiz screen: one statement at a time, groups of ten, a summary page, hand in or time runs out.
 function runExam({ kind, season, title, questions, seconds, maxErrors, onExit, again }) {
+  setPage(kind === "exam" ? "Patente · full exam" : `Patente · season ${season?.n} test`);
   const answers = {};
   const size = EXAM.pageSize;
   const started = Date.now();
@@ -845,6 +852,7 @@ function runExam({ kind, season, title, questions, seconds, maxErrors, onExit, a
 
 // Results: pass/fail, errors per topic and every statement with both languages and the explanation.
 function showResult(attempt, questions, { timeUp = false, onExit, again } = {}) {
+  setPage("Patente · exam result");
   const given = Object.fromEntries(attempt.sheet || []);
   const ans = (v) => (v === true ? T("pt_vero") : v === false ? T("pt_falso") : T("pt_noAnswer"));
   const main = mainLang();
