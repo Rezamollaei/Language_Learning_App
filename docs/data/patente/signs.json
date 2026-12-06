@@ -2709,6 +2709,34 @@
       "meaning": { "it": "Tombini, strisce dipinte, binari e foglie bagnate sono molto scivolosi per moto e biciclette.", "fa": "دریچه فاضلاب، خط‌های رنگی، ریل و برگ خیس برای موتور و دوچرخه خیلی لغزنده‌اند.", "en": "Manhole covers, painted lines, rails and wet leaves are very slippery for motorcycles and bicycles." },
       "applies": { "it": "Si attraversano diritti, senza frenare né piegare.", "fa": "از روی آن‌ها صاف، بدون ترمز و بدون کج شدن رد می‌شوید.", "en": "Cross them upright, without braking or leaning." },
       "alt": { "it": "Strada bagnata vista dall'alto con un tombino, una striscia pedonale e i binari del tram; una moto li attraversa in linea retta.", "fa": "جاده خیس از بالا با دریچه فاضلاب، خط عابر و ریل تراموا؛ موتوری به‌صورت مستقیم از روی آن‌ها رد می‌شود.", "en": "Wet road seen from above with a manhole cover, a zebra crossing and tram rails; a motorcycle crosses them in a straight line." }
+    },
+    {
+      "id": "fig-tasso-alcol", "img": "img/patente/fig-tasso-alcol.svg", "category": "figura", "season": 22,
+      "name": { "it": "Limiti del tasso alcolemico", "fa": "حد مجاز الکل خون", "en": "Blood alcohol limits" },
+      "meaning": { "it": "Il limite generale è 0,5 g/l. Per neopatentati, conducenti sotto i 21 anni e conducenti professionali il limite è zero. Oltre 0,8 e oltre 1,5 g/l le sanzioni diventano penali e più gravi.", "fa": "حد عمومی ۰٫۵ گرم در لیتر است. برای تازه‌کارها، رانندگان زیر ۲۱ سال و رانندگان حرفه‌ای صفر است. بالای ۰٫۸ و بالای ۱٫۵ مجازات کیفری و سنگین‌تر می‌شود.", "en": "The general limit is 0.5 g/l. For new drivers, drivers under 21 and professional drivers the limit is zero. Above 0.8 and above 1.5 g/l penalties become criminal and more severe." },
+      "applies": { "it": "L'alcol si smaltisce solo con il tempo: caffè, acqua o cibo non abbassano il tasso.", "fa": "الکل فقط با گذشت زمان از بدن خارج می‌شود: قهوه، آب یا غذا آن را کم نمی‌کند.", "en": "Alcohol is eliminated only with time: coffee, water or food do not lower the level." },
+      "alt": { "it": "Scala orizzontale del tasso alcolemico: verde fino a 0, giallo da 0 a 0,5, arancione da 0,5 a 0,8, rosso da 0,8 a 1,5, rosso scuro oltre 1,5.", "fa": "مقیاس افقی الکل خون: سبز تا ۰، زرد از ۰ تا ۰٫۵، نارنجی از ۰٫۵ تا ۰٫۸، قرمز از ۰٫۸ تا ۱٫۵، قرمز تیره بالای ۱٫۵.", "en": "Horizontal blood-alcohol scale: green at 0, yellow from 0 to 0.5, orange from 0.5 to 0.8, red from 0.8 to 1.5, dark red above 1.5." }
+    },
+    {
+      "id": "fig-posizione-laterale", "img": "img/patente/fig-posizione-laterale.svg", "category": "figura", "season": 22,
+      "name": { "it": "Posizione laterale di sicurezza", "fa": "وضعیت ریکاوری (پهلو)", "en": "Recovery position" },
+      "meaning": { "it": "Una persona incosciente che respira si mette sul fianco, con la testa leggermente all'indietro: così le vie aeree restano libere.", "fa": "شخص بیهوشی که نفس می‌کشد را به پهلو می‌خوابانید، سر کمی به عقب: این‌طور راه هوایی باز می‌ماند.", "en": "An unconscious person who is breathing is placed on their side, head tilted slightly back: this keeps the airway open." },
+      "applies": { "it": "Se non respira si chiama subito il 112 e si inizia la rianimazione se si è capaci.", "fa": "اگر نفس نمی‌کشد فوراً با ۱۱۲ تماس می‌گیرید و اگر بلدید احیا را شروع می‌کنید.", "en": "If they are not breathing call 112 at once and start resuscitation if you know how." },
+      "alt": { "it": "Persona distesa sul fianco con la gamba superiore piegata e la mano sotto la guancia.", "fa": "شخصی به پهلو خوابیده با پای بالایی خم و دست زیر گونه.", "en": "Person lying on their side with the upper leg bent and a hand under the cheek." }
+    },
+    {
+      "id": "fig-shock-gambe", "img": "img/patente/fig-shock-gambe.svg", "category": "figura", "season": 22,
+      "name": { "it": "Persona in stato di shock", "fa": "شخص در حالت شوک", "en": "Person in shock" },
+      "meaning": { "it": "Chi è in shock è pallido, sudato e con il polso debole e veloce: lo si fa stendere con le gambe sollevate, se non ci sono fratture, e lo si copre.", "fa": "کسی که در شوک است رنگ‌پریده، عرق‌کرده و با نبض ضعیف و تند است: او را دراز می‌کشانید و پاها را بالا می‌برید، اگر شکستگی نباشد، و رویش را می‌پوشانید.", "en": "A person in shock is pale, sweaty and has a weak, fast pulse: lay them down with legs raised, if there are no fractures, and cover them." },
+      "applies": { "it": "Non si danno da bere bevande, tantomeno alcolici.", "fa": "نوشیدنی، به‌ویژه الکلی، داده نمی‌شود.", "en": "Give nothing to drink, least of all alcohol." },
+      "alt": { "it": "Persona distesa sulla schiena con le gambe appoggiate in alto su una borsa e una coperta addosso.", "fa": "شخصی به پشت خوابیده با پاهایی که روی یک کیف بالا گذاشته شده و پتویی رویش.", "en": "Person lying on their back with legs resting up on a bag and a blanket over them." }
+    },
+    {
+      "id": "fig-ustione-acqua", "img": "img/patente/fig-ustione-acqua.svg", "category": "figura", "season": 22,
+      "name": { "it": "Raffreddare un'ustione", "fa": "خنک کردن سوختگی", "en": "Cooling a burn" },
+      "meaning": { "it": "Un'ustione si raffredda con acqua fresca per diversi minuti e poi si copre con un telo pulito.", "fa": "سوختگی را چند دقیقه با آب خنک سرد می‌کنید و سپس با پارچه تمیز می‌پوشانید.", "en": "Cool a burn with cool water for several minutes, then cover it with a clean cloth." },
+      "applies": { "it": "Non si mettono pomate o olio e non si stacca il tessuto attaccato alla pelle.", "fa": "پماد یا روغن نمی‌زنید و پارچه چسبیده به پوست را جدا نمی‌کنید.", "en": "Do not apply creams or oil and do not pull off fabric stuck to the skin." },
+      "alt": { "it": "Un braccio sotto un getto d'acqua da un rubinetto; accanto una bottiglia d'olio barrata.", "fa": "بازویی زیر جریان آب شیر؛ کنارش یک بطری روغن خط خورده.", "en": "An arm under a stream of water from a tap; next to it a crossed-out bottle of oil." }
     }
   ]
 }

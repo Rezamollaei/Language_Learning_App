@@ -372,6 +372,14 @@
     { "id": "constatazione-amichevole", "it": "constatazione amichevole", "fa": "فرم توافقی تصادف", "en": "joint accident report", "lesson": "s21-l02" },
     { "id": "uscita-emergenza", "it": "uscita di emergenza", "fa": "خروج اضطراری", "en": "emergency exit", "lesson": "s21-l02" },
     { "id": "colpo-di-sonno", "it": "colpo di sonno", "fa": "خواب‌آلودگی ناگهانی پشت فرمان", "en": "dozing off at the wheel", "lesson": "s21-l03" },
-    { "id": "tombino", "it": "tombini", "alt": ["tombino"], "fa": "دریچه فاضلاب", "en": "manhole cover", "lesson": "s21-l04" }
+    { "id": "tombino", "it": "tombini", "alt": ["tombino"], "fa": "دریچه فاضلاب", "en": "manhole cover", "lesson": "s21-l04" },
+    { "id": "tasso-alcolemico", "it": "tasso alcolemico", "fa": "میزان الکل خون", "en": "blood alcohol level", "lesson": "s22-l01" },
+    { "id": "idoneita", "it": "idoneità alla guida", "fa": "صلاحیت رانندگی", "en": "fitness to drive", "lesson": "s22-l01" },
+    { "id": "alcolock", "it": "alcolock", "fa": "قفل الکلی خودرو", "en": "alcohol interlock", "lesson": "s22-l01" },
+    { "id": "primo-soccorso", "it": "primo soccorso", "fa": "کمک‌های اولیه", "en": "first aid", "lesson": "s22-l01" },
+    { "id": "shock", "it": "shock", "fa": "شوک", "en": "shock", "lesson": "s22-l02" },
+    { "id": "posizione-laterale", "it": "posizione laterale di sicurezza", "fa": "وضعیت ریکاوری (پهلو)", "en": "recovery position", "lesson": "s22-l02" },
+    { "id": "frattura", "it": "frattura", "alt": ["fratture"], "fa": "شکستگی", "en": "fracture", "lesson": "s22-l03" },
+    { "id": "ustione", "it": "ustione", "alt": ["ustioni"], "fa": "سوختگی", "en": "burn", "lesson": "s22-l03" }
   ]
 }

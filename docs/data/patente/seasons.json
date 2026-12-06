@@ -543,7 +543,11 @@
     "fa": "شرایط جسمی، الکل، مواد مخدر و کمک‌های اولیه",
     "en": "Physical fitness, alcohol, drugs and first aid"
    },
-   "lessons": [],
+   "lessons": [
+    "s22-l01",
+    "s22-l02",
+    "s22-l03"
+   ],
    "test": {
     "questions": 20,
     "seconds": 900,

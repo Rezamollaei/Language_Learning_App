@@ -1,0 +1,405 @@
+{
+ "topic": 22,
+ "questions": [
+  {
+   "id": "s22-001",
+   "topic": 22,
+   "season": 22,
+   "lesson": "s22-l01",
+   "answer": true,
+   "it": "Il tasso alcolemico massimo per i conducenti esperti è 0,5 g/l.",
+   "fa": "حداکثر الکل خون برای رانندگان باتجربه ۰٫۵ گرم در لیتر است.",
+   "en": "The maximum blood alcohol level for experienced drivers is 0.5 g/l.",
+   "why": {
+    "it": "Limite generale.",
+    "fa": "حد عمومی.",
+    "en": "The general limit."
+   },
+   "fig": "fig-tasso-alcol",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s22-002",
+   "topic": 22,
+   "season": 22,
+   "lesson": "s22-l01",
+   "answer": true,
+   "it": "Per i neopatentati il tasso alcolemico deve essere zero.",
+   "fa": "برای تازه‌کارها الکل خون باید صفر باشد.",
+   "en": "For new drivers the blood alcohol level must be zero.",
+   "why": {
+    "it": "Nei primi tre anni.",
+    "fa": "در سه سال اول.",
+    "en": "In the first three years."
+   },
+   "fig": "fig-tasso-alcol",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s22-003",
+   "topic": 22,
+   "season": 22,
+   "lesson": "s22-l01",
+   "answer": false,
+   "it": "Un caffè forte fa scendere rapidamente il tasso alcolemico.",
+   "fa": "یک قهوه غلیظ الکل خون را سریع پایین می‌آورد.",
+   "en": "A strong coffee quickly lowers the blood alcohol level.",
+   "why": {
+    "it": "Solo il tempo lo abbassa.",
+    "fa": "فقط زمان آن را کم می‌کند.",
+    "en": "Only time lowers it."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s22-004",
+   "topic": 22,
+   "season": 22,
+   "lesson": "s22-l01",
+   "answer": true,
+   "it": "L'alcol dà una falsa sensazione di sicurezza.",
+   "fa": "الکل احساس امنیت کاذب می‌دهد.",
+   "en": "Alcohol gives a false sense of security.",
+   "why": {
+    "it": "E rallenta i riflessi.",
+    "fa": "و واکنش را کند می‌کند.",
+    "en": "And slows reflexes."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s22-005",
+   "topic": 22,
+   "season": 22,
+   "lesson": "s22-l01",
+   "answer": false,
+   "it": "Oltre 1,5 g/l la sanzione è solo una piccola multa.",
+   "fa": "بالای ۱٫۵ گرم در لیتر مجازات فقط جریمه کوچک است.",
+   "en": "Above 1.5 g/l the penalty is only a small fine.",
+   "why": {
+    "it": "È un reato con sanzioni gravi.",
+    "fa": "جرم با مجازات سنگین است.",
+    "en": "It is a crime with severe penalties."
+   },
+   "fig": "fig-tasso-alcol",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s22-006",
+   "topic": 22,
+   "season": 22,
+   "lesson": "s22-l01",
+   "answer": true,
+   "it": "L'alcolock impedisce di avviare il motore se il conducente ha bevuto.",
+   "fa": "قفل الکلی اگر راننده نوشیده باشد مانع روشن شدن موتور می‌شود.",
+   "en": "The alcohol interlock prevents the engine starting if the driver has been drinking.",
+   "why": {
+    "it": "Previsto dalla riforma 2024.",
+    "fa": "طبق اصلاحیه ۲۰۲۴.",
+    "en": "Introduced by the 2024 reform."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s22-007",
+   "topic": 22,
+   "season": 22,
+   "lesson": "s22-l01",
+   "answer": true,
+   "it": "Nel primo soccorso prima si protegge il luogo dell'incidente.",
+   "fa": "در کمک‌های اولیه اول محل تصادف ایمن می‌شود.",
+   "en": "In first aid you first protect the accident scene.",
+   "why": {
+    "it": "Poi si avverte e si soccorre.",
+    "fa": "سپس خبر می‌دهید و کمک می‌کنید.",
+    "en": "Then alert and help."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s22-008",
+   "topic": 22,
+   "season": 22,
+   "lesson": "s22-l01",
+   "answer": false,
+   "it": "A un ferito si dà da bere un liquore per rianimarlo.",
+   "fa": "به زخمی برای به‌هوش آوردن مشروب داده می‌شود.",
+   "en": "You give an injured person spirits to revive them.",
+   "why": {
+    "it": "Non si danno bevande.",
+    "fa": "نوشیدنی داده نمی‌شود.",
+    "en": "Give no drinks."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s22-009",
+   "topic": 22,
+   "season": 22,
+   "lesson": "s22-l01",
+   "answer": false,
+   "it": "A un motociclista ferito si toglie subito il casco.",
+   "fa": "کلاه موتورسوار زخمی را فوراً برمی‌دارید.",
+   "en": "You remove an injured motorcyclist's helmet at once.",
+   "why": {
+    "it": "Si può aggravare una lesione.",
+    "fa": "ممکن است آسیب را بدتر کند.",
+    "en": "It may worsen an injury."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s22-010",
+   "topic": 22,
+   "season": 22,
+   "lesson": "s22-l01",
+   "answer": true,
+   "it": "Una ferita sanguinante si comprime con un telo pulito.",
+   "fa": "زخم خونریزی‌دهنده را با پارچه تمیز فشار می‌دهید.",
+   "en": "A bleeding wound is pressed with a clean cloth.",
+   "why": {
+    "it": "Per fermare il sangue.",
+    "fa": "برای بند آمدن خون.",
+    "en": "To stop the bleeding."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s22-011",
+   "topic": 22,
+   "season": 22,
+   "lesson": "s22-l02",
+   "answer": false,
+   "it": "Se entra qualcosa nell'occhio conviene strofinarlo con forza.",
+   "fa": "اگر چیزی وارد چشم شود بهتر است محکم آن را بمالید.",
+   "en": "If something gets in your eye you should rub it hard.",
+   "why": {
+    "it": "Si lava con acqua.",
+    "fa": "با آب شسته می‌شود.",
+    "en": "Rinse with water."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s22-012",
+   "topic": 22,
+   "season": 22,
+   "lesson": "s22-l02",
+   "answer": true,
+   "it": "Un corpo conficcato nell'occhio non si toglie: si copre l'occhio e si va dal medico.",
+   "fa": "جسم فرورفته در چشم را بیرون نمی‌آورید: چشم را می‌پوشانید و نزد پزشک می‌روید.",
+   "en": "An object embedded in the eye is not removed: cover the eye and see a doctor.",
+   "why": {
+    "it": "Per non peggiorare.",
+    "fa": "تا بدتر نشود.",
+    "en": "To avoid making it worse."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s22-013",
+   "topic": 22,
+   "season": 22,
+   "lesson": "s22-l02",
+   "answer": true,
+   "it": "Pallore, sudore freddo e polso debole e veloce sono segni di shock.",
+   "fa": "رنگ‌پریدگی، عرق سرد و نبض ضعیف و تند نشانه شوک است.",
+   "en": "Paleness, cold sweat and a weak, fast pulse are signs of shock.",
+   "why": {
+    "it": "Si fa stendere la persona.",
+    "fa": "شخص را دراز می‌کشانید.",
+    "en": "Lay the person down."
+   },
+   "fig": "fig-shock-gambe",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s22-014",
+   "topic": 22,
+   "season": 22,
+   "lesson": "s22-l02",
+   "answer": true,
+   "it": "A una persona in shock senza fratture si sollevano le gambe.",
+   "fa": "پاهای شخص در شوک بدون شکستگی را بالا می‌برید.",
+   "en": "In a person in shock with no fractures you raise the legs.",
+   "why": {
+    "it": "E la si copre.",
+    "fa": "و رویش را می‌پوشانید.",
+    "en": "And cover them."
+   },
+   "fig": "fig-shock-gambe",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s22-015",
+   "topic": 22,
+   "season": 22,
+   "lesson": "s22-l02",
+   "answer": true,
+   "it": "Una persona incosciente che respira si mette nella posizione laterale di sicurezza.",
+   "fa": "شخص بیهوشی که نفس می‌کشد در وضعیت ریکاوری قرار می‌گیرد.",
+   "en": "An unconscious person who is breathing is put in the recovery position.",
+   "why": {
+    "it": "Le vie aeree restano libere.",
+    "fa": "راه هوایی باز می‌ماند.",
+    "en": "The airway stays open."
+   },
+   "fig": "fig-posizione-laterale",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s22-016",
+   "topic": 22,
+   "season": 22,
+   "lesson": "s22-l02",
+   "answer": false,
+   "it": "Una persona incosciente va fatta sedere e le si dà acqua.",
+   "fa": "شخص بیهوش را باید نشاند و به او آب داد.",
+   "en": "An unconscious person should be sat up and given water.",
+   "why": {
+    "it": "Rischia di soffocare.",
+    "fa": "ممکن است خفه شود.",
+    "en": "They could choke."
+   },
+   "fig": "fig-posizione-laterale",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s22-017",
+   "topic": 22,
+   "season": 22,
+   "lesson": "s22-l03",
+   "answer": true,
+   "it": "Chi ha un trauma al torace sta spesso meglio in posizione semiseduta.",
+   "fa": "کسی که آسیب قفسه سینه دارد اغلب در وضعیت نیمه‌نشسته بهتر است.",
+   "en": "Someone with a chest injury is often better half-sitting.",
+   "why": {
+    "it": "Respira meglio.",
+    "fa": "بهتر نفس می‌کشد.",
+    "en": "They breathe better."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s22-018",
+   "topic": 22,
+   "season": 22,
+   "lesson": "s22-l03",
+   "answer": false,
+   "it": "Un arto fratturato va raddrizzato subito.",
+   "fa": "اندام شکسته را باید فوراً صاف کرد.",
+   "en": "A broken limb must be straightened at once.",
+   "why": {
+    "it": "Si immobilizza così com'è.",
+    "fa": "همان‌طور بی‌حرکت می‌شود.",
+    "en": "Immobilise it as found."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s22-019",
+   "topic": 22,
+   "season": 22,
+   "lesson": "s22-l03",
+   "answer": true,
+   "it": "Un'ustione si raffredda con acqua fresca.",
+   "fa": "سوختگی با آب خنک سرد می‌شود.",
+   "en": "A burn is cooled with cool water.",
+   "why": {
+    "it": "Per alcuni minuti.",
+    "fa": "برای چند دقیقه.",
+    "en": "For several minutes."
+   },
+   "fig": "fig-ustione-acqua",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s22-020",
+   "topic": 22,
+   "season": 22,
+   "lesson": "s22-l03",
+   "answer": false,
+   "it": "Sulle ustioni si mette olio per calmare il dolore.",
+   "fa": "روی سوختگی روغن می‌زنند تا درد آرام شود.",
+   "en": "Oil is put on burns to soothe the pain.",
+   "why": {
+    "it": "Niente olio né pomate.",
+    "fa": "بدون روغن یا پماد.",
+    "en": "No oil or creams."
+   },
+   "fig": "fig-ustione-acqua",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s22-021",
+   "topic": 22,
+   "season": 22,
+   "lesson": "s22-l03",
+   "answer": false,
+   "it": "Si deve staccare il tessuto attaccato a un'ustione.",
+   "fa": "باید پارچه چسبیده به سوختگی را جدا کرد.",
+   "en": "Fabric stuck to a burn must be pulled off.",
+   "why": {
+    "it": "Si lascia dov'è.",
+    "fa": "همان‌جا می‌ماند.",
+    "en": "Leave it in place."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s22-022",
+   "topic": 22,
+   "season": 22,
+   "lesson": "s22-l03",
+   "answer": true,
+   "it": "Chi ha l'obbligo di lenti sulla patente deve guidare con occhiali o lenti a contatto.",
+   "fa": "کسی که الزام عینک در گواهینامه دارد باید با عینک یا لنز رانندگی کند.",
+   "en": "Anyone with a lens requirement on their licence must drive with glasses or contacts.",
+   "why": {
+    "it": "Sempre.",
+    "fa": "همیشه.",
+    "en": "Always."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s22-023",
+   "topic": 22,
+   "season": 22,
+   "lesson": "s22-l03",
+   "answer": true,
+   "it": "È utile tenere in auto un paio di occhiali di riserva.",
+   "fa": "خوب است یک عینک یدکی در خودرو داشته باشید.",
+   "en": "It is useful to keep a spare pair of glasses in the car.",
+   "why": {
+    "it": "Se si rompono quelli in uso.",
+    "fa": "اگر عینک اصلی بشکند.",
+    "en": "In case the ones in use break."
+   },
+   "source": "original",
+   "status": "active"
+  }
+ ]
+}

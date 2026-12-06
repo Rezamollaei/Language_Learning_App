@@ -1,0 +1,60 @@
+{
+  "season": 22,
+  "lessons": [
+    {
+      "id": "s22-l01",
+      "sections": ["22.1", "22.2", "22.3"],
+      "minutes": 11,
+      "title": { "it": "Idoneità alla guida, alcol, droghe e primo soccorso", "fa": "صلاحیت رانندگی، الکل، مواد و کمک‌های اولیه", "en": "Fitness to drive, alcohol, drugs and first aid" },
+      "blocks": [
+        { "type": "text", "it": "L'idoneità alla guida richiede buone condizioni fisiche e psichiche. Stanchezza, malattie, alcuni farmaci, alcol e droghe riducono attenzione e riflessi.", "fa": "صلاحیت رانندگی به وضعیت جسمی و روانی خوب نیاز دارد. خستگی، بیماری، برخی داروها، الکل و مواد مخدر توجه و واکنش را کم می‌کنند.", "en": "Fitness to drive requires good physical and mental condition. Tiredness, illness, some medicines, alcohol and drugs reduce attention and reflexes." },
+        { "type": "text", "it": "L'alcol rallenta i riflessi, restringe il campo visivo e dà una falsa sicurezza. Il tasso alcolemico massimo è 0,5 g/l; per neopatentati, giovani sotto i 21 anni e conducenti professionali è zero.", "fa": "الکل واکنش را کند، میدان دید را تنگ و اعتمادبه‌نفس کاذب ایجاد می‌کند. حداکثر الکل خون ۰٫۵ گرم در لیتر است؛ برای تازه‌کارها، جوانان زیر ۲۱ و رانندگان حرفه‌ای صفر.", "en": "Alcohol slows reflexes, narrows the field of vision and gives false confidence. The maximum blood alcohol level is 0.5 g/l; for new drivers, under-21s and professional drivers it is zero." },
+        { "type": "figure", "sign": "fig-tasso-alcol" },
+        { "type": "note", "kind": "updated", "it": "Con la riforma del 2024 chi è condannato per guida in stato di ebbrezza grave può dover guidare per alcuni anni solo veicoli con alcolock, che impedisce l'avvio se il conducente ha bevuto. Per le droghe basta averle assunte per perdere la patente, senza dover dimostrare l'alterazione.", "fa": "با اصلاحیه ۲۰۲۴ کسی که به خاطر رانندگی در مستی شدید محکوم شود ممکن است چند سال فقط با خودروی مجهز به قفل الکلی رانندگی کند که اگر راننده نوشیده باشد روشن نمی‌شود. برای مواد مخدر، صرف مصرف برای از دست دادن گواهینامه کافی است، بدون نیاز به اثبات اثر آن.", "en": "Since the 2024 reform, anyone convicted of serious drink-driving may for some years drive only vehicles fitted with an alcohol interlock, which prevents starting if the driver has been drinking. For drugs, having taken them is enough to lose the licence, without proving impairment." },
+        { "type": "text", "it": "Nel primo soccorso si segue l'ordine: proteggere il luogo, avvertire il 112, soccorrere. Non si spostano i feriti se non c'è pericolo immediato, non si danno bevande e non si toglie il casco a un motociclista.", "fa": "در کمک‌های اولیه به این ترتیب عمل می‌شود: ایمن کردن محل، خبر دادن به ۱۱۲، کمک کردن. زخمی‌ها را اگر خطر فوری نباشد جابه‌جا نمی‌کنید، نوشیدنی نمی‌دهید و کلاه موتورسوار را برنمی‌دارید.", "en": "In first aid follow the order: protect the scene, alert 112, help. Do not move the injured unless there is immediate danger, give no drinks and do not remove a motorcyclist's helmet." },
+        { "type": "text", "it": "Una ferita che sanguina si comprime con un telo pulito; se possibile si solleva l'arto. Il laccio si usa solo come ultima risorsa.", "fa": "زخمی که خونریزی دارد را با پارچه تمیز فشار می‌دهید؛ اگر ممکن است اندام را بالا می‌برید. بستن تورنیکه فقط آخرین راه است.", "en": "Press a bleeding wound with a clean cloth; if possible raise the limb. A tourniquet is used only as a last resort." }
+      ],
+      "keyPoints": [
+        { "it": "Alcol: 0,5 g/l, zero per neopatentati.", "fa": "الکل: ۰٫۵، صفر برای تازه‌کارها.", "en": "Alcohol: 0.5 g/l, zero for new drivers." },
+        { "it": "Proteggere, avvertire, soccorrere.", "fa": "ایمن کردن، خبر دادن، کمک.", "en": "Protect, alert, help." },
+        { "it": "Ferita: comprimere.", "fa": "زخم: فشار دادن.", "en": "Wound: apply pressure." }
+      ]
+    },
+    {
+      "id": "s22-l02",
+      "sections": ["22.4", "22.5", "22.6"],
+      "minutes": 10,
+      "title": { "it": "Occhio, shock e perdita di coscienza", "fa": "چشم، شوک و بیهوشی", "en": "Eye injuries, shock and unconsciousness" },
+      "blocks": [
+        { "type": "text", "it": "Se entra un corpo estraneo in un occhio non si strofina: si lava con acqua pulita. Se il corpo è conficcato si copre l'occhio e si va dal medico.", "fa": "اگر جسم خارجی وارد چشم شود نباید مالید: با آب تمیز شسته می‌شود. اگر فرو رفته باشد چشم را می‌پوشانید و به پزشک می‌روید.", "en": "If something gets into an eye do not rub it: rinse with clean water. If the object is embedded, cover the eye and see a doctor." },
+        { "type": "text", "it": "Lo shock si riconosce da pallore, sudore freddo e polso debole e veloce. Si fa stendere la persona con le gambe sollevate, se non ci sono fratture, e la si copre.", "fa": "شوک با رنگ‌پریدگی، عرق سرد و نبض ضعیف و تند شناخته می‌شود. شخص را دراز می‌کشانید و پاها را بالا می‌برید، اگر شکستگی نباشد، و رویش را می‌پوشانید.", "en": "Shock shows as paleness, cold sweat and a weak, fast pulse. Lay the person down with legs raised, if there are no fractures, and cover them." },
+        { "type": "figure", "sign": "fig-shock-gambe" },
+        { "type": "text", "it": "Se una persona è incosciente si controlla se respira. Se respira la si mette nella posizione laterale di sicurezza; se non respira si chiama il 112 e si inizia la rianimazione.", "fa": "اگر کسی بیهوش است بررسی می‌کنید نفس می‌کشد یا نه. اگر نفس می‌کشد در وضعیت ریکاوری قرارش می‌دهید؛ اگر نه با ۱۱۲ تماس می‌گیرید و احیا را شروع می‌کنید.", "en": "If someone is unconscious check whether they are breathing. If they are, put them in the recovery position; if not, call 112 and start resuscitation." },
+        { "type": "figure", "sign": "fig-posizione-laterale" }
+      ],
+      "keyPoints": [
+        { "it": "Occhio: non strofinare, lavare.", "fa": "چشم: نمالید، بشویید.", "en": "Eye: do not rub, rinse." },
+        { "it": "Shock: gambe sollevate, coprire.", "fa": "شوک: پاها بالا، پوشاندن.", "en": "Shock: legs up, cover." },
+        { "it": "Incosciente che respira: posizione laterale.", "fa": "بیهوش با تنفس: وضعیت ریکاوری.", "en": "Unconscious and breathing: recovery position." }
+      ]
+    },
+    {
+      "id": "s22-l03",
+      "sections": ["22.7", "22.8", "22.9", "22.10"],
+      "minutes": 10,
+      "title": { "it": "Torace, fratture, ustioni e occhiali", "fa": "قفسه سینه، شکستگی، سوختگی و عینک", "en": "Chest, fractures, burns and glasses" },
+      "blocks": [
+        { "type": "text", "it": "Con un trauma al torace la persona respira a fatica: la si lascia nella posizione più comoda, di solito semiseduta.", "fa": "با آسیب قفسه سینه شخص به‌سختی نفس می‌کشد: او را در راحت‌ترین وضعیت، معمولاً نیمه‌نشسته، می‌گذارید.", "en": "With a chest injury the person struggles to breathe: leave them in the most comfortable position, usually half-sitting." },
+        { "type": "text", "it": "In caso di frattura non si muove l'arto e non si cerca di raddrizzarlo: lo si immobilizza nella posizione in cui si trova.", "fa": "در شکستگی اندام را تکان نمی‌دهید و صاف نمی‌کنید: در همان وضعیت بی‌حرکتش می‌کنید.", "en": "With a fracture do not move the limb or try to straighten it: immobilise it in the position it is in." },
+        { "type": "text", "it": "Le ustioni si raffreddano con acqua fresca e si coprono con un telo pulito, senza pomate né olio.", "fa": "سوختگی‌ها را با آب خنک سرد می‌کنید و با پارچه تمیز می‌پوشانید، بدون پماد یا روغن.", "en": "Cool burns with cool water and cover them with a clean cloth, without creams or oil." },
+        { "type": "figure", "sign": "fig-ustione-acqua" },
+        { "type": "text", "it": "Chi ha sulla patente l'obbligo di lenti deve guidare con occhiali o lenti a contatto; è utile avere un paio di occhiali di riserva in auto.", "fa": "کسی که در گواهینامه‌اش الزام عینک دارد باید با عینک یا لنز رانندگی کند؛ خوب است یک عینک یدکی در خودرو داشته باشد.", "en": "Anyone whose licence requires corrective lenses must drive with glasses or contact lenses; it is useful to keep a spare pair of glasses in the car." }
+      ],
+      "keyPoints": [
+        { "it": "Frattura: immobilizzare così com'è.", "fa": "شکستگی: همان‌طور بی‌حرکت کنید.", "en": "Fracture: immobilise as found." },
+        { "it": "Ustione: acqua fresca, niente pomate.", "fa": "سوختگی: آب خنک، بدون پماد.", "en": "Burn: cool water, no creams." },
+        { "it": "Obbligo di lenti: sempre indossate.", "fa": "الزام عینک: همیشه بزنید.", "en": "Lenses required: always wear them." }
+      ]
+    }
+  ]
+}
