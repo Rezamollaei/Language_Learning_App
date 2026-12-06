@@ -565,7 +565,11 @@
     "fa": "مسئولیت قانونی و بیمه",
     "en": "Liability and insurance"
    },
-   "lessons": [],
+   "lessons": [
+    "s23-l01",
+    "s23-l02",
+    "s23-l03"
+   ],
    "test": {
     "questions": 20,
     "seconds": 900,

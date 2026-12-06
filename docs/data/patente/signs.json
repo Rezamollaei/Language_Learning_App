@@ -2737,6 +2737,27 @@
       "meaning": { "it": "Un'ustione si raffredda con acqua fresca per diversi minuti e poi si copre con un telo pulito.", "fa": "سوختگی را چند دقیقه با آب خنک سرد می‌کنید و سپس با پارچه تمیز می‌پوشانید.", "en": "Cool a burn with cool water for several minutes, then cover it with a clean cloth." },
       "applies": { "it": "Non si mettono pomate o olio e non si stacca il tessuto attaccato alla pelle.", "fa": "پماد یا روغن نمی‌زنید و پارچه چسبیده به پوست را جدا نمی‌کنید.", "en": "Do not apply creams or oil and do not pull off fabric stuck to the skin." },
       "alt": { "it": "Un braccio sotto un getto d'acqua da un rubinetto; accanto una bottiglia d'olio barrata.", "fa": "بازویی زیر جریان آب شیر؛ کنارش یک بطری روغن خط خورده.", "en": "An arm under a stream of water from a tap; next to it a crossed-out bottle of oil." }
+    },
+    {
+      "id": "fig-tre-responsabilita", "img": "img/patente/fig-tre-responsabilita.svg", "category": "figura", "season": 23,
+      "name": { "it": "Tre tipi di responsabilità", "fa": "سه نوع مسئولیت", "en": "Three kinds of liability" },
+      "meaning": { "it": "Civile: risarcire i danni. Penale: rispondere di un reato davanti al giudice. Amministrativa: pagare la sanzione per un'infrazione al Codice.", "fa": "مدنی: جبران خسارت. کیفری: پاسخ‌گویی به جرم نزد قاضی. اداری: پرداخت جریمه برای تخلف از قانون راهنمایی.", "en": "Civil: paying for damage. Criminal: answering for a crime before a judge. Administrative: paying the penalty for a Highway Code offence." },
+      "applies": { "it": "Uno stesso fatto può comportarle tutte e tre.", "fa": "یک رویداد ممکن است هر سه را در پی داشته باشد.", "en": "A single event can involve all three." },
+      "alt": { "it": "Tre riquadri colorati con le scritte civile, penale e amministrativa; sotto ciascuno un simbolo: euro, martelletto del giudice, multa.", "fa": "سه کادر رنگی با نوشته‌های مدنی، کیفری و اداری؛ زیر هر کدام نمادی: یورو، چکش قاضی، برگه جریمه.", "en": "Three coloured boxes labelled civil, criminal and administrative; under each a symbol: euro, judge's gavel, fine ticket." }
+    },
+    {
+      "id": "fig-risarcimento-diretto", "img": "img/patente/fig-risarcimento-diretto.svg", "category": "figura", "season": 23,
+      "name": { "it": "Risarcimento diretto", "fa": "جبران خسارت مستقیم", "en": "Direct compensation" },
+      "meaning": { "it": "Nello scontro tra due veicoli assicurati in Italia, con danni e lesioni lievi, il danneggiato chiede il risarcimento alla propria assicurazione.", "fa": "در برخورد دو وسیله بیمه‌شده در ایتالیا، با خسارت و آسیب جزئی، زیان‌دیده از بیمه خودش جبران خسارت می‌خواهد.", "en": "In a collision between two vehicles insured in Italy, with damage and minor injuries, the injured party claims from their own insurer." },
+      "applies": { "it": "Poi le compagnie regolano i conti tra loro.", "fa": "سپس شرکت‌ها با هم تسویه می‌کنند.", "en": "The companies then settle between themselves." },
+      "alt": { "it": "Due auto che si urtano; dall'auto blu, danneggiata, una freccia porta alla sua compagnia di assicurazione blu, non a quella rossa dell'altro veicolo.", "fa": "دو خودرو که به هم خورده‌اند؛ از خودروی آبی آسیب‌دیده فلشی به شرکت بیمه آبی خودش می‌رود، نه به شرکت قرمز وسیله دیگر.", "en": "Two cars that have collided; from the damaged blue car an arrow goes to its own blue insurance company, not to the other vehicle's red one." }
+    },
+    {
+      "id": "fig-rca-copertura", "img": "img/patente/fig-rca-copertura.svg", "category": "figura", "season": 23,
+      "name": { "it": "Che cosa copre l'RCA", "fa": "بیمه شخص ثالث چه چیزی را پوشش می‌دهد", "en": "What third-party insurance covers" },
+      "meaning": { "it": "L'assicurazione RCA paga i danni causati agli altri: persone, compresi i passeggeri, e cose. Non paga i danni al proprio veicolo né quelli subiti dal conducente responsabile.", "fa": "بیمه RCA خسارت واردشده به دیگران را می‌پردازد: افراد، از جمله مسافران، و اشیا. خسارت خودروی خودتان و آسیب راننده مقصر را نمی‌پردازد.", "en": "RCA insurance pays for damage caused to others: people, including passengers, and property. It does not pay for damage to your own vehicle or injuries to the driver at fault." },
+      "applies": { "it": "Per il proprio veicolo servono polizze facoltative come la kasko.", "fa": "برای خودروی خودتان بیمه‌های اختیاری مثل بدنه لازم است.", "en": "For your own vehicle you need optional policies such as comprehensive cover." },
+      "alt": { "it": "Due colonne: a sinistra, con spunta verde, un'altra auto, un pedone e un passeggero; a destra, con X rossa, la propria auto e il conducente responsabile.", "fa": "دو ستون: چپ با تیک سبز، خودروی دیگر، عابر و مسافر؛ راست با ضربدر قرمز، خودروی خودتان و راننده مقصر.", "en": "Two columns: left, with a green tick, another car, a pedestrian and a passenger; right, with a red X, your own car and the driver at fault." }
     }
   ]
 }

@@ -380,6 +380,13 @@
     { "id": "shock", "it": "shock", "fa": "شوک", "en": "shock", "lesson": "s22-l02" },
     { "id": "posizione-laterale", "it": "posizione laterale di sicurezza", "fa": "وضعیت ریکاوری (پهلو)", "en": "recovery position", "lesson": "s22-l02" },
     { "id": "frattura", "it": "frattura", "alt": ["fratture"], "fa": "شکستگی", "en": "fracture", "lesson": "s22-l03" },
-    { "id": "ustione", "it": "ustione", "alt": ["ustioni"], "fa": "سوختگی", "en": "burn", "lesson": "s22-l03" }
+    { "id": "ustione", "it": "ustione", "alt": ["ustioni"], "fa": "سوختگی", "en": "burn", "lesson": "s22-l03" },
+    { "id": "responsabilita-civile", "it": "responsabilità civile", "fa": "مسئولیت مدنی", "en": "civil liability", "lesson": "s23-l01" },
+    { "id": "responsabilita-penale", "it": "responsabilità penale", "fa": "مسئولیت کیفری", "en": "criminal liability", "lesson": "s23-l01" },
+    { "id": "risarcimento", "it": "risarcimento", "fa": "جبران خسارت", "en": "compensation", "lesson": "s23-l02" },
+    { "id": "rca", "it": "RCA", "fa": "بیمه شخص ثالث خودرو", "en": "motor third-party insurance", "lesson": "s23-l02" },
+    { "id": "bonus-malus", "it": "bonus-malus", "fa": "سیستم پاداش و جریمه بیمه", "en": "no-claims system", "lesson": "s23-l02" },
+    { "id": "fondo-garanzia", "it": "Fondo di garanzia", "fa": "صندوق ضمانت قربانیان جاده", "en": "guarantee fund for road victims", "lesson": "s23-l03" },
+    { "id": "kasko", "it": "kasko", "fa": "بیمه بدنه", "en": "comprehensive cover", "lesson": "s23-l03" }
   ]
 }
