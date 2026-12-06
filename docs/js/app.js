@@ -389,8 +389,17 @@ function showAuth(mode = "login") {
       } }, T("forgot")),
       h("div", { class: "auth-switch" },
         h("span", {}, T("newHere") + " ", h("button", { class: "link-btn", type: "button", onclick: () => showSignup() }, T("getStarted")))),
-      supportLine())));
+      supportLine(() => showSupportPage()))));
   email.focus();
+}
+
+// ---------- Support form outside the courses ----------
+// From "Need help?" on the log-in, sign-up and code pages, for people who can't get into the app.
+function showSupportPage() {
+  const back = app.firstElementChild; // the page we came from, shown again by ←
+  mount(h("div", { class: "auth support-page" },
+    h("header", { class: "welcome-top" }, btn("←", () => (back ? mount(back) : showWelcome()), "icon-btn back-btn", { "aria-label": T("back") }), logo()),
+    h("main", { class: "support-standalone" }, supportView({ name: data?.profile?.name || "", course: data?.track || "" }))));
 }
 
 // ---------- Confirm the email with a code ----------
@@ -460,7 +469,7 @@ function showVerify(email, { sendNow = false } = {}) {
       resend,
       h("p", { class: "muted small" }, T("ver_spam")),
       h("button", { class: "link-btn", type: "button", onclick: () => { clearInterval(timer); showSignup(); } }, T("ver_wrongEmail")),
-      supportLine())));
+      supportLine(() => showSupportPage()))));
   if (sendNow) send(); else wait(CODE_WAIT);
   code.focus();
 }
@@ -569,7 +578,7 @@ function showSignup() {
       h("div", { class: "auth-switch" },
         h("span", {}, T("alreadyAccount") + " ", h("button", { class: "link-btn", type: "button", onclick: () => showAuth("login") }, T("login")))),
       saving ? h("button", { class: "btn ghost", type: "button", onclick: () => enterApp() }, T("later")) : null,
-      supportLine())));
+      supportLine(() => showSupportPage()))));
   f.name.input.value ? f.email.input.focus() : f.name.input.focus();
 }
 
@@ -589,7 +598,7 @@ function showHome(newTab) {
   if (data.track !== "lang") { data.track = "lang"; save(); }
   setUiLang(native());
   refreshDay();
-  const main = tab === "learn" ? journeyView() : tab === "practice" ? practiceView() : tab === "support" ? supportView() : profileView();
+  const main = tab === "learn" ? journeyView() : tab === "practice" ? practiceView() : tab === "support" ? supportView({ name: data.profile.name, course: lang() }) : profileView();
   const navItem = (id, icon, key) => h("button", { class: "nav-item" + (tab === id ? " active" : ""), type: "button", onclick: () => showHome(id) }, h("span", { class: "nav-icon" }, icon), h("span", {}, T(key)));
   const nav = () => [navItem("learn", "🧭", "nav_learn"), navItem("practice", "🎯", "nav_practice"), navItem("profile", "👤", "nav_profile"), navItem("support", "💬", "nav_support")];
   mount(h("div", { class: "home" },

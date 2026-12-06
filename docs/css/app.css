@@ -748,10 +748,6 @@ span.bi { display: inline-grid; }
 /* Support page */
 .support-card { text-align: center; justify-items: center; gap: 12px; padding: 28px 20px; }
 .support-icon { font-size: 2.6rem; line-height: 1; }
-.support-email { font-size: 1.15rem; font-weight: 800; color: var(--primary); text-decoration: none; word-break: break-all; }
-.support-email:hover { text-decoration: underline; }
-.support-actions { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
-.support-actions .btn { text-decoration: none; }
 .support-tips { margin: 0; padding-inline-start: 22px; display: grid; gap: 6px; }
 .support-line { text-align: center; margin-top: 14px; }
 .support-line a { color: var(--primary); font-weight: 700; }
@@ -759,3 +755,23 @@ span.bi { display: inline-grid; }
 /* Email confirmation code */
 .verify-icon { font-size: 2.6rem; line-height: 1; text-align: center; }
 .code-input { text-align: center; font-size: 1.8rem; font-weight: 800; letter-spacing: 0.45em; padding-inline-start: 0.45em; font-variant-numeric: tabular-nums; }
+.support-form { width: 100%; text-align: start; }
+.support-form textarea, .support-form input {
+  font: inherit; font-size: 1rem; width: 100%; padding: 12px 14px; color: var(--text);
+  background: var(--surface); border: 2px solid var(--border); border-radius: 14px;
+}
+.support-form textarea { resize: vertical; min-height: 140px; line-height: 1.5; }
+.support-form textarea:focus, .support-form input:focus { outline: none; border-color: var(--amber); }
+.support-reply { margin: 0; text-align: center; }
+.attach-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; }
+.attach-btn { flex-shrink: 0; }
+.file-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.file-list:empty { display: none; }
+.file-list li { display: flex; align-items: center; gap: 10px; padding: 8px 10px; border: 2px solid var(--border); border-radius: 12px; background: var(--bg); }
+.file-name { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-weight: 700; }
+.file-remove { border: 0; background: transparent; color: var(--muted); cursor: pointer; font-size: 1rem; width: 30px; height: 30px; border-radius: 8px; }
+.file-remove:hover { color: var(--bad); background: var(--primary-soft); }
+.hp-field { position: absolute !important; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+.support-address { font-weight: 700; color: var(--text); user-select: all; }
+.support-link { font-weight: 700; }
+.support-standalone { width: 100%; max-width: 640px; margin: 0 auto; padding: 0 16px 60px; }

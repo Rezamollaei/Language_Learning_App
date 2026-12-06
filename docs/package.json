@@ -1,0 +1,9 @@
+{
+  "name": "lingora-site",
+  "private": true,
+  "type": "module",
+  "description": "The Lingora website (static files) plus one Vercel function, api/support.js. The website itself needs no packages; nodemailer is only for that function.",
+  "dependencies": {
+    "nodemailer": "^10.6.3"
+  }
+}

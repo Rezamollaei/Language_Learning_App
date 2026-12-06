@@ -21,6 +21,12 @@ let problemHandler = null;
 
 export const accountsEnabled = () => Boolean(SUPABASE_URL && SUPABASE_ANON_KEY);
 export const currentUser = () => user;
+// The login token, so our own server functions (api/support.js) can check who is writing.
+export async function accessToken() {
+  if (!supabase || !user) return null;
+  const { data } = await supabase.auth.getSession();
+  return data.session?.access_token ?? null;
+}
 // The app can show a message when saving to the account fails.
 export const onSaveProblem = (fn) => (problemHandler = fn);
 
