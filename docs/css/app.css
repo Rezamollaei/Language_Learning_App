@@ -744,3 +744,18 @@ span.bi { display: inline-grid; }
 .dialog-actions .btn { flex: 1 1 120px; }
 .btn.danger-solid { background: var(--bad); color: #fff; box-shadow: 0 4px 0 var(--bad-dark); }
 @keyframes dialog-fade { from { opacity: 0; } }
+
+/* Support page */
+.support-card { text-align: center; justify-items: center; gap: 12px; padding: 28px 20px; }
+.support-icon { font-size: 2.6rem; line-height: 1; }
+.support-email { font-size: 1.15rem; font-weight: 800; color: var(--primary); text-decoration: none; word-break: break-all; }
+.support-email:hover { text-decoration: underline; }
+.support-actions { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
+.support-actions .btn { text-decoration: none; }
+.support-tips { margin: 0; padding-inline-start: 22px; display: grid; gap: 6px; }
+.support-line { text-align: center; margin-top: 14px; }
+.support-line a { color: var(--primary); font-weight: 700; }
+
+/* Email confirmation code */
+.verify-icon { font-size: 2.6rem; line-height: 1; text-align: center; }
+.code-input { text-align: center; font-size: 1.8rem; font-weight: 800; letter-spacing: 0.45em; padding-inline-start: 0.45em; font-variant-numeric: tabular-nums; }

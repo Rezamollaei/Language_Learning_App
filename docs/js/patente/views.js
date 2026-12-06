@@ -11,6 +11,7 @@ import { generateExam, generateSeasonTest, practiceSet, scoreSheet, createCountd
 import { recordAnswer, reviewItem, mistakeIds, dueItems } from "./srs.js";
 import { loadSeasons, loadSigns, loadGlossary, loadLessons, loadBank, loadTranslations } from "./data.js";
 import { ask, notify } from "../dialog.js";
+import { supportView } from "../support.js";
 
 addStrings(PATENTE_STRINGS);
 
@@ -286,7 +287,7 @@ export async function showPatente(newTab) {
     const nx = nextStep();
     if (openSeason === null) openSeason = nx?.season.id || seasons[0].id;
     await Promise.all([lessonsOf(nx?.season), lessonsOf(seasons.find((s) => s.id === openSeason))]);
-    main = tab === "practice" ? practiceView() : tab === "profile" ? profileView() : pathView(nx);
+    main = tab === "practice" ? practiceView() : tab === "profile" ? profileView() : tab === "support" ? supportView() : pathView(nx);
   } catch (err) {
     console.error(err);
     return mount(h("div", { class: "loading" }, ctx.logo(), h("p", { class: "muted" }, T("pt_loadError")),
@@ -295,12 +296,12 @@ export async function showPatente(newTab) {
   }
   const navItem = (id, icon, key) => h("button", { class: "nav-item" + (tab === id ? " active" : ""), type: "button", "aria-current": tab === id ? "page" : null, onclick: () => showPatente(id) },
     h("span", { class: "nav-icon", "aria-hidden": "true" }, icon), h("span", {}, T(key)));
-  const nav = () => [navItem("path", "🛣️", "pt_nav_path"), navItem("practice", "🎯", "pt_practice"), navItem("profile", "👤", "nav_profile")];
+  const nav = () => [navItem("path", "🛣️", "pt_nav_path"), navItem("practice", "🎯", "pt_practice"), navItem("profile", "👤", "nav_profile"), navItem("support", "💬", "nav_support")];
   mount(h("div", { class: "home pt-home" },
     h("aside", { class: "sidenav" }, ctx.logo(), h("nav", {}, nav())),
     h("div", { class: "home-main" }, topStats(), main),
     h("aside", { class: "home-side" }, sideCards()),
-    // Phone tab bar, from the left: profile, practice, main tab (same in both courses and in every language).
+    // Phone tab bar, from the left: support, profile, practice, main tab (same in both courses and in every language).
     h("nav", { class: "bottomnav" }, nav().reverse())));
 }
 

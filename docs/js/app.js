@@ -8,6 +8,7 @@ import { T, setUiLang, langName, praise, addStrings } from "./i18n.js";
 import * as store from "./store.js";
 import { initPatente, showPatente, startPatenteOnboarding } from "./patente/views.js";
 import { ask, notify, dialogOpen, closeDialog } from "./dialog.js";
+import { supportView, supportLine } from "./support.js";
 import { onboardingStage, langReady as courseReady, patenteReady as hasPatente, emailProblem, passwordProblem, confirmProblem, nameProblem, SETUP_STEPS, MIN_PASSWORD } from "./onboarding.js";
 import { ONBOARDING_STRINGS } from "./onboarding-strings.js";
 
@@ -370,6 +371,8 @@ function showAuth(mode = "login") {
     } catch (err) {
       setMsg(friendlyAuthError(err), "bad");
       submit.disabled = false;
+      // Account not confirmed yet: send a fresh code (the first one may be lost or expired) and ask for it.
+      if (/email not confirmed/i.test(err?.message || "")) return showVerify(email.value.trim(), { sendNow: true });
     }
   } }, email, pass.passBox, msg, submit);
 
@@ -385,8 +388,81 @@ function showAuth(mode = "login") {
         catch (err) { setMsg(friendlyAuthError(err), "bad"); }
       } }, T("forgot")),
       h("div", { class: "auth-switch" },
-        h("span", {}, T("newHere") + " ", h("button", { class: "link-btn", type: "button", onclick: () => showSignup() }, T("getStarted")))))));
+        h("span", {}, T("newHere") + " ", h("button", { class: "link-btn", type: "button", onclick: () => showSignup() }, T("getStarted")))),
+      supportLine())));
   email.focus();
+}
+
+// ---------- Confirm the email with a code ----------
+// After signing up (or logging in to an account that was never confirmed) Supabase emails a code.
+// A code, not a link: it works the same in the website and in a future phone app, and on any device.
+const CODE_WAIT = 60; // seconds before another code can be sent (Supabase allows one a minute)
+function showVerify(email, { sendNow = false } = {}) {
+  const msg = h("p", { class: "form-msg", role: "status" });
+  const setMsg = (text, cls = "") => { msg.className = "form-msg " + cls; msg.textContent = text; };
+  const code = h("input", {
+    class: "code-input", type: "text", inputmode: "numeric", autocomplete: "one-time-code", pattern: "[0-9]*",
+    maxlength: "10", dir: "ltr", "aria-label": T("ver_code"), placeholder: "••••••",
+    oninput: () => { code.value = code.value.replace(/\D/g, ""); if (code.value.length === 6) form.requestSubmit(); }
+  });
+  const submit = h("button", { class: "btn primary big", type: "submit" }, T("ver_button"));
+  const resend = h("button", { class: "link-btn", type: "button" }, T("ver_resend"));
+  let timer = null;
+  const wait = (s) => {
+    clearInterval(timer);
+    let left = s;
+    const tick = () => {
+      resend.disabled = left > 0;
+      resend.textContent = left > 0 ? T("ver_resendIn", { s: left }) : T("ver_resend");
+      if (left-- <= 0) clearInterval(timer);
+    };
+    tick();
+    timer = setInterval(tick, 1000);
+  };
+  const send = async () => {
+    resend.disabled = true;
+    try { await store.resendConfirmation(email); setMsg(T("ver_sent"), "good"); wait(CODE_WAIT); }
+    catch (err) {
+      const s = Number((err?.message || "").match(/after (\d+) seconds?/)?.[1]);
+      if (s) { setMsg(T("ver_wait", { s }), ""); wait(s); }
+      else { setMsg(friendlyAuthError(err), "bad"); resend.disabled = false; }
+    }
+  };
+  resend.addEventListener("click", send);
+  const form = h("form", { class: "auth-form", novalidate: true, onsubmit: async (e) => {
+    e.preventDefault();
+    const value = code.value.trim();
+    if (value.length < 6) { setMsg(T("ver_needCode"), "bad"); return code.focus(); }
+    submit.disabled = true;
+    setMsg(T("oneMoment"));
+    try {
+      await store.verifySignupCode(email, value);
+      try { data = (await store.loadData()) || data || store.emptyData(); }
+      catch (loadErr) { console.error(loadErr); setMsg(T("loadFailed"), "bad"); submit.disabled = false; return; }
+      clearInterval(timer);
+      if (data.profile?.native) setUiLang(data.profile.native);
+      enterApp(); // carries on at step 2 (what to study)
+    } catch (err) {
+      submit.disabled = false;
+      setMsg(/expired|invalid|token/i.test(err?.message || "") ? T("ver_bad") : friendlyAuthError(err), "bad");
+      code.select();
+    }
+  } }, h("label", { class: "field-block" }, h("span", { class: "field-hint" }, T("ver_code")), code), msg, submit);
+
+  const [before, after] = T("ver_sub").split("{email}");
+  mount(h("div", { class: "auth" },
+    h("header", { class: "welcome-top" }, btn("←", () => { clearInterval(timer); showAuth("login"); }, "icon-btn back-btn", { "aria-label": T("back") }), logo(), stepBadge(1)),
+    h("main", { class: "auth-card" },
+      h("div", { class: "verify-icon", "aria-hidden": "true" }, "✉️"),
+      h("h1", {}, T("ver_title")),
+      h("p", { class: "muted" }, before, h("strong", { dir: "ltr" }, email), after),
+      form,
+      resend,
+      h("p", { class: "muted small" }, T("ver_spam")),
+      h("button", { class: "link-btn", type: "button", onclick: () => { clearInterval(timer); showSignup(); } }, T("ver_wrongEmail")),
+      supportLine())));
+  if (sendNow) send(); else wait(CODE_WAIT);
+  code.focus();
 }
 
 // ---------- Set-up step 1: create the account ----------
@@ -467,11 +543,9 @@ function showSignup() {
       data.profile.name = name;
       const { needsConfirmation } = await store.signUp(f.email.input.value.trim(), f.pass.input.value, name);
       save();
-      // With "Confirm email" on in Supabase there is no session yet: the next log-in carries on at step 2.
+      // With "Confirm email" on in Supabase there is no session yet: the learner types the code from the email.
       if (needsConfirmation) {
-        setMsg(T("confirmEmail"), "good");
-        form.replaceChildren(msg, btn(T("login"), () => showAuth("login"), "btn primary big"));
-        return;
+        return showVerify(f.email.input.value.trim());
       }
       enterApp();
     } catch (err) {
@@ -494,7 +568,8 @@ function showSignup() {
       form,
       h("div", { class: "auth-switch" },
         h("span", {}, T("alreadyAccount") + " ", h("button", { class: "link-btn", type: "button", onclick: () => showAuth("login") }, T("login")))),
-      saving ? h("button", { class: "btn ghost", type: "button", onclick: () => enterApp() }, T("later")) : null)));
+      saving ? h("button", { class: "btn ghost", type: "button", onclick: () => enterApp() }, T("later")) : null,
+      supportLine())));
   f.name.input.value ? f.email.input.focus() : f.name.input.focus();
 }
 
@@ -514,14 +589,14 @@ function showHome(newTab) {
   if (data.track !== "lang") { data.track = "lang"; save(); }
   setUiLang(native());
   refreshDay();
-  const main = tab === "learn" ? journeyView() : tab === "practice" ? practiceView() : profileView();
+  const main = tab === "learn" ? journeyView() : tab === "practice" ? practiceView() : tab === "support" ? supportView() : profileView();
   const navItem = (id, icon, key) => h("button", { class: "nav-item" + (tab === id ? " active" : ""), type: "button", onclick: () => showHome(id) }, h("span", { class: "nav-icon" }, icon), h("span", {}, T(key)));
-  const nav = () => [navItem("learn", "🧭", "nav_learn"), navItem("practice", "🎯", "nav_practice"), navItem("profile", "👤", "nav_profile")];
+  const nav = () => [navItem("learn", "🧭", "nav_learn"), navItem("practice", "🎯", "nav_practice"), navItem("profile", "👤", "nav_profile"), navItem("support", "💬", "nav_support")];
   mount(h("div", { class: "home" },
     h("aside", { class: "sidenav" }, logo(), h("nav", {}, nav())),
     h("div", { class: "home-main" }, topStats(), main),
     h("aside", { class: "home-side" }, sideCards()),
-    // Phone tab bar, from the left: profile, practice, main tab (same in both courses and in every language).
+    // Phone tab bar, from the left: support, profile, practice, main tab (same in both courses and in every language).
     h("nav", { class: "bottomnav" }, nav().reverse())));
 }
 

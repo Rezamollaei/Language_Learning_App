@@ -179,7 +179,7 @@ async function saveNow(data) {
 }
 
 export async function signUp(email, password, name) {
-  const { data, error } = await supabase.auth.signUp({ email, password, options: { data: { name } } });
+  const { data, error } = await supabase.auth.signUp({ email, password, options: { data: { name }, emailRedirectTo: location.origin + location.pathname } });
   if (error) throw error;
   user = data.session?.user ?? null;
   // A brand-new account is empty, so it is safe to save to it straight away.
@@ -192,6 +192,22 @@ export async function signIn(email, password) {
   if (error) throw error;
   user = data.user;
   remoteReady = false; // loadData() must read the account first
+}
+
+// Email confirmation with a code: Supabase's "Confirm signup" email shows {{ .Token }} (a 6-digit code).
+// A new code for an account whose email isn't confirmed yet (the old one may be lost or expired).
+export async function resendConfirmation(email) {
+  const { error } = await supabase.auth.resend({ type: "signup", email, options: { emailRedirectTo: location.origin + location.pathname } });
+  if (error) throw error;
+}
+
+// Confirms the account with the code from the email and logs the learner in.
+// A just-confirmed account has never been used, so loadData() only has to merge this browser's progress into it.
+export async function verifySignupCode(email, code) {
+  const { data, error } = await supabase.auth.verifyOtp({ email, token: code, type: "signup" });
+  if (error) throw error;
+  user = data.session?.user ?? data.user ?? null;
+  remoteReady = false; // loadData() reads the account first
 }
 
 export async function resetPassword(email) {
