@@ -157,7 +157,9 @@ function showWelcome() {
         h("div", { class: "level-strip", "aria-hidden": "true" }, LEVEL_IDS.map((id) => h("span", {}, id))),
         h("div", { class: "stack" },
           btn(T("getStarted"), () => (store.accountsEnabled() ? showSignup() : showTrackChoice()), "btn primary big"),
-          store.accountsEnabled() ? btn(T("haveAccount"), () => showAuth("login"), "btn secondary big") : null)))));
+          store.accountsEnabled() ? btn(T("haveAccount"), () => showAuth("login"), "btn secondary big") : null))),
+    h("footer", { class: "site-foot" }, "Powered by ",
+      h("a", { href: "https://www.rezamollaei.dev/", target: "_blank", rel: "noopener" }, "Reza"))));
 }
 
 // ---------- Courses: language or Italian driving licence (Patente) ----------
