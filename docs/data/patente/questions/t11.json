@@ -1,0 +1,496 @@
+{
+ "topic": 11,
+ "questions": [
+  {
+   "id": "s11-001",
+   "topic": 11,
+   "season": 11,
+   "lesson": "s11-l01",
+   "answer": true,
+   "it": "Quando le barriere del passaggio a livello si stanno abbassando bisogna fermarsi.",
+   "fa": "وقتی موانع گذرگاه راه‌آهن پایین می‌آیند باید توقف کرد.",
+   "en": "When the level crossing barriers are coming down you must stop.",
+   "why": {
+    "it": "Prima della striscia di arresto.",
+    "fa": "قبل از خط ایست.",
+    "en": "Before the stop line."
+   },
+   "fig": "fig-pl-comportamento",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s11-002",
+   "topic": 11,
+   "season": 11,
+   "lesson": "s11-l01",
+   "answer": false,
+   "it": "Se le barriere si stanno abbassando lentamente si può passare accelerando.",
+   "fa": "اگر موانع آهسته پایین می‌آیند می‌توان با گاز دادن عبور کرد.",
+   "en": "If the barriers are coming down slowly you may speed up and get through.",
+   "why": {
+    "it": "Bisogna fermarsi.",
+    "fa": "باید توقف کرد.",
+    "en": "You must stop."
+   },
+   "fig": "fig-pl-comportamento",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s11-003",
+   "topic": 11,
+   "season": 11,
+   "lesson": "s11-l01",
+   "answer": true,
+   "it": "Non si deve attraversare il passaggio a livello se dall'altra parte non c'è spazio per uscire dai binari.",
+   "fa": "اگر آن طرف جایی برای خارج شدن از ریل نیست نباید از گذرگاه عبور کرد.",
+   "en": "Do not cross the level crossing if there is no room on the other side to get off the tracks.",
+   "why": {
+    "it": "Si rischia di restare fermi sui binari.",
+    "fa": "ممکن است روی ریل گیر کنید.",
+    "en": "You could be stuck on the tracks."
+   },
+   "fig": "fig-pl-comportamento",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s11-004",
+   "topic": 11,
+   "season": 11,
+   "lesson": "s11-l01",
+   "answer": false,
+   "it": "Vicino a un passaggio a livello è consentito sorpassare se la strada è libera.",
+   "fa": "نزدیک گذرگاه راه‌آهن اگر جاده خالی باشد سبقت مجاز است.",
+   "en": "Near a level crossing overtaking is allowed if the road is clear.",
+   "why": {
+    "it": "Il sorpasso è vietato in prossimità.",
+    "fa": "سبقت در نزدیکی آن ممنوع است.",
+    "en": "Overtaking is forbidden near it."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s11-005",
+   "topic": 11,
+   "season": 11,
+   "lesson": "s11-l01",
+   "answer": true,
+   "it": "Se il veicolo si blocca sui binari bisogna far scendere subito i passeggeri.",
+   "fa": "اگر خودرو روی ریل گیر کند باید فوراً سرنشینان را پیاده کرد.",
+   "en": "If the vehicle gets stuck on the tracks the passengers must get out at once.",
+   "why": {
+    "it": "Poi si cerca di spostarlo o di avvisare il treno.",
+    "fa": "سپس سعی می‌کنید آن را جابه‌جا کنید یا قطار را باخبر کنید.",
+    "en": "Then try to move it or warn the train."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s11-006",
+   "topic": 11,
+   "season": 11,
+   "lesson": "s11-l01",
+   "answer": true,
+   "it": "È vietato percorrere le discese con il cambio in folle.",
+   "fa": "پایین رفتن از سرازیری با دنده خلاص ممنوع است.",
+   "en": "Going downhill in neutral is forbidden.",
+   "why": {
+    "it": "Il motore non aiuta a frenare.",
+    "fa": "موتور به ترمز کمک نمی‌کند.",
+    "en": "The engine does not help braking."
+   },
+   "fig": "fig-discesa-folle",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s11-007",
+   "topic": 11,
+   "season": 11,
+   "lesson": "s11-l01",
+   "answer": false,
+   "it": "Scendere in folle fa risparmiare i freni.",
+   "fa": "پایین رفتن با دنده خلاص باعث صرفه‌جویی در ترمز می‌شود.",
+   "en": "Going downhill in neutral saves the brakes.",
+   "why": {
+    "it": "I freni si scaldano di più.",
+    "fa": "ترمزها بیشتر داغ می‌شوند.",
+    "en": "The brakes heat up more."
+   },
+   "fig": "fig-discesa-folle",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s11-008",
+   "topic": 11,
+   "season": 11,
+   "lesson": "s11-l01",
+   "answer": true,
+   "it": "Un pallone che rotola in strada può essere seguito da un bambino.",
+   "fa": "ممکن است کودکی دنبال توپی که در خیابان می‌غلتد بیاید.",
+   "en": "A ball rolling into the road may be followed by a child.",
+   "why": {
+    "it": "Bisogna rallentare subito.",
+    "fa": "باید فوراً سرعت را کم کرد.",
+    "en": "Slow down at once."
+   },
+   "fig": "fig-pallone",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s11-009",
+   "topic": 11,
+   "season": 11,
+   "lesson": "s11-l01",
+   "answer": false,
+   "it": "Se un pallone attraversa la strada basta suonare il clacson e proseguire.",
+   "fa": "اگر توپی از خیابان عبور کند کافی است بوق بزنید و ادامه دهید.",
+   "en": "If a ball crosses the road it is enough to sound the horn and carry on.",
+   "why": {
+    "it": "Bisogna rallentare ed essere pronti a fermarsi.",
+    "fa": "باید سرعت را کم کرد و آماده توقف بود.",
+    "en": "Slow down and be ready to stop."
+   },
+   "fig": "fig-pallone",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s11-010",
+   "topic": 11,
+   "season": 11,
+   "lesson": "s11-l01",
+   "answer": true,
+   "it": "Passando vicino alle auto parcheggiate bisogna tenere conto che una portiera può aprirsi.",
+   "fa": "هنگام عبور از کنار خودروهای پارک‌شده باید در نظر داشت که ممکن است دری باز شود.",
+   "en": "When passing parked cars remember that a door may open.",
+   "why": {
+    "it": "Si lascia spazio di lato.",
+    "fa": "فاصله جانبی بگذارید.",
+    "en": "Leave room at the side."
+   },
+   "fig": "fig-auto-parcheggiata",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s11-011",
+   "topic": 11,
+   "season": 11,
+   "lesson": "s11-l02",
+   "answer": true,
+   "it": "Bisogna potersi fermare entro lo spazio libero che si vede davanti.",
+   "fa": "باید بتوان در فضای خالی که جلو دیده می‌شود توقف کرد.",
+   "en": "You must be able to stop within the clear distance you can see ahead.",
+   "why": {
+    "it": "È la regola base della velocità.",
+    "fa": "قاعده اصلی سرعت است.",
+    "en": "It is the basic speed rule."
+   },
+   "fig": "fig-velocita-condizioni",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s11-012",
+   "topic": 11,
+   "season": 11,
+   "lesson": "s11-l02",
+   "answer": false,
+   "it": "Rispettando il limite di velocità si è sempre alla velocità giusta.",
+   "fa": "با رعایت حد سرعت همیشه با سرعت درست رانندگی می‌کنید.",
+   "en": "Keeping to the speed limit always means you are at the right speed.",
+   "why": {
+    "it": "Bisogna adattarsi alle condizioni.",
+    "fa": "باید با شرایط تطبیق داد.",
+    "en": "You must adapt to conditions."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s11-013",
+   "topic": 11,
+   "season": 11,
+   "lesson": "s11-l02",
+   "answer": true,
+   "it": "Con la nebbia bisogna ridurre la velocità.",
+   "fa": "در مه باید سرعت را کم کرد.",
+   "en": "In fog you must reduce speed.",
+   "why": {
+    "it": "La visibilità è ridotta.",
+    "fa": "دید کم است.",
+    "en": "Visibility is reduced."
+   },
+   "fig": "fig-velocita-condizioni",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s11-014",
+   "topic": 11,
+   "season": 11,
+   "lesson": "s11-l02",
+   "answer": true,
+   "it": "Vicino alle scuole bisogna moderare la velocità.",
+   "fa": "نزدیک مدرسه‌ها باید سرعت را کم کرد.",
+   "en": "Near schools you must keep your speed down.",
+   "why": {
+    "it": "I bambini possono attraversare all'improvviso.",
+    "fa": "کودکان ممکن است ناگهان عبور کنند.",
+    "en": "Children may cross suddenly."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s11-015",
+   "topic": 11,
+   "season": 11,
+   "lesson": "s11-l02",
+   "answer": true,
+   "it": "La velocità va ridotta se un pedone esita ad attraversare.",
+   "fa": "اگر عابری در عبور مردد است باید سرعت را کم کرد.",
+   "en": "You must slow down if a pedestrian hesitates to cross.",
+   "why": {
+    "it": "Potrebbe attraversare all'improvviso.",
+    "fa": "ممکن است ناگهان عبور کند.",
+    "en": "They might suddenly cross."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s11-016",
+   "topic": 11,
+   "season": 11,
+   "lesson": "s11-l02",
+   "answer": false,
+   "it": "Su strada ghiacciata si può tenere la stessa velocità che su strada asciutta, se si rispetta il limite.",
+   "fa": "در جاده یخ‌زده اگر حد سرعت رعایت شود می‌توان با همان سرعت جاده خشک رفت.",
+   "en": "On an icy road you may keep the same speed as on a dry road, if you respect the limit.",
+   "why": {
+    "it": "L'aderenza è molto minore.",
+    "fa": "چسبندگی خیلی کمتر است.",
+    "en": "Grip is much lower."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s11-017",
+   "topic": 11,
+   "season": 11,
+   "lesson": "s11-l02",
+   "answer": true,
+   "it": "La velocità va regolata anche in base al carico del veicolo.",
+   "fa": "سرعت باید بر اساس بار خودرو هم تنظیم شود.",
+   "en": "Speed must also be adjusted to the vehicle's load.",
+   "why": {
+    "it": "Il veicolo carico frena in più spazio.",
+    "fa": "خودروی پربار در فاصله بیشتری ترمز می‌کند.",
+    "en": "A loaded vehicle needs more room to stop."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s11-018",
+   "topic": 11,
+   "season": 11,
+   "lesson": "s11-l02",
+   "answer": false,
+   "it": "Andare molto piano è sempre corretto, anche se si intralcia il traffico senza motivo.",
+   "fa": "آهسته رفتن همیشه درست است، حتی اگر بی‌دلیل مانع ترافیک شود.",
+   "en": "Driving very slowly is always correct, even if it obstructs traffic for no reason.",
+   "why": {
+    "it": "Non si deve intralciare senza motivo.",
+    "fa": "نباید بی‌دلیل مانع ایجاد کرد.",
+    "en": "You must not obstruct without reason."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s11-019",
+   "topic": 11,
+   "season": 11,
+   "lesson": "s11-l02",
+   "answer": false,
+   "it": "Le frenate brusche vanno fatte spesso per controllare i freni.",
+   "fa": "ترمزهای ناگهانی را باید زیاد انجام داد تا ترمزها بررسی شوند.",
+   "en": "Sudden braking should be done often to test the brakes.",
+   "why": {
+    "it": "Si evitano, salvo pericolo.",
+    "fa": "جز در خطر از آن‌ها پرهیز می‌شود.",
+    "en": "They are avoided, except in danger."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s11-020",
+   "topic": 11,
+   "season": 11,
+   "lesson": "s11-l03",
+   "answer": true,
+   "it": "Il limite generale in autostrada per le auto è 130 km/h.",
+   "fa": "حد عمومی آزادراه برای خودروها ۱۳۰ کیلومتر است.",
+   "en": "The general motorway limit for cars is 130 km/h.",
+   "why": {
+    "it": "Con pioggia o neve 110.",
+    "fa": "با باران یا برف ۱۱۰.",
+    "en": "In rain or snow 110."
+   },
+   "fig": "ind-limiti-generali",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s11-021",
+   "topic": 11,
+   "season": 11,
+   "lesson": "s11-l03",
+   "answer": true,
+   "it": "Con la nebbia e visibilità inferiore a 100 metri il limite massimo è 50 km/h.",
+   "fa": "با مه و دید کمتر از ۱۰۰ متر حداکثر سرعت ۵۰ کیلومتر است.",
+   "en": "In fog with visibility under 100 metres the maximum limit is 50 km/h.",
+   "why": {
+    "it": "Anche in autostrada.",
+    "fa": "حتی در آزادراه.",
+    "en": "Even on motorways."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s11-022",
+   "topic": 11,
+   "season": 11,
+   "lesson": "s11-l03",
+   "answer": false,
+   "it": "Con la pioggia il limite sulle extraurbane principali resta 110 km/h.",
+   "fa": "با باران حد برون‌شهری اصلی ۱۱۰ کیلومتر باقی می‌ماند.",
+   "en": "In rain the limit on main rural roads stays 110 km/h.",
+   "why": {
+    "it": "Scende a 90 km/h.",
+    "fa": "به ۹۰ کیلومتر کاهش می‌یابد.",
+    "en": "It drops to 90 km/h."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s11-023",
+   "topic": 11,
+   "season": 11,
+   "lesson": "s11-l03",
+   "answer": true,
+   "it": "Nei primi tre anni dalla patente non si possono superare 100 km/h in autostrada.",
+   "fa": "در سه سال اول گواهینامه نمی‌توان در آزادراه از ۱۰۰ کیلومتر بیشتر رفت.",
+   "en": "In the first three years after getting the licence you may not exceed 100 km/h on motorways.",
+   "why": {
+    "it": "E 90 sulle extraurbane principali.",
+    "fa": "و ۹۰ در برون‌شهری اصلی.",
+    "en": "And 90 on main rural roads."
+   },
+   "fig": "fig-limiti-veicoli",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s11-024",
+   "topic": 11,
+   "season": 11,
+   "lesson": "s11-l03",
+   "answer": false,
+   "it": "I neopatentati possono viaggiare a 130 km/h in autostrada.",
+   "fa": "رانندگان تازه‌کار می‌توانند در آزادراه ۱۳۰ کیلومتر بروند.",
+   "en": "New drivers may drive at 130 km/h on motorways.",
+   "why": {
+    "it": "Il loro limite è 100.",
+    "fa": "حد آن‌ها ۱۰۰ است.",
+    "en": "Their limit is 100."
+   },
+   "fig": "fig-limiti-veicoli",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s11-025",
+   "topic": 11,
+   "season": 11,
+   "lesson": "s11-l03",
+   "answer": true,
+   "it": "Un'auto che traina un rimorchio non può superare 80 km/h in autostrada.",
+   "fa": "خودرویی که تریلر می‌کشد نمی‌تواند در آزادراه از ۸۰ کیلومتر بیشتر برود.",
+   "en": "A car towing a trailer may not exceed 80 km/h on motorways.",
+   "why": {
+    "it": "E 70 fuori dai centri abitati.",
+    "fa": "و ۷۰ خارج از مناطق مسکونی.",
+    "en": "And 70 outside built-up areas."
+   },
+   "fig": "fig-limiti-veicoli",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s11-026",
+   "topic": 11,
+   "season": 11,
+   "lesson": "s11-l03",
+   "answer": false,
+   "it": "I ciclomotori possono raggiungere 60 km/h.",
+   "fa": "موتور گازی می‌تواند به ۶۰ کیلومتر برسد.",
+   "en": "Mopeds may reach 60 km/h.",
+   "why": {
+    "it": "Il loro limite è 45 km/h.",
+    "fa": "حد آن‌ها ۴۵ کیلومتر است.",
+    "en": "Their limit is 45 km/h."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s11-027",
+   "topic": 11,
+   "season": 11,
+   "lesson": "s11-l03",
+   "answer": true,
+   "it": "I dischi sul retro dei veicoli indicano le velocità massime che possono tenere.",
+   "fa": "دیسک‌های پشت وسایل حداکثر سرعتی را که می‌توانند داشته باشند نشان می‌دهند.",
+   "en": "The discs on the back of vehicles show the maximum speeds they may travel at.",
+   "why": {
+    "it": "Così chi segue lo sa.",
+    "fa": "تا پشت‌سری‌ها بدانند.",
+    "en": "So those behind know."
+   },
+   "fig": "dischi-velocita",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s11-028",
+   "topic": 11,
+   "season": 11,
+   "lesson": "s11-l03",
+   "answer": true,
+   "it": "Superare il limite di oltre 40 km/h comporta anche la sospensione della patente.",
+   "fa": "بیش از ۴۰ کیلومتر بالاتر از حد رفتن تعلیق گواهینامه را هم به دنبال دارد.",
+   "en": "Exceeding the limit by more than 40 km/h also leads to licence suspension.",
+   "why": {
+    "it": "Oltre a multa e punti.",
+    "fa": "علاوه بر جریمه و کسر امتیاز.",
+    "en": "As well as a fine and points."
+   },
+   "source": "original",
+   "status": "active"
+  }
+ ]
+}

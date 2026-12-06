@@ -1,0 +1,1020 @@
+{
+ "topic": 17,
+ "questions": [
+  {
+   "id": "s17-001",
+   "topic": 17,
+   "season": 17,
+   "lesson": "s17-l01",
+   "answer": true,
+   "it": "In autostrada è vietata la circolazione delle biciclette.",
+   "fa": "دوچرخه در آزادراه ممنوع است.",
+   "en": "Bicycles are forbidden on the motorway.",
+   "why": {
+    "it": "Anche dei ciclomotori.",
+    "fa": "موتور گازی هم.",
+    "en": "Mopeds too."
+   },
+   "fig": "fig-autostrada-vietati",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s17-002",
+   "topic": 17,
+   "season": 17,
+   "lesson": "s17-l01",
+   "answer": false,
+   "it": "In autostrada possono circolare i motocicli di qualunque cilindrata.",
+   "fa": "در آزادراه موتورسیکلت با هر حجمی مجاز است.",
+   "en": "Motorcycles of any engine size may use the motorway.",
+   "why": {
+    "it": "Sotto 150 cc sono esclusi.",
+    "fa": "زیر ۱۵۰ سی‌سی مجاز نیست.",
+    "en": "Under 150 cc they are excluded."
+   },
+   "fig": "fig-autostrada-vietati",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s17-003",
+   "topic": 17,
+   "season": 17,
+   "lesson": "s17-l01",
+   "answer": true,
+   "it": "Per entrare in autostrada si usa la corsia di accelerazione dando la precedenza a chi è in carreggiata.",
+   "fa": "برای ورود به آزادراه از خط شتاب با حق تقدم دادن به سواره‌رو استفاده می‌شود.",
+   "en": "To join the motorway use the acceleration lane, giving way to traffic on the carriageway.",
+   "why": {
+    "it": "Ci si inserisce senza costringere a frenare.",
+    "fa": "بدون مجبور کردن دیگران به ترمز وارد می‌شوید.",
+    "en": "Merge without forcing others to brake."
+   },
+   "fig": "fig-autostrada-ingresso",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s17-004",
+   "topic": 17,
+   "season": 17,
+   "lesson": "s17-l01",
+   "answer": false,
+   "it": "Se si supera l'uscita dell'autostrada si può tornare indietro in retromarcia sulla corsia di emergenza.",
+   "fa": "اگر از خروجی آزادراه رد شوید می‌توان در خط اضطراری دنده عقب رفت.",
+   "en": "If you miss the motorway exit you may reverse back along the emergency lane.",
+   "why": {
+    "it": "Si prosegue fino all'uscita successiva.",
+    "fa": "تا خروجی بعدی ادامه می‌دهید.",
+    "en": "Carry on to the next exit."
+   },
+   "fig": "fig-uscita-mancata",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s17-005",
+   "topic": 17,
+   "season": 17,
+   "lesson": "s17-l01",
+   "answer": true,
+   "it": "In autostrada è vietato attraversare lo spartitraffico.",
+   "fa": "در آزادراه عبور از جداکننده وسط ممنوع است.",
+   "en": "On the motorway crossing the central reservation is forbidden.",
+   "why": {
+    "it": "Come l'inversione di marcia.",
+    "fa": "مثل دور زدن.",
+    "en": "Like U-turns."
+   },
+   "fig": "fig-uscita-mancata",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s17-006",
+   "topic": 17,
+   "season": 17,
+   "lesson": "s17-l01",
+   "answer": true,
+   "it": "I neopatentati nei primi tre anni non possono superare i 100 km/h in autostrada.",
+   "fa": "رانندگان تازه‌کار در سه سال اول نمی‌توانند در آزادراه از ۱۰۰ کیلومتر بیشتر بروند.",
+   "en": "New drivers in their first three years may not exceed 100 km/h on the motorway.",
+   "why": {
+    "it": "E 90 sulle extraurbane principali.",
+    "fa": "و ۹۰ در برون‌شهری اصلی.",
+    "en": "And 90 on main rural roads."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s17-007",
+   "topic": 17,
+   "season": 17,
+   "lesson": "s17-l01",
+   "answer": false,
+   "it": "In autostrada ci si può fermare sulla corsia di emergenza per riposare.",
+   "fa": "در آزادراه می‌توان برای استراحت در خط اضطراری ایستاد.",
+   "en": "On the motorway you may stop in the emergency lane to rest.",
+   "why": {
+    "it": "Solo per emergenza; per riposare si usano le aree di servizio.",
+    "fa": "فقط برای اضطرار؛ برای استراحت از مجتمع خدماتی استفاده کنید.",
+    "en": "Only for emergencies; use service areas to rest."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s17-008",
+   "topic": 17,
+   "season": 17,
+   "lesson": "s17-l02",
+   "answer": true,
+   "it": "Il pannello arancione indica che il veicolo trasporta merci pericolose.",
+   "fa": "تابلوی نارنجی نشان می‌دهد وسیله کالای خطرناک حمل می‌کند.",
+   "en": "The orange plate shows that the vehicle carries dangerous goods.",
+   "why": {
+    "it": "Davanti e dietro.",
+    "fa": "جلو و عقب.",
+    "en": "Front and rear."
+   },
+   "fig": "pan-merci-pericolose",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s17-009",
+   "topic": 17,
+   "season": 17,
+   "lesson": "s17-l02",
+   "answer": false,
+   "it": "Sul pannello arancione il numero in basso indica la velocità massima del veicolo.",
+   "fa": "روی تابلوی نارنجی عدد پایین حداکثر سرعت وسیله را نشان می‌دهد.",
+   "en": "On the orange plate the bottom number shows the vehicle's top speed.",
+   "why": {
+    "it": "È il numero ONU della sostanza.",
+    "fa": "شماره سازمان ملل ماده است.",
+    "en": "It is the substance's UN number."
+   },
+   "fig": "pan-merci-pericolose",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s17-010",
+   "topic": 17,
+   "season": 17,
+   "lesson": "s17-l02",
+   "answer": true,
+   "it": "I pannelli gialli con bordo rosso dietro un autocarro indicano un veicolo pesante oltre 3,5 t.",
+   "fa": "تابلوهای زرد با حاشیه قرمز پشت کامیون وسیله سنگین بیش از ۳٫۵ تن را نشان می‌دهند.",
+   "en": "Yellow plates with a red border at the rear of a lorry show a heavy vehicle over 3.5 t.",
+   "why": {
+    "it": "Lo rendono visibile di notte.",
+    "fa": "آن را در شب دیدنی می‌کنند.",
+    "en": "They make it visible at night."
+   },
+   "fig": "pan-autoveicoli-35t",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s17-011",
+   "topic": 17,
+   "season": 17,
+   "lesson": "s17-l02",
+   "answer": false,
+   "it": "Si possono trasportare più persone dei posti indicati se il viaggio è breve.",
+   "fa": "اگر سفر کوتاه باشد می‌توان بیش از تعداد جاها مسافر برد.",
+   "en": "You may carry more people than the seats shown if the trip is short.",
+   "why": {
+    "it": "Mai oltre i posti indicati.",
+    "fa": "هرگز بیش از جاهای نوشته‌شده.",
+    "en": "Never more than the seats shown."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s17-012",
+   "topic": 17,
+   "season": 17,
+   "lesson": "s17-l02",
+   "answer": true,
+   "it": "Più animali si trasportano in gabbie o nel vano posteriore separato da una rete.",
+   "fa": "چند حیوان در قفس یا صندوق عقب جداشده با توری حمل می‌شوند.",
+   "en": "Several animals are carried in cages or in the rear compartment separated by a net.",
+   "why": {
+    "it": "Per non disturbare la guida.",
+    "fa": "تا مزاحم رانندگی نشوند.",
+    "en": "So they do not disturb driving."
+   },
+   "fig": "fig-animali-trasporto",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s17-013",
+   "topic": 17,
+   "season": 17,
+   "lesson": "s17-l03",
+   "answer": true,
+   "it": "Il carico non deve nascondere le luci e la targa del veicolo.",
+   "fa": "بار نباید چراغ‌ها و پلاک وسیله را بپوشاند.",
+   "en": "The load must not hide the vehicle's lights and plate.",
+   "why": {
+    "it": "Devono restare visibili.",
+    "fa": "باید دیده شوند.",
+    "en": "They must stay visible."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s17-014",
+   "topic": 17,
+   "season": 17,
+   "lesson": "s17-l03",
+   "answer": false,
+   "it": "Il carico può sporgere davanti al veicolo se è segnalato con un pannello.",
+   "fa": "بار اگر با تابلو علامت‌گذاری شود می‌تواند از جلو بیرون بزند.",
+   "en": "The load may project at the front if marked with a panel.",
+   "why": {
+    "it": "Davanti non può sporgere.",
+    "fa": "از جلو نمی‌تواند بیرون بزند.",
+    "en": "It may not project at the front."
+   },
+   "fig": "fig-carico-sporgente",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s17-015",
+   "topic": 17,
+   "season": 17,
+   "lesson": "s17-l03",
+   "answer": true,
+   "it": "Dietro il carico può sporgere al massimo per 3/10 della lunghezza del veicolo.",
+   "fa": "بار از پشت حداکثر ۳/۱۰ طول وسیله می‌تواند بیرون باشد.",
+   "en": "At the rear the load may project at most 3/10 of the vehicle's length.",
+   "why": {
+    "it": "E va segnalato.",
+    "fa": "و باید علامت‌گذاری شود.",
+    "en": "And must be marked."
+   },
+   "fig": "fig-carico-sporgente",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s17-016",
+   "topic": 17,
+   "season": 17,
+   "lesson": "s17-l03",
+   "answer": true,
+   "it": "Il pannello per carichi sporgenti ha strisce bianche e rosse ed è retroriflettente.",
+   "fa": "تابلوی بار بیرون‌زده راه‌راه سفید و قرمز و شب‌رنگ است.",
+   "en": "The projecting-load panel has red and white stripes and is retroreflective.",
+   "why": {
+    "it": "Si mette all'estremità del carico.",
+    "fa": "در انتهای بار نصب می‌شود.",
+    "en": "It goes at the end of the load."
+   },
+   "fig": "pan-carichi-sporgenti",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s17-017",
+   "topic": 17,
+   "season": 17,
+   "lesson": "s17-l03",
+   "answer": false,
+   "it": "Se il carico sporge per tutta la larghezza basta un solo pannello al centro.",
+   "fa": "اگر بار در تمام عرض بیرون باشد یک تابلو در وسط کافی است.",
+   "en": "If the load projects across the full width one panel in the middle is enough.",
+   "why": {
+    "it": "Servono due pannelli, uno per lato.",
+    "fa": "دو تابلو لازم است، یکی در هر طرف.",
+    "en": "Two panels are needed, one per side."
+   },
+   "fig": "pan-carichi-sporgenti",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s17-018",
+   "topic": 17,
+   "season": 17,
+   "lesson": "s17-l03",
+   "answer": false,
+   "it": "Un veicolo sovraccarico frena meglio perché è più stabile.",
+   "fa": "وسیله با بار اضافه بهتر ترمز می‌گیرد چون پایدارتر است.",
+   "en": "An overloaded vehicle brakes better because it is more stable.",
+   "why": {
+    "it": "Frena peggio.",
+    "fa": "بدتر ترمز می‌گیرد.",
+    "en": "It brakes worse."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s17-019",
+   "topic": 17,
+   "season": 17,
+   "lesson": "s17-l04",
+   "answer": true,
+   "it": "Con la patente B si può trainare un rimorchio fino a 750 kg.",
+   "fa": "با گواهینامه B می‌توان تریلر تا ۷۵۰ کیلوگرم را یدک کشید.",
+   "en": "With a B licence you may tow a trailer up to 750 kg.",
+   "why": {
+    "it": "Rimorchio leggero.",
+    "fa": "تریلر سبک.",
+    "en": "A light trailer."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s17-020",
+   "topic": 17,
+   "season": 17,
+   "lesson": "s17-l04",
+   "answer": true,
+   "it": "Con la patente B il complesso auto più rimorchio può arrivare a 3.500 kg.",
+   "fa": "با گواهینامه B مجموعه خودرو و تریلر می‌تواند تا ۳٬۵۰۰ کیلوگرم باشد.",
+   "en": "With a B licence the car-plus-trailer combination may reach 3,500 kg.",
+   "why": {
+    "it": "Anche se il rimorchio supera 750 kg.",
+    "fa": "حتی اگر تریلر بیش از ۷۵۰ کیلو باشد.",
+    "en": "Even if the trailer is over 750 kg."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s17-021",
+   "topic": 17,
+   "season": 17,
+   "lesson": "s17-l04",
+   "answer": false,
+   "it": "Si può superare la massa rimorchiabile se si guida piano.",
+   "fa": "اگر آهسته برانید می‌توان از حداکثر وزن قابل یدک بیشتر کشید.",
+   "en": "You may exceed the towing capacity if you drive slowly.",
+   "why": {
+    "it": "Mai.",
+    "fa": "هرگز.",
+    "en": "Never."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s17-022",
+   "topic": 17,
+   "season": 17,
+   "lesson": "s17-l04",
+   "answer": false,
+   "it": "Il rimorchio non ha bisogno di luci se l'auto le ha accese.",
+   "fa": "اگر چراغ‌های خودرو روشن باشد تریلر چراغ لازم ندارد.",
+   "en": "The trailer does not need lights if the car's are on.",
+   "why": {
+    "it": "Le luci del rimorchio devono funzionare.",
+    "fa": "چراغ‌های تریلر باید کار کنند.",
+    "en": "The trailer's lights must work."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s17-023",
+   "topic": 17,
+   "season": 17,
+   "lesson": "s17-l04",
+   "answer": true,
+   "it": "Prima di partire con il rimorchio si controllano aggancio e cavo di sicurezza.",
+   "fa": "پیش از حرکت با تریلر اتصال و کابل ایمنی بررسی می‌شود.",
+   "en": "Before setting off with a trailer check the coupling and safety cable.",
+   "why": {
+    "it": "E luci e gomme.",
+    "fa": "و چراغ‌ها و لاستیک‌ها.",
+    "en": "And lights and tyres."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s17-024",
+   "topic": 17,
+   "season": 17,
+   "lesson": "s17-l05",
+   "answer": true,
+   "it": "Nel rimorchio le cose pesanti vanno in basso e sopra l'asse.",
+   "fa": "در تریلر اجسام سنگین پایین و روی محور قرار می‌گیرند.",
+   "en": "In a trailer heavy items go low and over the axle.",
+   "why": {
+    "it": "Per la stabilità.",
+    "fa": "برای پایداری.",
+    "en": "For stability."
+   },
+   "fig": "fig-rimorchio-carico",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s17-025",
+   "topic": 17,
+   "season": 17,
+   "lesson": "s17-l05",
+   "answer": false,
+   "it": "Nel rimorchio conviene mettere le cose pesanti in alto e in fondo.",
+   "fa": "در تریلر بهتر است اجسام سنگین بالا و ته باشند.",
+   "en": "In a trailer it is best to put heavy items high up and at the back.",
+   "why": {
+    "it": "Rendono il rimorchio instabile.",
+    "fa": "تریلر را ناپایدار می‌کنند.",
+    "en": "They make the trailer unstable."
+   },
+   "fig": "fig-rimorchio-carico",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s17-026",
+   "topic": 17,
+   "season": 17,
+   "lesson": "s17-l05",
+   "answer": true,
+   "it": "In curva il rimorchio passa più all'interno dell'auto che lo traina.",
+   "fa": "در پیچ تریلر از داخل‌تر از خودروی کشنده عبور می‌کند.",
+   "en": "On a bend the trailer runs further inside than the towing car.",
+   "why": {
+    "it": "Si allarga la curva.",
+    "fa": "پیچ را باز بگیرید.",
+    "en": "Take the bend wider."
+   },
+   "fig": "fig-rimorchio-curva",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s17-027",
+   "topic": 17,
+   "season": 17,
+   "lesson": "s17-l05",
+   "answer": true,
+   "it": "Con il rimorchio lo spazio di frenatura aumenta.",
+   "fa": "با تریلر مسافت ترمز بیشتر می‌شود.",
+   "en": "With a trailer the braking distance increases.",
+   "why": {
+    "it": "La massa è maggiore.",
+    "fa": "وزن بیشتر است.",
+    "en": "The mass is greater."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s17-028",
+   "topic": 17,
+   "season": 17,
+   "lesson": "s17-l05",
+   "answer": false,
+   "it": "Con il rimorchio in autostrada il limite è 130 km/h.",
+   "fa": "با تریلر در آزادراه حد سرعت ۱۳۰ است.",
+   "en": "With a trailer the motorway limit is 130 km/h.",
+   "why": {
+    "it": "È 80 km/h.",
+    "fa": "۸۰ کیلومتر است.",
+    "en": "It is 80 km/h."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s17-029",
+   "topic": 17,
+   "season": 17,
+   "lesson": "s17-l06",
+   "answer": true,
+   "it": "Il vento laterale può far oscillare il rimorchio.",
+   "fa": "باد جانبی می‌تواند تریلر را به نوسان بیندازد.",
+   "en": "A crosswind can make the trailer sway.",
+   "why": {
+    "it": "Anche un camion che sorpassa.",
+    "fa": "کامیون سبقت‌گیرنده هم.",
+    "en": "So can an overtaking truck."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s17-030",
+   "topic": 17,
+   "season": 17,
+   "lesson": "s17-l06",
+   "answer": true,
+   "it": "Se il rimorchio oscilla si toglie gradualmente il piede dall'acceleratore.",
+   "fa": "اگر تریلر نوسان کند پا را آرام از گاز برمی‌دارید.",
+   "en": "If the trailer sways ease off the accelerator gradually.",
+   "why": {
+    "it": "E si tiene lo sterzo diritto.",
+    "fa": "و فرمان را صاف نگه می‌دارید.",
+    "en": "And hold the steering straight."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s17-031",
+   "topic": 17,
+   "season": 17,
+   "lesson": "s17-l06",
+   "answer": false,
+   "it": "Se il rimorchio oscilla conviene frenare con forza.",
+   "fa": "اگر تریلر نوسان کند بهتر است محکم ترمز بگیرید.",
+   "en": "If the trailer sways it is best to brake hard.",
+   "why": {
+    "it": "Una frenata brusca peggiora la situazione.",
+    "fa": "ترمز ناگهانی وضع را بدتر می‌کند.",
+    "en": "Sudden braking makes it worse."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s17-032",
+   "topic": 17,
+   "season": 17,
+   "lesson": "s17-l06",
+   "answer": false,
+   "it": "Per fermare le oscillazioni si sterza con forza nel senso opposto.",
+   "fa": "برای توقف نوسان محکم در جهت مخالف فرمان می‌دهید.",
+   "en": "To stop sway steer hard the opposite way.",
+   "why": {
+    "it": "Le aumenta.",
+    "fa": "آن را بیشتر می‌کند.",
+    "en": "It makes it worse."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s17-033",
+   "topic": 17,
+   "season": 17,
+   "lesson": "s17-l06",
+   "answer": true,
+   "it": "In retromarcia, per mandare il rimorchio a destra si gira il volante a sinistra.",
+   "fa": "در دنده عقب برای بردن تریلر به راست فرمان را به چپ می‌چرخانید.",
+   "en": "When reversing, to send the trailer right turn the wheel left.",
+   "why": {
+    "it": "Il rimorchio va al contrario.",
+    "fa": "تریلر برعکس می‌رود.",
+    "en": "The trailer goes the opposite way."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s17-034",
+   "topic": 17,
+   "season": 17,
+   "lesson": "s17-l07",
+   "answer": false,
+   "it": "Nel caravan possono viaggiare persone se hanno la cintura.",
+   "fa": "در کاروان افراد می‌توانند با کمربند سفر کنند.",
+   "en": "People may travel in the caravan if they wear belts.",
+   "why": {
+    "it": "È vietato durante la marcia.",
+    "fa": "در حین حرکت ممنوع است.",
+    "en": "It is forbidden while moving."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s17-035",
+   "topic": 17,
+   "season": 17,
+   "lesson": "s17-l07",
+   "answer": true,
+   "it": "Il veicolo in avaria si può trainare con una barra rigida o una fune ben visibile.",
+   "fa": "وسیله خراب را می‌توان با میله محکم یا طناب کاملاً دیدنی یدک کشید.",
+   "en": "A broken-down vehicle may be towed with a rigid bar or a clearly visible rope.",
+   "why": {
+    "it": "Traino occasionale.",
+    "fa": "یدک‌کشی موقت.",
+    "en": "Occasional towing."
+   },
+   "fig": "fig-traino-avaria",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s17-036",
+   "topic": 17,
+   "season": 17,
+   "lesson": "s17-l07",
+   "answer": true,
+   "it": "Nel veicolo trainato deve esserci un conducente.",
+   "fa": "در وسیله یدک‌شده باید راننده باشد.",
+   "en": "There must be a driver in the towed vehicle.",
+   "why": {
+    "it": "Che controlla sterzo e freni.",
+    "fa": "که فرمان و ترمز را کنترل کند.",
+    "en": "Who controls steering and brakes."
+   },
+   "fig": "fig-traino-avaria",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s17-037",
+   "topic": 17,
+   "season": 17,
+   "lesson": "s17-l07",
+   "answer": false,
+   "it": "Il veicolo trainato deve tenere spente le luci di emergenza.",
+   "fa": "وسیله یدک‌شده باید چراغ‌های اضطراری را خاموش نگه دارد.",
+   "en": "The towed vehicle must keep its hazard lights off.",
+   "why": {
+    "it": "Devono essere accese.",
+    "fa": "باید روشن باشند.",
+    "en": "They must be on."
+   },
+   "fig": "fig-traino-avaria",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s17-038",
+   "topic": 17,
+   "season": 17,
+   "lesson": "s17-l07",
+   "answer": true,
+   "it": "In autostrada il traino di emergenza con un'auto è consentito solo fino alla prima uscita.",
+   "fa": "در آزادراه یدک‌کشی اضطراری با خودرو فقط تا اولین خروجی مجاز است.",
+   "en": "On the motorway emergency towing with a car is allowed only to the first exit.",
+   "why": {
+    "it": "Poi si esce.",
+    "fa": "سپس خارج می‌شوید.",
+    "en": "Then you leave."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s17-039",
+   "topic": 17,
+   "season": 17,
+   "lesson": "s17-l08",
+   "answer": true,
+   "it": "Fuori dai centri abitati il triangolo va posto ad almeno 50 m dal veicolo.",
+   "fa": "بیرون از شهر مثلث دست‌کم ۵۰ متر از وسیله گذاشته می‌شود.",
+   "en": "Outside built-up areas the triangle goes at least 50 m from the vehicle.",
+   "why": {
+    "it": "Visibile da 100 m.",
+    "fa": "دیدنی از ۱۰۰ متر.",
+    "en": "Visible from 100 m."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s17-040",
+   "topic": 17,
+   "season": 17,
+   "lesson": "s17-l08",
+   "answer": false,
+   "it": "Il triangolo si mette davanti al veicolo fermo.",
+   "fa": "مثلث جلوی وسیله ایستاده گذاشته می‌شود.",
+   "en": "The triangle is placed in front of the stopped vehicle.",
+   "why": {
+    "it": "Si mette dietro, verso chi arriva.",
+    "fa": "پشت آن، به سمت کسانی که می‌آیند.",
+    "en": "It goes behind, towards approaching traffic."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s17-041",
+   "topic": 17,
+   "season": 17,
+   "lesson": "s17-l08",
+   "answer": true,
+   "it": "Sulla corsia di emergenza chi scende dal veicolo deve indossare il giubbotto ad alta visibilità.",
+   "fa": "در خط اضطراری کسی که پیاده می‌شود باید جلیقه شب‌رنگ بپوشد.",
+   "en": "In the emergency lane anyone getting out must wear the high-visibility vest.",
+   "why": {
+    "it": "A qualsiasi ora.",
+    "fa": "در هر ساعتی.",
+    "en": "At any time."
+   },
+   "fig": "fig-giubbotto-bretelle",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s17-042",
+   "topic": 17,
+   "season": 17,
+   "lesson": "s17-l08",
+   "answer": true,
+   "it": "Al posto del giubbotto si possono usare le bretelle retroriflettenti.",
+   "fa": "به‌جای جلیقه می‌توان بند شب‌رنگ استفاده کرد.",
+   "en": "Retroreflective braces may be used instead of the vest.",
+   "why": {
+    "it": "Hanno la stessa funzione.",
+    "fa": "کار مشابهی دارند.",
+    "en": "They do the same job."
+   },
+   "fig": "fig-giubbotto-bretelle",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s17-043",
+   "topic": 17,
+   "season": 17,
+   "lesson": "s17-l08",
+   "answer": false,
+   "it": "Il giubbotto ad alta visibilità si indossa solo in città.",
+   "fa": "جلیقه شب‌رنگ فقط در شهر پوشیده می‌شود.",
+   "en": "The high-visibility vest is worn only in towns.",
+   "why": {
+    "it": "Si indossa fuori dai centri abitati.",
+    "fa": "بیرون از شهر پوشیده می‌شود.",
+    "en": "It is worn outside built-up areas."
+   },
+   "fig": "fig-giubbotto-bretelle",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s17-044",
+   "topic": 17,
+   "season": 17,
+   "lesson": "s17-l09",
+   "answer": true,
+   "it": "Se dal veicolo cade il carico, il conducente deve rimuoverlo o segnalare il pericolo.",
+   "fa": "اگر بار از وسیله بیفتد، راننده باید آن را بردارد یا خطر را اعلام کند.",
+   "en": "If the load falls from the vehicle, the driver must remove it or warn of the danger.",
+   "why": {
+    "it": "Subito.",
+    "fa": "فوراً.",
+    "en": "At once."
+   },
+   "fig": "fig-carico-caduto",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s17-045",
+   "topic": 17,
+   "season": 17,
+   "lesson": "s17-l09",
+   "answer": false,
+   "it": "Se il veicolo perde olio sulla strada, il conducente può proseguire senza fare nulla.",
+   "fa": "اگر وسیله روی جاده روغن بریزد، راننده می‌تواند بی‌کاری ادامه دهد.",
+   "en": "If the vehicle leaks oil on the road, the driver may carry on without doing anything.",
+   "why": {
+    "it": "Deve segnalare il pericolo.",
+    "fa": "باید خطر را اعلام کند.",
+    "en": "He must warn of the danger."
+   },
+   "fig": "fig-carico-caduto",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s17-046",
+   "topic": 17,
+   "season": 17,
+   "lesson": "s17-l09",
+   "answer": true,
+   "it": "Una macchia d'olio sulla strada rende la carreggiata scivolosa.",
+   "fa": "لکه روغن روی جاده سواره‌رو را لغزنده می‌کند.",
+   "en": "An oil patch on the road makes the carriageway slippery.",
+   "why": {
+    "it": "Si rallenta.",
+    "fa": "سرعت را کم می‌کنید.",
+    "en": "Slow down."
+   },
+   "fig": "fig-carico-caduto",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s17-047",
+   "topic": 17,
+   "season": 17,
+   "lesson": "s17-l09",
+   "answer": true,
+   "it": "Per segnalare un carico caduto si possono usare il triangolo e le luci di emergenza.",
+   "fa": "برای علامت دادن بار افتاده می‌توان از مثلث و چراغ اضطراری استفاده کرد.",
+   "en": "To warn of a fallen load you may use the triangle and hazard lights.",
+   "why": {
+    "it": "Per avvisare chi arriva.",
+    "fa": "برای خبر دادن به کسانی که می‌آیند.",
+    "en": "To warn approaching traffic."
+   },
+   "fig": "fig-carico-caduto",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s17-048",
+   "topic": 17,
+   "season": 17,
+   "lesson": "s17-l09",
+   "answer": false,
+   "it": "Chi trova oggetti caduti sulla strada deve fermarsi in mezzo alla carreggiata per rimuoverli.",
+   "fa": "کسی که اشیای افتاده روی جاده می‌بیند باید وسط سواره‌رو بایستد تا آن‌ها را بردارد.",
+   "en": "Anyone who finds fallen objects on the road must stop in the middle of the carriageway to remove them.",
+   "why": {
+    "it": "Rallenta e, se serve, avvisa le autorità.",
+    "fa": "سرعت را کم می‌کند و در صورت نیاز خبر می‌دهد.",
+    "en": "Slow down and, if needed, alert the authorities."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s17-049",
+   "topic": 17,
+   "season": 17,
+   "lesson": "s17-l10",
+   "answer": true,
+   "it": "I ciclisti possono spostarsi di lato all'improvviso per evitare una buca.",
+   "fa": "دوچرخه‌سواران ممکن است ناگهان برای دوری از چاله به کنار بروند.",
+   "en": "Cyclists may swerve suddenly to avoid a pothole.",
+   "why": {
+    "it": "Si tiene più distanza.",
+    "fa": "فاصله بیشتری نگه می‌دارید.",
+    "en": "Keep more distance."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s17-050",
+   "topic": 17,
+   "season": 17,
+   "lesson": "s17-l10",
+   "answer": true,
+   "it": "Prima di svoltare a destra bisogna controllare che non arrivi un ciclista sulla destra.",
+   "fa": "پیش از گردش به راست باید مطمئن شد دوچرخه‌سواری از راست نمی‌آید.",
+   "en": "Before turning right check that no cyclist is coming up on the right.",
+   "why": {
+    "it": "Specchietto e sguardo.",
+    "fa": "آینه و نگاه.",
+    "en": "Mirror and a look."
+   },
+   "fig": "fig-ciclista-svolta-destra",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s17-051",
+   "topic": 17,
+   "season": 17,
+   "lesson": "s17-l10",
+   "answer": false,
+   "it": "Ciclomotori e motocicli si vedono meglio delle auto, quindi si può tenere meno distanza.",
+   "fa": "موتورها بهتر از خودروها دیده می‌شوند، پس می‌توان فاصله کمتری نگه داشت.",
+   "en": "Mopeds and motorcycles are easier to see than cars, so you can keep less distance.",
+   "why": {
+    "it": "Sono meno visibili.",
+    "fa": "کمتر دیده می‌شوند.",
+    "en": "They are less visible."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s17-052",
+   "topic": 17,
+   "season": 17,
+   "lesson": "s17-l10",
+   "answer": true,
+   "it": "Un motociclista può trovarsi nell'angolo cieco degli specchietti.",
+   "fa": "موتورسوار ممکن است در نقطه کور آینه‌ها باشد.",
+   "en": "A motorcyclist may be in the mirrors' blind spot.",
+   "why": {
+    "it": "Si gira la testa.",
+    "fa": "سر را می‌چرخانید.",
+    "en": "Turn your head."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s17-053",
+   "topic": 17,
+   "season": 17,
+   "lesson": "s17-l10",
+   "answer": false,
+   "it": "Il vento non influisce sulla traiettoria dei ciclisti.",
+   "fa": "باد بر مسیر دوچرخه‌سواران اثر ندارد.",
+   "en": "Wind does not affect cyclists' paths.",
+   "why": {
+    "it": "Il vento laterale li sposta.",
+    "fa": "باد جانبی آن‌ها را جابه‌جا می‌کند.",
+    "en": "Crosswind pushes them sideways."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s17-054",
+   "topic": 17,
+   "season": 17,
+   "lesson": "s17-l11",
+   "answer": true,
+   "it": "Con la nebbia si riduce la velocità e si aumenta la distanza di sicurezza.",
+   "fa": "در مه سرعت را کم و فاصله ایمنی را زیاد می‌کنید.",
+   "en": "In fog reduce speed and increase the safe distance.",
+   "why": {
+    "it": "Si vede meno.",
+    "fa": "کمتر دیده می‌شود.",
+    "en": "You see less."
+   },
+   "fig": "fig-nebbia-guida",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s17-055",
+   "topic": 17,
+   "season": 17,
+   "lesson": "s17-l11",
+   "answer": false,
+   "it": "Nella nebbia gli abbaglianti migliorano la visibilità.",
+   "fa": "در مه نور بالا دید را بهتر می‌کند.",
+   "en": "In fog main beams improve visibility.",
+   "why": {
+    "it": "La luce viene riflessa e abbaglia.",
+    "fa": "نور بازتاب می‌شود و چشم را می‌زند.",
+    "en": "The light reflects back and dazzles."
+   },
+   "fig": "fig-nebbia-guida",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s17-056",
+   "topic": 17,
+   "season": 17,
+   "lesson": "s17-l11",
+   "answer": true,
+   "it": "Con visibilità ridotta il sorpasso è pericoloso e va evitato.",
+   "fa": "با دید کم سبقت خطرناک است و باید از آن پرهیز کرد.",
+   "en": "With reduced visibility overtaking is dangerous and should be avoided.",
+   "why": {
+    "it": "Non si vede chi arriva.",
+    "fa": "دیده نمی‌شود چه کسی می‌آید.",
+    "en": "You cannot see who is coming."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s17-057",
+   "topic": 17,
+   "season": 17,
+   "lesson": "s17-l11",
+   "answer": true,
+   "it": "I vetri appannati riducono la visibilità e vanno puliti prima di partire.",
+   "fa": "شیشه‌های بخارگرفته دید را کم می‌کنند و باید پیش از حرکت پاک شوند.",
+   "en": "Misted windows reduce visibility and must be cleared before setting off.",
+   "why": {
+    "it": "Con il climatizzatore o il ventilatore.",
+    "fa": "با کولر یا فن.",
+    "en": "With the air conditioning or fan."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s17-058",
+   "topic": 17,
+   "season": 17,
+   "lesson": "s17-l11",
+   "answer": false,
+   "it": "Con il sole basso davanti la visibilità migliora.",
+   "fa": "با آفتاب پایین روبه‌رو دید بهتر می‌شود.",
+   "en": "With low sun ahead visibility improves.",
+   "why": {
+    "it": "Il sole abbaglia.",
+    "fa": "آفتاب چشم را می‌زند.",
+    "en": "The sun dazzles."
+   },
+   "source": "original",
+   "status": "active"
+  }
+ ]
+}

@@ -1,0 +1,93 @@
+{
+  "season": 9,
+  "lessons": [
+    {
+      "id": "s09-l01",
+      "sections": ["9.1", "9.2", "9.3", "9.4", "9.5", "9.6", "9.7", "9.8", "9.9", "9.10", "9.11", "9.12"],
+      "minutes": 11,
+      "title": { "it": "Pannelli integrativi: distanza, estesa, orari, categorie", "fa": "صفحه‌های تکمیلی: فاصله، طول، ساعت، دسته‌ها", "en": "Supplementary panels: distance, length, times, categories" },
+      "blocks": [
+        { "type": "text", "it": "I pannelli integrativi sono piccoli pannelli rettangolari posti sotto un segnale. Precisano o limitano il suo significato: dove inizia, per quanto vale, a chi si applica, in quali ore. Il segnale e il suo pannello vanno letti insieme.", "fa": "صفحه‌های تکمیلی صفحه‌های مستطیلی کوچکی هستند که زیر یک تابلو نصب می‌شوند. معنی آن را دقیق یا محدود می‌کنند: از کجا شروع می‌شود، تا کجا معتبر است، شامل چه کسی است، در چه ساعتی. تابلو و صفحه‌اش باید با هم خوانده شوند.", "en": "Supplementary panels are small rectangular panels placed under a sign. They clarify or limit its meaning: where it starts, how far it applies, who it applies to, at what times. The sign and its panel are read together." },
+        { "type": "figure", "sign": "pi-distanza" },
+        { "type": "text", "it": "Il pannello di distanza indica a quanti metri si trova ciò che il segnale annuncia. Il pannello di estesa, con la freccia verticale a due punte, indica per quanti metri o chilometri vale il segnale.", "fa": "صفحه فاصله نشان می‌دهد آنچه تابلو اعلام می‌کند چند متر جلوتر است. صفحه طول، با فلش عمودی دوسر، نشان می‌دهد تابلو تا چند متر یا کیلومتر معتبر است.", "en": "The distance panel shows how many metres ahead the thing announced by the sign is. The length panel, with the vertical double-headed arrow, shows for how many metres or kilometres the sign applies." },
+        { "type": "figure", "sign": "pi-estesa" },
+        { "type": "note", "kind": "trap", "it": "150 m senza freccia = distanza. 2 km con la freccia verticale a due punte = estesa.", "fa": "۱۵۰ متر بدون فلش = فاصله. ۲ کیلومتر با فلش عمودی دوسر = طول.", "en": "150 m with no arrow = distance. 2 km with the vertical double-headed arrow = length." },
+        { "type": "figure", "sign": "pi-tutti-giorni" },
+        { "type": "text", "it": "Le fasce orarie dicono in quali ore vale il segnale: senza simbolo vale tutti i giorni; con la croce vale nei giorni festivi; con i due martelli incrociati vale nei giorni lavorativi.", "fa": "بازه‌های ساعتی می‌گویند تابلو در چه ساعت‌هایی معتبر است: بدون نماد هر روز معتبر است؛ با صلیب در روزهای تعطیل؛ با دو چکش ضربدری در روزهای کاری.", "en": "Time bands say at what hours the sign applies: with no symbol every day; with the cross on Sundays and public holidays; with the two crossed hammers on working days." },
+        { "type": "figure", "sign": "pi-festivi" },
+        { "type": "figure", "sign": "pi-lavorativi" },
+        { "type": "figure", "sign": "pi-limitazione" },
+        { "type": "text", "it": "Il pannello di limitazione mostra una categoria di veicoli: il segnale vale solo per quella. Il pannello di eccezione, con la parola eccetto, fa il contrario: il segnale vale per tutti tranne quella categoria.", "fa": "صفحه محدودسازی یک دسته از وسایل را نشان می‌دهد: تابلو فقط برای همان معتبر است. صفحه استثنا، با کلمه eccetto، برعکس است: تابلو برای همه جز آن دسته معتبر است.", "en": "The limitation panel shows a category of vehicles: the sign applies only to it. The exception panel, with the word eccetto, does the opposite: the sign applies to everyone except that category." },
+        { "type": "figure", "sign": "pi-eccezione" },
+        { "type": "figure", "sign": "pi-inizio" },
+        { "type": "text", "it": "Con i segnali posti parallelamente alla strada, come il divieto di sosta, i pannelli con le frecce indicano l'inizio, la continuazione (freccia a due punte) e la fine del tratto in cui il segnale vale.", "fa": "با تابلوهایی که موازی خیابان نصب می‌شوند، مثل پارک ممنوع، صفحه‌های فلش‌دار شروع، ادامه (فلش دوسر) و پایان بخشی را که تابلو در آن معتبر است نشان می‌دهند.", "en": "With signs placed parallel to the road, such as no parking, the arrow panels show the start, the continuation (double-headed arrow) and the end of the stretch where the sign applies." },
+        { "type": "figure", "sign": "pi-continuazione" },
+        { "type": "figure", "sign": "pi-fine" },
+        { "type": "figure", "sign": "pi-corsia" },
+        { "type": "text", "it": "Il pannello di corsia indica che il segnale vale solo per la corsia sotto la freccia.", "fa": "صفحه خط نشان می‌دهد که تابلو فقط برای خط زیر فلش معتبر است.", "en": "The lane panel shows that the sign applies only to the lane under the arrow." }
+      ],
+      "keyPoints": [
+        { "it": "Il pannello integrativo completa il segnale sopra di esso.", "fa": "صفحه تکمیلی تابلوی بالای خود را کامل می‌کند.", "en": "The supplementary panel completes the sign above it." },
+        { "it": "Distanza = dove si trova; estesa = per quanto vale.", "fa": "فاصله = کجاست؛ طول = تا کجا معتبر است.", "en": "Distance = where it is; length = how far it applies." },
+        { "it": "Croce = festivi; martelli incrociati = lavorativi.", "fa": "صلیب = تعطیل؛ چکش‌های ضربدری = روز کاری.", "en": "Cross = holidays; crossed hammers = working days." },
+        { "it": "Limitazione = solo quella categoria; eccetto = tutti tranne quella.", "fa": "محدودسازی = فقط آن دسته؛ eccetto = همه جز آن دسته.", "en": "Limitation = only that category; eccetto = everyone except it." }
+      ]
+    },
+    {
+      "id": "s09-l02",
+      "sections": ["9.13", "9.14", "9.15", "9.16", "9.17", "9.18", "9.19"],
+      "minutes": 10,
+      "title": { "it": "Pannelli che spiegano un pericolo (1)", "fa": "صفحه‌هایی که خطر را توضیح می‌دهند (۱)", "en": "Panels that explain a danger (1)" },
+      "blocks": [
+        { "type": "text", "it": "Molti pannelli si mettono sotto il segnale di altri pericoli per dire di che pericolo si tratta.", "fa": "بسیاری از صفحه‌ها زیر تابلوی خطرهای دیگر نصب می‌شوند تا بگویند خطر چیست.", "en": "Many panels are placed under the other dangers sign to say what the danger is." },
+        { "type": "figure", "sign": "pi-rifacimento" },
+        { "type": "text", "it": "Segni orizzontali in rifacimento: le strisce possono mancare o essere incomplete. Bisogna guidare con prudenza anche senza i riferimenti delle strisce.", "fa": "خط‌کشی در حال بازسازی: خط‌ها ممکن است نباشند یا ناقص باشند. حتی بدون راهنمایی خط‌ها باید با احتیاط رانندگی کرد.", "en": "Road markings being renewed: lines may be missing or incomplete. Drive carefully even without the guidance of the lines." },
+        { "type": "figure", "sign": "pi-incidente" },
+        { "type": "text", "it": "Incidente: più avanti c'è stato un incidente. Si rallenta e ci si prepara a fermarsi.", "fa": "تصادف: جلوتر تصادفی رخ داده است. سرعت را کم کنید و آماده توقف باشید.", "en": "Accident: there has been an accident ahead. Slow down and be ready to stop." },
+        { "type": "figure", "sign": "pi-binari" },
+        { "type": "text", "it": "Attraversamento di binari: la strada è tagliata da binari, per esempio del tram. Le rotaie bagnate sono scivolose e possono far cadere moto e biciclette.", "fa": "عبور از روی ریل: جاده با ریل، مثلاً ریل تراموا، قطع شده است. ریل‌های خیس لغزنده‌اند و ممکن است موتور و دوچرخه را زمین بزنند.", "en": "Rails crossing: the road is crossed by rails, for example tram tracks. Wet rails are slippery and can bring down motorcycles and bicycles." },
+        { "type": "figure", "sign": "pi-sgombraneve" },
+        { "type": "figure", "sign": "pi-mezzi-lavoro" },
+        { "type": "text", "it": "Sgombraneve o mezzi di lavoro in azione: veicoli lenti operano sulla strada o ai suoi margini. Bisogna rallentare e sorpassare solo se è sicuro.", "fa": "برف‌روب یا ماشین‌آلات راهسازی در حال کار: وسایل کند روی جاده یا کنار آن کار می‌کنند. باید سرعت را کم کرد و فقط اگر امن است سبقت گرفت.", "en": "Snowploughs or works vehicles at work: slow vehicles are working on or beside the road. Slow down and overtake only if it is safe." },
+        { "type": "figure", "sign": "pi-allagamento" },
+        { "type": "text", "it": "Zona soggetta ad allagamento: la strada può riempirsi d'acqua. Non si attraversa l'acqua se non si vede quanto è profonda.", "fa": "منطقه در معرض آب‌گرفتگی: جاده ممکن است پر از آب شود. اگر عمق آب معلوم نیست، از آن عبور نمی‌کنید.", "en": "Area liable to flooding: the road may fill with water. Do not drive through water if you cannot see how deep it is." },
+        { "type": "figure", "sign": "pi-coda" },
+        { "type": "text", "it": "Coda: più avanti i veicoli sono fermi o lenti. Si rallenta per tempo e, in autostrada, si accendono le luci di emergenza per avvisare chi segue.", "fa": "صف: جلوتر وسایل ایستاده یا کندند. به موقع سرعت را کم کنید و در آزادراه برای هشدار به پشت‌سری چراغ‌های اضطراری را روشن کنید.", "en": "Queue: vehicles ahead are stopped or slow. Slow down in time and, on motorways, switch on the hazard lights to warn those behind." }
+      ],
+      "keyPoints": [
+        { "it": "I pannelli di pericolo spiegano il segnale di altri pericoli.", "fa": "صفحه‌های خطر تابلوی خطرهای دیگر را توضیح می‌دهند.", "en": "Danger panels explain the other dangers sign." },
+        { "it": "Strisce in rifacimento: possono mancare.", "fa": "خط‌ها در حال بازسازی: ممکن است نباشند.", "en": "Markings being renewed: they may be missing." },
+        { "it": "Binari bagnati: scivolosi per moto e biciclette.", "fa": "ریل خیس: برای موتور و دوچرخه لغزنده است.", "en": "Wet rails: slippery for motorcycles and bicycles." },
+        { "it": "Coda: rallentare per tempo, luci di emergenza in autostrada.", "fa": "صف: سرعت را به موقع کم کنید، در آزادراه چراغ اضطراری.", "en": "Queue: slow down in time, hazard lights on motorways." }
+      ]
+    },
+    {
+      "id": "s09-l03",
+      "sections": ["9.20", "9.21", "9.22", "9.23", "9.24", "9.25", "9.26"],
+      "minutes": 11,
+      "title": { "it": "Pannelli che spiegano un pericolo (2) e andamento della strada", "fa": "صفحه‌های توضیح خطر (۲) و مسیر جاده اصلی", "en": "Panels that explain a danger (2) and the main road's course" },
+      "blocks": [
+        { "type": "figure", "sign": "pi-ghiaccio" },
+        { "type": "figure", "sign": "pi-pioggia" },
+        { "type": "text", "it": "Sotto il segnale di strada sdrucciolevole, il fiocco di neve indica che la strada può essere scivolosa per il ghiaccio; la nuvola con la pioggia indica che diventa scivolosa quando piove. Si riduce la velocità e si evitano frenate e sterzate brusche.", "fa": "زیر تابلوی جاده لغزنده، دانه برف نشان می‌دهد جاده ممکن است به دلیل یخ لغزنده باشد؛ ابر با باران نشان می‌دهد هنگام باران لغزنده می‌شود. سرعت را کم کنید و از ترمز و فرمان ناگهانی پرهیز کنید.", "en": "Under the slippery road sign, the snowflake shows the road may be slippery with ice; the cloud with rain shows it becomes slippery when it rains. Reduce speed and avoid harsh braking and steering." },
+        { "type": "figure", "sign": "pi-autocarri-rallentamento" },
+        { "type": "text", "it": "Autocarri in rallentamento: più avanti, spesso in salita, gli autocarri procedono lentamente. Attenzione a chi rallenta e a chi sorpassa.", "fa": "کامیون‌های کندرو: جلوتر، اغلب در سربالایی، کامیون‌ها آهسته حرکت می‌کنند. مراقب کسانی باشید که سرعت کم می‌کنند یا سبقت می‌گیرند.", "en": "Slow-moving lorries: ahead, often uphill, lorries move slowly. Watch out for those slowing down and those overtaking." },
+        { "type": "figure", "sign": "pi-rimozione-coatta" },
+        { "type": "text", "it": "Zona di rimozione coatta: sotto un divieto di sosta o di fermata, avverte che i veicoli lasciati lì vengono portati via con il carro attrezzi.", "fa": "منطقه حمل اجباری: زیر تابلوی پارک ممنوع یا توقف ممنوع، هشدار می‌دهد که وسایلی که آن‌جا گذاشته شوند با جرثقیل برده می‌شوند.", "en": "Tow-away zone: under a no-parking or no-stopping sign, it warns that vehicles left there are taken away by tow truck." },
+        { "type": "figure", "sign": "pi-tornante" },
+        { "type": "text", "it": "Il pannello di tornante, sotto il segnale di curva pericolosa, indica una curva stretta a U.", "fa": "صفحه پیچ تند، زیر تابلوی پیچ خطرناک، یک پیچ تند U شکل را نشان می‌دهد.", "en": "The hairpin panel, under the dangerous bend sign, shows a tight U-shaped bend." },
+        { "type": "figure", "sign": "pi-pulizia-meccanica" },
+        { "type": "text", "it": "Pulizia meccanica della strada: sotto il divieto di sosta, indica i giorni e le ore in cui passano le spazzatrici. In quegli orari non si parcheggia.", "fa": "نظافت مکانیکی خیابان: زیر پارک ممنوع، روزها و ساعت‌هایی را نشان می‌دهد که ماشین‌های جاروب می‌آیند. در آن ساعت‌ها پارک نمی‌شود.", "en": "Street cleaning: under the no-parking sign, it shows the days and hours when the sweepers pass. No parking at those times." },
+        { "type": "figure", "sign": "pi-andamento-principale" },
+        { "type": "text", "it": "Il pannello di andamento della strada principale si mette sotto i segnali di precedenza. La linea spessa mostra la strada con diritto di precedenza, che può anche piegare nell'incrocio; le linee sottili sono le strade che devono dare precedenza.", "fa": "صفحه مسیر جاده اصلی زیر تابلوهای حق تقدم نصب می‌شود. خط ضخیم جاده دارای حق تقدم را نشان می‌دهد که ممکن است در تقاطع خم شود؛ خط‌های نازک جاده‌هایی هستند که باید حق تقدم بدهند.", "en": "The course of the main road panel is placed under priority signs. The thick line shows the priority road, which may also bend at the junction; the thin lines are the roads that must give way." },
+        { "type": "note", "kind": "tip", "it": "Segui la linea spessa: se la tua strada è sottile, dai la precedenza a chi è sulla linea spessa, anche se lui svolta.", "fa": "خط ضخیم را دنبال کنید: اگر جاده شما نازک است، به کسی که روی خط ضخیم است حق تقدم بدهید، حتی اگر گردش کند.", "en": "Follow the thick line: if your road is thin, give way to whoever is on the thick line, even if they are turning." }
+      ],
+      "keyPoints": [
+        { "it": "Fiocco di neve = ghiaccio; nuvola = pioggia.", "fa": "دانه برف = یخ؛ ابر = باران.", "en": "Snowflake = ice; cloud = rain." },
+        { "it": "Rimozione coatta: i veicoli in divieto vengono portati via.", "fa": "حمل اجباری: وسایلی که در محل ممنوع‌اند برده می‌شوند.", "en": "Tow-away: vehicles parked illegally are taken away." },
+        { "it": "Pulizia meccanica: niente sosta negli orari indicati.", "fa": "نظافت مکانیکی: در ساعت‌های نوشته‌شده پارک ممنوع.", "en": "Street cleaning: no parking at the times shown." },
+        { "it": "Andamento: la linea spessa è la strada con precedenza.", "fa": "مسیر جاده: خط ضخیم جاده دارای حق تقدم است.", "en": "Course: the thick line is the priority road." }
+      ]
+    }
+  ]
+}

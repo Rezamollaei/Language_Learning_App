@@ -1,0 +1,57 @@
+{
+  "season": 23,
+  "lessons": [
+    {
+      "id": "s23-l01",
+      "sections": ["23.1", "23.2", "23.3"],
+      "minutes": 11,
+      "title": { "it": "Responsabilità civile e penale", "fa": "مسئولیت مدنی و کیفری", "en": "Civil and criminal liability" },
+      "blocks": [
+        { "type": "text", "it": "Chi guida può avere tre tipi di responsabilità: civile, penale e amministrativa. Uno stesso incidente può comportarle tutte.", "fa": "راننده ممکن است سه نوع مسئولیت داشته باشد: مدنی، کیفری و اداری. یک تصادف ممکن است همه را در پی داشته باشد.", "en": "A driver can have three kinds of liability: civil, criminal and administrative. A single accident can involve all of them." },
+        { "type": "figure", "sign": "fig-tre-responsabilita" },
+        { "type": "text", "it": "La responsabilità civile è l'obbligo di risarcire i danni causati. Ne rispondono insieme il conducente e il proprietario del veicolo, salvo che il veicolo sia stato usato contro la sua volontà, per esempio se è stato rubato.", "fa": "مسئولیت مدنی یعنی الزام به جبران خسارت. راننده و مالک وسیله با هم مسئول‌اند، مگر وسیله بدون رضایت مالک، مثلاً دزدیده‌شده، استفاده شده باشد.", "en": "Civil liability is the duty to pay for damage caused. The driver and the vehicle's owner are jointly responsible, unless the vehicle was used against the owner's will, for example if it was stolen." },
+        { "type": "text", "it": "La responsabilità penale è personale e riguarda i reati, come l'omicidio stradale, le lesioni gravi, la guida con tasso alcolemico elevato o la fuga dopo un incidente con feriti. Decide il giudice e possono esserci pene detentive.", "fa": "مسئولیت کیفری شخصی است و به جرایم مربوط است، مثل قتل در جاده، آسیب شدید، رانندگی با الکل بالا یا فرار پس از تصادف با زخمی. قاضی تصمیم می‌گیرد و ممکن است زندان در کار باشد.", "en": "Criminal liability is personal and concerns crimes, such as road homicide, serious injury, driving with a high blood alcohol level or fleeing after an accident with injuries. A judge decides and prison sentences are possible." }
+      ],
+      "keyPoints": [
+        { "it": "Civile: risarcire.", "fa": "مدنی: جبران.", "en": "Civil: compensate." },
+        { "it": "Penale: reati, personale.", "fa": "کیفری: جرم، شخصی.", "en": "Criminal: crimes, personal." },
+        { "it": "Conducente e proprietario rispondono insieme dei danni.", "fa": "راننده و مالک با هم مسئول خسارت‌اند.", "en": "Driver and owner jointly liable for damage." }
+      ]
+    },
+    {
+      "id": "s23-l02",
+      "sections": ["23.4", "23.5", "23.6"],
+      "minutes": 13,
+      "title": { "it": "Sanzioni, risarcimento diretto e RCA", "fa": "جریمه، جبران مستقیم و بیمه شخص ثالث", "en": "Fines, direct compensation and RCA" },
+      "blocks": [
+        { "type": "text", "it": "La responsabilità amministrativa riguarda le infrazioni al Codice della strada: si paga una sanzione e possono seguire sanzioni accessorie come la sospensione della patente o il fermo del veicolo.", "fa": "مسئولیت اداری به تخلف از قانون راهنمایی مربوط است: جریمه پرداخت می‌شود و ممکن است مجازات‌های تکمیلی مثل تعلیق گواهینامه یا توقیف وسیله بیاید.", "en": "Administrative liability concerns Highway Code offences: you pay a fine and additional penalties may follow, such as licence suspension or impounding the vehicle." },
+        { "type": "note", "kind": "tip", "it": "Pagando entro 5 giorni si ha di solito uno sconto del 30%; si può fare ricorso al Prefetto o al Giudice di pace.", "fa": "با پرداخت در ۵ روز معمولاً ۳۰٪ تخفیف دارید؛ می‌توان به استاندار یا قاضی صلح اعتراض کرد.", "en": "Paying within 5 days usually gives a 30% discount; you can appeal to the Prefect or the Justice of the Peace." },
+        { "type": "text", "it": "Con il risarcimento diretto, nello scontro tra due veicoli assicurati in Italia, chi ha subito il danno si rivolge alla propria compagnia.", "fa": "در جبران مستقیم، در برخورد دو وسیله بیمه‌شده در ایتالیا، زیان‌دیده به شرکت بیمه خودش مراجعه می‌کند.", "en": "With direct compensation, in a collision between two vehicles insured in Italy, the injured party goes to their own insurer." },
+        { "type": "figure", "sign": "fig-risarcimento-diretto" },
+        { "type": "text", "it": "L'assicurazione RCA è obbligatoria per tutti i veicoli a motore, anche se fermi su strada pubblica. Copre i danni causati agli altri, passeggeri compresi.", "fa": "بیمه RCA برای همه وسایل موتوری، حتی اگر در خیابان عمومی پارک باشند، اجباری است. خسارت واردشده به دیگران، از جمله مسافران، را پوشش می‌دهد.", "en": "RCA insurance is compulsory for all motor vehicles, even when parked on a public road. It covers damage caused to others, including passengers." },
+        { "type": "figure", "sign": "fig-rca-copertura" },
+        { "type": "text", "it": "Con il sistema bonus-malus il premio scende se non si causano incidenti e sale se se ne causano.", "fa": "در سیستم پاداش و جریمه، حق بیمه اگر تصادف نکنید کم و اگر مقصر باشید زیاد می‌شود.", "en": "With the no-claims (bonus-malus) system the premium falls if you cause no accidents and rises if you do." },
+        { "type": "note", "kind": "trap", "it": "Circolare senza assicurazione comporta una multa elevata e il sequestro del veicolo.", "fa": "رانندگی بدون بیمه جریمه سنگین و توقیف وسیله دارد.", "en": "Driving without insurance brings a heavy fine and seizure of the vehicle." }
+      ],
+      "keyPoints": [
+        { "it": "RCA obbligatoria, anche per i veicoli in sosta su strada.", "fa": "RCA اجباری، حتی برای وسیله پارک‌شده در خیابان.", "en": "RCA compulsory, even for vehicles parked on the road." },
+        { "it": "Copre gli altri, non il proprio veicolo.", "fa": "دیگران را پوشش می‌دهد، نه خودروی خودتان.", "en": "Covers others, not your own vehicle." },
+        { "it": "Risarcimento diretto: alla propria compagnia.", "fa": "جبران مستقیم: از شرکت خودتان.", "en": "Direct compensation: from your own insurer." }
+      ]
+    },
+    {
+      "id": "s23-l03",
+      "sections": ["23.7", "23.8"],
+      "minutes": 6,
+      "title": { "it": "Fondo di garanzia e polizze facoltative", "fa": "صندوق ضمانت و بیمه‌های اختیاری", "en": "Guarantee fund and optional policies" },
+      "blocks": [
+        { "type": "text", "it": "Il Fondo di garanzia per le vittime della strada risarcisce chi è danneggiato da un veicolo non identificato, non assicurato, rubato o con una compagnia in liquidazione.", "fa": "صندوق ضمانت قربانیان جاده به کسی که از وسیله ناشناس، بدون بیمه، دزدی یا با شرکت ورشکسته آسیب دیده خسارت می‌دهد.", "en": "The guarantee fund for road victims compensates people harmed by a vehicle that is unidentified, uninsured, stolen or whose insurer is in liquidation." },
+        { "type": "text", "it": "Furto, incendio, atti vandalici ed eventi naturali come grandine o alluvioni si coprono con polizze facoltative. La kasko copre anche i danni al proprio veicolo in un incidente.", "fa": "دزدی، آتش‌سوزی، خرابکاری و رویدادهای طبیعی مثل تگرگ یا سیل با بیمه‌های اختیاری پوشش داده می‌شوند. بیمه بدنه خسارت خودروی خودتان در تصادف را هم پوشش می‌دهد.", "en": "Theft, fire, vandalism and natural events such as hail or floods are covered by optional policies. Comprehensive (kasko) cover also pays for damage to your own vehicle in an accident." }
+      ],
+      "keyPoints": [
+        { "it": "Fondo di garanzia: veicolo sconosciuto o non assicurato.", "fa": "صندوق ضمانت: وسیله ناشناس یا بدون بیمه.", "en": "Guarantee fund: unknown or uninsured vehicle." },
+        { "it": "Furto e incendio: polizze facoltative.", "fa": "دزدی و آتش: بیمه اختیاری.", "en": "Theft and fire: optional policies." }
+      ]
+    }
+  ]
+}

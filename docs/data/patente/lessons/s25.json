@@ -1,0 +1,107 @@
+{
+  "season": 25,
+  "lessons": [
+    {
+      "id": "s25-l01",
+      "sections": ["25.1", "25.2", "25.3", "25.4", "25.5"],
+      "minutes": 10,
+      "title": { "it": "Aderenza, curve e ABS", "fa": "چسبندگی، پیچ و ABS", "en": "Grip, bends and ABS" },
+      "blocks": [
+        { "type": "text", "it": "L'aderenza è la forza che tiene le ruote attaccate alla strada. Il coefficiente di aderenza è alto su asfalto asciutto e ruvido, più basso sul bagnato e bassissimo sul ghiaccio.", "fa": "چسبندگی نیرویی است که چرخ‌ها را به جاده نگه می‌دارد. ضریب چسبندگی روی آسفالت خشک و زبر زیاد، روی خیس کمتر و روی یخ خیلی کم است.", "en": "Grip is the force that holds the wheels to the road. The coefficient of grip is high on dry, rough asphalt, lower when wet and very low on ice." },
+        { "type": "text", "it": "In curva la forza centrifuga spinge il veicolo verso l'esterno. Aumenta con il quadrato della velocità e nelle curve strette: per questo si rallenta prima di entrare in curva.", "fa": "در پیچ نیروی گریز از مرکز وسیله را به بیرون هل می‌دهد. با مجذور سرعت و در پیچ‌های تند بیشتر می‌شود: برای همین پیش از ورود به پیچ سرعت را کم می‌کنید.", "en": "On a bend centrifugal force pushes the vehicle outwards. It increases with the square of speed and on tight bends: that is why you slow down before entering a bend." },
+        { "type": "figure", "sign": "fig-forza-centrifuga" },
+        { "type": "figure", "sign": "fig-ribaltamento" },
+        { "type": "text", "it": "L'ABS impedisce il bloccaggio delle ruote in frenata, così si può sterzare mentre si frena. Si tiene premuto il pedale con decisione; non sempre accorcia lo spazio di frenata.", "fa": "ABS از قفل شدن چرخ‌ها در ترمز جلوگیری می‌کند تا بتوانید هنگام ترمز فرمان بدهید. پدال را محکم فشرده نگه می‌دارید؛ همیشه مسافت ترمز را کوتاه نمی‌کند.", "en": "ABS stops the wheels locking under braking, so you can steer while braking. Keep the pedal pressed firmly; it does not always shorten the braking distance." }
+      ],
+      "keyPoints": [
+        { "it": "Velocità doppia: forza centrifuga quadrupla.", "fa": "سرعت دوبرابر: نیروی گریز چهاربرابر.", "en": "Double speed: four times the centrifugal force." },
+        { "it": "Baricentro alto: rischio di ribaltamento.", "fa": "مرکز ثقل بالا: خطر واژگونی.", "en": "High centre of gravity: rollover risk." },
+        { "it": "ABS: si sterza frenando.", "fa": "ABS: فرمان در حین ترمز.", "en": "ABS: steer while braking." }
+      ]
+    },
+    {
+      "id": "s25-l02",
+      "sections": ["25.6", "25.7"],
+      "minutes": 12,
+      "title": { "it": "Pneumatici e cambio della ruota", "fa": "لاستیک و عوض کردن چرخ", "en": "Tyres and changing a wheel" },
+      "blocks": [
+        { "type": "text", "it": "Il battistrada delle auto deve essere profondo almeno 1,6 mm. La pressione si controlla a gomme fredde, secondo i valori del costruttore. Sullo stesso asse si montano pneumatici uguali.", "fa": "آج لاستیک خودرو باید دست‌کم ۱٫۶ میلی‌متر عمق داشته باشد. فشار باد با لاستیک سرد و طبق مقادیر سازنده بررسی می‌شود. روی یک محور لاستیک‌های یکسان نصب می‌شود.", "en": "Car tread must be at least 1.6 mm deep. Pressure is checked with cold tyres, to the manufacturer's values. Identical tyres are fitted on the same axle." },
+        { "type": "figure", "sign": "fig-battistrada" },
+        { "type": "text", "it": "Pneumatici sgonfi si scaldano, si consumano ai bordi e aumentano i consumi; troppo gonfi riducono l'aderenza e si consumano al centro.", "fa": "لاستیک کم‌باد داغ می‌شود، لبه‌هایش می‌ساید و مصرف را زیاد می‌کند؛ پرباد چسبندگی را کم می‌کند و وسطش می‌ساید.", "en": "Under-inflated tyres overheat, wear at the edges and raise consumption; over-inflated ones reduce grip and wear in the centre." },
+        { "type": "text", "it": "Per cambiare una ruota ci si ferma in sicurezza, si mettono luci di emergenza, triangolo e giubbotto, si allentano i bulloni prima di sollevare l'auto con il cric e alla fine li si stringe a croce.", "fa": "برای عوض کردن چرخ در جای امن می‌ایستید، چراغ اضطراری، مثلث و جلیقه، پیچ‌ها را پیش از بالا بردن با جک شل و در پایان ضربدری سفت می‌کنید.", "en": "To change a wheel stop safely, use hazard lights, triangle and vest, loosen the bolts before raising the car with the jack and finally tighten them crosswise." },
+        { "type": "figure", "sign": "fig-cambio-ruota" }
+      ],
+      "keyPoints": [
+        { "it": "Battistrada auto: almeno 1,6 mm.", "fa": "آج خودرو: دست‌کم ۱٫۶ میلی‌متر.", "en": "Car tread: at least 1.6 mm." },
+        { "it": "Pressione a gomme fredde.", "fa": "فشار با لاستیک سرد.", "en": "Pressure with cold tyres." },
+        { "it": "Bulloni: allentare prima, stringere a croce.", "fa": "پیچ‌ها: اول شل، ضربدری سفت.", "en": "Bolts: loosen first, tighten crosswise." }
+      ]
+    },
+    {
+      "id": "s25-l03",
+      "sections": ["25.8", "25.9"],
+      "minutes": 13,
+      "title": { "it": "Freni e sospensioni", "fa": "ترمز و سیستم تعلیق", "en": "Brakes and suspension" },
+      "blocks": [
+        { "type": "text", "it": "Il freno di servizio, a pedale, agisce su tutte le ruote; il freno di stazionamento tiene fermo il veicolo parcheggiato. Il livello del liquido dei freni va controllato regolarmente.", "fa": "ترمز اصلی، پدالی، روی همه چرخ‌ها عمل می‌کند؛ ترمز دستی وسیله پارک‌شده را نگه می‌دارد. سطح روغن ترمز باید مرتب بررسی شود.", "en": "The service brake, operated by the pedal, acts on all wheels; the parking brake holds the parked vehicle. The brake fluid level must be checked regularly." },
+        { "type": "note", "kind": "trap", "it": "Nelle lunghe discese si usa il freno motore con una marcia bassa: frenare di continuo surriscalda i freni, che perdono efficacia.", "fa": "در سرازیری طولانی از ترمز موتور با دنده سنگین استفاده می‌کنید: ترمز پیوسته ترمزها را داغ می‌کند و کارایی‌شان کم می‌شود.", "en": "On long descents use engine braking in a low gear: continuous braking overheats the brakes, which lose effectiveness." },
+        { "type": "text", "it": "Le sospensioni collegano le ruote alla carrozzeria: assorbono le irregolarità della strada e mantengono le ruote a terra, per comfort e stabilità.", "fa": "سیستم تعلیق چرخ‌ها را به بدنه وصل می‌کند: ناهمواری جاده را جذب و چرخ‌ها را روی زمین نگه می‌دارد، برای راحتی و پایداری.", "en": "The suspension links the wheels to the body: it absorbs road irregularities and keeps the wheels on the ground, for comfort and stability." }
+      ],
+      "keyPoints": [
+        { "it": "Discese lunghe: freno motore.", "fa": "سرازیری طولانی: ترمز موتور.", "en": "Long descents: engine braking." },
+        { "it": "Liquido freni: controllarlo spesso.", "fa": "روغن ترمز: مرتب بررسی کنید.", "en": "Brake fluid: check it often." }
+      ]
+    },
+    {
+      "id": "s25-l04",
+      "sections": ["25.10", "25.11", "25.12"],
+      "minutes": 11,
+      "title": { "it": "Ammortizzatori, sterzo e controlli dopo un incidente", "fa": "کمک‌فنر، فرمان و بررسی پس از تصادف", "en": "Shock absorbers, steering and checks after an accident" },
+      "blocks": [
+        { "type": "text", "it": "Gli ammortizzatori smorzano le oscillazioni delle molle. Se sono consumati il veicolo ondeggia, tiene peggio la strada, frena in più spazio e consuma le gomme in modo irregolare.", "fa": "کمک‌فنرها نوسان فنرها را می‌گیرند. اگر فرسوده باشند وسیله تاب می‌خورد، جاده‌گیری بدتر، مسافت ترمز بیشتر و سایش لاستیک نامنظم می‌شود.", "en": "Shock absorbers damp the springs' oscillations. If worn, the vehicle bounces, holds the road worse, needs more distance to brake and wears tyres unevenly." },
+        { "type": "figure", "sign": "fig-ammortizzatori" },
+        { "type": "text", "it": "Lo sterzo non deve avere gioco eccessivo. Vibrazioni al volante possono indicare ruote non equilibrate; se l'auto tira da un lato, possono esserci gomme con pressione diversa o un difetto di convergenza.", "fa": "فرمان نباید لقی زیاد داشته باشد. لرزش فرمان ممکن است نشانه بالانس نبودن چرخ‌ها باشد؛ اگر خودرو به یک طرف بکشد، ممکن است فشار لاستیک‌ها متفاوت یا تنظیم فرمان ایراد داشته باشد.", "en": "The steering must not have excessive play. Vibration at the wheel may mean unbalanced wheels; if the car pulls to one side, tyre pressures may differ or the alignment may be wrong." },
+        { "type": "note", "kind": "tip", "it": "Dopo un incidente, anche lieve, si fanno controllare sterzo, freni, sospensioni e luci.", "fa": "پس از هر تصادف، حتی جزئی، فرمان، ترمز، تعلیق و چراغ‌ها را بررسی کنید.", "en": "After any accident, even minor, have the steering, brakes, suspension and lights checked." }
+      ],
+      "keyPoints": [
+        { "it": "Ammortizzatori consumati: più spazio di frenata.", "fa": "کمک‌فنر فرسوده: مسافت ترمز بیشتر.", "en": "Worn shock absorbers: longer braking." },
+        { "it": "Volante che vibra: ruote da equilibrare.", "fa": "لرزش فرمان: چرخ‌ها را بالانس کنید.", "en": "Vibrating wheel: balance the wheels." }
+      ]
+    },
+    {
+      "id": "s25-l05",
+      "sections": ["25.13", "25.14"],
+      "minutes": 10,
+      "title": { "it": "Controlli periodici e impianto di scarico", "fa": "بررسی‌های دوره‌ای و سیستم اگزوز", "en": "Routine checks and the exhaust system" },
+      "blocks": [
+        { "type": "list", "it": "Controlli da fare regolarmente:", "fa": "بررسی‌هایی که باید مرتب انجام شوند:", "en": "Checks to do regularly:", "items": [
+          { "it": "livello dell'olio motore e del liquido di raffreddamento, a motore freddo;", "fa": "سطح روغن موتور و مایع خنک‌کننده، با موتور سرد؛", "en": "engine oil and coolant levels, with the engine cold;" },
+          { "it": "liquido dei freni e del lavavetri;", "fa": "روغن ترمز و مایع شیشه‌شوی؛", "en": "brake and washer fluid;" },
+          { "it": "luci, pressione e usura delle gomme;", "fa": "چراغ‌ها، فشار باد و سایش لاستیک‌ها؛", "en": "lights, tyre pressure and wear;" },
+          { "it": "spazzole del tergicristallo e batteria.", "fa": "تیغه برف‌پاک‌کن و باتری.", "en": "wiper blades and battery." }
+        ] },
+        { "type": "text", "it": "L'impianto di scarico porta via i gas del motore e riduce il rumore. Se è bucato fa più rumore e i gas, compreso il monossido di carbonio, possono entrare nell'abitacolo.", "fa": "سیستم اگزوز گازهای موتور را خارج و سروصدا را کم می‌کند. اگر سوراخ باشد صدای بیشتری دارد و گازها، از جمله مونوکسید کربن، ممکن است وارد اتاق شوند.", "en": "The exhaust system carries away engine gases and reduces noise. If it has a hole it is noisier and gases, including carbon monoxide, can enter the cabin." }
+      ],
+      "keyPoints": [
+        { "it": "Livelli a motore freddo.", "fa": "سطح مایعات با موتور سرد.", "en": "Fluid levels with the engine cold." },
+        { "it": "Scarico bucato: rumore e gas nell'abitacolo.", "fa": "اگزوز سوراخ: سروصدا و گاز در اتاق.", "en": "Holed exhaust: noise and fumes in the cabin." }
+      ]
+    },
+    {
+      "id": "s25-l06",
+      "sections": ["25.15", "25.16", "25.17"],
+      "minutes": 9,
+      "title": { "it": "Manutenzione delle moto", "fa": "نگهداری موتورسیکلت", "en": "Motorcycle maintenance" },
+      "blocks": [
+        { "type": "text", "it": "Sui motocicli si controllano spesso gomme, freni, luci e catena, perché un guasto è più pericoloso che in auto.", "fa": "در موتورسیکلت لاستیک، ترمز، چراغ و زنجیر را مرتب بررسی می‌کنید، چون خرابی خطرناک‌تر از خودرو است.", "en": "On motorcycles check tyres, brakes, lights and chain often, because a fault is more dangerous than in a car." },
+        { "type": "text", "it": "L'interruttore di emergenza sul manubrio spegne subito il motore, per esempio dopo una caduta.", "fa": "کلید قطع اضطراری روی فرمان فوراً موتور را خاموش می‌کند، مثلاً پس از زمین خوردن.", "en": "The engine kill switch on the handlebar stops the engine at once, for example after a fall." },
+        { "type": "text", "it": "La catena di trasmissione deve essere pulita, lubrificata e con il giusto gioco: troppo lenta può uscire dalla corona, troppo tesa si consuma in fretta.", "fa": "زنجیر انتقال قدرت باید تمیز، روغن‌کاری‌شده و با لقی درست باشد: خیلی شل ممکن است از چرخ‌دنده دربیاید، خیلی سفت زود می‌ساید.", "en": "The drive chain must be clean, lubricated and correctly adjusted: too loose it can come off the sprocket, too tight it wears quickly." },
+        { "type": "figure", "sign": "fig-catena-moto" }
+      ],
+      "keyPoints": [
+        { "it": "Interruttore di emergenza: spegne il motore.", "fa": "کلید اضطراری: موتور را خاموش می‌کند.", "en": "Kill switch: stops the engine." },
+        { "it": "Catena pulita, lubrificata, con il giusto gioco.", "fa": "زنجیر تمیز، روغن‌کاری، با لقی درست.", "en": "Chain clean, lubricated, correctly slack." }
+      ]
+    }
+  ]
+}

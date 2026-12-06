@@ -1,0 +1,139 @@
+{
+  "season": 6,
+  "lessons": [
+    {
+      "id": "s06-l01",
+      "sections": ["6.1", "6.2", "6.3", "6.4"],
+      "minutes": 11,
+      "title": { "it": "Strisce centrali: discontinua, continua, doppia", "fa": "خط‌های وسط: بریده‌بریده، ممتد، دوبل", "en": "Centre lines: broken, continuous, double" },
+      "blocks": [
+        { "type": "text", "it": "La segnaletica orizzontale è disegnata sull'asfalto. Le strisce bianche sono permanenti; quelle gialle sono temporanee, per esempio nei cantieri, e quando ci sono valgono al posto delle bianche. Le strisce blu delimitano i parcheggi a pagamento.", "fa": "خط‌کشی افقی روی آسفالت کشیده می‌شود. خط‌های سفید دائمی‌اند؛ خط‌های زرد موقت هستند، مثلاً در محل کار، و وقتی هستند به جای خط‌های سفید معتبرند. خط‌های آبی جاهای پارک پولی را مشخص می‌کنند.", "en": "Road markings are painted on the asphalt. White lines are permanent; yellow ones are temporary, for example at roadworks, and when present they apply instead of the white ones. Blue lines mark paid parking spaces." },
+        { "type": "text", "it": "La striscia lungo il centro della carreggiata (mezzeria) divide i due sensi di marcia su una strada a doppio senso. Bisogna circolare alla sua destra, senza viaggiarci sopra a cavallo.", "fa": "خطی که در وسط سواره‌رو کشیده شده (خط وسط) دو جهت حرکت را در جاده دوطرفه جدا می‌کند. باید در سمت راست آن حرکت کرد، بدون اینکه روی خط رانندگی کرد.", "en": "The line along the centre of the carriageway divides the two directions on a two-way road. You must keep to its right, without driving astride it." },
+        { "type": "figure", "sign": "fig-mezzeria-discontinua" },
+        { "type": "text", "it": "Striscia centrale discontinua (tratteggiata): si può oltrepassare per sorpassare, svoltare a sinistra o fare inversione di marcia, quando è consentito e sicuro.", "fa": "خط وسط بریده‌بریده: وقتی مجاز و امن باشد، می‌توان برای سبقت، گردش به چپ یا دور زدن از آن عبور کرد.", "en": "Broken centre line: you may cross it to overtake, turn left or make a U-turn, when allowed and safe." },
+        { "type": "figure", "sign": "fig-mezzeria-continua" },
+        { "type": "text", "it": "Striscia centrale continua: non si può oltrepassare né calpestare. È vietato sorpassare invadendo l'altra metà e svoltare a sinistra attraversandola. Si trova dove la visibilità è scarsa, come in curva o sui dossi.", "fa": "خط وسط ممتد: نمی‌توان از آن عبور کرد یا روی آن رفت. سبقت با رفتن به نیمه دیگر و گردش به چپ با عبور از آن ممنوع است. جایی کشیده می‌شود که دید کم است، مثل پیچ‌ها یا بالای سربالایی‌ها.", "en": "Continuous centre line: it may not be crossed or driven on. Overtaking into the other half and turning left across it are forbidden. It is used where visibility is poor, such as on bends or humps." },
+        { "type": "figure", "sign": "fig-doppia-continua" },
+        { "type": "text", "it": "Doppia striscia continua: separa i sensi di marcia, di solito sulle strade con quattro o più corsie. Come la continua, non si può oltrepassare.", "fa": "خط ممتد دوبل: جهت‌های حرکت را جدا می‌کند، معمولاً در جاده‌های چهار خطه یا بیشتر. مثل خط ممتد، نمی‌توان از آن عبور کرد.", "en": "Double continuous line: it separates the directions, usually on roads with four or more lanes. Like the continuous line, it may not be crossed." },
+        { "type": "note", "kind": "trap", "it": "Una striscia continua non si oltrepassa nemmeno per sorpassare un ciclista lento o per entrare in un passo carrabile a sinistra.", "fa": "از خط ممتد حتی برای سبقت از یک دوچرخه‌سوار کند یا برای ورود به یک ورودی پارکینگ در سمت چپ هم نمی‌توان عبور کرد.", "en": "A continuous line may not be crossed even to overtake a slow cyclist or to turn into a driveway on the left." }
+      ],
+      "keyPoints": [
+        { "it": "Strisce bianche = permanenti; gialle = temporanee e prevalgono; blu = sosta a pagamento.", "fa": "خط‌های سفید = دائمی؛ زرد = موقت و مقدم؛ آبی = پارک پولی.", "en": "White lines = permanent; yellow = temporary and take priority; blue = paid parking." },
+        { "it": "Discontinua: si può oltrepassare quando è sicuro.", "fa": "بریده‌بریده: وقتی امن باشد می‌توان عبور کرد.", "en": "Broken: may be crossed when safe." },
+        { "it": "Continua e doppia continua: non si oltrepassano mai.", "fa": "ممتد و ممتد دوبل: هرگز نباید از آن‌ها عبور کرد.", "en": "Continuous and double continuous: never crossed." },
+        { "it": "Non si guida a cavallo della striscia.", "fa": "روی خط رانندگی نمی‌شود.", "en": "You do not drive astride the line." }
+      ]
+    },
+    {
+      "id": "s06-l02",
+      "sections": ["6.5", "6.6", "6.7", "6.8", "6.9"],
+      "minutes": 9,
+      "title": { "it": "Strisce affiancate e strisce di margine", "fa": "خط‌های کنار هم و خط‌های کناری", "en": "Paired lines and edge lines" },
+      "blocks": [
+        { "type": "figure", "sign": "fig-continua-discontinua" },
+        { "type": "text", "it": "A volte al centro ci sono due strisce affiancate, una continua e una discontinua. Conta la striscia più vicina al tuo veicolo: se è discontinua puoi oltrepassarle tutte e due, se è continua non puoi.", "fa": "گاهی در وسط دو خط کنار هم هست، یکی ممتد و یکی بریده‌بریده. خطی که به خودروی شما نزدیک‌تر است مهم است: اگر بریده‌بریده باشد می‌توانید از هر دو عبور کنید، اگر ممتد باشد نمی‌توانید.", "en": "Sometimes there are two lines side by side in the middle, one continuous and one broken. The line nearest to your vehicle counts: if it is broken you may cross both, if it is continuous you may not." },
+        { "type": "note", "kind": "tip", "it": "Guarda la striscia dalla tua parte: tratteggiata = puoi, continua = non puoi.", "fa": "به خطی که طرف شماست نگاه کنید: بریده‌بریده = می‌توانید، ممتد = نمی‌توانید.", "en": "Look at the line on your side: broken = you may, continuous = you may not." },
+        { "type": "figure", "sign": "fig-strisce-margine" },
+        { "type": "text", "it": "Le strisce di margine sono le linee laterali che segnano il bordo della carreggiata. Aiutano a vedere dove finisce la strada, soprattutto di notte e con la nebbia.", "fa": "خط‌های کناری خط‌هایی در کنار جاده هستند که لبه سواره‌رو را مشخص می‌کنند. به دیدن پایان جاده کمک می‌کنند، به‌ویژه در شب و مه.", "en": "Edge lines are the side lines that mark the edge of the carriageway. They help you see where the road ends, especially at night and in fog." },
+        { "type": "text", "it": "La striscia bianca laterale continua che separa la carreggiata dalla corsia di emergenza o da una corsia riservata non si oltrepassa, salvo per fermarsi in caso di emergenza o dove è consentito. Le strisce di margine continue in generale non si oltrepassano per circolare, ma si possono superare per fermarsi o sostare dove è permesso.", "fa": "خط سفید کناری ممتد که سواره‌رو را از خط اضطراری یا خط اختصاصی جدا می‌کند قابل عبور نیست، مگر برای توقف در مواقع اضطراری یا جایی که مجاز است. به‌طور کلی از خط‌های کناری ممتد برای رانندگی عبور نمی‌شود، اما برای توقف یا پارک در جاهای مجاز می‌توان از آن‌ها گذشت.", "en": "The continuous white side line separating the carriageway from the emergency lane or a reserved lane is not crossed, except to stop in an emergency or where allowed. Continuous edge lines in general are not crossed to drive, but may be crossed to stop or park where permitted." }
+      ],
+      "keyPoints": [
+        { "it": "Due strisce affiancate: conta quella più vicina a te.", "fa": "دو خط کنار هم: خطی که به شما نزدیک‌تر است مهم است.", "en": "Two lines side by side: the one nearest to you counts." },
+        { "it": "Strisce di margine: segnano il bordo della carreggiata.", "fa": "خط‌های کناری: لبه سواره‌رو را مشخص می‌کنند.", "en": "Edge lines: mark the edge of the carriageway." },
+        { "it": "La striscia della corsia di emergenza non si oltrepassa per circolare.", "fa": "برای رانندگی از خط خط اضطراری عبور نمی‌شود.", "en": "The emergency lane line is not crossed to drive." }
+      ]
+    },
+    {
+      "id": "s06-l03",
+      "sections": ["6.10", "6.11", "6.12", "6.13", "6.14"],
+      "minutes": 10,
+      "title": { "it": "Margini discontinui, strisce di guida, isole e linea di arresto", "fa": "لبه‌های بریده‌بریده، خط‌های راهنما، جزیره‌ها و خط توقف", "en": "Broken edges, guide lines, islands and the stop line" },
+      "blocks": [
+        { "type": "figure", "sign": "fig-margine-discontinua" },
+        { "type": "text", "it": "Strisce laterali discontinue: segnano i punti dove si può entrare o uscire dalla carreggiata, per esempio davanti a una piazzola di sosta, a un incrocio o a un accesso laterale.", "fa": "خط‌های کناری بریده‌بریده: جاهایی را نشان می‌دهند که می‌توان وارد سواره‌رو شد یا از آن خارج شد، مثلاً جلوی توقفگاه، تقاطع یا یک ورودی کناری.", "en": "Broken side lines: they mark where you may enter or leave the carriageway, for example at a lay-by, a junction or a side access." },
+        { "type": "figure", "sign": "fig-strisce-guida" },
+        { "type": "text", "it": "Strisce di guida nelle intersezioni: strisce tratteggiate disegnate dentro l'incrocio. Mostrano la traiettoria da seguire, per esempio quando si svolta a sinistra in un incrocio grande o quando due file svoltano insieme.", "fa": "خط‌های راهنما در تقاطع: خط‌های بریده‌بریده‌ای که داخل تقاطع کشیده می‌شوند. مسیر حرکت را نشان می‌دهند، مثلاً هنگام گردش به چپ در یک تقاطع بزرگ یا وقتی دو ردیف با هم گردش می‌کنند.", "en": "Guide lines at junctions: broken lines painted inside the junction. They show the path to follow, for example when turning left at a large junction or when two rows turn together." },
+        { "type": "figure", "sign": "fig-isola-zebrata" },
+        { "type": "text", "it": "Isola di traffico: area delimitata da strisce continue e riempita da strisce oblique (zebrature). Incanala il traffico nelle varie direzioni. Non si può circolare né sostare sopra.", "fa": "جزیره ترافیکی: محوطه‌ای که با خط‌های ممتد محصور شده و با خط‌های مورب (هاشور) پر شده است. ترافیک را به جهت‌های مختلف هدایت می‌کند. نمی‌توان روی آن رانندگی یا پارک کرد.", "en": "Traffic island: an area outlined by continuous lines and filled with diagonal stripes (hatching). It channels traffic into the various directions. You may not drive or park on it." },
+        { "type": "figure", "sign": "fig-linea-arresto" },
+        { "type": "text", "it": "Striscia trasversale continua: è la linea di arresto. Si trova allo STOP e ai semafori: quando bisogna fermarsi, ci si ferma prima di questa linea, senza superarla. La striscia trasversale discontinua, invece, si trova al dare precedenza.", "fa": "خط عرضی ممتد: خط توقف است. در تابلوی ایست و چراغ راهنمایی کشیده می‌شود: وقتی باید ایستاد، قبل از این خط و بدون عبور از آن می‌ایستید. خط عرضی بریده‌بریده، در مقابل، مال تابلوی حق تقدم بدهید است.", "en": "Continuous transverse line: it is the stop line. It is found at STOP signs and traffic lights: when you must stop, you stop before this line, without crossing it. The broken transverse line, instead, is used at give way." }
+      ],
+      "keyPoints": [
+        { "it": "Margine discontinuo: punti di ingresso e uscita dalla carreggiata.", "fa": "لبه بریده‌بریده: نقطه‌های ورود و خروج از سواره‌رو.", "en": "Broken edge: entry and exit points of the carriageway." },
+        { "it": "Strisce di guida: mostrano la traiettoria dentro l'incrocio.", "fa": "خط‌های راهنما: مسیر داخل تقاطع را نشان می‌دهند.", "en": "Guide lines: show the path inside the junction." },
+        { "it": "Isola di traffico zebrata: vietato circolare e sostare.", "fa": "جزیره ترافیکی هاشوردار: رانندگی و پارک ممنوع.", "en": "Hatched traffic island: no driving and no parking." },
+        { "it": "Trasversale continua = linea di arresto (stop, semaforo); trasversale discontinua = dare precedenza.", "fa": "عرضی ممتد = خط توقف (ایست، چراغ)؛ عرضی بریده‌بریده = حق تقدم بدهید.", "en": "Continuous transverse = stop line (stop, lights); broken transverse = give way." }
+      ]
+    },
+    {
+      "id": "s06-l04",
+      "sections": ["6.15", "6.16", "6.17", "6.18"],
+      "minutes": 9,
+      "title": { "it": "Scritta STOP e corsie di preselezione", "fa": "نوشته STOP و خط‌های پیش‌انتخاب", "en": "STOP lettering and lane selection" },
+      "blocks": [
+        { "type": "text", "it": "La scritta STOP sulla pavimentazione si trova prima della linea di arresto, insieme al segnale di STOP. Ricorda che bisogna fermarsi sempre.", "fa": "نوشته STOP روی آسفالت قبل از خط توقف و همراه با تابلوی ایست است. یادآوری می‌کند که همیشه باید ایستاد.", "en": "The word STOP on the road surface is placed before the stop line, together with the STOP sign. It reminds you that you must always stop." },
+        { "type": "figure", "sign": "fig-preselezione" },
+        { "type": "text", "it": "Corsie di preselezione (o di canalizzazione): prima di un incrocio la carreggiata si divide in più corsie, ognuna per una direzione. Bisogna scegliere per tempo la corsia giusta, in base a dove si vuole andare.", "fa": "خط‌های پیش‌انتخاب: قبل از تقاطع، سواره‌رو به چند خط تقسیم می‌شود و هر خط برای یک جهت است. باید به‌موقع خط درست را بر اساس مقصد انتخاب کرد.", "en": "Lane selection (channelling) lanes: before a junction the carriageway splits into several lanes, each for one direction. You must choose the right lane in time, according to where you want to go." },
+        { "type": "list", "it": "Con le frecce direzionali sull'asfalto:", "fa": "با پیکان‌های جهت روی آسفالت:", "en": "With direction arrows on the asphalt:", "items": [
+          { "it": "si deve proseguire nella direzione indicata dalla freccia della propria corsia", "fa": "باید در جهتی رفت که پیکان خط خودتان نشان می‌دهد", "en": "you must go the way shown by the arrow in your lane" },
+          { "it": "una freccia doppia, per esempio diritto e destra, permette di scegliere tra le due", "fa": "پیکان دوتایی، مثلاً مستقیم و راست، اجازه انتخاب بین آن دو را می‌دهد", "en": "a double arrow, for example straight and right, lets you choose between the two" },
+          { "it": "dove le corsie sono separate da strisce continue non si può cambiare corsia", "fa": "جایی که خط‌ها با خط ممتد جدا شده‌اند نمی‌توان خط عوض کرد", "en": "where the lanes are separated by continuous lines you may not change lanes" },
+          { "it": "chi ha sbagliato corsia deve proseguire nella direzione obbligata e poi cambiare strada", "fa": "کسی که خط را اشتباه انتخاب کرده باید در جهت اجباری ادامه دهد و بعد مسیر را عوض کند", "en": "if you are in the wrong lane, you must follow its direction and change route later" }
+        ] },
+        { "type": "note", "kind": "trap", "it": "Non si cambia corsia all'ultimo momento attraversando la striscia continua: si segue la freccia della corsia in cui ci si trova.", "fa": "در آخرین لحظه با عبور از خط ممتد خط عوض نمی‌کنید: پیکان خطی را که در آن هستید دنبال می‌کنید.", "en": "You do not change lanes at the last moment across the continuous line: you follow the arrow of the lane you are in." }
+      ],
+      "keyPoints": [
+        { "it": "Scritta STOP: si trova prima della linea di arresto.", "fa": "نوشته STOP: قبل از خط توقف است.", "en": "STOP lettering: placed before the stop line." },
+        { "it": "Corsie di preselezione: scegliere per tempo la corsia della propria direzione.", "fa": "خط‌های پیش‌انتخاب: به‌موقع خط مربوط به جهت خود را انتخاب کنید.", "en": "Lane selection: choose the lane for your direction in time." },
+        { "it": "Si segue la freccia della propria corsia; con la striscia continua non si cambia corsia.", "fa": "پیکان خط خود را دنبال کنید؛ با خط ممتد خط عوض نمی‌شود.", "en": "Follow your lane's arrow; with a continuous line you do not change lanes." }
+      ]
+    },
+    {
+      "id": "s06-l05",
+      "sections": ["6.19", "6.20", "6.21", "6.22", "6.23", "6.24"],
+      "minutes": 11,
+      "title": { "it": "Zebrature, attraversamenti, passaggi a livello e fermate del bus", "fa": "هاشورها، گذرگاه‌ها، تقاطع راه‌آهن و ایستگاه اتوبوس", "en": "Hatching, crossings, level crossings and bus stops" },
+      "blocks": [
+        { "type": "text", "it": "Zebrature: strisce oblique parallele, bianche o gialle, dentro un'area delimitata. Indicano una zona dove è vietato circolare e sostare, per esempio prima di un'isola di traffico o di un ostacolo.", "fa": "هاشورها: خط‌های مورب موازی، سفید یا زرد، داخل یک محوطه محصور. منطقه‌ای را نشان می‌دهند که رانندگی و پارک در آن ممنوع است، مثلاً قبل از جزیره ترافیکی یا یک مانع.", "en": "Hatching: parallel diagonal stripes, white or yellow, inside an outlined area. It marks a zone where driving and parking are forbidden, for example before a traffic island or an obstacle." },
+        { "type": "figure", "sign": "fig-attraversamento-pedonale" },
+        { "type": "text", "it": "Attraversamento pedonale: strisce bianche larghe, parallele al senso di marcia. Bisogna dare precedenza ai pedoni che attraversano o stanno per attraversare. Sulle strisce è vietato fermarsi e sostare, e non si sorpassa chi rallenta per lasciar passare i pedoni.", "fa": "گذرگاه عابر پیاده: خط‌های سفید پهن، موازی با جهت حرکت. باید به عابرانی که عبور می‌کنند یا می‌خواهند عبور کنند حق تقدم داد. روی خط‌کشی توقف و پارک ممنوع است و از کسی که برای عابران سرعت کم کرده سبقت نمی‌گیرید.", "en": "Pedestrian crossing: wide white stripes, parallel to the direction of travel. You must give way to pedestrians crossing or about to cross. Stopping and parking on the stripes are forbidden, and you do not overtake anyone slowing down for pedestrians." },
+        { "type": "figure", "sign": "fig-attraversamento-ciclabile" },
+        { "type": "text", "it": "Attraversamento ciclabile: due file parallele di quadrati bianchi di traverso. Indica dove attraversano i ciclisti: bisogna dare loro precedenza e non fermarsi sopra.", "fa": "گذرگاه دوچرخه: دو ردیف موازی مربع سفید در عرض جاده. جایی را نشان می‌دهد که دوچرخه‌سواران عبور می‌کنند: باید به آن‌ها حق تقدم داد و روی آن توقف نکرد.", "en": "Cycle crossing: two parallel rows of white squares across the road. It marks where cyclists cross: you must give way to them and not stop on it." },
+        { "type": "text", "it": "Vicino a un passaggio a livello ci sono la linea di arresto prima dei binari e, spesso, una striscia centrale continua: lì è vietato sorpassare invadendo l'altra metà della carreggiata.", "fa": "نزدیک تقاطع راه‌آهن خط توقف قبل از ریل‌ها و اغلب یک خط وسط ممتد وجود دارد: آنجا سبقت با رفتن به نیمه دیگر سواره‌رو ممنوع است.", "en": "Near a level crossing there is the stop line before the tracks and, often, a continuous centre line: there, overtaking into the other half of the carriageway is forbidden." },
+        { "type": "figure", "sign": "fig-fermata-bus" },
+        { "type": "text", "it": "Fermata dell'autobus: una linea gialla a zig-zag con la scritta BUS. Lo spazio è riservato agli autobus; gli altri veicoli non possono né fermarsi né sostare. Fai attenzione ai pedoni che scendono e attraversano davanti al bus.", "fa": "ایستگاه اتوبوس: یک خط زرد زیگزاگ با نوشته BUS. این فضا مخصوص اتوبوس است؛ وسایل دیگر نه می‌توانند توقف کنند نه پارک. مراقب عابرانی باشید که پیاده می‌شوند و از جلوی اتوبوس عبور می‌کنند.", "en": "Bus stop: a yellow zigzag line with the word BUS. The space is reserved for buses; other vehicles may neither stop nor park. Watch out for passengers getting off and crossing in front of the bus." }
+      ],
+      "keyPoints": [
+        { "it": "Zebrature: zona dove è vietato circolare e sostare.", "fa": "هاشورها: منطقه‌ای که رانندگی و پارک ممنوع است.", "en": "Hatching: no driving and no parking." },
+        { "it": "Strisce pedonali: precedenza ai pedoni; vietato fermarsi e sostare.", "fa": "خط‌کشی عابر: حق تقدم با عابران؛ توقف و پارک ممنوع.", "en": "Zebra crossing: give way to pedestrians; no stopping or parking." },
+        { "it": "Attraversamento ciclabile: due file di quadrati bianchi; precedenza ai ciclisti.", "fa": "گذرگاه دوچرخه: دو ردیف مربع سفید؛ حق تقدم با دوچرخه‌سواران.", "en": "Cycle crossing: two rows of white squares; give way to cyclists." },
+        { "it": "Zig-zag giallo BUS: vietato fermarsi e sostare a chi non è autobus.", "fa": "زیگزاگ زرد BUS: توقف و پارک برای غیر اتوبوس ممنوع.", "en": "Yellow BUS zigzag: no stopping or parking except for buses." }
+      ]
+    },
+    {
+      "id": "s06-l06",
+      "sections": ["6.25", "6.26", "6.27", "6.28", "6.29", "6.30"],
+      "minutes": 10,
+      "title": { "it": "Frecce di rientro, scritte, segni sugli ostacoli e dossi", "fa": "پیکان‌های بازگشت، نوشته‌ها، علامت روی مانع‌ها و سرعت‌گیر", "en": "Return arrows, lettering, obstacle markings and bumps" },
+      "blocks": [
+        { "type": "figure", "sign": "fig-frecce-rientro" },
+        { "type": "text", "it": "Frecce di rientro: frecce curve disegnate vicino alla striscia centrale. Avvisano che la striscia discontinua sta per diventare continua: chi sta sorpassando deve concludere e rientrare a destra.", "fa": "پیکان‌های بازگشت: پیکان‌های منحنی که نزدیک خط وسط کشیده می‌شوند. هشدار می‌دهند که خط بریده‌بریده به‌زودی ممتد می‌شود: کسی که در حال سبقت است باید تمام کند و به سمت راست برگردد.", "en": "Return arrows: curved arrows painted near the centre line. They warn that the broken line is about to become continuous: anyone overtaking must finish and move back to the right." },
+        { "type": "text", "it": "Le scritte sulla pavimentazione, come STOP, BUS, TAXI o SCUOLA, danno indicazioni o confermano un segnale. Le scritte e i simboli gialli indicano spazi riservati, per esempio a taxi o bus.", "fa": "نوشته‌های روی آسفالت، مثل STOP، BUS، TAXI یا SCUOLA (مدرسه)، اطلاعات می‌دهند یا یک تابلو را تأیید می‌کنند. نوشته‌ها و نمادهای زرد فضاهای اختصاصی را نشان می‌دهند، مثلاً برای تاکسی یا اتوبوس.", "en": "Lettering on the road surface, such as STOP, BUS, TAXI or SCUOLA (school), gives information or confirms a sign. Yellow lettering and symbols mark reserved spaces, for example for taxis or buses." },
+        { "type": "figure", "sign": "fig-segni-giallo-nero" },
+        { "type": "text", "it": "Segni gialli e neri: strisce oblique alternate gialle e nere sugli ostacoli vicino alla carreggiata, come pali, pile dei ponti, spigoli delle gallerie. Servono a rendere l'ostacolo ben visibile.", "fa": "علامت‌های زرد و سیاه: خط‌های مورب یکی‌درمیان زرد و سیاه روی مانع‌های نزدیک سواره‌رو، مثل تیرها، پایه پل‌ها و لبه تونل‌ها. برای این است که مانع خوب دیده شود.", "en": "Yellow and black markings: alternating diagonal yellow and black stripes on obstacles near the carriageway, such as posts, bridge piers and tunnel corners. They make the obstacle easy to see." },
+        { "type": "figure", "sign": "fig-segni-bianco-nero" },
+        { "type": "text", "it": "Segni a strisce bianche e nere alternate: si trovano su cordoli, marciapiedi e ostacoli, sempre per renderli visibili.", "fa": "علامت‌های سفید و سیاه یکی‌درمیان: روی جدول‌ها، پیاده‌روها و مانع‌ها هستند، باز هم برای اینکه دیده شوند.", "en": "Alternating black and white stripes: found on kerbs, pavements and obstacles, again to make them visible." },
+        { "type": "figure", "sign": "fig-sosta-invalidi-strisce" },
+        { "type": "text", "it": "Area di parcheggio per persone con disabilità: stallo con strisce gialle e il simbolo della carrozzina. Possono sostare solo i veicoli al servizio di persone con disabilità, con il contrassegno esposto.", "fa": "پارکینگ افراد دارای معلولیت: جای پارک با خط‌های زرد و نماد صندلی چرخ‌دار. فقط وسایلی که در خدمت افراد دارای معلولیت هستند و کارت ویژه را نمایش می‌دهند می‌توانند آنجا پارک کنند.", "en": "Parking area for people with disabilities: a space with yellow lines and the wheelchair symbol. Only vehicles serving people with disabilities, with the permit displayed, may park there." },
+        { "type": "figure", "sign": "fig-dosso-artificiale" },
+        { "type": "text", "it": "Dosso artificiale (rallentatore di velocità): un rialzo sulla carreggiata, segnato con strisce bianche o gialle e nere. Si può installare solo su strade con limite di velocità non superiore a 50 km/h. Va superato piano.", "fa": "سرعت‌گیر: برآمدگی روی سواره‌رو با خط‌های سفید یا زرد و سیاه. فقط در جاده‌هایی با حداکثر سرعت ۵۰ کیلومتر در ساعت یا کمتر نصب می‌شود. باید آهسته از روی آن رد شد.", "en": "Speed bump: a raised strip on the carriageway, marked with white or yellow and black stripes. It may only be installed on roads with a speed limit of 50 km/h or less. Drive over it slowly." }
+      ],
+      "keyPoints": [
+        { "it": "Frecce di rientro: la striscia diventa continua, rientrare a destra.", "fa": "پیکان‌های بازگشت: خط ممتد می‌شود، به راست برگردید.", "en": "Return arrows: the line becomes continuous, move back to the right." },
+        { "it": "Gialli e neri o bianchi e neri: segnalano ostacoli da rendere visibili.", "fa": "زرد و سیاه یا سفید و سیاه: مانع‌ها را قابل دیدن می‌کنند.", "en": "Yellow and black or black and white: make obstacles visible." },
+        { "it": "Stallo giallo con carrozzina: solo per chi ha il contrassegno.", "fa": "جای پارک زرد با صندلی چرخ‌دار: فقط برای دارندگان کارت ویژه.", "en": "Yellow space with wheelchair: permit holders only." },
+        { "it": "Dossi artificiali solo su strade con limite fino a 50 km/h.", "fa": "سرعت‌گیر فقط در جاده‌هایی با حداکثر سرعت تا ۵۰.", "en": "Speed bumps only on roads with a limit up to 50 km/h." }
+      ]
+    }
+  ]
+}

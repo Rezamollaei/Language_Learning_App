@@ -1,0 +1,714 @@
+{
+ "topic": 20,
+ "questions": [
+  {
+   "id": "s20-001",
+   "topic": 20,
+   "season": 20,
+   "lesson": "s20-l01",
+   "answer": true,
+   "it": "Durante la guida bisogna avere con sé la patente.",
+   "fa": "در رانندگی باید گواهینامه همراه باشد.",
+   "en": "You must carry your licence while driving.",
+   "why": {
+    "it": "E la carta di circolazione.",
+    "fa": "و کارت خودرو.",
+    "en": "And the registration document."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s20-002",
+   "topic": 20,
+   "season": 20,
+   "lesson": "s20-l01",
+   "answer": true,
+   "it": "Il conducente deve fermarsi quando un agente glielo ordina.",
+   "fa": "راننده باید وقتی مأمور دستور دهد بایستد.",
+   "en": "The driver must stop when an officer orders it.",
+   "why": {
+    "it": "E seguirne le indicazioni.",
+    "fa": "و دستورش را اجرا کند.",
+    "en": "And follow the instructions."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s20-003",
+   "topic": 20,
+   "season": 20,
+   "lesson": "s20-l01",
+   "answer": false,
+   "it": "Se si dimentica la patente a casa non succede nulla.",
+   "fa": "اگر گواهینامه در خانه جا بماند اتفاقی نمی‌افتد.",
+   "en": "If you leave your licence at home nothing happens.",
+   "why": {
+    "it": "Si paga una multa e la si presenta dopo.",
+    "fa": "جریمه می‌شوید و بعداً نشانش می‌دهید.",
+    "en": "You pay a fine and show it later."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s20-004",
+   "topic": 20,
+   "season": 20,
+   "lesson": "s20-l01",
+   "answer": true,
+   "it": "La carta di circolazione può essere ritirata se il veicolo non ha fatto la revisione periodica.",
+   "fa": "اگر وسیله معاینه فنی نداشته باشد کارت خودرو ممکن است توقیف شود.",
+   "en": "The registration document may be withdrawn if the vehicle missed its periodic inspection.",
+   "why": {
+    "it": "Fino alla revisione.",
+    "fa": "تا انجام معاینه.",
+    "en": "Until it is inspected."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s20-005",
+   "topic": 20,
+   "season": 20,
+   "lesson": "s20-l01",
+   "answer": false,
+   "it": "Il contrassegno dell'assicurazione va sempre esposto sul parabrezza.",
+   "fa": "برچسب بیمه باید همیشه پشت شیشه باشد.",
+   "en": "The insurance certificate must always be displayed on the windscreen.",
+   "why": {
+    "it": "Il controllo è telematico.",
+    "fa": "بررسی الکترونیکی است.",
+    "en": "Checks are electronic."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s20-006",
+   "topic": 20,
+   "season": 20,
+   "lesson": "s20-l02",
+   "answer": true,
+   "it": "La patente B di una persona di 30 anni vale 10 anni.",
+   "fa": "گواهینامه B شخص ۳۰ ساله ۱۰ سال اعتبار دارد.",
+   "en": "The B licence of a 30-year-old is valid for 10 years.",
+   "why": {
+    "it": "Fino ai 50 anni.",
+    "fa": "تا ۵۰ سالگی.",
+    "en": "Up to age 50."
+   },
+   "fig": "fig-validita-patente",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s20-007",
+   "topic": 20,
+   "season": 20,
+   "lesson": "s20-l02",
+   "answer": false,
+   "it": "Dopo gli 80 anni la patente B vale 5 anni.",
+   "fa": "بعد از ۸۰ سالگی گواهینامه B ۵ سال اعتبار دارد.",
+   "en": "After age 80 the B licence is valid for 5 years.",
+   "why": {
+    "it": "Vale 2 anni.",
+    "fa": "۲ سال است.",
+    "en": "It is 2 years."
+   },
+   "fig": "fig-validita-patente",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s20-008",
+   "topic": 20,
+   "season": 20,
+   "lesson": "s20-l02",
+   "answer": true,
+   "it": "La patente si rinnova dopo una visita medica.",
+   "fa": "گواهینامه پس از معاینه پزشکی تمدید می‌شود.",
+   "en": "The licence is renewed after a medical check.",
+   "why": {
+    "it": "Che accerta i requisiti.",
+    "fa": "که شرایط را بررسی می‌کند.",
+    "en": "Which checks fitness."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s20-009",
+   "topic": 20,
+   "season": 20,
+   "lesson": "s20-l02",
+   "answer": false,
+   "it": "Con la patente scaduta si può guidare per sei mesi.",
+   "fa": "با گواهینامه منقضی می‌توان شش ماه رانندگی کرد.",
+   "en": "With an expired licence you may drive for six months.",
+   "why": {
+    "it": "Non si può guidare.",
+    "fa": "نمی‌توان رانندگی کرد.",
+    "en": "You may not drive."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s20-010",
+   "topic": 20,
+   "season": 20,
+   "lesson": "s20-l02",
+   "answer": true,
+   "it": "Il ritiro della patente è un provvedimento immediato degli agenti.",
+   "fa": "توقیف گواهینامه اقدام فوری مأموران است.",
+   "en": "Withdrawal of the licence is an immediate measure by officers.",
+   "why": {
+    "it": "Può seguire la sospensione.",
+    "fa": "ممکن است تعلیق در پی داشته باشد.",
+    "en": "Suspension may follow."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s20-011",
+   "topic": 20,
+   "season": 20,
+   "lesson": "s20-l03",
+   "answer": true,
+   "it": "Durante la sospensione della patente non si può guidare.",
+   "fa": "در مدت تعلیق گواهینامه نمی‌توان رانندگی کرد.",
+   "en": "During suspension of the licence you may not drive.",
+   "why": {
+    "it": "Per il periodo stabilito.",
+    "fa": "برای مدت تعیین‌شده.",
+    "en": "For the set period."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s20-012",
+   "topic": 20,
+   "season": 20,
+   "lesson": "s20-l03",
+   "answer": true,
+   "it": "La guida in stato di ebbrezza può portare alla sospensione della patente.",
+   "fa": "رانندگی در حالت مستی می‌تواند به تعلیق گواهینامه منجر شود.",
+   "en": "Drink-driving can lead to suspension of the licence.",
+   "why": {
+    "it": "È un'infrazione grave.",
+    "fa": "تخلف جدی است.",
+    "en": "It is a serious offence."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s20-013",
+   "topic": 20,
+   "season": 20,
+   "lesson": "s20-l03",
+   "answer": false,
+   "it": "La sospensione della patente cancella definitivamente la patente.",
+   "fa": "تعلیق گواهینامه را برای همیشه لغو می‌کند.",
+   "en": "Suspension cancels the licence permanently.",
+   "why": {
+    "it": "È temporanea; la cancellazione è la revoca.",
+    "fa": "موقت است؛ لغو همیشگی ابطال است.",
+    "en": "It is temporary; cancellation is revocation."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s20-014",
+   "topic": 20,
+   "season": 20,
+   "lesson": "s20-l03",
+   "answer": true,
+   "it": "Chi perde tutti i punti deve sottoporsi alla revisione della patente.",
+   "fa": "کسی که همه امتیازها را از دست بدهد باید بازآزمایی شود.",
+   "en": "Anyone who loses all points must undergo licence re-examination.",
+   "why": {
+    "it": "E rifare l'esame.",
+    "fa": "و دوباره امتحان بدهد.",
+    "en": "And retake the test."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s20-015",
+   "topic": 20,
+   "season": 20,
+   "lesson": "s20-l03",
+   "answer": false,
+   "it": "La revisione della patente è un normale controllo dell'auto.",
+   "fa": "بازآزمایی گواهینامه معاینه عادی خودرو است.",
+   "en": "Licence re-examination is a normal car inspection.",
+   "why": {
+    "it": "Riguarda il conducente.",
+    "fa": "به راننده مربوط است.",
+    "en": "It concerns the driver."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s20-016",
+   "topic": 20,
+   "season": 20,
+   "lesson": "s20-l04",
+   "answer": true,
+   "it": "La revoca è la cancellazione della patente.",
+   "fa": "ابطال یعنی لغو گواهینامه.",
+   "en": "Revocation is the cancellation of the licence.",
+   "why": {
+    "it": "Si deve ricominciare da capo.",
+    "fa": "باید از اول شروع کرد.",
+    "en": "You must start again."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s20-017",
+   "topic": 20,
+   "season": 20,
+   "lesson": "s20-l04",
+   "answer": true,
+   "it": "I neopatentati nei primi tre anni devono avere tasso alcolemico zero.",
+   "fa": "رانندگان تازه‌کار در سه سال اول باید الکل خون صفر داشته باشند.",
+   "en": "New drivers must have zero blood alcohol in their first three years.",
+   "why": {
+    "it": "Nessuna bevanda alcolica.",
+    "fa": "هیچ نوشیدنی الکلی.",
+    "en": "No alcoholic drinks."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s20-018",
+   "topic": 20,
+   "season": 20,
+   "lesson": "s20-l04",
+   "answer": false,
+   "it": "I neopatentati possono andare a 130 km/h in autostrada.",
+   "fa": "تازه‌کارها می‌توانند در آزادراه ۱۳۰ برانند.",
+   "en": "New drivers may drive at 130 km/h on the motorway.",
+   "why": {
+    "it": "Il limite è 100 km/h.",
+    "fa": "حد ۱۰۰ است.",
+    "en": "The limit is 100 km/h."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s20-019",
+   "topic": 20,
+   "season": 20,
+   "lesson": "s20-l04",
+   "answer": true,
+   "it": "Per i neopatentati i punti tolti per un'infrazione sono raddoppiati.",
+   "fa": "برای تازه‌کارها امتیاز کسرشده برای تخلف دو برابر است.",
+   "en": "For new drivers points deducted for an offence are doubled.",
+   "why": {
+    "it": "Nei primi tre anni.",
+    "fa": "در سه سال اول.",
+    "en": "In the first three years."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s20-020",
+   "topic": 20,
+   "season": 20,
+   "lesson": "s20-l04",
+   "answer": false,
+   "it": "Le regole per i neopatentati valgono solo per il primo mese.",
+   "fa": "قوانین تازه‌کارها فقط برای ماه اول است.",
+   "en": "New-driver rules apply only for the first month.",
+   "why": {
+    "it": "Valgono tre anni.",
+    "fa": "سه سال معتبرند.",
+    "en": "They last three years."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s20-021",
+   "topic": 20,
+   "season": 20,
+   "lesson": "s20-l05",
+   "answer": true,
+   "it": "La patente a punti parte da 20 punti.",
+   "fa": "گواهینامه امتیازی با ۲۰ امتیاز شروع می‌شود.",
+   "en": "The points licence starts at 20 points.",
+   "why": {
+    "it": "Al rilascio.",
+    "fa": "هنگام صدور.",
+    "en": "On issue."
+   },
+   "fig": "fig-patente-punti",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s20-022",
+   "topic": 20,
+   "season": 20,
+   "lesson": "s20-l05",
+   "answer": false,
+   "it": "Il massimo dei punti che si può avere è 50.",
+   "fa": "حداکثر امتیاز ۵۰ است.",
+   "en": "The maximum number of points is 50.",
+   "why": {
+    "it": "Il massimo è 30.",
+    "fa": "حداکثر ۳۰ است.",
+    "en": "The maximum is 30."
+   },
+   "fig": "fig-patente-punti",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s20-023",
+   "topic": 20,
+   "season": 20,
+   "lesson": "s20-l05",
+   "answer": true,
+   "it": "Dopo due anni senza perdere punti se ne guadagnano 2.",
+   "fa": "پس از دو سال بدون کسر، ۲ امتیاز اضافه می‌شود.",
+   "en": "After two years without losing points you gain 2.",
+   "why": {
+    "it": "Fino a 30.",
+    "fa": "تا ۳۰.",
+    "en": "Up to 30."
+   },
+   "fig": "fig-patente-punti",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s20-024",
+   "topic": 20,
+   "season": 20,
+   "lesson": "s20-l05",
+   "answer": true,
+   "it": "Alcuni punti persi si possono recuperare con un corso di aggiornamento.",
+   "fa": "برخی امتیازهای ازدست‌رفته با دوره بازآموزی برمی‌گردد.",
+   "en": "Some lost points can be recovered with a refresher course.",
+   "why": {
+    "it": "Presso un'autoscuola.",
+    "fa": "در آموزشگاه رانندگی.",
+    "en": "At a driving school."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s20-025",
+   "topic": 20,
+   "season": 20,
+   "lesson": "s20-l05",
+   "answer": true,
+   "it": "La patente AM si può prendere a 14 anni.",
+   "fa": "گواهینامه AM در ۱۴ سالگی گرفته می‌شود.",
+   "en": "The AM licence can be obtained at 14.",
+   "why": {
+    "it": "Per i ciclomotori.",
+    "fa": "برای موتور گازی.",
+    "en": "For mopeds."
+   },
+   "fig": "fig-categorie-patente",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s20-026",
+   "topic": 20,
+   "season": 20,
+   "lesson": "s20-l05",
+   "answer": false,
+   "it": "Con la patente AM si può guidare un'automobile.",
+   "fa": "با گواهینامه AM می‌توان خودرو راند.",
+   "en": "With an AM licence you may drive a car.",
+   "why": {
+    "it": "Solo ciclomotori e quadricicli leggeri.",
+    "fa": "فقط موتور گازی و چهارچرخ سبک.",
+    "en": "Only mopeds and light quadricycles."
+   },
+   "fig": "fig-categorie-patente",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s20-027",
+   "topic": 20,
+   "season": 20,
+   "lesson": "s20-l06",
+   "answer": true,
+   "it": "La patente A1 si può prendere a 16 anni.",
+   "fa": "گواهینامه A1 در ۱۶ سالگی گرفته می‌شود.",
+   "en": "The A1 licence can be obtained at 16.",
+   "why": {
+    "it": "Moto fino a 125 cc.",
+    "fa": "موتور تا ۱۲۵ سی‌سی.",
+    "en": "Motorcycles up to 125 cc."
+   },
+   "fig": "fig-categorie-patente",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s20-028",
+   "topic": 20,
+   "season": 20,
+   "lesson": "s20-l06",
+   "answer": true,
+   "it": "La patente A2 permette di guidare motocicli fino a 35 kW.",
+   "fa": "گواهینامه A2 اجازه موتورسیکلت تا ۳۵ کیلووات را می‌دهد.",
+   "en": "The A2 licence allows motorcycles up to 35 kW.",
+   "why": {
+    "it": "Dai 18 anni.",
+    "fa": "از ۱۸ سالگی.",
+    "en": "From age 18."
+   },
+   "fig": "fig-categorie-patente",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s20-029",
+   "topic": 20,
+   "season": 20,
+   "lesson": "s20-l06",
+   "answer": false,
+   "it": "La patente A senza limiti si può prendere a 18 anni.",
+   "fa": "گواهینامه A بدون محدودیت در ۱۸ سالگی گرفته می‌شود.",
+   "en": "The unrestricted A licence can be obtained at 18.",
+   "why": {
+    "it": "A 24, o a 20 con due anni di A2.",
+    "fa": "در ۲۴، یا ۲۰ با دو سال A2.",
+    "en": "At 24, or 20 with two years of A2."
+   },
+   "fig": "fig-categorie-patente",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s20-030",
+   "topic": 20,
+   "season": 20,
+   "lesson": "s20-l06",
+   "answer": true,
+   "it": "Chi ha la A2 da due anni può prendere la A a 20 anni.",
+   "fa": "کسی که دو سال A2 دارد می‌تواند در ۲۰ سالگی A بگیرد.",
+   "en": "Someone who has held A2 for two years may get A at 20.",
+   "why": {
+    "it": "Accesso graduale.",
+    "fa": "دسترسی تدریجی.",
+    "en": "Progressive access."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s20-031",
+   "topic": 20,
+   "season": 20,
+   "lesson": "s20-l06",
+   "answer": false,
+   "it": "Con la A1 si possono guidare moto di qualsiasi potenza.",
+   "fa": "با A1 می‌توان موتور با هر قدرتی راند.",
+   "en": "With A1 you may ride motorcycles of any power.",
+   "why": {
+    "it": "Fino a 125 cc e 11 kW.",
+    "fa": "تا ۱۲۵ سی‌سی و ۱۱ کیلووات.",
+    "en": "Up to 125 cc and 11 kW."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s20-032",
+   "topic": 20,
+   "season": 20,
+   "lesson": "s20-l07",
+   "answer": true,
+   "it": "Con la patente B si possono trasportare fino a 8 passeggeri oltre al conducente.",
+   "fa": "با گواهینامه B می‌توان تا ۸ مسافر به‌جز راننده برد.",
+   "en": "With a B licence you may carry up to 8 passengers besides the driver.",
+   "why": {
+    "it": "Autoveicoli fino a 3.500 kg.",
+    "fa": "خودرو تا ۳٬۵۰۰ کیلو.",
+    "en": "Vehicles up to 3,500 kg."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s20-033",
+   "topic": 20,
+   "season": 20,
+   "lesson": "s20-l07",
+   "answer": false,
+   "it": "Con la patente B si può guidare un autocarro di 7.000 kg.",
+   "fa": "با گواهینامه B می‌توان کامیون ۷٬۰۰۰ کیلویی راند.",
+   "en": "With a B licence you may drive a 7,000 kg lorry.",
+   "why": {
+    "it": "Il limite è 3.500 kg.",
+    "fa": "حد ۳٬۵۰۰ کیلو است.",
+    "en": "The limit is 3,500 kg."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s20-034",
+   "topic": 20,
+   "season": 20,
+   "lesson": "s20-l07",
+   "answer": true,
+   "it": "In Italia la patente B permette di guidare motocicli fino a 125 cc.",
+   "fa": "در ایتالیا گواهینامه B اجازه موتور تا ۱۲۵ سی‌سی را می‌دهد.",
+   "en": "In Italy the B licence allows motorcycles up to 125 cc.",
+   "why": {
+    "it": "Solo in Italia.",
+    "fa": "فقط در ایتالیا.",
+    "en": "Only in Italy."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s20-035",
+   "topic": 20,
+   "season": 20,
+   "lesson": "s20-l07",
+   "answer": true,
+   "it": "Con il codice 96 il complesso auto più rimorchio può arrivare a 4.250 kg.",
+   "fa": "با کد ۹۶ مجموعه خودرو و تریلر تا ۴٬۲۵۰ کیلو می‌رسد.",
+   "en": "With code 96 the car-plus-trailer combination may reach 4,250 kg.",
+   "why": {
+    "it": "Dopo una prova aggiuntiva.",
+    "fa": "پس از آزمون اضافه.",
+    "en": "After an extra test."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s20-036",
+   "topic": 20,
+   "season": 20,
+   "lesson": "s20-l07",
+   "answer": false,
+   "it": "La patente B1 si prende a 21 anni.",
+   "fa": "گواهینامه B1 در ۲۱ سالگی گرفته می‌شود.",
+   "en": "The B1 licence is obtained at 21.",
+   "why": {
+    "it": "A 16 anni.",
+    "fa": "در ۱۶ سالگی.",
+    "en": "At 16."
+   },
+   "fig": "fig-categorie-patente",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s20-037",
+   "topic": 20,
+   "season": 20,
+   "lesson": "s20-l08",
+   "answer": true,
+   "it": "La patente BE permette di trainare un rimorchio fino a 3.500 kg.",
+   "fa": "گواهینامه BE اجازه یدک تریلر تا ۳٬۵۰۰ کیلو را می‌دهد.",
+   "en": "The BE licence allows towing a trailer up to 3,500 kg.",
+   "why": {
+    "it": "Con un'auto di categoria B.",
+    "fa": "با خودروی رده B.",
+    "en": "With a category B car."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s20-038",
+   "topic": 20,
+   "season": 20,
+   "lesson": "s20-l08",
+   "answer": true,
+   "it": "La patente C si prende a 21 anni.",
+   "fa": "گواهینامه C در ۲۱ سالگی گرفته می‌شود.",
+   "en": "The C licence is obtained at 21.",
+   "why": {
+    "it": "Per autocarri pesanti.",
+    "fa": "برای کامیون سنگین.",
+    "en": "For heavy lorries."
+   },
+   "fig": "fig-categorie-patente",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s20-039",
+   "topic": 20,
+   "season": 20,
+   "lesson": "s20-l08",
+   "answer": false,
+   "it": "Con la patente C non si possono guidare veicoli oltre 3.500 kg.",
+   "fa": "با گواهینامه C نمی‌توان وسیله بیش از ۳٬۵۰۰ کیلو راند.",
+   "en": "With a C licence you may not drive vehicles over 3,500 kg.",
+   "why": {
+    "it": "È proprio per quelli.",
+    "fa": "دقیقاً برای همان‌هاست.",
+    "en": "It is precisely for those."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s20-040",
+   "topic": 20,
+   "season": 20,
+   "lesson": "s20-l08",
+   "answer": true,
+   "it": "Per il trasporto professionale di merci serve anche la carta di qualificazione del conducente.",
+   "fa": "برای حمل حرفه‌ای کالا کارت صلاحیت راننده هم لازم است.",
+   "en": "For professional goods transport the driver qualification card is also needed.",
+   "why": {
+    "it": "Oltre alla patente C.",
+    "fa": "علاوه بر گواهینامه C.",
+    "en": "Besides the C licence."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s20-041",
+   "topic": 20,
+   "season": 20,
+   "lesson": "s20-l08",
+   "answer": false,
+   "it": "La patente BE serve per guidare autobus.",
+   "fa": "گواهینامه BE برای راندن اتوبوس است.",
+   "en": "The BE licence is for driving buses.",
+   "why": {
+    "it": "Serve per i rimorchi pesanti.",
+    "fa": "برای تریلر سنگین است.",
+    "en": "It is for heavy trailers."
+   },
+   "source": "original",
+   "status": "active"
+  }
+ ]
+}

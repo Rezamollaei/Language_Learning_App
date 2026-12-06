@@ -1,0 +1,74 @@
+{
+  "season": 19,
+  "lessons": [
+    {
+      "id": "s19-l01",
+      "sections": ["19.1", "19.2"],
+      "minutes": 8,
+      "title": { "it": "Airbag e seggiolini per bambini", "fa": "کیسه هوا و صندلی کودک", "en": "Airbags and child seats" },
+      "blocks": [
+        { "type": "text", "it": "L'airbag è un cuscino che si gonfia in un istante durante un urto. Protegge solo insieme alla cintura: senza cintura il corpo va incontro all'airbag mentre si apre.", "fa": "کیسه هوا بالشتکی است که در لحظه تصادف باد می‌شود. فقط همراه کمربند محافظت می‌کند: بدون کمربند بدن به سمت کیسه در حال باز شدن پرتاب می‌شود.", "en": "The airbag is a cushion that inflates in an instant in a crash. It protects only together with the belt: without the belt the body is thrown towards the airbag as it opens." },
+        { "type": "text", "it": "Si sta a una distanza adeguata dal volante e non si appoggiano oggetti o piedi sulla zona dell'airbag.", "fa": "از فرمان فاصله مناسب نگه می‌دارید و اشیا یا پا را روی محل کیسه هوا نمی‌گذارید.", "en": "Sit at a proper distance from the steering wheel and do not put objects or feet over the airbag area." },
+        { "type": "figure", "sign": "fig-seggiolino-airbag" },
+        { "type": "text", "it": "I bambini di altezza inferiore a 1,50 m viaggiano su un seggiolino omologato adatto al loro peso o alla loro altezza. I più piccoli viaggiano rivolti all'indietro.", "fa": "کودکان کوتاه‌تر از ۱٫۵۰ متر روی صندلی کودک تأییدشده متناسب با وزن یا قدشان سفر می‌کنند. کوچک‌ترها رو به عقب.", "en": "Children under 1.50 m travel in an approved child seat suited to their weight or height. The youngest travel rear-facing." },
+        { "type": "figure", "sign": "fig-gruppi-seggiolini" },
+        { "type": "note", "kind": "updated", "it": "Per i bambini sotto i 4 anni il seggiolino deve avere un dispositivo antiabbandono, che avvisa se il bambino resta in auto.", "fa": "برای کودکان زیر ۴ سال صندلی باید دستگاه هشدار جاماندن داشته باشد که اگر کودک در خودرو بماند خبر می‌دهد.", "en": "For children under 4 the seat must have an anti-abandonment device, which warns if the child is left in the car." },
+        { "type": "note", "kind": "trap", "it": "Il conducente risponde se i passeggeri minorenni non usano cinture o seggiolini.", "fa": "اگر مسافران زیر سن قانونی کمربند یا صندلی کودک استفاده نکنند، راننده مسئول است.", "en": "The driver is responsible if minor passengers do not use belts or child seats." }
+      ],
+      "keyPoints": [
+        { "it": "Airbag + cintura, mai airbag da solo.", "fa": "کیسه هوا + کمربند، نه کیسه هوا به‌تنهایی.", "en": "Airbag + belt, never the airbag alone." },
+        { "it": "Seggiolino all'indietro davanti solo con airbag disattivato.", "fa": "صندلی رو به عقب جلو فقط با کیسه هوای غیرفعال.", "en": "Rear-facing seat in front only with the airbag off." },
+        { "it": "Sotto 1,50 m: seggiolino; sotto 4 anni: antiabbandono.", "fa": "زیر ۱٫۵۰ متر: صندلی کودک؛ زیر ۴ سال: هشدار جاماندن.", "en": "Under 1.50 m: child seat; under 4: anti-abandonment device." }
+      ]
+    },
+    {
+      "id": "s19-l02",
+      "sections": ["19.3"],
+      "minutes": 6,
+      "title": { "it": "Le cinture di sicurezza", "fa": "کمربند ایمنی", "en": "Seat belts" },
+      "blocks": [
+        { "type": "text", "it": "La cintura di sicurezza è obbligatoria per il conducente e per tutti i passeggeri, davanti e dietro, anche in città e per tragitti brevi.", "fa": "کمربند ایمنی برای راننده و همه مسافران، جلو و عقب، حتی در شهر و مسیرهای کوتاه، اجباری است.", "en": "The seat belt is compulsory for the driver and all passengers, front and rear, even in town and on short trips." },
+        { "type": "figure", "sign": "fig-cintura-corretta" },
+        { "type": "text", "it": "La parte diagonale passa sulla spalla, non sul collo; la parte addominale sta bassa sul bacino. La cintura non deve essere attorcigliata né allentata.", "fa": "بخش مورب از روی شانه می‌گذرد نه گردن؛ بخش شکمی پایین روی لگن. کمربند نباید پیچ‌خورده یا شل باشد.", "en": "The diagonal part goes over the shoulder, not the neck; the lap part sits low on the pelvis. The belt must not be twisted or loose." },
+        { "type": "note", "kind": "trap", "it": "Chi non usa la cintura rischia una multa e la decurtazione di punti dalla patente.", "fa": "کسی که کمربند نبندد جریمه و کسر امتیاز گواهینامه دارد.", "en": "Not wearing a belt risks a fine and points off the licence." }
+      ],
+      "keyPoints": [
+        { "it": "Cintura per tutti, davanti e dietro.", "fa": "کمربند برای همه، جلو و عقب.", "en": "Belts for everyone, front and rear." },
+        { "it": "Spalla e bacino, mai collo e pancia.", "fa": "شانه و لگن، نه گردن و شکم.", "en": "Shoulder and pelvis, never neck and stomach." }
+      ]
+    },
+    {
+      "id": "s19-l03",
+      "sections": ["19.4", "19.5"],
+      "minutes": 11,
+      "title": { "it": "Il casco e gli stivali", "fa": "کلاه ایمنی و چکمه", "en": "Helmets and boots" },
+      "blocks": [
+        { "type": "text", "it": "Il casco è obbligatorio per conducenti e passeggeri di ciclomotori e motocicli. Deve essere omologato, della misura giusta e allacciato.", "fa": "کلاه ایمنی برای راننده و سرنشین موتور گازی و موتورسیکلت اجباری است. باید تأییدشده، اندازه و بسته باشد.", "en": "The helmet is compulsory for riders and passengers of mopeds and motorcycles. It must be approved, the right size and fastened." },
+        { "type": "figure", "sign": "fig-casco-allacciato" },
+        { "type": "note", "kind": "updated", "it": "Con la riforma del 2024 il casco è obbligatorio anche per chi usa il monopattino elettrico, a qualsiasi età.", "fa": "با اصلاحیه ۲۰۲۴ کلاه ایمنی برای کاربران اسکوتر برقی در هر سنی هم اجباری است.", "en": "Since the 2024 reform the helmet is also compulsory for e-scooter users of any age." },
+        { "type": "text", "it": "Dopo un urto forte il casco va sostituito anche se sembra integro. La visiera deve essere pulita e non graffiata.", "fa": "پس از ضربه شدید کلاه باید عوض شود حتی اگر سالم به نظر برسد. شیشه کلاه باید تمیز و بدون خط باشد.", "en": "After a hard knock the helmet must be replaced even if it looks intact. The visor must be clean and unscratched." },
+        { "type": "text", "it": "Gli stivali da moto proteggono caviglie e piedi; le scarpe con lacci lunghi possono impigliarsi.", "fa": "چکمه موتورسواری از مچ و پا محافظت می‌کند؛ کفش با بند بلند ممکن است گیر کند.", "en": "Motorcycle boots protect ankles and feet; shoes with long laces can get caught." }
+      ],
+      "keyPoints": [
+        { "it": "Casco omologato e allacciato.", "fa": "کلاه تأییدشده و بسته.", "en": "Approved and fastened helmet." },
+        { "it": "Monopattino: casco obbligatorio.", "fa": "اسکوتر برقی: کلاه اجباری.", "en": "E-scooter: helmet compulsory." }
+      ]
+    },
+    {
+      "id": "s19-l04",
+      "sections": ["19.6", "19.7", "19.8"],
+      "minutes": 7,
+      "title": { "it": "Guanti, giacche e poggiatesta", "fa": "دستکش، کاپشن و پشت‌سری", "en": "Gloves, jackets and head restraints" },
+      "blocks": [
+        { "type": "text", "it": "Guanti e giacche da moto con protezioni riducono le ferite in caso di caduta; i colori chiari o gli inserti riflettenti aiutano a essere visti.", "fa": "دستکش و کاپشن موتور با محافظ آسیب‌ها را در زمین خوردن کم می‌کنند؛ رنگ روشن یا نوار شب‌رنگ به دیده شدن کمک می‌کند.", "en": "Motorcycle gloves and jackets with protectors reduce injuries in a fall; light colours or reflective inserts help you be seen." },
+        { "type": "figure", "sign": "fig-abbigliamento-moto" },
+        { "type": "text", "it": "Il poggiatesta si regola con il bordo superiore all'altezza della sommità della testa e vicino alla nuca. Protegge dal colpo di frusta nei tamponamenti.", "fa": "پشت‌سری طوری تنظیم می‌شود که لبه بالایش هم‌سطح بالای سر و نزدیک پشت سر باشد. در تصادف از پشت از ضربه شلاقی گردن محافظت می‌کند.", "en": "The head restraint is set with its top level with the top of the head and close to it. It protects against whiplash in rear-end collisions." },
+        { "type": "figure", "sign": "fig-poggiatesta" }
+      ],
+      "keyPoints": [
+        { "it": "Protezioni per mani, corpo e piedi.", "fa": "محافظ برای دست، بدن و پا.", "en": "Protection for hands, body and feet." },
+        { "it": "Poggiatesta all'altezza della testa.", "fa": "پشت‌سری هم‌سطح سر.", "en": "Head restraint at head height." }
+      ]
+    }
+  ]
+}

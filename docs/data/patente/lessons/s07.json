@@ -1,0 +1,110 @@
+{
+  "season": 7,
+  "lessons": [
+    {
+      "id": "s07-l01",
+      "sections": ["7.1", "7.2"],
+      "minutes": 11,
+      "title": { "it": "Il semaforo per veicoli e i semafori di corsia", "fa": "چراغ راهنمایی وسایل نقلیه و چراغ‌های هر خط", "en": "The vehicle traffic light and lane lights" },
+      "blocks": [
+        { "type": "text", "it": "Il semaforo per veicoli ha tre luci in una lanterna: la luce rossa in alto, la luce gialla al centro e la luce verde in basso. Si guarda il semaforo che si trova sulla propria strada, prima dell'incrocio.", "fa": "چراغ راهنمایی وسایل نقلیه سه چراغ در یک واحد دارد: چراغ قرمز در بالا، چراغ زرد در وسط و چراغ سبز در پایین. باید به چراغی نگاه کرد که در مسیر خودتان، قبل از تقاطع است.", "en": "The vehicle traffic light has three lights in one unit: the red light at the top, the yellow light in the middle and the green light at the bottom. You look at the light on your own road, before the junction." },
+        { "type": "figure", "sign": "sem-rosso" },
+        { "type": "text", "it": "Luce rossa: bisogna fermarsi prima della striscia di arresto; se la striscia manca, prima del semaforo. Non si impegna l'incrocio né l'attraversamento pedonale, nemmeno per svoltare a destra.", "fa": "چراغ قرمز: باید قبل از خط ایست توقف کرد؛ اگر خط نیست، قبل از چراغ. نباید وارد تقاطع یا گذرگاه عابر پیاده شد، حتی برای گردش به راست.", "en": "Red light: you must stop before the stop line; if there is no line, before the light. You must not enter the junction or the pedestrian crossing, not even to turn right." },
+        { "type": "figure", "sign": "sem-giallo" },
+        { "type": "text", "it": "Luce gialla fissa: annuncia il rosso. Bisogna fermarsi, a meno che si sia così vicini alla striscia da non poter frenare in sicurezza. Chi si trova già nell'incrocio deve sgombrarlo con prudenza.", "fa": "چراغ زرد ثابت: آمدن چراغ قرمز را اعلام می‌کند. باید توقف کرد، مگر آن‌قدر به خط نزدیک باشید که نتوانید با ایمنی ترمز کنید. کسی که داخل تقاطع است باید با احتیاط آن را خالی کند.", "en": "Steady yellow light: it announces red. You must stop, unless you are so close to the line that you cannot brake safely. Anyone already in the junction must clear it carefully." },
+        { "type": "note", "kind": "trap", "it": "Il giallo non è un invito ad accelerare per passare prima del rosso.", "fa": "چراغ زرد دعوت به گاز دادن برای عبور پیش از قرمز نیست.", "en": "Yellow is not an invitation to speed up and get through before red." },
+        { "type": "figure", "sign": "sem-verde" },
+        { "type": "text", "it": "Luce verde: si può passare, ma con prudenza. Bisogna dare precedenza ai pedoni che stanno ancora attraversando e non entrare nell'incrocio se è ingombro, cioè se non si riesce a uscirne prima che cambi la luce.", "fa": "چراغ سبز: می‌توان عبور کرد، اما با احتیاط. باید به عابرانی که هنوز در حال عبورند حق تقدم داد و اگر تقاطع شلوغ است، یعنی نمی‌توان پیش از عوض شدن چراغ از آن خارج شد، وارد آن نشد.", "en": "Green light: you may go, but carefully. You must give way to pedestrians still crossing and not enter the junction if it is blocked, that is, if you cannot get out of it before the light changes." },
+        { "type": "figure", "sign": "sem-corsia" },
+        { "type": "text", "it": "Semafori di corsia: le luci hanno la forma di una freccia e ogni lanterna vale solo per la corsia che va nella direzione indicata. Così chi va diritto può avere il verde mentre chi svolta a sinistra ha ancora il rosso.", "fa": "چراغ‌های هر خط: چراغ‌ها شکل فلش دارند و هر واحد فقط برای خطی است که به جهت نشان‌داده‌شده می‌رود. پس کسی که مستقیم می‌رود ممکن است سبز داشته باشد در حالی که کسی که به چپ می‌پیچد هنوز قرمز دارد.", "en": "Lane lights: the lights are arrow-shaped and each unit applies only to the lane going in the direction shown. So drivers going straight can have green while those turning left still have red." },
+        { "type": "note", "kind": "tip", "it": "Prima di metterti in una corsia guarda la sua freccia: vale quella, non la luce della corsia vicina.", "fa": "قبل از رفتن به یک خط به فلش آن نگاه کنید: همان معتبر است، نه چراغ خط کناری.", "en": "Before moving into a lane, look at its arrow: that one counts, not the light of the next lane." },
+        { "type": "text", "it": "Le segnalazioni del semaforo prevalgono sui segnali stradali e sulle regole di precedenza. Se il semaforo è spento, si seguono i segnali e le normali regole di precedenza.", "fa": "دستور چراغ راهنمایی بر تابلوها و قانون حق تقدم مقدم است. اگر چراغ خاموش باشد، تابلوها و قانون‌های معمول حق تقدم رعایت می‌شوند.", "en": "Traffic light signals prevail over road signs and right-of-way rules. If the light is off, you follow the signs and the normal right-of-way rules." }
+      ],
+      "keyPoints": [
+        { "it": "Rosso: fermarsi prima della striscia di arresto o del semaforo.", "fa": "قرمز: قبل از خط ایست یا چراغ بایستید.", "en": "Red: stop before the stop line or the light." },
+        { "it": "Giallo fisso: fermarsi, se si può farlo in sicurezza.", "fa": "زرد ثابت: اگر با ایمنی ممکن است، بایستید.", "en": "Steady yellow: stop, if you can do so safely." },
+        { "it": "Verde: passare con prudenza, dando precedenza ai pedoni e senza entrare in un incrocio ingombro.", "fa": "سبز: با احتیاط عبور کنید، با حق تقدم به عابران و بدون ورود به تقاطع شلوغ.", "en": "Green: go carefully, giving way to pedestrians and not entering a blocked junction." },
+        { "it": "Le frecce dei semafori di corsia valgono solo per la loro direzione.", "fa": "فلش‌های چراغ هر خط فقط برای جهت خودشان معتبرند.", "en": "Lane-light arrows apply only to their own direction." }
+      ]
+    },
+    {
+      "id": "s07-l02",
+      "sections": ["7.3", "7.4", "7.5", "7.6", "7.7"],
+      "minutes": 11,
+      "title": { "it": "Semafori per pedoni, biciclette, mezzi pubblici e corsie reversibili", "fa": "چراغ‌های عابر، دوچرخه، وسایل عمومی و خط‌های متغیر", "en": "Lights for pedestrians, bicycles, public transport and reversible lanes" },
+      "blocks": [
+        { "type": "figure", "sign": "sem-pedonale" },
+        { "type": "text", "it": "Il semaforo pedonale mostra una figura umana. Con il verde i pedoni possono attraversare; con il giallo non devono iniziare ad attraversare e chi è già sulle strisce termina in fretta; con il rosso non si attraversa.", "fa": "چراغ عابر پیاده یک آدمک نشان می‌دهد. با سبز عابران می‌توانند عبور کنند؛ با زرد نباید عبور را شروع کنند و کسی که روی خط‌ها است سریع عبور را تمام می‌کند؛ با قرمز عبور نمی‌شود.", "en": "The pedestrian light shows a human figure. On green pedestrians may cross; on yellow they must not start crossing and anyone already on the stripes finishes quickly; on red they do not cross." },
+        { "type": "note", "kind": "trap", "it": "Se svolti con il tuo verde, i pedoni che attraversano la strada in cui entri possono avere anch'essi il verde: devi dare loro la precedenza.", "fa": "اگر با چراغ سبز خود گردش کنید، عابرانی که از خیابان مقصد عبور می‌کنند ممکن است آن‌ها هم سبز داشته باشند: باید به آن‌ها حق تقدم بدهید.", "en": "If you turn on your green, pedestrians crossing the road you enter may also have green: you must give way to them." },
+        { "type": "figure", "sign": "sem-velocipedi" },
+        { "type": "text", "it": "Il semaforo per biciclette ha il simbolo di una bicicletta nelle luci e vale solo per i ciclisti sulla pista o sull'attraversamento ciclabile. I colori hanno lo stesso significato del semaforo per veicoli.", "fa": "چراغ دوچرخه نماد دوچرخه را در چراغ‌ها دارد و فقط برای دوچرخه‌سواران روی مسیر یا گذرگاه دوچرخه معتبر است. رنگ‌ها همان معنی چراغ وسایل نقلیه را دارند.", "en": "The bicycle light has a bicycle symbol in the lights and applies only to cyclists on the cycle lane or cycle crossing. The colours mean the same as on the vehicle light." },
+        { "type": "figure", "sign": "sem-tpl" },
+        { "type": "text", "it": "Il semaforo per i mezzi pubblici ha luci bianche su fondo nero e vale solo per autobus, tram e taxi sulle corsie riservate. Una barra orizzontale significa fermarsi; una barra verticale significa avanti diritto; una barra inclinata indica la svolta consentita.", "fa": "چراغ وسایل نقلیه عمومی چراغ‌های سفید روی زمینه سیاه دارد و فقط برای اتوبوس، تراموا و تاکسی در خط‌های ویژه است. خط افقی یعنی ایست؛ خط عمودی یعنی مستقیم بروید؛ خط مورب گردش مجاز را نشان می‌دهد.", "en": "The public transport light has white lights on black and applies only to buses, trams and taxis in reserved lanes. A horizontal bar means stop; a vertical bar means straight on; a slanted bar shows the turn allowed." },
+        { "type": "note", "kind": "tip", "it": "Se guidi un'auto privata, il semaforo con le barre bianche non ti riguarda: segui il tuo semaforo a tre colori.", "fa": "اگر خودروی شخصی می‌رانید، چراغ با خط‌های سفید به شما مربوط نیست: از چراغ سه‌رنگ خودتان پیروی کنید.", "en": "If you drive a private car, the light with white bars does not concern you: follow your own three-colour light." },
+        { "type": "figure", "sign": "sem-corsie-reversibili" },
+        { "type": "text", "it": "Sulle strade con corsie reversibili il senso di marcia di una corsia cambia nelle diverse ore del giorno. Sopra ogni corsia c'è una lanterna: la croce rossa vieta di percorrerla, la freccia verde rivolta verso il basso la consente.", "fa": "در جاده‌های دارای خط‌های متغیر، جهت حرکت یک خط در ساعت‌های مختلف روز عوض می‌شود. بالای هر خط یک چراغ هست: ضربدر قرمز حرکت در آن را ممنوع می‌کند و فلش سبز رو به پایین آن را مجاز می‌کند.", "en": "On roads with reversible lanes the direction of a lane changes at different times of day. Above each lane there is a light: the red cross forbids driving in it, the green arrow pointing down allows it." },
+        { "type": "figure", "sign": "onda-verde" },
+        { "type": "text", "it": "Il segnale onda verde indica che i semafori sono coordinati: viaggiando alla velocità scritta si trovano i semafori successivi con il verde. È un consiglio e non permette di superare i limiti.", "fa": "تابلوی موج سبز نشان می‌دهد که چراغ‌ها هماهنگ هستند: با رانندگی با سرعت نوشته‌شده، چراغ‌های بعدی را سبز می‌بینید. یک توصیه است و اجازه عبور از حد سرعت را نمی‌دهد.", "en": "The green wave sign shows that the lights are coordinated: driving at the speed written, you find the next lights on green. It is advice and does not allow you to exceed the limits." }
+      ],
+      "keyPoints": [
+        { "it": "Il semaforo pedonale regola i pedoni; chi svolta dà loro la precedenza.", "fa": "چراغ عابر برای عابران است؛ کسی که گردش می‌کند به آن‌ها حق تقدم می‌دهد.", "en": "The pedestrian light controls pedestrians; drivers turning give way to them." },
+        { "it": "Il semaforo per biciclette vale solo per i ciclisti.", "fa": "چراغ دوچرخه فقط برای دوچرخه‌سواران است.", "en": "The bicycle light applies only to cyclists." },
+        { "it": "Barre bianche su fondo nero: solo per mezzi pubblici e taxi sulle corsie riservate.", "fa": "خط‌های سفید روی زمینه سیاه: فقط برای وسایل عمومی و تاکسی در خط‌های ویژه.", "en": "White bars on black: only for public transport and taxis in reserved lanes." },
+        { "it": "Corsie reversibili: croce rossa = chiusa, freccia verde = aperta.", "fa": "خط‌های متغیر: ضربدر قرمز = بسته، فلش سبز = باز.", "en": "Reversible lanes: red cross = closed, green arrow = open." },
+        { "it": "Onda verde: velocità consigliata per trovare il verde.", "fa": "موج سبز: سرعت پیشنهادی برای رسیدن به چراغ سبز.", "en": "Green wave: advised speed to find green." }
+      ]
+    },
+    {
+      "id": "s07-l03",
+      "sections": ["7.8", "7.9", "7.10", "7.11", "7.12"],
+      "minutes": 11,
+      "title": { "it": "Luci lampeggianti e segnali degli agenti", "fa": "چراغ‌های چشمک‌زن و علامت‌های مأموران", "en": "Flashing lights and officers' signals" },
+      "blocks": [
+        { "type": "figure", "sign": "sem-giallo-lampeggiante" },
+        { "type": "text", "it": "La luce gialla lampeggiante indica che il semaforo non regola la circolazione, per esempio di notte. Si passa con prudenza, rallentando e rispettando i segnali e le regole di precedenza. Può anche segnalare un pericolo.", "fa": "چراغ زرد چشمک‌زن یعنی چراغ ترافیک را کنترل نمی‌کند، مثلاً در شب. با احتیاط، با کم کردن سرعت و با رعایت تابلوها و قانون حق تقدم عبور می‌کنید. می‌تواند خطری را هم نشان دهد.", "en": "The flashing yellow light means the light is not controlling traffic, for example at night. You go carefully, slowing down and following the signs and right-of-way rules. It can also warn of a danger." },
+        { "type": "figure", "sign": "luci-rosse-lampeggianti" },
+        { "type": "text", "it": "Due luci rosse lampeggianti, accese alternativamente, impongono di fermarsi e di non passare. Si trovano ai passaggi a livello, ai ponti mobili, agli imbarchi dei traghetti e alle uscite dei veicoli dei vigili del fuoco o delle ambulanze.", "fa": "دو چراغ قرمز چشمک‌زن که یکی‌درمیان روشن می‌شوند، توقف و عبور نکردن را الزامی می‌کنند. در گذرگاه‌های راه‌آهن، پل‌های متحرک، اسکله‌های کشتی و خروجی خودروهای آتش‌نشانی یا آمبولانس دیده می‌شوند.", "en": "Two flashing red lights, lit alternately, require you to stop and not go on. They are found at level crossings, moving bridges, ferry landings and exits of fire engines or ambulances." },
+        { "type": "figure", "sign": "agente-paletta" },
+        { "type": "text", "it": "Gli agenti del traffico si riconoscono dalla divisa. Se sono in borghese mostrano il distintivo e usano la paletta. Con la paletta, o con una luce rossa, ordinano ai veicoli di fermarsi.", "fa": "مأموران راهنمایی با لباس فرم شناخته می‌شوند. اگر با لباس شخصی باشند، نشان خود را نشان می‌دهند و از تابلوی دستی استفاده می‌کنند. با تابلوی دستی یا چراغ قرمز به وسایل نقلیه دستور توقف می‌دهند.", "en": "Traffic officers are recognised by their uniform. If they are in plain clothes they show their badge and use the signalling disc. With the disc, or with a red light, they order vehicles to stop." },
+        { "type": "text", "it": "I segnali degli agenti prevalgono su tutti gli altri: sui semafori, sui segnali stradali e sulle regole di precedenza. Se l'agente dice di passare con il rosso, si passa.", "fa": "علامت‌های مأموران بر همه چیز مقدم است: بر چراغ راهنمایی، تابلوها و قانون حق تقدم. اگر مأمور با چراغ قرمز بگوید عبور کنید، عبور می‌کنید.", "en": "Officers' signals prevail over all others: over traffic lights, road signs and right-of-way rules. If the officer tells you to go on red, you go." },
+        { "type": "figure", "sign": "vigile-alt" },
+        { "type": "text", "it": "Posizione di alt: quando l'agente tiene le braccia distese, chi lo vede di fronte (il petto) o di spalle (la schiena) deve fermarsi prima dell'incrocio, come con il rosso.", "fa": "حالت ایست: وقتی مأمور دست‌هایش را باز نگه داشته، کسی که او را از جلو (سینه) یا از پشت می‌بیند باید قبل از تقاطع بایستد، مثل چراغ قرمز.", "en": "Stop position: when the officer holds the arms stretched out, anyone who sees them from the front (chest) or from behind (back) must stop before the junction, as at red." },
+        { "type": "figure", "sign": "vigile-avanti" },
+        { "type": "text", "it": "Posizione di avanti: chi vede l'agente di fianco, cioè con un braccio rivolto verso di sé, può passare, come con il verde, dando precedenza ai pedoni.", "fa": "حالت حرکت: کسی که مأمور را از پهلو می‌بیند، یعنی یک دست به سمت خود او است، می‌تواند مثل چراغ سبز عبور کند و به عابران حق تقدم بدهد.", "en": "Go position: anyone who sees the officer from the side, that is with one arm pointing towards them, may go, as on green, giving way to pedestrians." },
+        { "type": "note", "kind": "tip", "it": "Petto o schiena = fermo. Fianco = avanti.", "fa": "سینه یا پشت = ایست. پهلو = حرکت.", "en": "Chest or back = stop. Side = go." }
+      ],
+      "keyPoints": [
+        { "it": "Giallo lampeggiante: semaforo non attivo, si passa con prudenza seguendo le regole di precedenza.", "fa": "زرد چشمک‌زن: چراغ فعال نیست، با احتیاط و طبق قانون حق تقدم عبور کنید.", "en": "Flashing yellow: light not active, go carefully following right-of-way rules." },
+        { "it": "Due rosse lampeggianti alternate: fermarsi.", "fa": "دو چراغ قرمز چشمک‌زن یکی‌درمیان: بایستید.", "en": "Two red lights flashing alternately: stop." },
+        { "it": "I segnali degli agenti prevalgono su semafori, segnali e regole.", "fa": "علامت‌های مأموران بر چراغ، تابلو و قانون‌ها مقدم است.", "en": "Officers' signals prevail over lights, signs and rules." },
+        { "it": "Agente visto di fronte o di spalle: alt; visto di fianco: avanti.", "fa": "مأمور از جلو یا پشت: ایست؛ از پهلو: حرکت.", "en": "Officer seen from front or back: stop; from the side: go." }
+      ]
+    },
+    {
+      "id": "s07-l04",
+      "sections": ["7.13", "7.14", "7.15", "7.16"],
+      "minutes": 7,
+      "title": { "it": "Attenzione, braccia orizzontali, fischietto e documenti", "fa": "توجه، دست‌های افقی، سوت و مدارک", "en": "Attention, arms out, whistle and documents" },
+      "blocks": [
+        { "type": "figure", "sign": "vigile-attenzione" },
+        { "type": "text", "it": "Posizione di attenzione: l'agente alza un braccio verticalmente. Vale per tutte le direzioni: chi si avvicina deve fermarsi e chi è già nell'incrocio deve sgombrarlo. Ha lo stesso significato della luce gialla.", "fa": "حالت توجه: مأمور یک دست را عمودی بالا می‌برد. برای همه جهت‌ها معتبر است: کسی که نزدیک می‌شود باید بایستد و کسی که داخل تقاطع است باید آن را خالی کند. همان معنی چراغ زرد را دارد.", "en": "Attention position: the officer raises one arm straight up. It applies to all directions: those approaching must stop and those already in the junction must clear it. It means the same as the yellow light." },
+        { "type": "figure", "sign": "vigile-braccia-orizzontali" },
+        { "type": "text", "it": "Con le braccia distese orizzontalmente l'agente dà l'alt a chi arriva di fronte o alle sue spalle e il via libera a chi arriva dai suoi fianchi. La posizione resta valida finché l'agente non la cambia.", "fa": "با دست‌های باز افقی، مأمور به کسانی که از جلو یا پشت او می‌آیند دستور ایست و به کسانی که از پهلوهای او می‌آیند اجازه عبور می‌دهد. این حالت تا وقتی مأمور آن را عوض نکند معتبر است.", "en": "With the arms stretched out horizontally the officer stops those coming towards the front or back and lets through those coming from the sides. The position stays valid until the officer changes it." },
+        { "type": "text", "it": "Un suono prolungato del fischietto è un ordine di fermarsi rivolto ai veicoli.", "fa": "صدای کشیده سوت دستور توقف برای وسایل نقلیه است.", "en": "A long blast of the whistle is an order for vehicles to stop." },
+        { "type": "list", "it": "Se un agente lo chiede, bisogna esibire:", "fa": "اگر مأمور بخواهد، باید این مدارک را نشان داد:", "en": "If an officer asks, you must show:", "items": [
+          { "it": "la patente di guida;", "fa": "گواهینامه رانندگی؛", "en": "your driving licence;" },
+          { "it": "la carta di circolazione o il documento unico del veicolo;", "fa": "کارت ماشین یا سند واحد خودرو؛", "en": "the vehicle registration document or single vehicle document;" },
+          { "it": "il certificato di assicurazione.", "fa": "گواهی بیمه.", "en": "the insurance certificate." }
+        ] },
+        { "type": "text", "it": "Se i documenti non sono con sé, si riceve una multa e l'invito a presentarli entro un termine a un ufficio di polizia.", "fa": "اگر مدارک همراه نباشد، جریمه می‌شوید و از شما خواسته می‌شود آن‌ها را در مهلتی معین به یک اداره پلیس ارائه کنید.", "en": "If you do not have the documents with you, you get a fine and are asked to present them at a police office within a set time." },
+        { "type": "note", "kind": "updated", "it": "Dal 2015 non serve più esporre il contrassegno dell'assicurazione sul parabrezza: la copertura si controlla nelle banche dati.", "fa": "از سال ۲۰۱۵ دیگر لازم نیست برچسب بیمه روی شیشه جلو باشد: پوشش بیمه در پایگاه‌های داده بررسی می‌شود.", "en": "Since 2015 you no longer have to display the insurance sticker on the windscreen: cover is checked in databases." }
+      ],
+      "keyPoints": [
+        { "it": "Braccio alzato: attenzione, come il giallo, per tutte le direzioni.", "fa": "دست بالا: توجه، مثل زرد، برای همه جهت‌ها.", "en": "Arm raised: attention, like yellow, for all directions." },
+        { "it": "Braccia orizzontali: alt di fronte e di spalle, avanti ai fianchi.", "fa": "دست‌های افقی: ایست از جلو و پشت، حرکت از پهلوها.", "en": "Arms out: stop at the front and back, go at the sides." },
+        { "it": "Fischio prolungato: fermarsi.", "fa": "سوت کشیده: بایستید.", "en": "Long whistle: stop." },
+        { "it": "Documenti da esibire: patente, carta di circolazione o documento unico, certificato di assicurazione.", "fa": "مدارکی که باید نشان داد: گواهینامه، کارت ماشین یا سند واحد، گواهی بیمه.", "en": "Documents to show: licence, registration or single document, insurance certificate." }
+      ]
+    }
+  ]
+}

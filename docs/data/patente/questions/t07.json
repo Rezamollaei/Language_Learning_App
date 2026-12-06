@@ -1,0 +1,842 @@
+{
+ "topic": 7,
+ "questions": [
+  {
+   "id": "s07-001",
+   "topic": 7,
+   "season": 7,
+   "lesson": "s07-l01",
+   "answer": true,
+   "it": "Con la luce rossa bisogna fermarsi prima della striscia di arresto.",
+   "fa": "با چراغ قرمز باید قبل از خط ایست توقف کرد.",
+   "en": "At a red light you must stop before the stop line.",
+   "why": {
+    "it": "Se la striscia manca, ci si ferma prima del semaforo.",
+    "fa": "اگر خط نباشد، قبل از چراغ توقف می‌کنید.",
+    "en": "If there is no line, you stop before the light."
+   },
+   "fig": "sem-rosso",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s07-002",
+   "topic": 7,
+   "season": 7,
+   "lesson": "s07-l01",
+   "answer": false,
+   "it": "Con la luce rossa si può svoltare a destra se non arriva nessuno.",
+   "fa": "با چراغ قرمز اگر کسی نمی‌آید می‌توان به راست پیچید.",
+   "en": "At a red light you may turn right if nobody is coming.",
+   "why": {
+    "it": "Il rosso vale per tutte le direzioni della lanterna.",
+    "fa": "قرمز برای همه جهت‌های آن چراغ معتبر است.",
+    "en": "Red applies to all directions of that light."
+   },
+   "fig": "sem-rosso",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s07-003",
+   "topic": 7,
+   "season": 7,
+   "lesson": "s07-l01",
+   "answer": true,
+   "it": "Con la luce gialla fissa bisogna fermarsi, se si può farlo in sicurezza.",
+   "fa": "با چراغ زرد ثابت باید توقف کرد، اگر با ایمنی ممکن باشد.",
+   "en": "At a steady yellow light you must stop, if you can do so safely.",
+   "why": {
+    "it": "Il giallo annuncia il rosso.",
+    "fa": "زرد آمدن قرمز را اعلام می‌کند.",
+    "en": "Yellow announces red."
+   },
+   "fig": "sem-giallo",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s07-004",
+   "topic": 7,
+   "season": 7,
+   "lesson": "s07-l01",
+   "answer": false,
+   "it": "La luce gialla fissa invita ad accelerare per passare prima del rosso.",
+   "fa": "چراغ زرد ثابت دعوت به گاز دادن برای عبور پیش از قرمز است.",
+   "en": "The steady yellow light invites you to speed up to pass before red.",
+   "why": {
+    "it": "Bisogna fermarsi, se possibile.",
+    "fa": "در صورت امکان باید توقف کرد.",
+    "en": "You must stop if possible."
+   },
+   "fig": "sem-giallo",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s07-005",
+   "topic": 7,
+   "season": 7,
+   "lesson": "s07-l01",
+   "answer": true,
+   "it": "Chi è già nell'incrocio quando si accende il giallo deve sgombrarlo con prudenza.",
+   "fa": "کسی که هنگام روشن شدن زرد داخل تقاطع است باید با احتیاط آن را خالی کند.",
+   "en": "Anyone already in the junction when yellow comes on must clear it carefully.",
+   "why": {
+    "it": "Non deve restare fermo in mezzo.",
+    "fa": "نباید وسط آن بماند.",
+    "en": "They must not stay in the middle."
+   },
+   "fig": "sem-giallo",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s07-006",
+   "topic": 7,
+   "season": 7,
+   "lesson": "s07-l01",
+   "answer": true,
+   "it": "Con il verde bisogna dare precedenza ai pedoni che stanno ancora attraversando.",
+   "fa": "با چراغ سبز باید به عابرانی که هنوز در حال عبورند حق تقدم داد.",
+   "en": "On green you must give way to pedestrians still crossing.",
+   "why": {
+    "it": "Il verde permette di passare, ma con prudenza.",
+    "fa": "سبز اجازه عبور می‌دهد، اما با احتیاط.",
+    "en": "Green allows you to go, but carefully."
+   },
+   "fig": "sem-verde",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s07-007",
+   "topic": 7,
+   "season": 7,
+   "lesson": "s07-l01",
+   "answer": false,
+   "it": "Con il verde si può entrare nell'incrocio anche se è ingombro.",
+   "fa": "با چراغ سبز حتی اگر تقاطع شلوغ باشد می‌توان وارد شد.",
+   "en": "On green you may enter the junction even if it is blocked.",
+   "why": {
+    "it": "Non si entra se non si riesce a sgombrarlo.",
+    "fa": "اگر نتوان آن را خالی کرد، وارد نمی‌شوید.",
+    "en": "You do not enter if you cannot clear it."
+   },
+   "fig": "sem-verde",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s07-008",
+   "topic": 7,
+   "season": 7,
+   "lesson": "s07-l01",
+   "answer": true,
+   "it": "Le frecce dei semafori di corsia valgono solo per i veicoli che vanno nella direzione indicata.",
+   "fa": "فلش‌های چراغ هر خط فقط برای وسایلی است که به جهت نشان‌داده‌شده می‌روند.",
+   "en": "Lane-light arrows apply only to vehicles going in the direction shown.",
+   "why": {
+    "it": "Ogni lanterna regola la sua corsia.",
+    "fa": "هر واحد چراغ خط خودش را کنترل می‌کند.",
+    "en": "Each unit controls its own lane."
+   },
+   "fig": "sem-corsia",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s07-009",
+   "topic": 7,
+   "season": 7,
+   "lesson": "s07-l01",
+   "answer": false,
+   "it": "Se la freccia a sinistra è rossa, devono fermarsi anche i veicoli che vanno diritto con la freccia verde.",
+   "fa": "اگر فلش چپ قرمز است، وسایلی که با فلش سبز مستقیم می‌روند هم باید بایستند.",
+   "en": "If the left arrow is red, vehicles going straight on a green arrow must also stop.",
+   "why": {
+    "it": "Chi va diritto segue la sua freccia verde.",
+    "fa": "کسی که مستقیم می‌رود از فلش سبز خودش پیروی می‌کند.",
+    "en": "Those going straight follow their own green arrow."
+   },
+   "fig": "sem-corsia",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s07-010",
+   "topic": 7,
+   "season": 7,
+   "lesson": "s07-l01",
+   "answer": true,
+   "it": "Le segnalazioni del semaforo prevalgono sui segnali stradali.",
+   "fa": "دستور چراغ راهنمایی بر تابلوها مقدم است.",
+   "en": "Traffic light signals prevail over road signs.",
+   "why": {
+    "it": "Solo gli agenti prevalgono sul semaforo.",
+    "fa": "فقط مأموران بر چراغ مقدم‌اند.",
+    "en": "Only officers prevail over the light."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s07-011",
+   "topic": 7,
+   "season": 7,
+   "lesson": "s07-l01",
+   "answer": false,
+   "it": "Se il semaforo è spento, ha sempre la precedenza chi arriva dalla strada più larga.",
+   "fa": "اگر چراغ خاموش باشد، همیشه کسی که از خیابان پهن‌تر می‌آید حق تقدم دارد.",
+   "en": "If the light is off, the driver coming from the wider road always has priority.",
+   "why": {
+    "it": "Si seguono i segnali e le normali regole di precedenza.",
+    "fa": "تابلوها و قانون‌های معمول حق تقدم رعایت می‌شود.",
+    "en": "You follow the signs and the normal right-of-way rules."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s07-012",
+   "topic": 7,
+   "season": 7,
+   "lesson": "s07-l02",
+   "answer": true,
+   "it": "Il semaforo pedonale regola l'attraversamento dei pedoni.",
+   "fa": "چراغ عابر پیاده عبور عابران را کنترل می‌کند.",
+   "en": "The pedestrian light controls pedestrians crossing.",
+   "why": {
+    "it": "Mostra una figura umana.",
+    "fa": "یک آدمک نشان می‌دهد.",
+    "en": "It shows a human figure."
+   },
+   "fig": "sem-pedonale",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s07-013",
+   "topic": 7,
+   "season": 7,
+   "lesson": "s07-l02",
+   "answer": true,
+   "it": "Chi svolta con il verde deve dare precedenza ai pedoni che attraversano con il loro verde.",
+   "fa": "کسی که با سبز گردش می‌کند باید به عابرانی که با سبز خودشان عبور می‌کنند حق تقدم بدهد.",
+   "en": "Drivers turning on green must give way to pedestrians crossing on their green.",
+   "why": {
+    "it": "I due verdi possono essere accesi insieme.",
+    "fa": "دو چراغ سبز ممکن است با هم روشن باشند.",
+    "en": "The two greens can be on at the same time."
+   },
+   "fig": "sem-pedonale",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s07-014",
+   "topic": 7,
+   "season": 7,
+   "lesson": "s07-l02",
+   "answer": false,
+   "it": "Con il giallo del semaforo pedonale i pedoni possono iniziare ad attraversare.",
+   "fa": "با زرد چراغ عابر، عابران می‌توانند عبور را شروع کنند.",
+   "en": "On the yellow of the pedestrian light pedestrians may start to cross.",
+   "why": {
+    "it": "Non devono iniziare; chi è già sulle strisce termina in fretta.",
+    "fa": "نباید شروع کنند؛ کسی که روی خط‌ها است سریع تمام می‌کند.",
+    "en": "They must not start; anyone already on the stripes finishes quickly."
+   },
+   "fig": "sem-pedonale",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s07-015",
+   "topic": 7,
+   "season": 7,
+   "lesson": "s07-l02",
+   "answer": true,
+   "it": "Il semaforo con il simbolo della bicicletta vale solo per i ciclisti.",
+   "fa": "چراغی که نماد دوچرخه دارد فقط برای دوچرخه‌سواران است.",
+   "en": "The light with the bicycle symbol applies only to cyclists.",
+   "why": {
+    "it": "Riguarda la pista o l'attraversamento ciclabile.",
+    "fa": "مربوط به مسیر یا گذرگاه دوچرخه است.",
+    "en": "It concerns the cycle lane or cycle crossing."
+   },
+   "fig": "sem-velocipedi",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s07-016",
+   "topic": 7,
+   "season": 7,
+   "lesson": "s07-l02",
+   "answer": false,
+   "it": "Il semaforo per biciclette vale anche per le automobili.",
+   "fa": "چراغ دوچرخه برای خودروها هم معتبر است.",
+   "en": "The bicycle light also applies to cars.",
+   "why": {
+    "it": "Vale solo per i ciclisti.",
+    "fa": "فقط برای دوچرخه‌سواران است.",
+    "en": "It applies only to cyclists."
+   },
+   "fig": "sem-velocipedi",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s07-017",
+   "topic": 7,
+   "season": 7,
+   "lesson": "s07-l02",
+   "answer": true,
+   "it": "Il semaforo a luci bianche su fondo nero è riservato ai mezzi pubblici sulle corsie riservate.",
+   "fa": "چراغ با نورهای سفید روی زمینه سیاه مخصوص وسایل عمومی در خط‌های ویژه است.",
+   "en": "The light with white lights on black is for public transport in reserved lanes.",
+   "why": {
+    "it": "Vale per autobus, tram e taxi.",
+    "fa": "برای اتوبوس، تراموا و تاکسی معتبر است.",
+    "en": "It applies to buses, trams and taxis."
+   },
+   "fig": "sem-tpl",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s07-018",
+   "topic": 7,
+   "season": 7,
+   "lesson": "s07-l02",
+   "answer": false,
+   "it": "Nel semaforo per mezzi pubblici la barra orizzontale significa avanti diritto.",
+   "fa": "در چراغ وسایل عمومی خط افقی یعنی مستقیم بروید.",
+   "en": "On the public transport light the horizontal bar means straight on.",
+   "why": {
+    "it": "La barra orizzontale significa fermarsi.",
+    "fa": "خط افقی یعنی ایست.",
+    "en": "The horizontal bar means stop."
+   },
+   "fig": "sem-tpl",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s07-019",
+   "topic": 7,
+   "season": 7,
+   "lesson": "s07-l02",
+   "answer": false,
+   "it": "Il semaforo per mezzi pubblici vale anche per le auto private.",
+   "fa": "چراغ وسایل عمومی برای خودروهای شخصی هم معتبر است.",
+   "en": "The public transport light also applies to private cars.",
+   "why": {
+    "it": "Le auto private seguono il semaforo a tre colori.",
+    "fa": "خودروهای شخصی از چراغ سه‌رنگ پیروی می‌کنند.",
+    "en": "Private cars follow the three-colour light."
+   },
+   "fig": "sem-tpl",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s07-020",
+   "topic": 7,
+   "season": 7,
+   "lesson": "s07-l02",
+   "answer": true,
+   "it": "Sulle corsie reversibili la croce rossa vieta di percorrere la corsia.",
+   "fa": "در خط‌های متغیر ضربدر قرمز حرکت در آن خط را ممنوع می‌کند.",
+   "en": "On reversible lanes the red cross forbids driving in that lane.",
+   "why": {
+    "it": "La freccia verde verso il basso la consente.",
+    "fa": "فلش سبز رو به پایین آن را مجاز می‌کند.",
+    "en": "The green arrow pointing down allows it."
+   },
+   "fig": "sem-corsie-reversibili",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s07-021",
+   "topic": 7,
+   "season": 7,
+   "lesson": "s07-l02",
+   "answer": false,
+   "it": "Sulle corsie reversibili la freccia verde rivolta verso il basso indica che la corsia è chiusa.",
+   "fa": "در خط‌های متغیر فلش سبز رو به پایین یعنی خط بسته است.",
+   "en": "On reversible lanes the green arrow pointing down means the lane is closed.",
+   "why": {
+    "it": "Indica che la corsia è aperta.",
+    "fa": "یعنی خط باز است.",
+    "en": "It means the lane is open."
+   },
+   "fig": "sem-corsie-reversibili",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s07-022",
+   "topic": 7,
+   "season": 7,
+   "lesson": "s07-l02",
+   "answer": true,
+   "it": "Il segnale onda verde indica la velocità per trovare i semafori successivi con il verde.",
+   "fa": "تابلوی موج سبز سرعتی را نشان می‌دهد که با آن چراغ‌های بعدی را سبز می‌بینید.",
+   "en": "The green wave sign shows the speed at which you find the next lights on green.",
+   "why": {
+    "it": "I semafori sono coordinati.",
+    "fa": "چراغ‌ها هماهنگ هستند.",
+    "en": "The lights are coordinated."
+   },
+   "fig": "onda-verde",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s07-023",
+   "topic": 7,
+   "season": 7,
+   "lesson": "s07-l02",
+   "answer": false,
+   "it": "Il segnale onda verde permette di superare i limiti di velocità.",
+   "fa": "تابلوی موج سبز اجازه عبور از حد سرعت را می‌دهد.",
+   "en": "The green wave sign allows you to exceed speed limits.",
+   "why": {
+    "it": "È solo un consiglio.",
+    "fa": "فقط یک توصیه است.",
+    "en": "It is only advice."
+   },
+   "fig": "onda-verde",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s07-024",
+   "topic": 7,
+   "season": 7,
+   "lesson": "s07-l03",
+   "answer": true,
+   "it": "La luce gialla lampeggiante indica che il semaforo non regola la circolazione.",
+   "fa": "چراغ زرد چشمک‌زن یعنی چراغ ترافیک را کنترل نمی‌کند.",
+   "en": "The flashing yellow light means the light is not controlling traffic.",
+   "why": {
+    "it": "Si passa con prudenza.",
+    "fa": "با احتیاط عبور می‌کنید.",
+    "en": "You go carefully."
+   },
+   "fig": "sem-giallo-lampeggiante",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s07-025",
+   "topic": 7,
+   "season": 7,
+   "lesson": "s07-l03",
+   "answer": true,
+   "it": "Con la luce gialla lampeggiante si rispettano le normali regole di precedenza.",
+   "fa": "با چراغ زرد چشمک‌زن قانون‌های معمول حق تقدم رعایت می‌شود.",
+   "en": "With the flashing yellow light the normal right-of-way rules apply.",
+   "why": {
+    "it": "Il semaforo non dà ordini.",
+    "fa": "چراغ دستوری نمی‌دهد.",
+    "en": "The light gives no orders."
+   },
+   "fig": "sem-giallo-lampeggiante",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s07-026",
+   "topic": 7,
+   "season": 7,
+   "lesson": "s07-l03",
+   "answer": false,
+   "it": "La luce gialla lampeggiante dà la precedenza a chi la vede.",
+   "fa": "چراغ زرد چشمک‌زن به کسی که آن را می‌بیند حق تقدم می‌دهد.",
+   "en": "The flashing yellow light gives priority to whoever sees it.",
+   "why": {
+    "it": "Valgono i segnali e le regole di precedenza.",
+    "fa": "تابلوها و قانون حق تقدم معتبر است.",
+    "en": "The signs and right-of-way rules apply."
+   },
+   "fig": "sem-giallo-lampeggiante",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s07-027",
+   "topic": 7,
+   "season": 7,
+   "lesson": "s07-l03",
+   "answer": true,
+   "it": "Due luci rosse lampeggianti alternate impongono di fermarsi.",
+   "fa": "دو چراغ قرمز چشمک‌زن یکی‌درمیان توقف را الزامی می‌کنند.",
+   "en": "Two red lights flashing alternately require you to stop.",
+   "why": {
+    "it": "Non si deve passare.",
+    "fa": "نباید عبور کرد.",
+    "en": "You must not go on."
+   },
+   "fig": "luci-rosse-lampeggianti",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s07-028",
+   "topic": 7,
+   "season": 7,
+   "lesson": "s07-l03",
+   "answer": false,
+   "it": "Le luci rosse lampeggianti permettono di passare con prudenza.",
+   "fa": "چراغ‌های قرمز چشمک‌زن اجازه عبور با احتیاط را می‌دهند.",
+   "en": "Flashing red lights allow you to go on carefully.",
+   "why": {
+    "it": "Bisogna fermarsi.",
+    "fa": "باید توقف کرد.",
+    "en": "You must stop."
+   },
+   "fig": "luci-rosse-lampeggianti",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s07-029",
+   "topic": 7,
+   "season": 7,
+   "lesson": "s07-l03",
+   "answer": true,
+   "it": "Le luci rosse lampeggianti si possono trovare ai passaggi a livello.",
+   "fa": "چراغ‌های قرمز چشمک‌زن ممکن است در گذرگاه راه‌آهن باشند.",
+   "en": "Flashing red lights can be found at level crossings.",
+   "why": {
+    "it": "Anche ai ponti mobili e agli imbarchi dei traghetti.",
+    "fa": "همچنین در پل‌های متحرک و اسکله‌های کشتی.",
+    "en": "Also at moving bridges and ferry landings."
+   },
+   "fig": "luci-rosse-lampeggianti",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s07-030",
+   "topic": 7,
+   "season": 7,
+   "lesson": "s07-l03",
+   "answer": true,
+   "it": "L'agente in borghese si fa riconoscere con il distintivo e la paletta.",
+   "fa": "مأمور با لباس شخصی با نشان و تابلوی دستی شناخته می‌شود.",
+   "en": "An officer in plain clothes is recognised by the badge and the disc.",
+   "why": {
+    "it": "In divisa basta la divisa.",
+    "fa": "با لباس فرم، خود لباس کافی است.",
+    "en": "In uniform the uniform is enough."
+   },
+   "fig": "agente-paletta",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s07-031",
+   "topic": 7,
+   "season": 7,
+   "lesson": "s07-l03",
+   "answer": true,
+   "it": "L'agente può ordinare di fermarsi con la paletta o con una luce rossa.",
+   "fa": "مأمور می‌تواند با تابلوی دستی یا چراغ قرمز دستور توقف بدهد.",
+   "en": "The officer may order you to stop with the disc or a red light.",
+   "why": {
+    "it": "Bisogna obbedire.",
+    "fa": "باید اطاعت کرد.",
+    "en": "You must obey."
+   },
+   "fig": "agente-paletta",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s07-032",
+   "topic": 7,
+   "season": 7,
+   "lesson": "s07-l03",
+   "answer": true,
+   "it": "I segnali degli agenti prevalgono sui semafori.",
+   "fa": "علامت‌های مأموران بر چراغ راهنمایی مقدم است.",
+   "en": "Officers' signals prevail over traffic lights.",
+   "why": {
+    "it": "Se l'agente fa passare con il rosso, si passa.",
+    "fa": "اگر مأمور با قرمز اجازه عبور بدهد، عبور می‌کنید.",
+    "en": "If the officer waves you on at red, you go."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s07-033",
+   "topic": 7,
+   "season": 7,
+   "lesson": "s07-l03",
+   "answer": false,
+   "it": "Se il semaforo è verde si può ignorare l'agente che ordina di fermarsi.",
+   "fa": "اگر چراغ سبز است می‌توان دستور توقف مأمور را نادیده گرفت.",
+   "en": "If the light is green you may ignore an officer ordering you to stop.",
+   "why": {
+    "it": "L'agente prevale sul semaforo.",
+    "fa": "مأمور بر چراغ مقدم است.",
+    "en": "The officer prevails over the light."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s07-034",
+   "topic": 7,
+   "season": 7,
+   "lesson": "s07-l03",
+   "answer": true,
+   "it": "Chi vede l'agente di fronte con le braccia distese deve fermarsi.",
+   "fa": "کسی که مأمور را از جلو با دست‌های باز می‌بیند باید بایستد.",
+   "en": "Anyone who sees the officer from the front with arms stretched out must stop.",
+   "why": {
+    "it": "È la posizione di alt.",
+    "fa": "این حالت ایست است.",
+    "en": "It is the stop position."
+   },
+   "fig": "vigile-alt",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s07-035",
+   "topic": 7,
+   "season": 7,
+   "lesson": "s07-l03",
+   "answer": false,
+   "it": "Chi vede la schiena dell'agente con le braccia distese può passare.",
+   "fa": "کسی که پشت مأمور را با دست‌های باز می‌بیند می‌تواند عبور کند.",
+   "en": "Anyone who sees the officer's back with arms stretched out may go.",
+   "why": {
+    "it": "Di spalle vale come di fronte: alt.",
+    "fa": "پشت مثل جلو است: ایست.",
+    "en": "Back counts like front: stop."
+   },
+   "fig": "vigile-alt",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s07-036",
+   "topic": 7,
+   "season": 7,
+   "lesson": "s07-l03",
+   "answer": true,
+   "it": "Chi vede l'agente di fianco con le braccia distese può passare.",
+   "fa": "کسی که مأمور را از پهلو با دست‌های باز می‌بیند می‌تواند عبور کند.",
+   "en": "Anyone who sees the officer from the side with arms stretched out may go.",
+   "why": {
+    "it": "È la posizione di avanti.",
+    "fa": "این حالت حرکت است.",
+    "en": "It is the go position."
+   },
+   "fig": "vigile-avanti",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s07-037",
+   "topic": 7,
+   "season": 7,
+   "lesson": "s07-l03",
+   "answer": false,
+   "it": "La posizione di avanti equivale alla luce rossa.",
+   "fa": "حالت حرکت معادل چراغ قرمز است.",
+   "en": "The go position is the same as the red light.",
+   "why": {
+    "it": "Equivale al verde.",
+    "fa": "معادل سبز است.",
+    "en": "It is the same as green."
+   },
+   "fig": "vigile-avanti",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s07-038",
+   "topic": 7,
+   "season": 7,
+   "lesson": "s07-l04",
+   "answer": true,
+   "it": "L'agente con il braccio alzato verticalmente equivale alla luce gialla.",
+   "fa": "مأمور با دست عمودی بالا معادل چراغ زرد است.",
+   "en": "An officer with the arm raised straight up is the same as the yellow light.",
+   "why": {
+    "it": "È la posizione di attenzione.",
+    "fa": "این حالت توجه است.",
+    "en": "It is the attention position."
+   },
+   "fig": "vigile-attenzione",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s07-039",
+   "topic": 7,
+   "season": 7,
+   "lesson": "s07-l04",
+   "answer": true,
+   "it": "Con il braccio alzato dell'agente, chi è già nell'incrocio deve sgombrarlo.",
+   "fa": "با دست بالای مأمور، کسی که داخل تقاطع است باید آن را خالی کند.",
+   "en": "With the officer's arm raised, anyone already in the junction must clear it.",
+   "why": {
+    "it": "Chi si avvicina invece si ferma.",
+    "fa": "اما کسی که نزدیک می‌شود می‌ایستد.",
+    "en": "Those approaching stop instead."
+   },
+   "fig": "vigile-attenzione",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s07-040",
+   "topic": 7,
+   "season": 7,
+   "lesson": "s07-l04",
+   "answer": false,
+   "it": "Il braccio alzato dell'agente vale solo per chi lo vede di fronte.",
+   "fa": "دست بالای مأمور فقط برای کسی است که او را از جلو می‌بیند.",
+   "en": "The officer's raised arm applies only to those who see them from the front.",
+   "why": {
+    "it": "Vale per tutte le direzioni.",
+    "fa": "برای همه جهت‌ها معتبر است.",
+    "en": "It applies to all directions."
+   },
+   "fig": "vigile-attenzione",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s07-041",
+   "topic": 7,
+   "season": 7,
+   "lesson": "s07-l04",
+   "answer": true,
+   "it": "Con le braccia distese orizzontalmente l'agente dà via libera a chi arriva dai suoi fianchi.",
+   "fa": "با دست‌های باز افقی، مأمور به کسانی که از پهلوهای او می‌آیند اجازه عبور می‌دهد.",
+   "en": "With the arms stretched out horizontally the officer lets through those coming from the sides.",
+   "why": {
+    "it": "Chi arriva di fronte o di spalle si ferma.",
+    "fa": "کسی که از جلو یا پشت می‌آید می‌ایستد.",
+    "en": "Those coming at the front or back stop."
+   },
+   "fig": "vigile-braccia-orizzontali",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s07-042",
+   "topic": 7,
+   "season": 7,
+   "lesson": "s07-l04",
+   "answer": false,
+   "it": "Con le braccia distese orizzontalmente l'agente ferma i veicoli in tutte le direzioni.",
+   "fa": "با دست‌های باز افقی، مأمور وسایل را در همه جهت‌ها متوقف می‌کند.",
+   "en": "With the arms stretched out horizontally the officer stops vehicles in all directions.",
+   "why": {
+    "it": "Chi arriva dai fianchi può passare.",
+    "fa": "کسی که از پهلوها می‌آید می‌تواند عبور کند.",
+    "en": "Those coming from the sides may go."
+   },
+   "fig": "vigile-braccia-orizzontali",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s07-043",
+   "topic": 7,
+   "season": 7,
+   "lesson": "s07-l04",
+   "answer": true,
+   "it": "Un suono prolungato del fischietto ordina ai veicoli di fermarsi.",
+   "fa": "صدای کشیده سوت به وسایل نقلیه دستور توقف می‌دهد.",
+   "en": "A long blast of the whistle orders vehicles to stop.",
+   "why": {
+    "it": "È un segnale degli agenti.",
+    "fa": "یکی از علامت‌های مأموران است.",
+    "en": "It is one of the officers' signals."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s07-044",
+   "topic": 7,
+   "season": 7,
+   "lesson": "s07-l04",
+   "answer": false,
+   "it": "Un suono prolungato del fischietto significa che si può ripartire.",
+   "fa": "صدای کشیده سوت یعنی می‌توان دوباره حرکت کرد.",
+   "en": "A long blast of the whistle means you may move off again.",
+   "why": {
+    "it": "Significa fermarsi.",
+    "fa": "یعنی توقف.",
+    "en": "It means stop."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s07-045",
+   "topic": 7,
+   "season": 7,
+   "lesson": "s07-l04",
+   "answer": true,
+   "it": "Su richiesta dell'agente bisogna esibire la patente di guida.",
+   "fa": "به درخواست مأمور باید گواهینامه رانندگی را نشان داد.",
+   "en": "At an officer's request you must show your driving licence.",
+   "why": {
+    "it": "Insieme ai documenti del veicolo.",
+    "fa": "همراه با مدارک خودرو.",
+    "en": "Together with the vehicle documents."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s07-046",
+   "topic": 7,
+   "season": 7,
+   "lesson": "s07-l04",
+   "answer": true,
+   "it": "Su richiesta dell'agente bisogna esibire la carta di circolazione o il documento unico.",
+   "fa": "به درخواست مأمور باید کارت ماشین یا سند واحد را نشان داد.",
+   "en": "At an officer's request you must show the registration document or single document.",
+   "why": {
+    "it": "È il documento del veicolo.",
+    "fa": "این مدرک خودرو است.",
+    "en": "It is the vehicle's document."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s07-047",
+   "topic": 7,
+   "season": 7,
+   "lesson": "s07-l04",
+   "answer": false,
+   "it": "Bisogna ancora esporre il contrassegno dell'assicurazione sul parabrezza.",
+   "fa": "هنوز باید برچسب بیمه روی شیشه جلو نصب شود.",
+   "en": "You still have to display the insurance sticker on the windscreen.",
+   "why": {
+    "it": "Dal 2015 non serve più.",
+    "fa": "از سال ۲۰۱۵ دیگر لازم نیست.",
+    "en": "Since 2015 it is no longer needed."
+   },
+   "source": "original",
+   "status": "active"
+  }
+ ]
+}

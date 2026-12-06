@@ -1,0 +1,129 @@
+{
+  "season": 20,
+  "lessons": [
+    {
+      "id": "s20-l01",
+      "sections": ["20.1", "20.2", "20.3"],
+      "minutes": 11,
+      "title": { "it": "Documenti e controlli degli agenti", "fa": "مدارک و کنترل مأموران", "en": "Documents and police checks" },
+      "blocks": [
+        { "type": "text", "it": "Chi guida deve fermarsi quando gli agenti lo richiedono e seguire le loro indicazioni.", "fa": "راننده باید وقتی مأموران بخواهند بایستد و دستورشان را اجرا کند.", "en": "Drivers must stop when officers ask and follow their instructions." },
+        { "type": "text", "it": "Durante la guida si portano con sé la patente e la carta di circolazione del veicolo. Se non li si ha, si paga una multa e li si presenta in seguito a un ufficio di polizia.", "fa": "در رانندگی گواهینامه و کارت خودرو همراه است. اگر همراه نباشد، جریمه می‌شوید و بعداً آن‌ها را به اداره پلیس نشان می‌دهید.", "en": "When driving carry your licence and the vehicle's registration document. If you do not have them, you pay a fine and show them later at a police office." },
+        { "type": "text", "it": "La carta di circolazione può essere ritirata, per esempio, se il veicolo non ha fatto la revisione periodica o è stato modificato senza aggiornare i documenti.", "fa": "کارت خودرو ممکن است توقیف شود، مثلاً اگر وسیله معاینه فنی دوره‌ای نداشته یا بدون به‌روزرسانی مدارک تغییر کرده باشد.", "en": "The registration document may be withdrawn, for example, if the vehicle has missed its periodic inspection or has been modified without updating the documents." },
+        { "type": "note", "kind": "tip", "it": "L'assicurazione si verifica per via telematica: il contrassegno non va più esposto sul parabrezza.", "fa": "بیمه به‌صورت الکترونیکی بررسی می‌شود: برچسب بیمه دیگر لازم نیست پشت شیشه باشد.", "en": "Insurance is checked electronically: the certificate no longer has to be displayed on the windscreen." }
+      ],
+      "keyPoints": [
+        { "it": "Sempre con sé patente e carta di circolazione.", "fa": "همیشه همراه: گواهینامه و کارت خودرو.", "en": "Always carry licence and registration document." },
+        { "it": "Ci si ferma quando gli agenti lo chiedono.", "fa": "وقتی مأموران بخواهند می‌ایستید.", "en": "Stop when officers ask." }
+      ]
+    },
+    {
+      "id": "s20-l02",
+      "sections": ["20.4", "20.5"],
+      "minutes": 8,
+      "title": { "it": "Validità, rinnovo e ritiro della patente", "fa": "اعتبار، تمدید و توقیف گواهینامه", "en": "Licence validity, renewal and withdrawal" },
+      "blocks": [
+        { "type": "text", "it": "La patente ha una scadenza e si rinnova con una visita medica. Per la patente B la durata dipende dall'età.", "fa": "گواهینامه تاریخ انقضا دارد و با معاینه پزشکی تمدید می‌شود. برای گواهینامه B مدت اعتبار به سن بستگی دارد.", "en": "The licence has an expiry date and is renewed after a medical check. For a B licence the period depends on age." },
+        { "type": "figure", "sign": "fig-validita-patente" },
+        { "type": "text", "it": "Con la patente scaduta non si può guidare. Il ritiro della patente è un provvedimento immediato degli agenti, per esempio quando si guida senza averne i requisiti; in seguito può seguire la sospensione.", "fa": "با گواهینامه منقضی نمی‌توان رانندگی کرد. ritiro گواهینامه اقدام فوری مأموران است، مثلاً وقتی بدون شرایط لازم رانندگی می‌کنید؛ پس از آن ممکن است تعلیق بیاید.", "en": "You cannot drive with an expired licence. Withdrawal (ritiro) is an immediate measure by officers, for example when driving without meeting the requirements; suspension may follow." }
+      ],
+      "keyPoints": [
+        { "it": "Patente B: 10 anni fino a 50 anni.", "fa": "گواهینامه B: ۱۰ سال تا ۵۰ سالگی.", "en": "B licence: 10 years up to age 50." },
+        { "it": "Patente scaduta: non si guida.", "fa": "گواهینامه منقضی: رانندگی ممنوع.", "en": "Expired licence: no driving." }
+      ]
+    },
+    {
+      "id": "s20-l03",
+      "sections": ["20.6", "20.7"],
+      "minutes": 12,
+      "title": { "it": "Sospensione e revisione della patente", "fa": "تعلیق و بازآزمایی گواهینامه", "en": "Suspension and re-examination" },
+      "blocks": [
+        { "type": "text", "it": "La sospensione è un periodo in cui non si può guidare. È prevista per infrazioni gravi, come forti eccessi di velocità, guida dopo aver bevuto o sotto l'effetto di droghe e alcune infrazioni ripetute.", "fa": "تعلیق دوره‌ای است که نمی‌توان رانندگی کرد. برای تخلفات جدی مثل سرعت خیلی زیاد، رانندگی پس از نوشیدن الکل یا مصرف مواد و برخی تخلفات تکراری است.", "en": "Suspension is a period during which you may not drive. It applies to serious offences, such as large speeding, driving after drinking or on drugs, and some repeated offences." },
+        { "type": "note", "kind": "updated", "it": "Con la riforma del 2024 sono più severe le sanzioni per l'uso del telefono alla guida, che può portare anche alla sospensione della patente.", "fa": "با اصلاحیه ۲۰۲۴ مجازات استفاده از تلفن در رانندگی شدیدتر شده و می‌تواند به تعلیق گواهینامه هم برسد.", "en": "Since the 2024 reform, penalties for using the phone while driving are tougher and can include licence suspension." },
+        { "type": "text", "it": "La revisione della patente obbliga a ripetere la visita medica o l'esame. Si dispone quando ci sono dubbi sull'idoneità alla guida o quando si perdono tutti i punti.", "fa": "بازآزمایی گواهینامه یعنی باید دوباره معاینه پزشکی یا امتحان داد. وقتی درباره صلاحیت رانندگی شک باشد یا همه امتیازها از دست برود اعمال می‌شود.", "en": "Re-examination means repeating the medical check or the test. It is ordered when there are doubts about fitness to drive or when all points are lost." },
+        { "type": "note", "kind": "trap", "it": "Guidare con la patente sospesa è un'infrazione molto grave.", "fa": "رانندگی با گواهینامه تعلیق‌شده تخلف بسیار جدی است.", "en": "Driving with a suspended licence is a very serious offence." }
+      ],
+      "keyPoints": [
+        { "it": "Sospensione: per un periodo non si guida.", "fa": "تعلیق: برای مدتی رانندگی ممنوع.", "en": "Suspension: no driving for a period." },
+        { "it": "Revisione: nuova visita o nuovo esame.", "fa": "بازآزمایی: معاینه یا امتحان دوباره.", "en": "Re-examination: new medical or new test." }
+      ]
+    },
+    {
+      "id": "s20-l04",
+      "sections": ["20.8", "20.9"],
+      "minutes": 6,
+      "title": { "it": "Revoca e neopatentati", "fa": "ابطال و رانندگان تازه‌کار", "en": "Revocation and new drivers" },
+      "blocks": [
+        { "type": "text", "it": "La revoca è la cancellazione della patente. Avviene, per esempio, quando si perdono definitivamente i requisiti fisici o per reati gravi; per riavere la patente si ricomincia da capo dopo il periodo previsto.", "fa": "ابطال یعنی لغو گواهینامه. مثلاً وقتی شرایط جسمی برای همیشه از بین برود یا برای جرایم سنگین؛ برای گرفتن دوباره پس از مدت مقرر باید از اول شروع کرد.", "en": "Revocation is the cancellation of the licence. It happens, for example, when the physical requirements are permanently lost or for serious crimes; to get a licence again you start from scratch after the set period." },
+        { "type": "text", "it": "I neopatentati, nei primi tre anni, hanno regole più severe: tasso alcolemico zero, limiti di 100 km/h in autostrada e 90 km/h sulle extraurbane principali, e punti persi raddoppiati.", "fa": "رانندگان تازه‌کار در سه سال اول قوانین سخت‌تری دارند: الکل صفر، حد ۱۰۰ در آزادراه و ۹۰ در برون‌شهری اصلی، و امتیاز کسرشده دو برابر.", "en": "New drivers, in their first three years, have stricter rules: zero alcohol, limits of 100 km/h on motorways and 90 km/h on main rural roads, and double point deductions." },
+        { "type": "note", "kind": "updated", "it": "Con la riforma del 2024 il limite di potenza dei veicoli guidabili dai neopatentati vale per i primi tre anni.", "fa": "با اصلاحیه ۲۰۲۴ محدودیت قدرت خودروهای مجاز برای تازه‌کارها برای سه سال اول اعمال می‌شود.", "en": "Since the 2024 reform the power limit on vehicles new drivers may drive applies for the first three years." }
+      ],
+      "keyPoints": [
+        { "it": "Revoca: la patente è cancellata.", "fa": "ابطال: گواهینامه لغو می‌شود.", "en": "Revocation: the licence is cancelled." },
+        { "it": "Neopatentati: alcol zero, 100/90 km/h, punti doppi.", "fa": "تازه‌کار: الکل صفر، ۱۰۰/۹۰، امتیاز دوبرابر.", "en": "New drivers: zero alcohol, 100/90 km/h, double points." }
+      ]
+    },
+    {
+      "id": "s20-l05",
+      "sections": ["20.10", "20.11"],
+      "minutes": 12,
+      "title": { "it": "Patente a punti e categoria AM", "fa": "گواهینامه امتیازی و رده AM", "en": "Points licence and category AM" },
+      "blocks": [
+        { "type": "text", "it": "Con la patente a punti si parte da 20 punti. Ogni infrazione grave toglie un certo numero di punti; dopo due anni senza perdite si guadagnano 2 punti, fino a un massimo di 30.", "fa": "در گواهینامه امتیازی با ۲۰ امتیاز شروع می‌کنید. هر تخلف جدی تعدادی امتیاز کم می‌کند؛ پس از دو سال بدون کسر، ۲ امتیاز اضافه می‌شود، تا حداکثر ۳۰.", "en": "With the points licence you start from 20 points. Each serious offence takes off a number of points; after two years without losses you gain 2 points, up to a maximum of 30." },
+        { "type": "figure", "sign": "fig-patente-punti" },
+        { "type": "text", "it": "I punti persi si possono recuperare in parte con corsi di aggiornamento. Se si arriva a zero, la patente va in revisione e si deve rifare l'esame.", "fa": "امتیازهای ازدست‌رفته را می‌توان تا حدی با دوره‌های بازآموزی برگرداند. اگر به صفر برسید، گواهینامه به بازآزمایی می‌رود و باید دوباره امتحان داد.", "en": "Lost points can be partly recovered with refresher courses. If you reach zero, the licence goes to re-examination and you must retake the test." },
+        { "type": "text", "it": "La patente AM si prende a 14 anni e permette di guidare ciclomotori e quadricicli leggeri.", "fa": "گواهینامه AM در ۱۴ سالگی گرفته می‌شود و اجازه راندن موتور گازی و چهارچرخ سبک را می‌دهد.", "en": "The AM licence can be obtained at 14 and allows mopeds and light quadricycles." }
+      ],
+      "keyPoints": [
+        { "it": "Si parte da 20 punti, massimo 30.", "fa": "شروع از ۲۰، حداکثر ۳۰.", "en": "Start at 20 points, maximum 30." },
+        { "it": "Zero punti: revisione.", "fa": "صفر امتیاز: بازآزمایی.", "en": "Zero points: re-examination." },
+        { "it": "AM: 14 anni, ciclomotori.", "fa": "AM: ۱۴ سال، موتور گازی.", "en": "AM: 14 years, mopeds." }
+      ]
+    },
+    {
+      "id": "s20-l06",
+      "sections": ["20.12", "20.13", "20.14"],
+      "minutes": 12,
+      "title": { "it": "Patenti A1, A2 e A", "fa": "گواهینامه‌های A1، A2 و A", "en": "Licences A1, A2 and A" },
+      "blocks": [
+        { "type": "text", "it": "La A1 si prende a 16 anni: motocicli fino a 125 cc e 11 kW. La A2 si prende a 18 anni: motocicli fino a 35 kW.", "fa": "A1 در ۱۶ سالگی: موتورسیکلت تا ۱۲۵ سی‌سی و ۱۱ کیلووات. A2 در ۱۸ سالگی: موتورسیکلت تا ۳۵ کیلووات.", "en": "A1 from age 16: motorcycles up to 125 cc and 11 kW. A2 from age 18: motorcycles up to 35 kW." },
+        { "type": "text", "it": "La A, senza limiti di potenza, si prende a 24 anni, oppure a 20 anni se si ha la A2 da almeno due anni.", "fa": "A، بدون محدودیت قدرت، در ۲۴ سالگی یا در ۲۰ سالگی اگر دست‌کم دو سال A2 داشته باشید گرفته می‌شود.", "en": "A, with no power limit, is obtained at 24, or at 20 if you have held A2 for at least two years." },
+        { "type": "figure", "sign": "fig-categorie-patente" }
+      ],
+      "keyPoints": [
+        { "it": "A1: 16 anni, 125 cc.", "fa": "A1: ۱۶ سال، ۱۲۵ سی‌سی.", "en": "A1: 16 years, 125 cc." },
+        { "it": "A2: 18 anni, 35 kW.", "fa": "A2: ۱۸ سال، ۳۵ کیلووات.", "en": "A2: 18 years, 35 kW." },
+        { "it": "A: 24 anni, o 20 con due anni di A2.", "fa": "A: ۲۴ سال، یا ۲۰ با دو سال A2.", "en": "A: 24, or 20 with two years of A2." }
+      ]
+    },
+    {
+      "id": "s20-l07",
+      "sections": ["20.15", "20.16", "20.17"],
+      "minutes": 11,
+      "title": { "it": "Patenti B1, B e codice 96", "fa": "گواهینامه B1، B و کد ۹۶", "en": "Licences B1, B and code 96" },
+      "blocks": [
+        { "type": "text", "it": "La B1 si prende a 16 anni e permette di guidare quadricicli non leggeri.", "fa": "B1 در ۱۶ سالگی گرفته می‌شود و اجازه راندن چهارچرخ‌های غیرسبک را می‌دهد.", "en": "B1 can be obtained at 16 and allows heavier quadricycles." },
+        { "type": "text", "it": "La B si prende a 18 anni: autoveicoli fino a 3.500 kg e fino a 8 passeggeri oltre al conducente, con un rimorchio fino a 750 kg o un complesso fino a 3.500 kg. In Italia permette anche di guidare motocicli fino a 125 cc.", "fa": "B در ۱۸ سالگی: خودرو تا ۳٬۵۰۰ کیلو و تا ۸ مسافر به‌جز راننده، با تریلر تا ۷۵۰ کیلو یا مجموعه تا ۳٬۵۰۰ کیلو. در ایتالیا موتورسیکلت تا ۱۲۵ سی‌سی را هم شامل می‌شود.", "en": "B from age 18: vehicles up to 3,500 kg and up to 8 passengers besides the driver, with a trailer up to 750 kg or a combination up to 3,500 kg. In Italy it also covers motorcycles up to 125 cc." },
+        { "type": "text", "it": "Con il codice 96 sulla patente B, ottenuto con una prova aggiuntiva, il complesso auto più rimorchio può arrivare a 4.250 kg.", "fa": "با کد ۹۶ روی گواهینامه B که با آزمون اضافه گرفته می‌شود، مجموعه خودرو و تریلر می‌تواند تا ۴٬۲۵۰ کیلو باشد.", "en": "With code 96 on the B licence, obtained with an extra test, the car-plus-trailer combination may reach 4,250 kg." }
+      ],
+      "keyPoints": [
+        { "it": "B: 18 anni, 3.500 kg, 8 passeggeri.", "fa": "B: ۱۸ سال، ۳٬۵۰۰ کیلو، ۸ مسافر.", "en": "B: 18 years, 3,500 kg, 8 passengers." },
+        { "it": "Codice 96: complesso fino a 4.250 kg.", "fa": "کد ۹۶: مجموعه تا ۴٬۲۵۰ کیلو.", "en": "Code 96: combination up to 4,250 kg." }
+      ]
+    },
+    {
+      "id": "s20-l08",
+      "sections": ["20.18", "20.19"],
+      "minutes": 5,
+      "title": { "it": "Patenti BE e C", "fa": "گواهینامه‌های BE و C", "en": "Licences BE and C" },
+      "blocks": [
+        { "type": "text", "it": "La BE permette di trainare con un'auto di categoria B un rimorchio fino a 3.500 kg.", "fa": "BE اجازه می‌دهد با خودروی رده B تریلری تا ۳٬۵۰۰ کیلو بکشید.", "en": "BE allows a category B car to tow a trailer up to 3,500 kg." },
+        { "type": "text", "it": "La C si prende a 21 anni e serve per gli autocarri oltre 3.500 kg. Per il trasporto professionale serve anche la carta di qualificazione del conducente.", "fa": "C در ۲۱ سالگی گرفته می‌شود و برای کامیون‌های بیش از ۳٬۵۰۰ کیلو است. برای حمل‌ونقل حرفه‌ای کارت صلاحیت راننده هم لازم است.", "en": "C can be obtained at 21 and is needed for lorries over 3,500 kg. For professional transport the driver qualification card is also needed." }
+      ],
+      "keyPoints": [
+        { "it": "BE: rimorchio fino a 3.500 kg.", "fa": "BE: تریلر تا ۳٬۵۰۰ کیلو.", "en": "BE: trailer up to 3,500 kg." },
+        { "it": "C: 21 anni, oltre 3.500 kg.", "fa": "C: ۲۱ سال، بیش از ۳٬۵۰۰ کیلو.", "en": "C: 21 years, over 3,500 kg." }
+      ]
+    }
+  ]
+}

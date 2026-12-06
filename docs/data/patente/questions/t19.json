@@ -1,0 +1,408 @@
+{
+ "topic": 19,
+ "questions": [
+  {
+   "id": "s19-001",
+   "topic": 19,
+   "season": 19,
+   "lesson": "s19-l01",
+   "answer": true,
+   "it": "L'airbag protegge efficacemente solo se si indossa la cintura di sicurezza.",
+   "fa": "کیسه هوا فقط با بستن کمربند به‌خوبی محافظت می‌کند.",
+   "en": "The airbag protects effectively only if the seat belt is worn.",
+   "why": {
+    "it": "Lavorano insieme.",
+    "fa": "با هم کار می‌کنند.",
+    "en": "They work together."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s19-002",
+   "topic": 19,
+   "season": 19,
+   "lesson": "s19-l01",
+   "answer": false,
+   "it": "Con l'airbag non è necessario allacciare la cintura.",
+   "fa": "با کیسه هوا بستن کمربند لازم نیست.",
+   "en": "With an airbag there is no need to fasten the belt.",
+   "why": {
+    "it": "Senza cintura l'airbag può ferire.",
+    "fa": "بدون کمربند کیسه هوا می‌تواند آسیب بزند.",
+    "en": "Without a belt the airbag can injure."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s19-003",
+   "topic": 19,
+   "season": 19,
+   "lesson": "s19-l01",
+   "answer": true,
+   "it": "Un seggiolino rivolto all'indietro non va montato davanti se l'airbag del passeggero è attivo.",
+   "fa": "صندلی رو به عقب را اگر کیسه هوای سرنشین فعال است جلو نصب نمی‌کنند.",
+   "en": "A rear-facing seat must not go in front if the passenger airbag is active.",
+   "why": {
+    "it": "L'airbag colpirebbe il seggiolino.",
+    "fa": "کیسه هوا به صندلی می‌خورد.",
+    "en": "The airbag would hit the seat."
+   },
+   "fig": "fig-seggiolino-airbag",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s19-004",
+   "topic": 19,
+   "season": 19,
+   "lesson": "s19-l01",
+   "answer": true,
+   "it": "I bambini di altezza inferiore a 1,50 m devono usare un sistema di ritenuta adatto.",
+   "fa": "کودکان کوتاه‌تر از ۱٫۵۰ متر باید از وسیله نگهدارنده مناسب استفاده کنند.",
+   "en": "Children under 1.50 m must use a suitable restraint system.",
+   "why": {
+    "it": "Seggiolino o adattatore.",
+    "fa": "صندلی یا بالابر.",
+    "en": "A child seat or booster."
+   },
+   "fig": "fig-gruppi-seggiolini",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s19-005",
+   "topic": 19,
+   "season": 19,
+   "lesson": "s19-l01",
+   "answer": false,
+   "it": "I seggiolini del gruppo 0 sono per bambini tra 22 e 36 kg.",
+   "fa": "صندلی‌های گروه ۰ برای کودکان ۲۲ تا ۳۶ کیلو هستند.",
+   "en": "Group 0 seats are for children between 22 and 36 kg.",
+   "why": {
+    "it": "Il gruppo 0 arriva a 10 kg.",
+    "fa": "گروه ۰ تا ۱۰ کیلو است.",
+    "en": "Group 0 goes up to 10 kg."
+   },
+   "fig": "fig-gruppi-seggiolini",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s19-006",
+   "topic": 19,
+   "season": 19,
+   "lesson": "s19-l01",
+   "answer": true,
+   "it": "Per i bambini sotto i 4 anni è obbligatorio un dispositivo antiabbandono.",
+   "fa": "برای کودکان زیر ۴ سال دستگاه هشدار جاماندن اجباری است.",
+   "en": "An anti-abandonment device is compulsory for children under 4.",
+   "why": {
+    "it": "Avvisa se il bambino resta in auto.",
+    "fa": "اگر کودک در خودرو بماند خبر می‌دهد.",
+    "en": "It warns if the child is left in the car."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s19-007",
+   "topic": 19,
+   "season": 19,
+   "lesson": "s19-l01",
+   "answer": false,
+   "it": "Un bambino piccolo può viaggiare in braccio al passeggero anteriore se il tragitto è breve.",
+   "fa": "کودک کوچک در مسیر کوتاه می‌تواند در بغل سرنشین جلو سفر کند.",
+   "en": "A small child may travel on the front passenger's lap on a short trip.",
+   "why": {
+    "it": "Serve sempre il seggiolino.",
+    "fa": "همیشه صندلی کودک لازم است.",
+    "en": "A child seat is always needed."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s19-008",
+   "topic": 19,
+   "season": 19,
+   "lesson": "s19-l02",
+   "answer": true,
+   "it": "La cintura di sicurezza è obbligatoria anche per i passeggeri dei sedili posteriori.",
+   "fa": "کمربند ایمنی برای سرنشینان صندلی عقب هم اجباری است.",
+   "en": "The seat belt is compulsory for rear-seat passengers too.",
+   "why": {
+    "it": "Per tutti.",
+    "fa": "برای همه.",
+    "en": "For everyone."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s19-009",
+   "topic": 19,
+   "season": 19,
+   "lesson": "s19-l02",
+   "answer": false,
+   "it": "In città la cintura non è obbligatoria.",
+   "fa": "در شهر کمربند اجباری نیست.",
+   "en": "In town the belt is not compulsory.",
+   "why": {
+    "it": "È sempre obbligatoria.",
+    "fa": "همیشه اجباری است.",
+    "en": "It is always compulsory."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s19-010",
+   "topic": 19,
+   "season": 19,
+   "lesson": "s19-l02",
+   "answer": true,
+   "it": "La parte addominale della cintura deve stare bassa sul bacino.",
+   "fa": "بخش شکمی کمربند باید پایین روی لگن باشد.",
+   "en": "The lap part of the belt must sit low on the pelvis.",
+   "why": {
+    "it": "Non sulla pancia.",
+    "fa": "نه روی شکم.",
+    "en": "Not on the stomach."
+   },
+   "fig": "fig-cintura-corretta",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s19-011",
+   "topic": 19,
+   "season": 19,
+   "lesson": "s19-l02",
+   "answer": false,
+   "it": "La parte diagonale della cintura deve passare sul collo.",
+   "fa": "بخش مورب کمربند باید از روی گردن بگذرد.",
+   "en": "The diagonal part of the belt must cross the neck.",
+   "why": {
+    "it": "Passa sulla spalla.",
+    "fa": "از روی شانه می‌گذرد.",
+    "en": "It crosses the shoulder."
+   },
+   "fig": "fig-cintura-corretta",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s19-012",
+   "topic": 19,
+   "season": 19,
+   "lesson": "s19-l02",
+   "answer": true,
+   "it": "Una cintura attorcigliata o allentata protegge meno.",
+   "fa": "کمربند پیچ‌خورده یا شل کمتر محافظت می‌کند.",
+   "en": "A twisted or loose belt protects less.",
+   "why": {
+    "it": "Va tesa e diritta.",
+    "fa": "باید کشیده و صاف باشد.",
+    "en": "It must be taut and flat."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s19-013",
+   "topic": 19,
+   "season": 19,
+   "lesson": "s19-l03",
+   "answer": true,
+   "it": "Il casco è obbligatorio per il passeggero del motociclo.",
+   "fa": "کلاه ایمنی برای سرنشین موتورسیکلت اجباری است.",
+   "en": "The helmet is compulsory for a motorcycle passenger.",
+   "why": {
+    "it": "Come per il conducente.",
+    "fa": "مثل راننده.",
+    "en": "As for the rider."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s19-014",
+   "topic": 19,
+   "season": 19,
+   "lesson": "s19-l03",
+   "answer": false,
+   "it": "Il casco si può tenere slacciato se il tragitto è breve.",
+   "fa": "در مسیر کوتاه می‌توان کلاه را باز نگه داشت.",
+   "en": "The helmet may be left unfastened on a short trip.",
+   "why": {
+    "it": "Deve essere sempre allacciato.",
+    "fa": "همیشه باید بسته باشد.",
+    "en": "It must always be fastened."
+   },
+   "fig": "fig-casco-allacciato",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s19-015",
+   "topic": 19,
+   "season": 19,
+   "lesson": "s19-l03",
+   "answer": true,
+   "it": "Il casco deve essere omologato.",
+   "fa": "کلاه ایمنی باید تأییدشده باشد.",
+   "en": "The helmet must be type-approved.",
+   "why": {
+    "it": "Con l'etichetta di omologazione.",
+    "fa": "با برچسب تأیید.",
+    "en": "With the approval label."
+   },
+   "fig": "fig-casco-allacciato",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s19-016",
+   "topic": 19,
+   "season": 19,
+   "lesson": "s19-l03",
+   "answer": true,
+   "it": "Dopo un urto forte il casco va sostituito anche se non sembra danneggiato.",
+   "fa": "پس از ضربه شدید کلاه باید عوض شود حتی اگر آسیب‌دیده به نظر نرسد.",
+   "en": "After a hard knock the helmet must be replaced even if it does not look damaged.",
+   "why": {
+    "it": "I danni interni non si vedono.",
+    "fa": "آسیب داخلی دیده نمی‌شود.",
+    "en": "Internal damage cannot be seen."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s19-017",
+   "topic": 19,
+   "season": 19,
+   "lesson": "s19-l03",
+   "answer": false,
+   "it": "Per il monopattino elettrico il casco non è mai richiesto agli adulti.",
+   "fa": "برای اسکوتر برقی کلاه هرگز برای بزرگسالان لازم نیست.",
+   "en": "For e-scooters a helmet is never required for adults.",
+   "why": {
+    "it": "Dal 2024 è obbligatorio per tutti.",
+    "fa": "از ۲۰۲۴ برای همه اجباری است.",
+    "en": "Since 2024 it is compulsory for everyone."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s19-018",
+   "topic": 19,
+   "season": 19,
+   "lesson": "s19-l03",
+   "answer": false,
+   "it": "Le scarpe con lacci lunghi sono le più sicure per guidare la moto.",
+   "fa": "کفش با بند بلند برای موتورسواری ایمن‌ترین است.",
+   "en": "Shoes with long laces are the safest for riding a motorcycle.",
+   "why": {
+    "it": "Possono impigliarsi.",
+    "fa": "ممکن است گیر کنند.",
+    "en": "They can get caught."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s19-019",
+   "topic": 19,
+   "season": 19,
+   "lesson": "s19-l04",
+   "answer": true,
+   "it": "Guanti e giacche da moto con protezioni riducono le ferite in caso di caduta.",
+   "fa": "دستکش و کاپشن موتور با محافظ آسیب را در زمین خوردن کم می‌کنند.",
+   "en": "Motorcycle gloves and jackets with protectors reduce injuries in a fall.",
+   "why": {
+    "it": "Proteggono da abrasioni.",
+    "fa": "از خراش محافظت می‌کنند.",
+    "en": "They protect from abrasions."
+   },
+   "fig": "fig-abbigliamento-moto",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s19-020",
+   "topic": 19,
+   "season": 19,
+   "lesson": "s19-l04",
+   "answer": true,
+   "it": "Gli inserti riflettenti sull'abbigliamento rendono il motociclista più visibile.",
+   "fa": "نوارهای شب‌رنگ روی لباس موتورسوار را بیشتر دیدنی می‌کنند.",
+   "en": "Reflective inserts on clothing make the rider more visible.",
+   "why": {
+    "it": "Soprattutto di notte.",
+    "fa": "به‌ویژه در شب.",
+    "en": "Especially at night."
+   },
+   "fig": "fig-abbigliamento-moto",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s19-021",
+   "topic": 19,
+   "season": 19,
+   "lesson": "s19-l04",
+   "answer": true,
+   "it": "Il poggiatesta regolato bene protegge dal colpo di frusta.",
+   "fa": "پشت‌سری درست تنظیم‌شده از ضربه شلاقی گردن محافظت می‌کند.",
+   "en": "A well-adjusted head restraint protects against whiplash.",
+   "why": {
+    "it": "Nei tamponamenti.",
+    "fa": "در تصادف از پشت.",
+    "en": "In rear-end collisions."
+   },
+   "fig": "fig-poggiatesta",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s19-022",
+   "topic": 19,
+   "season": 19,
+   "lesson": "s19-l04",
+   "answer": false,
+   "it": "Il poggiatesta deve stare all'altezza del collo.",
+   "fa": "پشت‌سری باید هم‌سطح گردن باشد.",
+   "en": "The head restraint should be at neck height.",
+   "why": {
+    "it": "All'altezza della testa.",
+    "fa": "هم‌سطح سر.",
+    "en": "At head height."
+   },
+   "fig": "fig-poggiatesta",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s19-023",
+   "topic": 19,
+   "season": 19,
+   "lesson": "s19-l04",
+   "answer": false,
+   "it": "Il poggiatesta serve solo per riposare durante i viaggi lunghi.",
+   "fa": "پشت‌سری فقط برای استراحت در سفرهای طولانی است.",
+   "en": "The head restraint is only for resting on long trips.",
+   "why": {
+    "it": "È un dispositivo di sicurezza.",
+    "fa": "وسیله ایمنی است.",
+    "en": "It is a safety device."
+   },
+   "fig": "fig-poggiatesta",
+   "source": "original",
+   "status": "active"
+  }
+ ]
+}

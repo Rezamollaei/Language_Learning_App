@@ -1,0 +1,371 @@
+{
+ "topic": 12,
+ "questions": [
+  {
+   "id": "s12-001",
+   "topic": 12,
+   "season": 12,
+   "lesson": "s12-l01",
+   "answer": true,
+   "it": "Il tempo di reazione è il tempo tra la percezione di un pericolo e l'inizio della frenata.",
+   "fa": "زمان واکنش مدت بین دیدن خطر و شروع ترمز است.",
+   "en": "Reaction time is the time between noticing a danger and starting to brake.",
+   "why": {
+    "it": "Di solito circa un secondo.",
+    "fa": "معمولاً حدود یک ثانیه.",
+    "en": "Usually about one second."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s12-002",
+   "topic": 12,
+   "season": 12,
+   "lesson": "s12-l01",
+   "answer": true,
+   "it": "La stanchezza aumenta il tempo di reazione.",
+   "fa": "خستگی زمان واکنش را افزایش می‌دهد.",
+   "en": "Tiredness increases reaction time.",
+   "why": {
+    "it": "Anche alcol e distrazione.",
+    "fa": "الکل و حواس‌پرتی هم.",
+    "en": "So do alcohol and distraction."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s12-003",
+   "topic": 12,
+   "season": 12,
+   "lesson": "s12-l01",
+   "answer": false,
+   "it": "Il tempo di reazione diminuisce se si è bevuto un po' di alcol.",
+   "fa": "اگر کمی الکل نوشیده باشید زمان واکنش کم می‌شود.",
+   "en": "Reaction time goes down if you have had a little alcohol.",
+   "why": {
+    "it": "L'alcol lo aumenta.",
+    "fa": "الکل آن را افزایش می‌دهد.",
+    "en": "Alcohol increases it."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s12-004",
+   "topic": 12,
+   "season": 12,
+   "lesson": "s12-l01",
+   "answer": true,
+   "it": "Durante il tempo di reazione il veicolo continua alla stessa velocità.",
+   "fa": "در زمان واکنش خودرو با همان سرعت ادامه می‌دهد.",
+   "en": "During reaction time the vehicle continues at the same speed.",
+   "why": {
+    "it": "Non si è ancora iniziato a frenare.",
+    "fa": "هنوز ترمز شروع نشده است.",
+    "en": "Braking has not started yet."
+   },
+   "fig": "fig-spazio-arresto",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s12-005",
+   "topic": 12,
+   "season": 12,
+   "lesson": "s12-l01",
+   "answer": true,
+   "it": "Lo spazio di reazione aumenta con la velocità.",
+   "fa": "مسافت واکنش با سرعت افزایش می‌یابد.",
+   "en": "Reaction distance increases with speed.",
+   "why": {
+    "it": "In un secondo si fa più strada.",
+    "fa": "در یک ثانیه مسافت بیشتری طی می‌شود.",
+    "en": "You cover more ground in one second."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s12-006",
+   "topic": 12,
+   "season": 12,
+   "lesson": "s12-l01",
+   "answer": true,
+   "it": "Se la velocità raddoppia, lo spazio di frenata diventa circa quattro volte più lungo.",
+   "fa": "اگر سرعت دو برابر شود، مسافت ترمز حدود چهار برابر می‌شود.",
+   "en": "If speed doubles, braking distance becomes about four times longer.",
+   "why": {
+    "it": "Cresce con il quadrato della velocità.",
+    "fa": "با مجذور سرعت زیاد می‌شود.",
+    "en": "It grows with the square of speed."
+   },
+   "fig": "fig-frenata-velocita",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s12-007",
+   "topic": 12,
+   "season": 12,
+   "lesson": "s12-l01",
+   "answer": false,
+   "it": "Se la velocità raddoppia, anche lo spazio di frenata raddoppia esattamente.",
+   "fa": "اگر سرعت دو برابر شود، مسافت ترمز هم دقیقاً دو برابر می‌شود.",
+   "en": "If speed doubles, braking distance exactly doubles too.",
+   "why": {
+    "it": "Diventa circa quattro volte.",
+    "fa": "حدود چهار برابر می‌شود.",
+    "en": "It becomes about four times."
+   },
+   "fig": "fig-frenata-velocita",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s12-008",
+   "topic": 12,
+   "season": 12,
+   "lesson": "s12-l01",
+   "answer": true,
+   "it": "Lo spazio di frenata aumenta con la strada bagnata.",
+   "fa": "مسافت ترمز با جاده خیس افزایش می‌یابد.",
+   "en": "Braking distance increases on a wet road.",
+   "why": {
+    "it": "L'aderenza è minore.",
+    "fa": "چسبندگی کمتر است.",
+    "en": "Grip is lower."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s12-009",
+   "topic": 12,
+   "season": 12,
+   "lesson": "s12-l01",
+   "answer": false,
+   "it": "Gli pneumatici consumati accorciano lo spazio di frenata.",
+   "fa": "لاستیک‌های ساییده مسافت ترمز را کوتاه می‌کنند.",
+   "en": "Worn tyres shorten braking distance.",
+   "why": {
+    "it": "Lo allungano.",
+    "fa": "آن را طولانی می‌کنند.",
+    "en": "They lengthen it."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s12-010",
+   "topic": 12,
+   "season": 12,
+   "lesson": "s12-l01",
+   "answer": true,
+   "it": "Lo spazio totale di arresto è la somma di spazio di reazione e spazio di frenata.",
+   "fa": "مسافت کل توقف مجموع مسافت واکنش و ترمز است.",
+   "en": "Total stopping distance is reaction distance plus braking distance.",
+   "why": {
+    "it": "Prima si reagisce, poi si frena.",
+    "fa": "ابتدا واکنش، سپس ترمز.",
+    "en": "First you react, then you brake."
+   },
+   "fig": "fig-spazio-arresto",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s12-011",
+   "topic": 12,
+   "season": 12,
+   "lesson": "s12-l01",
+   "answer": false,
+   "it": "Lo spazio di frenata non dipende dal carico del veicolo.",
+   "fa": "مسافت ترمز به بار خودرو بستگی ندارد.",
+   "en": "Braking distance does not depend on the vehicle's load.",
+   "why": {
+    "it": "Un veicolo carico frena in più spazio.",
+    "fa": "خودروی پربار در مسافت بیشتری ترمز می‌کند.",
+    "en": "A loaded vehicle needs more room to stop."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s12-012",
+   "topic": 12,
+   "season": 12,
+   "lesson": "s12-l02",
+   "answer": true,
+   "it": "La distanza di sicurezza deve permettere di fermarsi se il veicolo davanti frena all'improvviso.",
+   "fa": "فاصله ایمنی باید امکان توقف را بدهد اگر وسیله جلویی ناگهان ترمز کند.",
+   "en": "The safe distance must let you stop if the vehicle in front brakes suddenly.",
+   "why": {
+    "it": "Per evitare il tamponamento.",
+    "fa": "برای جلوگیری از تصادف از پشت.",
+    "en": "To avoid a rear-end collision."
+   },
+   "fig": "fig-distanza-sicurezza",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s12-013",
+   "topic": 12,
+   "season": 12,
+   "lesson": "s12-l02",
+   "answer": true,
+   "it": "La distanza di sicurezza deve essere almeno pari allo spazio di reazione.",
+   "fa": "فاصله ایمنی باید دست کم برابر مسافت واکنش باشد.",
+   "en": "The safe distance must be at least equal to the reaction distance.",
+   "why": {
+    "it": "Di più a velocità elevata.",
+    "fa": "در سرعت بالا بیشتر.",
+    "en": "More at high speed."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s12-014",
+   "topic": 12,
+   "season": 12,
+   "lesson": "s12-l02",
+   "answer": false,
+   "it": "La distanza di sicurezza può essere ridotta quando piove.",
+   "fa": "هنگام باران می‌توان فاصله ایمنی را کم کرد.",
+   "en": "The safe distance can be reduced when it rains.",
+   "why": {
+    "it": "Va aumentata.",
+    "fa": "باید بیشتر شود.",
+    "en": "It must be increased."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s12-015",
+   "topic": 12,
+   "season": 12,
+   "lesson": "s12-l02",
+   "answer": true,
+   "it": "Con la nebbia la distanza di sicurezza va aumentata.",
+   "fa": "در مه فاصله ایمنی باید بیشتر شود.",
+   "en": "In fog the safe distance must be increased.",
+   "why": {
+    "it": "La visibilità è scarsa.",
+    "fa": "دید کم است.",
+    "en": "Visibility is poor."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s12-016",
+   "topic": 12,
+   "season": 12,
+   "lesson": "s12-l02",
+   "answer": false,
+   "it": "La distanza di sicurezza è uguale a qualunque velocità.",
+   "fa": "فاصله ایمنی در هر سرعتی یکسان است.",
+   "en": "The safe distance is the same at any speed.",
+   "why": {
+    "it": "Aumenta con la velocità.",
+    "fa": "با سرعت زیاد می‌شود.",
+    "en": "It grows with speed."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s12-017",
+   "topic": 12,
+   "season": 12,
+   "lesson": "s12-l02",
+   "answer": true,
+   "it": "Una regola pratica è lasciare almeno due secondi dal veicolo davanti.",
+   "fa": "یک قاعده عملی گذاشتن دست کم دو ثانیه فاصله از وسیله جلویی است.",
+   "en": "A practical rule is to leave at least two seconds behind the vehicle in front.",
+   "why": {
+    "it": "Con la pioggia almeno il doppio.",
+    "fa": "با باران دست کم دو برابر.",
+    "en": "In rain at least double."
+   },
+   "fig": "fig-distanza-sicurezza",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s12-018",
+   "topic": 12,
+   "season": 12,
+   "lesson": "s12-l02",
+   "answer": true,
+   "it": "La distrazione aumenta il tempo di reazione.",
+   "fa": "حواس‌پرتی زمان واکنش را افزایش می‌دهد.",
+   "en": "Distraction increases reaction time.",
+   "why": {
+    "it": "Si vede il pericolo più tardi.",
+    "fa": "خطر دیرتر دیده می‌شود.",
+    "en": "You see the danger later."
+   },
+   "fig": "fig-distrazione",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s12-019",
+   "topic": 12,
+   "season": 12,
+   "lesson": "s12-l02",
+   "answer": false,
+   "it": "Guardare il telefono per due secondi a 50 km/h non ha conseguenze perché si percorrono pochi metri.",
+   "fa": "نگاه کردن به تلفن به مدت دو ثانیه در ۵۰ کیلومتر بی‌اثر است چون فقط چند متر طی می‌شود.",
+   "en": "Looking at the phone for two seconds at 50 km/h does not matter because you only cover a few metres.",
+   "why": {
+    "it": "Si percorrono quasi 30 metri.",
+    "fa": "نزدیک ۳۰ متر طی می‌شود.",
+    "en": "You cover almost 30 metres."
+   },
+   "fig": "fig-distrazione",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s12-020",
+   "topic": 12,
+   "season": 12,
+   "lesson": "s12-l02",
+   "answer": false,
+   "it": "Durante la guida si può usare il telefono tenendolo in mano se si va piano.",
+   "fa": "هنگام رانندگی اگر آهسته بروید می‌توان تلفن را در دست گرفت و استفاده کرد.",
+   "en": "While driving you may use a phone in your hand if you are going slowly.",
+   "why": {
+    "it": "È sempre vietato.",
+    "fa": "همیشه ممنوع است.",
+    "en": "It is always forbidden."
+   },
+   "fig": "fig-distrazione",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s12-021",
+   "topic": 12,
+   "season": 12,
+   "lesson": "s12-l02",
+   "answer": true,
+   "it": "Alla guida il telefono si può usare con il vivavoce.",
+   "fa": "هنگام رانندگی می‌توان با بلندگو از تلفن استفاده کرد.",
+   "en": "While driving the phone may be used hands-free.",
+   "why": {
+    "it": "Senza usare le mani.",
+    "fa": "بدون استفاده از دست.",
+    "en": "Without using your hands."
+   },
+   "source": "original",
+   "status": "active"
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+  "season": 16,
+  "lessons": [
+    {
+      "id": "s16-l01",
+      "sections": ["16.1", "16.2"],
+      "minutes": 5,
+      "title": { "it": "Guidare e fermarsi: l'arresto", "fa": "رانندگی و ایستادن: توقف اجباری", "en": "Driving and halting" },
+      "blocks": [
+        { "type": "text", "it": "Chi guida deve avere sempre il controllo del veicolo e restare in condizione di fermarsi in sicurezza. Il Codice distingue tre modi di fermarsi: arresto, fermata e sosta.", "fa": "راننده باید همیشه کنترل وسیله را داشته باشد و بتواند با ایمنی بایستد. قانون سه نوع ایستادن را جدا می‌کند: arresto، fermata و sosta.", "en": "The driver must always be in control of the vehicle and able to stop safely. The Code distinguishes three ways of stopping: halt, stop and parking." },
+        { "type": "figure", "sign": "fig-arresto-fermata-sosta" },
+        { "type": "text", "it": "L'arresto è l'interruzione della marcia dovuta al traffico: semaforo rosso, coda, dare precedenza, pedoni sulle strisce. Il conducente resta alla guida e riparte appena possibile.", "fa": "arresto یعنی قطع حرکت به خاطر ترافیک: چراغ قرمز، صف، حق تقدم دادن، عابر روی خط. راننده پشت فرمان می‌ماند و هرچه زودتر حرکت می‌کند.", "en": "A halt is an interruption of travel caused by traffic: a red light, a queue, giving way, pedestrians on the crossing. The driver stays at the wheel and moves off as soon as possible." },
+        { "type": "note", "kind": "tip", "it": "Arresto = lo decide il traffico; fermata e sosta = le decide il conducente.", "fa": "arresto = ترافیک تصمیم می‌گیرد؛ fermata و sosta = راننده تصمیم می‌گیرد.", "en": "Halt = traffic decides; stop and parking = the driver decides." }
+      ],
+      "keyPoints": [
+        { "it": "Arresto: fermarsi per esigenze del traffico.", "fa": "arresto: ایستادن به خاطر ترافیک.", "en": "Halt: stopping because of traffic." },
+        { "it": "Il semaforo rosso causa un arresto, non una fermata.", "fa": "چراغ قرمز باعث arresto است، نه fermata.", "en": "A red light causes a halt, not a stop." }
+      ]
+    },
+    {
+      "id": "s16-l02",
+      "sections": ["16.3"],
+      "minutes": 10,
+      "title": { "it": "La fermata", "fa": "ایست کوتاه (fermata)", "en": "Stopping briefly" },
+      "blocks": [
+        { "type": "text", "it": "La fermata è una breve sospensione della marcia per far salire o scendere persone o per altre necessità di brevissima durata. Il conducente deve restare vicino al veicolo, pronto a ripartire.", "fa": "fermata توقف کوتاهی است برای سوار یا پیاده شدن افراد یا نیازهای خیلی کوتاه دیگر. راننده باید نزدیک وسیله و آماده حرکت بماند.", "en": "A stop (fermata) is a brief halt to let people get on or off or for other very short needs. The driver must stay near the vehicle, ready to move off." },
+        { "type": "text", "it": "La fermata è permessa anche dove c'è il divieto di sosta, ma non dove c'è il divieto di fermata. Non deve intralciare il traffico.", "fa": "fermata حتی جایی که پارک ممنوع است مجاز است، اما نه جایی که ایست ممنوع است. نباید مانع ترافیک شود.", "en": "Stopping is allowed even where parking is forbidden, but not where stopping is forbidden. It must not obstruct traffic." },
+        { "type": "list", "it": "La fermata è vietata, tra l'altro:", "fa": "ایست کوتاه از جمله در این جاها ممنوع است:", "en": "Stopping is forbidden, among other places:", "items": [
+          { "it": "sulle strisce pedonali, sui marciapiedi e sulle piste ciclabili;", "fa": "روی خط عابر، پیاده‌رو و مسیر دوچرخه؛", "en": "on zebra crossings, pavements and cycle lanes;" },
+          { "it": "negli incroci e vicino a curve e dossi con poca visibilità;", "fa": "در تقاطع‌ها و نزدیک پیچ و برآمدگی با دید کم؛", "en": "at junctions and near bends and crests with poor visibility;" },
+          { "it": "sui binari del tram e sui passaggi a livello;", "fa": "روی ریل تراموا و گذرگاه راه‌آهن؛", "en": "on tram tracks and level crossings;" },
+          { "it": "nelle gallerie e sulla carreggiata dell'autostrada.", "fa": "در تونل‌ها و روی سواره‌روی آزادراه.", "en": "in tunnels and on the motorway carriageway." }
+        ] },
+        { "type": "note", "kind": "trap", "it": "Lasciare l'auto per andare a fare la spesa non è fermata ma sosta, anche se dura pochi minuti.", "fa": "رها کردن خودرو برای خرید fermata نیست بلکه sosta است، حتی اگر چند دقیقه طول بکشد.", "en": "Leaving the car to go shopping is not a stop but parking, even if it lasts a few minutes." }
+      ],
+      "keyPoints": [
+        { "it": "Fermata: breve, con il conducente presente.", "fa": "fermata: کوتاه، با حضور راننده.", "en": "Stop: brief, with the driver present." },
+        { "it": "Permessa dove c'è il divieto di sosta, non dove c'è il divieto di fermata.", "fa": "جایی که پارک ممنوع است مجاز، جایی که ایست ممنوع است غیرمجاز.", "en": "Allowed where parking is banned, not where stopping is banned." }
+      ]
+    },
+    {
+      "id": "s16-l03",
+      "sections": ["16.4"],
+      "minutes": 15,
+      "title": { "it": "La sosta", "fa": "پارک (sosta)", "en": "Parking" },
+      "blocks": [
+        { "type": "text", "it": "La sosta è la sospensione della marcia per un tempo prolungato, con la possibilità che il conducente si allontani. Di regola si sosta sul lato destro, parallelamente al bordo, nel senso di marcia.", "fa": "sosta توقف طولانی است و راننده می‌تواند دور شود. معمولاً در سمت راست، موازی لبه و در جهت حرکت پارک می‌کنید.", "en": "Parking is a prolonged halt during which the driver may walk away. As a rule you park on the right, parallel to the edge, facing the direction of travel." },
+        { "type": "figure", "sign": "fig-sosta-senso-unico" },
+        { "type": "text", "it": "Dove è vietata la fermata è vietata anche la sosta. In più non si sosta in doppia fila, davanti ai passi carrabili, a meno di 5 metri dagli incroci e sulle fermate dei mezzi pubblici.", "fa": "جایی که ایست ممنوع است پارک هم ممنوع است. افزون بر آن، پارک دوبل، جلوی ورودی پارکینگ، کمتر از ۵ متر از تقاطع و در ایستگاه وسایل عمومی ممنوع است.", "en": "Where stopping is forbidden, parking is forbidden too. In addition do not park in double file, in front of driveways, within 5 metres of junctions or at public transport stops." },
+        { "type": "figure", "sign": "fig-sosta-incrocio" },
+        { "type": "figure", "sign": "fig-sosta-vietata-casi" },
+        { "type": "figure", "sign": "fig-sosta-bus" },
+        { "type": "text", "it": "I colori delle strisce indicano il tipo di parcheggio. Dove il segnale lo richiede, si usa il disco orario con l'ora di arrivo.", "fa": "رنگ خط‌ها نوع پارکینگ را نشان می‌دهد. جایی که تابلو بخواهد، دیسک زمان با ساعت رسیدن را می‌گذارید.", "en": "The colour of the lines shows the type of parking. Where the sign requires it, use the parking disc with your arrival time." },
+        { "type": "figure", "sign": "fig-strisce-parcheggio" },
+        { "type": "figure", "sign": "fig-disco-orario" },
+        { "type": "note", "kind": "trap", "it": "Gli stalli riservati alle persone con disabilità non si occupano mai senza il contrassegno, nemmeno per pochi minuti.", "fa": "جای پارک افراد دارای معلولیت را هرگز بدون مجوز اشغال نکنید، حتی برای چند دقیقه.", "en": "Spaces reserved for people with disabilities must never be used without the permit, not even for a few minutes." }
+      ],
+      "keyPoints": [
+        { "it": "Sosta: lato destro, parallela, nel senso di marcia.", "fa": "پارک: سمت راست، موازی، در جهت حرکت.", "en": "Parking: right side, parallel, facing the direction of travel." },
+        { "it": "Niente sosta in doppia fila, a meno di 5 m dagli incroci, sulle fermate del bus.", "fa": "پارک دوبل، کمتر از ۵ متر از تقاطع و در ایستگاه اتوبوس ممنوع.", "en": "No double parking, within 5 m of junctions, or at bus stops." },
+        { "it": "Strisce blu a pagamento, bianche libere, gialle riservate.", "fa": "خط آبی پولی، سفید رایگان، زرد ویژه.", "en": "Blue paid, white free, yellow reserved." }
+      ]
+    },
+    {
+      "id": "s16-l04",
+      "sections": ["16.5", "16.6", "16.7", "16.8", "16.9", "16.10", "16.11"],
+      "minutes": 13,
+      "title": { "it": "Portiere, emergenze, frenata e partenza", "fa": "در خودرو، اضطرار، ترمز و حرکت", "en": "Doors, emergencies, braking and pulling away" },
+      "blocks": [
+        { "type": "text", "it": "Prima di aprire la portiera si controlla che non arrivi nessuno. Si scende rapidamente e, se possibile, dal lato del marciapiede.", "fa": "پیش از باز کردن در مطمئن می‌شوید کسی نمی‌آید. سریع و در صورت امکان از سمت پیاده‌رو پیاده می‌شوید.", "en": "Before opening the door check that nobody is coming. Get out quickly and, if possible, on the pavement side." },
+        { "type": "figure", "sign": "fig-portiera" },
+        { "type": "text", "it": "La sosta di emergenza avviene per un guasto del veicolo o un malore. Si accendono le luci di emergenza, si mette il triangolo e, fuori dai centri abitati, si indossa il giubbotto ad alta visibilità quando si scende di notte o con scarsa visibilità.", "fa": "توقف اضطراری به خاطر خرابی وسیله یا ناخوشی است. چراغ‌های اضطراری را روشن می‌کنید، مثلث می‌گذارید و بیرون از شهر، اگر شب یا در دید کم پیاده شوید، جلیقه شب‌رنگ می‌پوشید.", "en": "An emergency stop happens because of a breakdown or illness. Switch on the hazard lights, place the triangle and, outside built-up areas, wear the high-visibility vest if you get out at night or in poor visibility." },
+        { "type": "figure", "sign": "fig-sosta-emergenza" },
+        { "type": "text", "it": "Il divieto di sosta si indica con i segnali verticali, che possono avere pannelli con orari e giorni, e in alcuni casi con strisce gialle sulla strada. Il parcheggio autorizzato si indica con il segnale P.", "fa": "ممنوعیت پارک با تابلوهای عمودی نشان داده می‌شود که ممکن است تابلوی کمکی ساعت و روز داشته باشند، و گاهی با خط‌های زرد روی جاده. پارکینگ مجاز با تابلوی P نشان داده می‌شود.", "en": "No parking is shown by upright signs, which may carry panels with times and days, and sometimes by yellow lines on the road. Authorised parking is shown by the P sign." },
+        { "type": "text", "it": "Quando si lascia il veicolo si tira il freno di stazionamento, si inserisce una marcia e si toglie la chiave. In discesa si girano le ruote verso il marciapiede.", "fa": "وقتی وسیله را ترک می‌کنید ترمز دستی را می‌کشید، دنده می‌گذارید و سوییچ را برمی‌دارید. در سرازیری چرخ‌ها را به سمت جدول می‌چرخانید.", "en": "When leaving the vehicle apply the parking brake, engage a gear and remove the key. Downhill turn the wheels towards the kerb." },
+        { "type": "figure", "sign": "fig-ruote-discesa" },
+        { "type": "text", "it": "Per fermarsi nel minor spazio possibile si frena con decisione e in modo progressivo, senza bloccare le ruote; con l'ABS si tiene premuto il pedale. Lo spazio di arresto è la somma dello spazio percorso durante la reazione e di quello di frenatura.", "fa": "برای ایستادن در کمترین فاصله، محکم و تدریجی ترمز می‌گیرید بدون قفل کردن چرخ‌ها؛ با ABS پدال را فشرده نگه می‌دارید. فاصله توقف مجموع مسافت زمان واکنش و مسافت ترمز است.", "en": "To stop in the shortest distance brake firmly and progressively without locking the wheels; with ABS keep the pedal pressed. The stopping distance is the reaction distance plus the braking distance." },
+        { "type": "text", "it": "Per partire dal margine della strada si guarda nello specchietto, si controlla l'angolo cieco, si accende l'indicatore e si dà la precedenza a chi arriva.", "fa": "برای حرکت از کنار جاده در آینه نگاه می‌کنید، نقطه کور را بررسی می‌کنید، راهنما می‌زنید و به کسی که می‌آید حق تقدم می‌دهید.", "en": "To pull away from the edge of the road check the mirror, check the blind spot, switch on the indicator and give way to approaching traffic." },
+        { "type": "figure", "sign": "fig-partenza-margine" }
+      ],
+      "keyPoints": [
+        { "it": "Portiera: prima si guarda, poi si apre.", "fa": "در: اول نگاه، بعد باز کردن.", "en": "Door: look first, then open." },
+        { "it": "Guasto: luci di emergenza, triangolo, giubbotto.", "fa": "خرابی: چراغ اضطراری، مثلث، جلیقه.", "en": "Breakdown: hazard lights, triangle, vest." },
+        { "it": "Partenza: specchietto, angolo cieco, indicatore, precedenza.", "fa": "حرکت: آینه، نقطه کور، راهنما، حق تقدم.", "en": "Pulling away: mirror, blind spot, indicator, give way." }
+      ]
+    }
+  ]
+}

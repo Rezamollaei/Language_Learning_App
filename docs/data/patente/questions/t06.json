@@ -1,0 +1,897 @@
+{
+ "topic": 6,
+ "questions": [
+  {
+   "id": "s06-001",
+   "topic": 6,
+   "season": 6,
+   "lesson": "s06-l01",
+   "answer": true,
+   "it": "Le strisce gialle sulla carreggiata sono temporanee e prevalgono su quelle bianche.",
+   "fa": "خط‌های زرد روی سواره‌رو موقت هستند و بر خط‌های سفید مقدم‌اند.",
+   "en": "Yellow lines on the carriageway are temporary and take priority over white ones.",
+   "why": {
+    "it": "Si usano per esempio nei cantieri.",
+    "fa": "مثلاً در محل‌های کار استفاده می‌شوند.",
+    "en": "They are used, for example, at roadworks."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s06-002",
+   "topic": 6,
+   "season": 6,
+   "lesson": "s06-l01",
+   "answer": false,
+   "it": "Le strisce blu indicano una corsia riservata agli autobus.",
+   "fa": "خط‌های آبی خط مخصوص اتوبوس را نشان می‌دهند.",
+   "en": "Blue lines mark a bus lane.",
+   "why": {
+    "it": "Le strisce blu delimitano i parcheggi a pagamento.",
+    "fa": "خط‌های آبی جاهای پارک پولی را مشخص می‌کنند.",
+    "en": "Blue lines mark paid parking spaces."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s06-003",
+   "topic": 6,
+   "season": 6,
+   "lesson": "s06-l01",
+   "answer": true,
+   "it": "La striscia centrale discontinua si può oltrepassare per sorpassare, se è sicuro.",
+   "fa": "اگر امن باشد، برای سبقت می‌توان از خط وسط بریده‌بریده عبور کرد.",
+   "en": "The broken centre line may be crossed to overtake, if it is safe.",
+   "why": {
+    "it": "È fatta apposta per permetterlo.",
+    "fa": "برای همین کار کشیده شده است.",
+    "en": "It is designed to allow that."
+   },
+   "fig": "fig-mezzeria-discontinua",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s06-004",
+   "topic": 6,
+   "season": 6,
+   "lesson": "s06-l01",
+   "answer": false,
+   "it": "Con la striscia centrale discontinua si può viaggiare a cavallo della striscia.",
+   "fa": "با خط وسط بریده‌بریده می‌توان روی خط رانندگی کرد.",
+   "en": "With a broken centre line you may drive astride the line.",
+   "why": {
+    "it": "Bisogna circolare a destra della striscia.",
+    "fa": "باید در سمت راست خط حرکت کرد.",
+    "en": "You must keep to the right of the line."
+   },
+   "fig": "fig-mezzeria-discontinua",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s06-005",
+   "topic": 6,
+   "season": 6,
+   "lesson": "s06-l01",
+   "answer": true,
+   "it": "La striscia centrale continua non si può oltrepassare né calpestare.",
+   "fa": "از خط وسط ممتد نمی‌توان عبور کرد و نمی‌توان روی آن رفت.",
+   "en": "The continuous centre line may not be crossed or driven on.",
+   "why": {
+    "it": "È una striscia invalicabile.",
+    "fa": "خطی غیرقابل عبور است.",
+    "en": "It is a line that may not be crossed."
+   },
+   "fig": "fig-mezzeria-continua",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s06-006",
+   "topic": 6,
+   "season": 6,
+   "lesson": "s06-l01",
+   "answer": false,
+   "it": "Con la striscia centrale continua si può svoltare a sinistra in un passo carrabile.",
+   "fa": "با خط وسط ممتد می‌توان به چپ وارد یک ورودی پارکینگ شد.",
+   "en": "With a continuous centre line you may turn left into a driveway.",
+   "why": {
+    "it": "Svoltare a sinistra vorrebbe dire attraversarla.",
+    "fa": "گردش به چپ یعنی عبور از آن.",
+    "en": "Turning left would mean crossing it."
+   },
+   "fig": "fig-mezzeria-continua",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s06-007",
+   "topic": 6,
+   "season": 6,
+   "lesson": "s06-l01",
+   "answer": true,
+   "it": "La striscia centrale continua si usa dove la visibilità è scarsa, per esempio in curva.",
+   "fa": "خط وسط ممتد جایی استفاده می‌شود که دید کم است، مثلاً در پیچ.",
+   "en": "The continuous centre line is used where visibility is poor, for example on bends.",
+   "why": {
+    "it": "Lì sorpassare sarebbe pericoloso.",
+    "fa": "آنجا سبقت خطرناک است.",
+    "en": "Overtaking there would be dangerous."
+   },
+   "fig": "fig-mezzeria-continua",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s06-008",
+   "topic": 6,
+   "season": 6,
+   "lesson": "s06-l01",
+   "answer": false,
+   "it": "Una striscia continua si può oltrepassare per sorpassare un ciclista lento.",
+   "fa": "برای سبقت از دوچرخه‌سوار کند می‌توان از خط ممتد عبور کرد.",
+   "en": "A continuous line may be crossed to overtake a slow cyclist.",
+   "why": {
+    "it": "La continua non si oltrepassa mai per sorpassare.",
+    "fa": "برای سبقت هرگز از خط ممتد عبور نمی‌شود.",
+    "en": "A continuous line is never crossed to overtake."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s06-009",
+   "topic": 6,
+   "season": 6,
+   "lesson": "s06-l01",
+   "answer": true,
+   "it": "La doppia striscia continua separa i sensi di marcia e non si può oltrepassare.",
+   "fa": "خط ممتد دوبل جهت‌های حرکت را جدا می‌کند و قابل عبور نیست.",
+   "en": "The double continuous line separates the directions and may not be crossed.",
+   "why": {
+    "it": "Si trova spesso sulle strade con quattro o più corsie.",
+    "fa": "اغلب در جاده‌های چهار خطه یا بیشتر است.",
+    "en": "It is often found on roads with four or more lanes."
+   },
+   "fig": "fig-doppia-continua",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s06-010",
+   "topic": 6,
+   "season": 6,
+   "lesson": "s06-l01",
+   "answer": false,
+   "it": "La doppia striscia continua si può oltrepassare se la strada è libera.",
+   "fa": "اگر جاده خالی باشد می‌توان از خط ممتد دوبل عبور کرد.",
+   "en": "The double continuous line may be crossed if the road is clear.",
+   "why": {
+    "it": "Non si oltrepassa in nessun caso per circolare.",
+    "fa": "برای رانندگی در هیچ حالتی از آن عبور نمی‌شود.",
+    "en": "It is never crossed to drive."
+   },
+   "fig": "fig-doppia-continua",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s06-011",
+   "topic": 6,
+   "season": 6,
+   "lesson": "s06-l02",
+   "answer": true,
+   "it": "Con due strisce affiancate al centro, se quella più vicina è discontinua si possono oltrepassare.",
+   "fa": "با دو خط کنار هم در وسط، اگر خط نزدیک‌تر بریده‌بریده باشد می‌توان عبور کرد.",
+   "en": "With two lines side by side in the middle, if the nearer one is broken you may cross them.",
+   "why": {
+    "it": "Conta la striscia dalla propria parte.",
+    "fa": "خط سمت خود شما مهم است.",
+    "en": "The line on your side counts."
+   },
+   "fig": "fig-continua-discontinua",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s06-012",
+   "topic": 6,
+   "season": 6,
+   "lesson": "s06-l02",
+   "answer": false,
+   "it": "Con due strisce affiancate al centro, se quella più vicina è continua si possono oltrepassare.",
+   "fa": "با دو خط کنار هم در وسط، اگر خط نزدیک‌تر ممتد باشد می‌توان عبور کرد.",
+   "en": "With two lines side by side in the middle, if the nearer one is continuous you may cross them.",
+   "why": {
+    "it": "La continua dalla propria parte vieta di oltrepassare.",
+    "fa": "خط ممتد سمت شما عبور را ممنوع می‌کند.",
+    "en": "A continuous line on your side forbids crossing."
+   },
+   "fig": "fig-continua-discontinua",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s06-013",
+   "topic": 6,
+   "season": 6,
+   "lesson": "s06-l02",
+   "answer": true,
+   "it": "Nella figura il veicolo blu può sorpassare e quello rosso no.",
+   "fa": "در تصویر خودروی آبی می‌تواند سبقت بگیرد و قرمز نه.",
+   "en": "In the figure the blue car may overtake and the red one may not.",
+   "why": {
+    "it": "Il blu ha vicino la discontinua, il rosso la continua.",
+    "fa": "کنار آبی خط بریده‌بریده است و کنار قرمز خط ممتد.",
+    "en": "The blue car has the broken line next to it, the red one the continuous line."
+   },
+   "fig": "fig-continua-discontinua",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s06-014",
+   "topic": 6,
+   "season": 6,
+   "lesson": "s06-l02",
+   "answer": true,
+   "it": "Le strisce di margine segnano il bordo della carreggiata.",
+   "fa": "خط‌های کناری لبه سواره‌رو را مشخص می‌کنند.",
+   "en": "Edge lines mark the edge of the carriageway.",
+   "why": {
+    "it": "Aiutano soprattutto di notte e con la nebbia.",
+    "fa": "به‌ویژه در شب و مه کمک می‌کنند.",
+    "en": "They help especially at night and in fog."
+   },
+   "fig": "fig-strisce-margine",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s06-015",
+   "topic": 6,
+   "season": 6,
+   "lesson": "s06-l02",
+   "answer": false,
+   "it": "La striscia che separa la corsia di emergenza si può oltrepassare per sorpassare a destra in coda.",
+   "fa": "از خطی که خط اضطراری را جدا می‌کند می‌توان در صف برای سبقت از راست عبور کرد.",
+   "en": "The line separating the emergency lane may be crossed to overtake on the right in a queue.",
+   "why": {
+    "it": "La corsia di emergenza serve solo per le emergenze.",
+    "fa": "خط اضطراری فقط برای مواقع اضطراری است.",
+    "en": "The emergency lane is only for emergencies."
+   },
+   "fig": "fig-strisce-margine",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s06-016",
+   "topic": 6,
+   "season": 6,
+   "lesson": "s06-l02",
+   "answer": true,
+   "it": "Le strisce di margine continue si possono superare per fermarsi o sostare dove è permesso.",
+   "fa": "از خط‌های کناری ممتد می‌توان برای توقف یا پارک در جاهای مجاز گذشت.",
+   "en": "Continuous edge lines may be crossed to stop or park where permitted.",
+   "why": {
+    "it": "Non si superano invece per circolare.",
+    "fa": "اما برای رانندگی از آن‌ها عبور نمی‌شود.",
+    "en": "They are not crossed to drive, though."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s06-017",
+   "topic": 6,
+   "season": 6,
+   "lesson": "s06-l03",
+   "answer": true,
+   "it": "Le strisce laterali discontinue segnano dove si può entrare o uscire dalla carreggiata.",
+   "fa": "خط‌های کناری بریده‌بریده جاهای ورود و خروج از سواره‌رو را نشان می‌دهند.",
+   "en": "Broken side lines mark where you may enter or leave the carriageway.",
+   "why": {
+    "it": "Per esempio davanti a una piazzola o a un accesso.",
+    "fa": "مثلاً جلوی توقفگاه یا یک ورودی.",
+    "en": "For example at a lay-by or an access."
+   },
+   "fig": "fig-margine-discontinua",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s06-018",
+   "topic": 6,
+   "season": 6,
+   "lesson": "s06-l03",
+   "answer": true,
+   "it": "Le strisce di guida nelle intersezioni mostrano la traiettoria da seguire.",
+   "fa": "خط‌های راهنما در تقاطع مسیر حرکت را نشان می‌دهند.",
+   "en": "Guide lines at junctions show the path to follow.",
+   "why": {
+    "it": "Sono utili negli incroci grandi.",
+    "fa": "در تقاطع‌های بزرگ مفیدند.",
+    "en": "They are useful at large junctions."
+   },
+   "fig": "fig-strisce-guida",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s06-019",
+   "topic": 6,
+   "season": 6,
+   "lesson": "s06-l03",
+   "answer": false,
+   "it": "Le strisce di guida nelle intersezioni sono continue e non si possono oltrepassare.",
+   "fa": "خط‌های راهنما در تقاطع ممتد و غیرقابل عبورند.",
+   "en": "Guide lines at junctions are continuous and may not be crossed.",
+   "why": {
+    "it": "Sono tratteggiate.",
+    "fa": "بریده‌بریده هستند.",
+    "en": "They are broken lines."
+   },
+   "fig": "fig-strisce-guida",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s06-020",
+   "topic": 6,
+   "season": 6,
+   "lesson": "s06-l03",
+   "answer": true,
+   "it": "Sull'isola di traffico zebrata è vietato circolare e sostare.",
+   "fa": "روی جزیره ترافیکی هاشوردار رانندگی و پارک ممنوع است.",
+   "en": "On a hatched traffic island driving and parking are forbidden.",
+   "why": {
+    "it": "Serve a incanalare il traffico.",
+    "fa": "برای هدایت ترافیک است.",
+    "en": "It channels traffic."
+   },
+   "fig": "fig-isola-zebrata",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s06-021",
+   "topic": 6,
+   "season": 6,
+   "lesson": "s06-l03",
+   "answer": false,
+   "it": "Sull'isola di traffico zebrata ci si può fermare brevemente con le luci di emergenza.",
+   "fa": "روی جزیره ترافیکی هاشوردار می‌توان با روشن کردن چراغ خطر کوتاه توقف کرد.",
+   "en": "You may stop briefly on a hatched traffic island with the hazard lights on.",
+   "why": {
+    "it": "Non si può né circolare né sostare sopra.",
+    "fa": "نه می‌توان روی آن رانندگی کرد و نه پارک.",
+    "en": "You may neither drive nor park on it."
+   },
+   "fig": "fig-isola-zebrata",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s06-022",
+   "topic": 6,
+   "season": 6,
+   "lesson": "s06-l03",
+   "answer": true,
+   "it": "La striscia trasversale continua indica dove fermarsi allo STOP o con il semaforo rosso.",
+   "fa": "خط عرضی ممتد نشان می‌دهد در تابلوی ایست یا با چراغ قرمز کجا باید ایستاد.",
+   "en": "The continuous transverse line shows where to stop at a STOP sign or a red light.",
+   "why": {
+    "it": "È la linea di arresto.",
+    "fa": "این خط توقف است.",
+    "en": "It is the stop line."
+   },
+   "fig": "fig-linea-arresto",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s06-023",
+   "topic": 6,
+   "season": 6,
+   "lesson": "s06-l03",
+   "answer": false,
+   "it": "La striscia trasversale continua indica il dare precedenza.",
+   "fa": "خط عرضی ممتد حق تقدم بدهید را نشان می‌دهد.",
+   "en": "The continuous transverse line indicates give way.",
+   "why": {
+    "it": "Al dare precedenza la striscia trasversale è discontinua.",
+    "fa": "در حق تقدم بدهید خط عرضی بریده‌بریده است.",
+    "en": "At give way the transverse line is broken."
+   },
+   "fig": "fig-linea-arresto",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s06-024",
+   "topic": 6,
+   "season": 6,
+   "lesson": "s06-l03",
+   "answer": true,
+   "it": "Quando bisogna fermarsi, ci si ferma prima della linea di arresto senza superarla.",
+   "fa": "وقتی باید ایستاد، قبل از خط توقف و بدون عبور از آن می‌ایستید.",
+   "en": "When you must stop, you stop before the stop line without crossing it.",
+   "why": {
+    "it": "Oltre la linea si rischia di invadere l'incrocio o le strisce.",
+    "fa": "بعد از خط ممکن است وارد تقاطع یا خط‌کشی عابر شوید.",
+    "en": "Beyond the line you risk entering the junction or the crossing."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s06-025",
+   "topic": 6,
+   "season": 6,
+   "lesson": "s06-l04",
+   "answer": true,
+   "it": "La scritta STOP sull'asfalto si trova prima della linea di arresto.",
+   "fa": "نوشته STOP روی آسفالت قبل از خط توقف است.",
+   "en": "The word STOP on the asphalt is placed before the stop line.",
+   "why": {
+    "it": "Accompagna il segnale di STOP.",
+    "fa": "همراه تابلوی ایست است.",
+    "en": "It accompanies the STOP sign."
+   },
+   "fig": "fig-linea-arresto",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s06-026",
+   "topic": 6,
+   "season": 6,
+   "lesson": "s06-l04",
+   "answer": false,
+   "it": "La scritta STOP sull'asfalto è solo un consiglio a rallentare.",
+   "fa": "نوشته STOP روی آسفالت فقط توصیه به کم کردن سرعت است.",
+   "en": "The word STOP on the asphalt is just advice to slow down.",
+   "why": {
+    "it": "Ricorda l'obbligo di fermarsi sempre.",
+    "fa": "الزام همیشگی توقف را یادآوری می‌کند.",
+    "en": "It reminds you that you must always stop."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s06-027",
+   "topic": 6,
+   "season": 6,
+   "lesson": "s06-l04",
+   "answer": true,
+   "it": "Nelle corsie di preselezione si deve proseguire nella direzione indicata dalla freccia della propria corsia.",
+   "fa": "در خط‌های پیش‌انتخاب باید در جهتی رفت که پیکان خط خودتان نشان می‌دهد.",
+   "en": "In selection lanes you must go the way shown by the arrow in your lane.",
+   "why": {
+    "it": "Le frecce sono obbligatorie.",
+    "fa": "پیکان‌ها الزامی هستند.",
+    "en": "The arrows are compulsory."
+   },
+   "fig": "fig-preselezione",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s06-028",
+   "topic": 6,
+   "season": 6,
+   "lesson": "s06-l04",
+   "answer": false,
+   "it": "Nelle corsie di preselezione le frecce sono solo consigli.",
+   "fa": "در خط‌های پیش‌انتخاب پیکان‌ها فقط توصیه‌اند.",
+   "en": "In selection lanes the arrows are only advice.",
+   "why": {
+    "it": "Bisogna seguirle.",
+    "fa": "باید از آن‌ها پیروی کرد.",
+    "en": "You must follow them."
+   },
+   "fig": "fig-preselezione",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s06-029",
+   "topic": 6,
+   "season": 6,
+   "lesson": "s06-l04",
+   "answer": true,
+   "it": "Nella figura, dalla corsia di destra si può andare diritto o svoltare a destra.",
+   "fa": "در تصویر، از خط راست می‌توان مستقیم رفت یا به راست پیچید.",
+   "en": "In the figure, from the right lane you may go straight on or turn right.",
+   "why": {
+    "it": "La freccia è doppia: diritto e destra.",
+    "fa": "پیکان دوتایی است: مستقیم و راست.",
+    "en": "The arrow is double: straight and right."
+   },
+   "fig": "fig-preselezione",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s06-030",
+   "topic": 6,
+   "season": 6,
+   "lesson": "s06-l04",
+   "answer": false,
+   "it": "Nella figura, dalla corsia centrale si può svoltare a sinistra.",
+   "fa": "در تصویر، از خط وسط می‌توان به چپ پیچید.",
+   "en": "In the figure, from the centre lane you may turn left.",
+   "why": {
+    "it": "La corsia centrale ha solo la freccia diritto.",
+    "fa": "خط وسط فقط پیکان مستقیم دارد.",
+    "en": "The centre lane has only the straight arrow."
+   },
+   "fig": "fig-preselezione",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s06-031",
+   "topic": 6,
+   "season": 6,
+   "lesson": "s06-l04",
+   "answer": true,
+   "it": "Se le corsie sono separate da strisce continue non si può cambiare corsia.",
+   "fa": "اگر خط‌ها با خط ممتد جدا شده باشند نمی‌توان خط عوض کرد.",
+   "en": "If the lanes are separated by continuous lines you may not change lanes.",
+   "why": {
+    "it": "Bisogna scegliere la corsia prima.",
+    "fa": "باید از قبل خط را انتخاب کرد.",
+    "en": "You must choose the lane earlier."
+   },
+   "fig": "fig-preselezione",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s06-032",
+   "topic": 6,
+   "season": 6,
+   "lesson": "s06-l04",
+   "answer": false,
+   "it": "Chi si accorge di essere nella corsia sbagliata può attraversare la striscia continua all'ultimo momento.",
+   "fa": "کسی که متوجه شود در خط اشتباه است می‌تواند در آخرین لحظه از خط ممتد عبور کند.",
+   "en": "If you notice you are in the wrong lane, you may cross the continuous line at the last moment.",
+   "why": {
+    "it": "Deve seguire la direzione della sua corsia e poi cambiare strada.",
+    "fa": "باید جهت خط خود را دنبال کند و بعد مسیر را عوض کند.",
+    "en": "You must follow your lane's direction and change route later."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s06-033",
+   "topic": 6,
+   "season": 6,
+   "lesson": "s06-l05",
+   "answer": true,
+   "it": "Le zebrature indicano una zona dove è vietato circolare e sostare.",
+   "fa": "هاشورها منطقه‌ای را نشان می‌دهند که رانندگی و پارک در آن ممنوع است.",
+   "en": "Hatching marks a zone where driving and parking are forbidden.",
+   "why": {
+    "it": "Spesso si trovano prima di un'isola di traffico.",
+    "fa": "اغلب قبل از جزیره ترافیکی هستند.",
+    "en": "It is often found before a traffic island."
+   },
+   "fig": "fig-isola-zebrata",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s06-034",
+   "topic": 6,
+   "season": 6,
+   "lesson": "s06-l05",
+   "answer": true,
+   "it": "Alle strisce pedonali bisogna dare precedenza ai pedoni che attraversano.",
+   "fa": "در خط‌کشی عابر پیاده باید به عابرانی که عبور می‌کنند حق تقدم داد.",
+   "en": "At a zebra crossing you must give way to pedestrians crossing.",
+   "why": {
+    "it": "Anche a chi sta per attraversare.",
+    "fa": "حتی به کسی که قصد عبور دارد.",
+    "en": "Also to those about to cross."
+   },
+   "fig": "fig-attraversamento-pedonale",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s06-035",
+   "topic": 6,
+   "season": 6,
+   "lesson": "s06-l05",
+   "answer": false,
+   "it": "Sulle strisce pedonali è permesso fermarsi per far scendere un passeggero.",
+   "fa": "روی خط‌کشی عابر می‌توان برای پیاده کردن مسافر توقف کرد.",
+   "en": "You may stop on a zebra crossing to let a passenger out.",
+   "why": {
+    "it": "Sulle strisce è vietato fermarsi.",
+    "fa": "روی خط‌کشی توقف ممنوع است.",
+    "en": "Stopping on the crossing is forbidden."
+   },
+   "fig": "fig-attraversamento-pedonale",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s06-036",
+   "topic": 6,
+   "season": 6,
+   "lesson": "s06-l05",
+   "answer": false,
+   "it": "Le strisce pedonali sono strisce gialle perpendicolari al senso di marcia.",
+   "fa": "خط‌کشی عابر پیاده خط‌های زرد عمود بر جهت حرکت است.",
+   "en": "Zebra crossings are yellow stripes at right angles to the direction of travel.",
+   "why": {
+    "it": "Sono strisce bianche parallele al senso di marcia.",
+    "fa": "خط‌های سفید موازی با جهت حرکت هستند.",
+    "en": "They are white stripes parallel to the direction of travel."
+   },
+   "fig": "fig-attraversamento-pedonale",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s06-037",
+   "topic": 6,
+   "season": 6,
+   "lesson": "s06-l05",
+   "answer": true,
+   "it": "L'attraversamento ciclabile è segnato da due file di quadrati bianchi.",
+   "fa": "گذرگاه دوچرخه با دو ردیف مربع سفید مشخص می‌شود.",
+   "en": "The cycle crossing is marked by two rows of white squares.",
+   "why": {
+    "it": "Lì attraversano i ciclisti.",
+    "fa": "دوچرخه‌سواران آنجا عبور می‌کنند.",
+    "en": "Cyclists cross there."
+   },
+   "fig": "fig-attraversamento-ciclabile",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s06-038",
+   "topic": 6,
+   "season": 6,
+   "lesson": "s06-l05",
+   "answer": false,
+   "it": "Sull'attraversamento ciclabile si può sostare se non passano ciclisti.",
+   "fa": "روی گذرگاه دوچرخه اگر دوچرخه‌سواری نباشد می‌توان پارک کرد.",
+   "en": "You may park on a cycle crossing if no cyclists are passing.",
+   "why": {
+    "it": "Fermata e sosta sono sempre vietate.",
+    "fa": "توقف و پارک همیشه ممنوع است.",
+    "en": "Stopping and parking are always forbidden."
+   },
+   "fig": "fig-attraversamento-ciclabile",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s06-039",
+   "topic": 6,
+   "season": 6,
+   "lesson": "s06-l05",
+   "answer": true,
+   "it": "Vicino a un passaggio a livello la striscia centrale continua vieta di sorpassare invadendo l'altra metà.",
+   "fa": "نزدیک تقاطع راه‌آهن خط وسط ممتد سبقت با رفتن به نیمه دیگر را ممنوع می‌کند.",
+   "en": "Near a level crossing the continuous centre line forbids overtaking into the other half.",
+   "why": {
+    "it": "La continua non si oltrepassa.",
+    "fa": "از خط ممتد عبور نمی‌شود.",
+    "en": "The continuous line is not crossed."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s06-040",
+   "topic": 6,
+   "season": 6,
+   "lesson": "s06-l05",
+   "answer": true,
+   "it": "La linea gialla a zig-zag con la scritta BUS indica uno spazio riservato agli autobus.",
+   "fa": "خط زرد زیگزاگ با نوشته BUS فضای مخصوص اتوبوس را نشان می‌دهد.",
+   "en": "The yellow zigzag line with the word BUS marks a space reserved for buses.",
+   "why": {
+    "it": "È la fermata dell'autobus.",
+    "fa": "ایستگاه اتوبوس است.",
+    "en": "It is the bus stop."
+   },
+   "fig": "fig-fermata-bus",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s06-041",
+   "topic": 6,
+   "season": 6,
+   "lesson": "s06-l05",
+   "answer": false,
+   "it": "Nella fermata dell'autobus le auto possono fermarsi brevemente.",
+   "fa": "در ایستگاه اتوبوس خودروها می‌توانند کوتاه توقف کنند.",
+   "en": "Cars may stop briefly at a bus stop.",
+   "why": {
+    "it": "Gli altri veicoli non possono fermarsi né sostare.",
+    "fa": "وسایل دیگر نه می‌توانند توقف کنند نه پارک.",
+    "en": "Other vehicles may neither stop nor park."
+   },
+   "fig": "fig-fermata-bus",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s06-042",
+   "topic": 6,
+   "season": 6,
+   "lesson": "s06-l06",
+   "answer": true,
+   "it": "Le frecce di rientro avvisano che bisogna rientrare a destra perché la striscia sta per diventare continua.",
+   "fa": "پیکان‌های بازگشت هشدار می‌دهند که باید به راست برگشت چون خط به‌زودی ممتد می‌شود.",
+   "en": "Return arrows warn that you must move back to the right because the line is about to become continuous.",
+   "why": {
+    "it": "Chi sorpassa deve concludere la manovra.",
+    "fa": "کسی که سبقت می‌گیرد باید مانور را تمام کند.",
+    "en": "Anyone overtaking must finish the manoeuvre."
+   },
+   "fig": "fig-frecce-rientro",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s06-043",
+   "topic": 6,
+   "season": 6,
+   "lesson": "s06-l06",
+   "answer": false,
+   "it": "Le frecce di rientro indicano l'obbligo di svoltare a destra al prossimo incrocio.",
+   "fa": "پیکان‌های بازگشت الزام گردش به راست در تقاطع بعدی را نشان می‌دهند.",
+   "en": "Return arrows mean you must turn right at the next junction.",
+   "why": {
+    "it": "Indicano di rientrare nella propria corsia, non di svoltare.",
+    "fa": "نشان می‌دهند به خط خود برگردید، نه اینکه بپیچید.",
+    "en": "They tell you to move back into your lane, not to turn."
+   },
+   "fig": "fig-frecce-rientro",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s06-044",
+   "topic": 6,
+   "season": 6,
+   "lesson": "s06-l06",
+   "answer": true,
+   "it": "I segni gialli e neri rendono ben visibili gli ostacoli vicino alla strada.",
+   "fa": "علامت‌های زرد و سیاه مانع‌های کنار جاده را خوب قابل دیدن می‌کنند.",
+   "en": "Yellow and black markings make obstacles near the road easy to see.",
+   "why": {
+    "it": "Per esempio pali o pile di ponti.",
+    "fa": "مثلاً تیرها یا پایه پل‌ها.",
+    "en": "For example posts or bridge piers."
+   },
+   "fig": "fig-segni-giallo-nero",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s06-045",
+   "topic": 6,
+   "season": 6,
+   "lesson": "s06-l06",
+   "answer": false,
+   "it": "I segni gialli e neri indicano un parcheggio riservato.",
+   "fa": "علامت‌های زرد و سیاه پارکینگ اختصاصی را نشان می‌دهند.",
+   "en": "Yellow and black markings indicate a reserved car park.",
+   "why": {
+    "it": "Segnalano un ostacolo.",
+    "fa": "یک مانع را نشان می‌دهند.",
+    "en": "They mark an obstacle."
+   },
+   "fig": "fig-segni-giallo-nero",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s06-046",
+   "topic": 6,
+   "season": 6,
+   "lesson": "s06-l06",
+   "answer": true,
+   "it": "Le strisce bianche e nere alternate su un cordolo servono a renderlo visibile.",
+   "fa": "خط‌های سفید و سیاه یکی‌درمیان روی جدول برای دیده شدن آن است.",
+   "en": "Alternating black and white stripes on a kerb make it visible.",
+   "why": {
+    "it": "Segnalano un ostacolo.",
+    "fa": "یک مانع را نشان می‌دهند.",
+    "en": "They mark an obstacle."
+   },
+   "fig": "fig-segni-bianco-nero",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s06-047",
+   "topic": 6,
+   "season": 6,
+   "lesson": "s06-l06",
+   "answer": true,
+   "it": "Lo stallo con strisce gialle e simbolo della carrozzina è riservato ai veicoli con il contrassegno per persone con disabilità.",
+   "fa": "جای پارک با خط‌های زرد و نماد صندلی چرخ‌دار مخصوص وسایل دارای کارت ویژه افراد دارای معلولیت است.",
+   "en": "The space with yellow lines and the wheelchair symbol is reserved for vehicles with the disabled permit.",
+   "why": {
+    "it": "Gli altri non possono sostare.",
+    "fa": "دیگران نمی‌توانند پارک کنند.",
+    "en": "Others may not park there."
+   },
+   "fig": "fig-sosta-invalidi-strisce",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s06-048",
+   "topic": 6,
+   "season": 6,
+   "lesson": "s06-l06",
+   "answer": false,
+   "it": "Nello stallo per persone con disabilità chiunque può sostare per pochi minuti.",
+   "fa": "در جای پارک افراد دارای معلولیت هر کسی می‌تواند چند دقیقه پارک کند.",
+   "en": "Anyone may park for a few minutes in a disabled space.",
+   "why": {
+    "it": "È riservato a chi ha il contrassegno.",
+    "fa": "مخصوص دارندگان کارت ویژه است.",
+    "en": "It is reserved for permit holders."
+   },
+   "fig": "fig-sosta-invalidi-strisce",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s06-049",
+   "topic": 6,
+   "season": 6,
+   "lesson": "s06-l06",
+   "answer": true,
+   "it": "I dossi artificiali si possono installare solo su strade con limite non superiore a 50 km/h.",
+   "fa": "سرعت‌گیر فقط در جاده‌هایی با حداکثر سرعت ۵۰ یا کمتر نصب می‌شود.",
+   "en": "Speed bumps may only be installed on roads with a limit of 50 km/h or less.",
+   "why": {
+    "it": "Su strade più veloci sarebbero pericolosi.",
+    "fa": "در جاده‌های سریع‌تر خطرناک‌اند.",
+    "en": "On faster roads they would be dangerous."
+   },
+   "fig": "fig-dosso-artificiale",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s06-050",
+   "topic": 6,
+   "season": 6,
+   "lesson": "s06-l06",
+   "answer": false,
+   "it": "Un dosso artificiale si può superare a qualsiasi velocità.",
+   "fa": "از روی سرعت‌گیر با هر سرعتی می‌توان رد شد.",
+   "en": "A speed bump may be driven over at any speed.",
+   "why": {
+    "it": "Serve proprio a far rallentare.",
+    "fa": "دقیقاً برای کم کردن سرعت است.",
+    "en": "It is there precisely to slow you down."
+   },
+   "fig": "fig-dosso-artificiale",
+   "source": "original",
+   "status": "active"
+  }
+ ]
+}

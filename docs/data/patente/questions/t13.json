@@ -1,0 +1,1098 @@
+{
+ "topic": 13,
+ "questions": [
+  {
+   "id": "s13-001",
+   "topic": 13,
+   "season": 13,
+   "lesson": "s13-l01",
+   "answer": true,
+   "it": "In Italia si circola sulla parte destra della carreggiata.",
+   "fa": "در ایتالیا در بخش راست سواره‌رو حرکت می‌شود.",
+   "en": "In Italy you drive on the right-hand side of the carriageway.",
+   "why": {
+    "it": "Vicino al margine destro.",
+    "fa": "نزدیک لبه راست.",
+    "en": "Close to the right edge."
+   },
+   "fig": "fig-mano-destra",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s13-002",
+   "topic": 13,
+   "season": 13,
+   "lesson": "s13-l01",
+   "answer": false,
+   "it": "Se la strada è libera si può circolare al centro della carreggiata.",
+   "fa": "اگر جاده خالی باشد می‌توان وسط سواره‌رو حرکت کرد.",
+   "en": "If the road is clear you may drive in the middle of the carriageway.",
+   "why": {
+    "it": "Si sta sempre a destra.",
+    "fa": "همیشه در راست می‌مانید.",
+    "en": "You always keep right."
+   },
+   "fig": "fig-mano-destra",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s13-003",
+   "topic": 13,
+   "season": 13,
+   "lesson": "s13-l01",
+   "answer": true,
+   "it": "In curva bisogna tenersi ancora più vicini al margine destro.",
+   "fa": "در پیچ باید بیشتر به لبه راست نزدیک بود.",
+   "en": "On a bend keep even closer to the right edge.",
+   "why": {
+    "it": "La visibilità è ridotta.",
+    "fa": "دید کم است.",
+    "en": "Visibility is reduced."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s13-004",
+   "topic": 13,
+   "season": 13,
+   "lesson": "s13-l01",
+   "answer": false,
+   "it": "Circolare a destra significa viaggiare sulla banchina.",
+   "fa": "حرکت در راست یعنی رانندگی روی شانه جاده.",
+   "en": "Keeping right means driving on the verge.",
+   "why": {
+    "it": "La banchina non fa parte della carreggiata.",
+    "fa": "شانه بخشی از سواره‌رو نیست.",
+    "en": "The verge is not part of the carriageway."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s13-005",
+   "topic": 13,
+   "season": 13,
+   "lesson": "s13-l01",
+   "answer": true,
+   "it": "La parte sinistra della carreggiata si usa per sorpassare quando è libera.",
+   "fa": "بخش چپ سواره‌رو وقتی خالی است برای سبقت استفاده می‌شود.",
+   "en": "The left side of the carriageway is used to overtake when clear.",
+   "why": {
+    "it": "O per svoltare a sinistra.",
+    "fa": "یا برای گردش به چپ.",
+    "en": "Or to turn left."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s13-006",
+   "topic": 13,
+   "season": 13,
+   "lesson": "s13-l02",
+   "answer": true,
+   "it": "Su una strada a tre corsie a doppio senso la corsia centrale serve per sorpassare.",
+   "fa": "در جاده سه‌خطه دوطرفه خط وسط برای سبقت است.",
+   "en": "On a three-lane two-way road the centre lane is for overtaking.",
+   "why": {
+    "it": "O per svoltare a sinistra.",
+    "fa": "یا برای گردش به چپ.",
+    "en": "Or for turning left."
+   },
+   "fig": "fig-tre-corsie-doppio-senso",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s13-007",
+   "topic": 13,
+   "season": 13,
+   "lesson": "s13-l02",
+   "answer": true,
+   "it": "La corsia centrale di una strada a tre corsie è usata da entrambi i sensi di marcia.",
+   "fa": "خط وسط جاده سه‌خطه را هر دو جهت استفاده می‌کنند.",
+   "en": "The centre lane of a three-lane road is used by both directions.",
+   "why": {
+    "it": "Attenzione a chi viene di fronte.",
+    "fa": "مراقب روبه‌رو باشید.",
+    "en": "Watch out for oncoming traffic."
+   },
+   "fig": "fig-tre-corsie-doppio-senso",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s13-008",
+   "topic": 13,
+   "season": 13,
+   "lesson": "s13-l02",
+   "answer": false,
+   "it": "Su una strada a tre corsie a doppio senso si può usare la corsia di sinistra per sorpassare.",
+   "fa": "در جاده سه‌خطه دوطرفه می‌توان از خط چپ برای سبقت استفاده کرد.",
+   "en": "On a three-lane two-way road you may use the left lane to overtake.",
+   "why": {
+    "it": "È riservata a chi viene di fronte.",
+    "fa": "مخصوص کسانی است که از روبه‌رو می‌آیند.",
+    "en": "It belongs to oncoming traffic."
+   },
+   "fig": "fig-tre-corsie-doppio-senso",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s13-009",
+   "topic": 13,
+   "season": 13,
+   "lesson": "s13-l02",
+   "answer": false,
+   "it": "Sulla strada a tre corsie si può viaggiare sempre nella corsia centrale.",
+   "fa": "در جاده سه‌خطه می‌توان همیشه در خط وسط رانندگی کرد.",
+   "en": "On a three-lane road you may always drive in the centre lane.",
+   "why": {
+    "it": "Dopo il sorpasso si rientra a destra.",
+    "fa": "بعد از سبقت به راست برمی‌گردید.",
+    "en": "After overtaking move back right."
+   },
+   "fig": "fig-tre-corsie-doppio-senso",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s13-010",
+   "topic": 13,
+   "season": 13,
+   "lesson": "s13-l02",
+   "answer": true,
+   "it": "Sulla strada a due corsie a doppio senso si circola sulla corsia di destra.",
+   "fa": "در جاده دوخطه دوطرفه در خط راست حرکت می‌شود.",
+   "en": "On a two-lane two-way road you drive in the right-hand lane.",
+   "why": {
+    "it": "La sinistra solo per sorpassare.",
+    "fa": "چپ فقط برای سبقت.",
+    "en": "The left only to overtake."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s13-011",
+   "topic": 13,
+   "season": 13,
+   "lesson": "s13-l03",
+   "answer": true,
+   "it": "Sulle carreggiate separate ciascuna carreggiata è a senso unico.",
+   "fa": "در سواره‌روهای جدا هر سواره‌رو یک‌طرفه است.",
+   "en": "On separate carriageways each carriageway is one way.",
+   "why": {
+    "it": "Si usa quella di destra.",
+    "fa": "از راستی استفاده می‌شود.",
+    "en": "You use the right one."
+   },
+   "fig": "fig-3-carreggiate",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s13-012",
+   "topic": 13,
+   "season": 13,
+   "lesson": "s13-l03",
+   "answer": true,
+   "it": "Sulle strade a quattro corsie a doppio senso si usa normalmente la corsia di destra.",
+   "fa": "در جاده‌های چهارخطه دوطرفه معمولاً از خط راست استفاده می‌شود.",
+   "en": "On four-lane two-way roads you normally use the right lane.",
+   "why": {
+    "it": "L'altra per sorpassare.",
+    "fa": "دیگری برای سبقت.",
+    "en": "The other to overtake."
+   },
+   "fig": "fig-4-corsie",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s13-013",
+   "topic": 13,
+   "season": 13,
+   "lesson": "s13-l03",
+   "answer": false,
+   "it": "Sulle strade a sei corsie a doppio senso si possono usare tutte e sei le corsie per sorpassare.",
+   "fa": "در جاده‌های شش‌خطه دوطرفه می‌توان از هر شش خط برای سبقت استفاده کرد.",
+   "en": "On six-lane two-way roads all six lanes may be used to overtake.",
+   "why": {
+    "it": "Solo le tre del proprio senso.",
+    "fa": "فقط سه خط جهت خودتان.",
+    "en": "Only the three in your direction."
+   },
+   "fig": "fig-6-corsie",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s13-014",
+   "topic": 13,
+   "season": 13,
+   "lesson": "s13-l03",
+   "answer": true,
+   "it": "Nella marcia per file parallele, se la fila di destra va più veloce non si tratta di sorpasso.",
+   "fa": "در حرکت صف‌های موازی، اگر صف راست سریع‌تر برود سبقت حساب نمی‌شود.",
+   "en": "In parallel queues, if the right queue moves faster it is not overtaking.",
+   "why": {
+    "it": "Le file procedono in modo indipendente.",
+    "fa": "صف‌ها مستقل حرکت می‌کنند.",
+    "en": "The queues move independently."
+   },
+   "fig": "fig-file-parallele",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s13-015",
+   "topic": 13,
+   "season": 13,
+   "lesson": "s13-l03",
+   "answer": false,
+   "it": "Nella marcia per file parallele conviene cambiare spesso fila per andare più veloci.",
+   "fa": "در حرکت صف‌های موازی بهتر است مدام صف عوض کنید تا سریع‌تر بروید.",
+   "en": "In parallel queues it is best to keep switching queues to go faster.",
+   "why": {
+    "it": "Si resta nella propria fila.",
+    "fa": "در صف خودتان بمانید.",
+    "en": "Stay in your own queue."
+   },
+   "fig": "fig-file-parallele",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s13-016",
+   "topic": 13,
+   "season": 13,
+   "lesson": "s13-l04",
+   "answer": true,
+   "it": "Prima di cambiare corsia bisogna guardare negli specchi e mettere la freccia.",
+   "fa": "قبل از تغییر خط باید به آینه‌ها نگاه کرد و راهنما زد.",
+   "en": "Before changing lanes check the mirrors and signal.",
+   "why": {
+    "it": "E controllare l'angolo cieco.",
+    "fa": "و نقطه کور را بررسی کرد.",
+    "en": "And check the blind spot."
+   },
+   "fig": "fig-cambio-corsia",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s13-017",
+   "topic": 13,
+   "season": 13,
+   "lesson": "s13-l04",
+   "answer": false,
+   "it": "Per cambiare corsia si può oltrepassare la striscia continua se non arriva nessuno.",
+   "fa": "برای تغییر خط اگر کسی نمی‌آید می‌توان از خط ممتد عبور کرد.",
+   "en": "To change lanes you may cross a continuous line if nobody is coming.",
+   "why": {
+    "it": "La continua non si oltrepassa.",
+    "fa": "از خط ممتد عبور نمی‌شود.",
+    "en": "A continuous line must not be crossed."
+   },
+   "fig": "fig-cambio-corsia",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s13-018",
+   "topic": 13,
+   "season": 13,
+   "lesson": "s13-l04",
+   "answer": true,
+   "it": "Vicino agli incroci la corsia va scelta per tempo.",
+   "fa": "نزدیک تقاطع باید خط را به موقع انتخاب کرد.",
+   "en": "Near junctions choose your lane in good time.",
+   "why": {
+    "it": "Seguendo le frecce e i segnali.",
+    "fa": "طبق فلش‌ها و تابلوها.",
+    "en": "Following arrows and signs."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s13-019",
+   "topic": 13,
+   "season": 13,
+   "lesson": "s13-l04",
+   "answer": true,
+   "it": "L'indicatore di direzione va spento dopo la manovra.",
+   "fa": "راهنما باید بعد از حرکت خاموش شود.",
+   "en": "The indicator must be switched off after the manoeuvre.",
+   "why": {
+    "it": "Per non ingannare gli altri.",
+    "fa": "تا دیگران را گمراه نکند.",
+    "en": "So as not to mislead others."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s13-020",
+   "topic": 13,
+   "season": 13,
+   "lesson": "s13-l04",
+   "answer": true,
+   "it": "Per svoltare a destra ci si avvicina al margine destro.",
+   "fa": "برای گردش به راست به لبه راست نزدیک می‌شوید.",
+   "en": "To turn right move close to the right edge.",
+   "why": {
+    "it": "E si fa una curva stretta.",
+    "fa": "و گردش تنگ انجام می‌دهید.",
+    "en": "And make a tight turn."
+   },
+   "fig": "fig-svolta-destra",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s13-021",
+   "topic": 13,
+   "season": 13,
+   "lesson": "s13-l04",
+   "answer": false,
+   "it": "Per svoltare a destra conviene allargarsi prima a sinistra.",
+   "fa": "برای گردش به راست بهتر است اول به چپ باز شوید.",
+   "en": "To turn right it is best to swing out to the left first.",
+   "why": {
+    "it": "Si sta vicini al margine destro.",
+    "fa": "نزدیک لبه راست بمانید.",
+    "en": "Keep close to the right edge."
+   },
+   "fig": "fig-svolta-destra",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s13-022",
+   "topic": 13,
+   "season": 13,
+   "lesson": "s13-l05",
+   "answer": true,
+   "it": "Per svoltare a sinistra su una strada a doppio senso ci si avvicina alla mezzeria.",
+   "fa": "برای گردش به چپ در جاده دوطرفه به خط وسط نزدیک می‌شوید.",
+   "en": "To turn left on a two-way road move close to the centre line.",
+   "why": {
+    "it": "Mettendo la freccia per tempo.",
+    "fa": "با زدن به موقع راهنما.",
+    "en": "Signalling in good time."
+   },
+   "fig": "fig-svolta-sinistra",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s13-023",
+   "topic": 13,
+   "season": 13,
+   "lesson": "s13-l05",
+   "answer": true,
+   "it": "Per svoltare a sinistra su una strada a senso unico ci si avvicina al margine sinistro.",
+   "fa": "برای گردش به چپ در خیابان یک‌طرفه به لبه چپ نزدیک می‌شوید.",
+   "en": "To turn left on a one-way road move close to the left edge.",
+   "why": {
+    "it": "Non c'è traffico opposto.",
+    "fa": "ترافیک مخالف وجود ندارد.",
+    "en": "There is no oncoming traffic."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s13-024",
+   "topic": 13,
+   "season": 13,
+   "lesson": "s13-l05",
+   "answer": true,
+   "it": "Senza segnale di rotatoria si svolta a sinistra lasciando il centro dell'incrocio alla propria destra.",
+   "fa": "بدون تابلوی میدان به چپ می‌پیچید طوری که مرکز تقاطع در راست شما بماند.",
+   "en": "Without a roundabout sign you turn left keeping the centre of the junction on your right.",
+   "why": {
+    "it": "La svolta è stretta.",
+    "fa": "گردش تنگ است.",
+    "en": "The turn is tight."
+   },
+   "fig": "fig-svolta-sinistra",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s13-025",
+   "topic": 13,
+   "season": 13,
+   "lesson": "s13-l05",
+   "answer": false,
+   "it": "Senza segnale di rotatoria per svoltare a sinistra si gira intorno al centro dell'incrocio.",
+   "fa": "بدون تابلوی میدان برای گردش به چپ دور مرکز تقاطع می‌چرخید.",
+   "en": "Without a roundabout sign you go round the centre of the junction to turn left.",
+   "why": {
+    "it": "Si gira intorno solo con il segnale di rotatoria.",
+    "fa": "فقط با تابلوی میدان دور آن می‌چرخید.",
+    "en": "You go round only with the roundabout sign."
+   },
+   "fig": "fig-svolta-sinistra",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s13-026",
+   "topic": 13,
+   "season": 13,
+   "lesson": "s13-l05",
+   "answer": true,
+   "it": "Con il segnale di rotatoria per svoltare a sinistra si gira intorno al centro dell'incrocio.",
+   "fa": "با تابلوی میدان برای گردش به چپ دور مرکز تقاطع می‌چرخید.",
+   "en": "With the roundabout sign you go round the centre of the junction to turn left.",
+   "why": {
+    "it": "Il centro resta a sinistra.",
+    "fa": "مرکز در چپ می‌ماند.",
+    "en": "The centre stays on the left."
+   },
+   "fig": "fig-svolta-sinistra-rotatoria",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s13-027",
+   "topic": 13,
+   "season": 13,
+   "lesson": "s13-l05",
+   "answer": false,
+   "it": "Chi svolta a sinistra ha la precedenza su chi arriva di fronte e va diritto.",
+   "fa": "کسی که به چپ می‌پیچد بر کسی که از روبه‌رو مستقیم می‌رود حق تقدم دارد.",
+   "en": "A driver turning left has priority over oncoming traffic going straight.",
+   "why": {
+    "it": "Deve dare la precedenza.",
+    "fa": "باید حق تقدم بدهد.",
+    "en": "They must give way."
+   },
+   "fig": "fig-svolta-sinistra",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s13-028",
+   "topic": 13,
+   "season": 13,
+   "lesson": "s13-l06",
+   "answer": true,
+   "it": "Chi si immette nel traffico dal margine deve dare la precedenza ai veicoli in marcia.",
+   "fa": "کسی که از کنار جاده وارد ترافیک می‌شود باید به وسایل در حال حرکت حق تقدم بدهد.",
+   "en": "Anyone joining traffic from the side must give way to moving vehicles.",
+   "why": {
+    "it": "Anche se ha messo la freccia.",
+    "fa": "حتی اگر راهنما زده باشد.",
+    "en": "Even if they have signalled."
+   },
+   "fig": "fig-immissione",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s13-029",
+   "topic": 13,
+   "season": 13,
+   "lesson": "s13-l06",
+   "answer": false,
+   "it": "Mettendo la freccia per partire dal margine si acquista la precedenza.",
+   "fa": "با زدن راهنما برای حرکت از کنار جاده حق تقدم پیدا می‌کنید.",
+   "en": "Signalling to move off from the side gives you priority.",
+   "why": {
+    "it": "La freccia avvisa ma non dà precedenza.",
+    "fa": "راهنما خبر می‌دهد اما حق تقدم نمی‌دهد.",
+    "en": "The indicator warns but gives no priority."
+   },
+   "fig": "fig-immissione",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s13-030",
+   "topic": 13,
+   "season": 13,
+   "lesson": "s13-l06",
+   "answer": true,
+   "it": "Immettersi nel traffico in retromarcia richiede di dare la precedenza a tutti.",
+   "fa": "ورود به ترافیک با دنده عقب نیاز دارد که به همه حق تقدم بدهید.",
+   "en": "Joining traffic in reverse requires giving way to everyone.",
+   "why": {
+    "it": "È una manovra pericolosa.",
+    "fa": "حرکت خطرناکی است.",
+    "en": "It is a dangerous manoeuvre."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s13-031",
+   "topic": 13,
+   "season": 13,
+   "lesson": "s13-l06",
+   "answer": true,
+   "it": "Sulle strade a senso unico ci si può fermare anche sul margine sinistro.",
+   "fa": "در خیابان‌های یک‌طرفه می‌توان در لبه چپ هم توقف کرد.",
+   "en": "On one-way roads you may also stop at the left edge.",
+   "why": {
+    "it": "Non c'è traffico di fronte.",
+    "fa": "ترافیک روبه‌رو وجود ندارد.",
+    "en": "There is no oncoming traffic."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s13-032",
+   "topic": 13,
+   "season": 13,
+   "lesson": "s13-l06",
+   "answer": true,
+   "it": "Per fermarsi sul margine destro si mette la freccia a destra e si rallenta gradualmente.",
+   "fa": "برای توقف در لبه راست راهنمای راست می‌زنید و تدریجی سرعت را کم می‌کنید.",
+   "en": "To stop at the right edge you signal right and slow down gradually.",
+   "why": {
+    "it": "Dopo aver guardato nello specchio.",
+    "fa": "بعد از نگاه کردن به آینه.",
+    "en": "After checking the mirror."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s13-033",
+   "topic": 13,
+   "season": 13,
+   "lesson": "s13-l07",
+   "answer": true,
+   "it": "In corrispondenza degli incroci è vietata la sosta.",
+   "fa": "در تقاطع‌ها پارک ممنوع است.",
+   "en": "Parking at junctions is forbidden.",
+   "why": {
+    "it": "Anche la fermata.",
+    "fa": "توقف کوتاه هم.",
+    "en": "So is stopping."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s13-034",
+   "topic": 13,
+   "season": 13,
+   "lesson": "s13-l07",
+   "answer": false,
+   "it": "Negli incroci è consentita l'inversione di marcia se non arriva nessuno.",
+   "fa": "اگر کسی نمی‌آید در تقاطع دور زدن مجاز است.",
+   "en": "At junctions U-turns are allowed if nobody is coming.",
+   "why": {
+    "it": "È vietata.",
+    "fa": "ممنوع است.",
+    "en": "It is forbidden."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s13-035",
+   "topic": 13,
+   "season": 13,
+   "lesson": "s13-l07",
+   "answer": true,
+   "it": "Non si deve entrare in un incrocio se non si riesce a uscirne.",
+   "fa": "اگر نمی‌توان از تقاطع خارج شد نباید وارد آن شد.",
+   "en": "You must not enter a junction you cannot get out of.",
+   "why": {
+    "it": "Si bloccherebbe il traffico.",
+    "fa": "ترافیک بسته می‌شود.",
+    "en": "You would block traffic."
+   },
+   "fig": "fig-incrocio-raso",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s13-036",
+   "topic": 13,
+   "season": 13,
+   "lesson": "s13-l07",
+   "answer": true,
+   "it": "Avvicinandosi a un incrocio bisogna moderare la velocità.",
+   "fa": "هنگام نزدیک شدن به تقاطع باید سرعت را کم کرد.",
+   "en": "Approaching a junction you must keep your speed down.",
+   "why": {
+    "it": "Per poter dare precedenza.",
+    "fa": "تا بتوانید حق تقدم بدهید.",
+    "en": "To be able to give way."
+   },
+   "fig": "fig-incrocio-raso",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s13-037",
+   "topic": 13,
+   "season": 13,
+   "lesson": "s13-l07",
+   "answer": false,
+   "it": "In un incrocio ci si può fermare un momento per far scendere un passeggero.",
+   "fa": "در تقاطع می‌توان لحظه‌ای برای پیاده کردن سرنشین توقف کرد.",
+   "en": "At a junction you may stop briefly to let a passenger out.",
+   "why": {
+    "it": "Negli incroci è vietata anche la fermata.",
+    "fa": "در تقاطع توقف کوتاه هم ممنوع است.",
+    "en": "Even brief stopping is forbidden at junctions."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s13-038",
+   "topic": 13,
+   "season": 13,
+   "lesson": "s13-l08",
+   "answer": true,
+   "it": "Nella rotatoria si circola in senso antiorario.",
+   "fa": "در میدان خلاف جهت عقربه‌های ساعت حرکت می‌شود.",
+   "en": "In a roundabout you drive anticlockwise.",
+   "why": {
+    "it": "Intorno all'isola centrale.",
+    "fa": "دور جزیره مرکزی.",
+    "en": "Round the central island."
+   },
+   "fig": "fig-rotatoria-circolazione",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s13-039",
+   "topic": 13,
+   "season": 13,
+   "lesson": "s13-l08",
+   "answer": false,
+   "it": "Nella rotatoria chi entra ha sempre la precedenza su chi circola nell'anello.",
+   "fa": "در میدان همیشه کسی که وارد می‌شود بر کسی که در حلقه است حق تقدم دارد.",
+   "en": "In a roundabout those entering always have priority over those on the ring.",
+   "why": {
+    "it": "Di solito c'è il segnale di dare precedenza all'ingresso.",
+    "fa": "معمولاً در ورودی تابلوی حق تقدم هست.",
+    "en": "There is usually a give-way sign at the entry."
+   },
+   "fig": "fig-rotatoria-circolazione",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s13-040",
+   "topic": 13,
+   "season": 13,
+   "lesson": "s13-l08",
+   "answer": true,
+   "it": "Per uscire dalla rotatoria si mette la freccia a destra.",
+   "fa": "برای خروج از میدان راهنمای راست می‌زنید.",
+   "en": "To leave the roundabout you signal right.",
+   "why": {
+    "it": "Prima dell'uscita.",
+    "fa": "قبل از خروجی.",
+    "en": "Before the exit."
+   },
+   "fig": "fig-rotatoria-circolazione",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s13-041",
+   "topic": 13,
+   "season": 13,
+   "lesson": "s13-l08",
+   "answer": true,
+   "it": "Chi esce da una proprietà privata deve dare la precedenza a tutti.",
+   "fa": "کسی که از ملک خصوصی خارج می‌شود باید به همه حق تقدم بدهد.",
+   "en": "Anyone leaving private property must give way to everyone.",
+   "why": {
+    "it": "Veicoli e pedoni.",
+    "fa": "وسایل و عابران.",
+    "en": "Vehicles and pedestrians."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s13-042",
+   "topic": 13,
+   "season": 13,
+   "lesson": "s13-l08",
+   "answer": true,
+   "it": "Su una strada stretta in forte pendenza chi scende dà la precedenza a chi sale.",
+   "fa": "در جاده باریک پرشیب کسی که پایین می‌آید به بالارونده حق تقدم می‌دهد.",
+   "en": "On a narrow steep road the vehicle going down gives way to the one going up.",
+   "why": {
+    "it": "Ripartire in salita è più difficile.",
+    "fa": "حرکت دوباره در سربالایی سخت‌تر است.",
+    "en": "Moving off uphill is harder."
+   },
+   "fig": "fig-strada-pendenza",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s13-043",
+   "topic": 13,
+   "season": 13,
+   "lesson": "s13-l08",
+   "answer": false,
+   "it": "Se di notte si è abbagliati da chi viene di fronte conviene accendere gli abbaglianti per rispondere.",
+   "fa": "اگر در شب از نور روبه‌رو خیره شوید بهتر است با نور بالا پاسخ دهید.",
+   "en": "If you are dazzled at night by oncoming traffic you should reply with your high beams.",
+   "why": {
+    "it": "Si guarda a destra e si rallenta.",
+    "fa": "به راست نگاه کنید و سرعت را کم کنید.",
+    "en": "Look right and slow down."
+   },
+   "fig": "fig-abbaglianti-incrocio",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s13-044",
+   "topic": 13,
+   "season": 13,
+   "lesson": "s13-l08",
+   "answer": true,
+   "it": "Se si è abbagliati di notte si guarda verso il margine destro della strada.",
+   "fa": "اگر در شب خیره شوید به لبه راست جاده نگاه می‌کنید.",
+   "en": "If dazzled at night look towards the right edge of the road.",
+   "why": {
+    "it": "E si rallenta.",
+    "fa": "و سرعت را کم می‌کنید.",
+    "en": "And slow down."
+   },
+   "fig": "fig-abbaglianti-incrocio",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s13-045",
+   "topic": 13,
+   "season": 13,
+   "lesson": "s13-l09",
+   "answer": true,
+   "it": "Un corteo non si deve interrompere.",
+   "fa": "نباید دسته را قطع کرد.",
+   "en": "A procession must not be cut through.",
+   "why": {
+    "it": "Si aspetta che passi.",
+    "fa": "صبر می‌کنید تا عبور کند.",
+    "en": "Wait for it to pass."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s13-046",
+   "topic": 13,
+   "season": 13,
+   "lesson": "s13-l09",
+   "answer": true,
+   "it": "Se un pedone attraversa fuori dalle strisce il conducente deve comunque cercare di evitarlo.",
+   "fa": "اگر عابری خارج از خط‌کشی عبور کند راننده باز هم باید سعی کند از برخورد جلوگیری کند.",
+   "en": "If a pedestrian crosses away from a crossing the driver must still try to avoid them.",
+   "why": {
+    "it": "Rallentando o fermandosi.",
+    "fa": "با کم کردن سرعت یا توقف.",
+    "en": "By slowing down or stopping."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s13-047",
+   "topic": 13,
+   "season": 13,
+   "lesson": "s13-l09",
+   "answer": false,
+   "it": "Se un pedone attraversa fuori dalle strisce il conducente può proseguire senza rallentare.",
+   "fa": "اگر عابری خارج از خط‌کشی عبور کند راننده می‌تواند بدون کم کردن سرعت ادامه دهد.",
+   "en": "If a pedestrian crosses away from a crossing the driver may carry on without slowing.",
+   "why": {
+    "it": "Deve evitarlo.",
+    "fa": "باید از برخورد جلوگیری کند.",
+    "en": "They must avoid them."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s13-048",
+   "topic": 13,
+   "season": 13,
+   "lesson": "s13-l09",
+   "answer": true,
+   "it": "Ai veicoli con lampeggiante blu e sirena bisogna lasciare libero il passo.",
+   "fa": "به وسایلی با چراغ آبی و آژیر باید راه داد.",
+   "en": "Vehicles with blue lights and siren must be given way.",
+   "why": {
+    "it": "Spostandosi a destra.",
+    "fa": "با رفتن به راست.",
+    "en": "By moving right."
+   },
+   "fig": "fig-polizia-sirena",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s13-049",
+   "topic": 13,
+   "season": 13,
+   "lesson": "s13-l09",
+   "answer": false,
+   "it": "Si può seguire da vicino un'ambulanza con la sirena per sfruttare la strada libera.",
+   "fa": "می‌توان از نزدیک دنبال آمبولانس با آژیر رفت تا از راه باز استفاده کرد.",
+   "en": "You may follow an ambulance with its siren closely to use the clear road.",
+   "why": {
+    "it": "È pericoloso e scorretto.",
+    "fa": "خطرناک و نادرست است.",
+    "en": "It is dangerous and wrong."
+   },
+   "fig": "fig-polizia-sirena",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s13-050",
+   "topic": 13,
+   "season": 13,
+   "lesson": "s13-l09",
+   "answer": false,
+   "it": "Il carico può coprire la targa se è ben fissato.",
+   "fa": "اگر بار خوب محکم شده باشد می‌تواند پلاک را بپوشاند.",
+   "en": "The load may cover the number plate if it is well secured.",
+   "why": {
+    "it": "Non deve coprire luci e targa.",
+    "fa": "نباید چراغ و پلاک را بپوشاند.",
+    "en": "It must not cover lights or the plate."
+   },
+   "fig": "pan-carichi-sporgenti",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s13-051",
+   "topic": 13,
+   "season": 13,
+   "lesson": "s13-l09",
+   "answer": true,
+   "it": "Il carico che sporge posteriormente si segnala con il pannello a strisce bianche e rosse.",
+   "fa": "باری که از عقب بیرون می‌زند با تابلوی راه‌راه سفید و قرمز علامت‌گذاری می‌شود.",
+   "en": "A load sticking out at the back is marked with the red and white striped panel.",
+   "why": {
+    "it": "Così è visibile.",
+    "fa": "تا دیده شود.",
+    "en": "So it is visible."
+   },
+   "fig": "pan-carichi-sporgenti",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s13-052",
+   "topic": 13,
+   "season": 13,
+   "lesson": "s13-l10",
+   "answer": true,
+   "it": "Agli incroci senza segnali si dà la precedenza a chi viene da destra.",
+   "fa": "در تقاطع‌های بدون تابلو به کسی که از راست می‌آید حق تقدم داده می‌شود.",
+   "en": "At junctions without signs you give way to traffic from the right.",
+   "why": {
+    "it": "È la regola generale.",
+    "fa": "قانون عمومی است.",
+    "en": "It is the general rule."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s13-053",
+   "topic": 13,
+   "season": 13,
+   "lesson": "s13-l10",
+   "answer": false,
+   "it": "Agli incroci senza segnali ha la precedenza chi va più veloce.",
+   "fa": "در تقاطع‌های بدون تابلو کسی که سریع‌تر می‌رود حق تقدم دارد.",
+   "en": "At junctions without signs the faster vehicle has priority.",
+   "why": {
+    "it": "Vale la precedenza a destra.",
+    "fa": "حق تقدم با راست معتبر است.",
+    "en": "Priority to the right applies."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s13-054",
+   "topic": 13,
+   "season": 13,
+   "lesson": "s13-l10",
+   "answer": true,
+   "it": "I segnali degli agenti prevalgono su semafori e segnali stradali.",
+   "fa": "علامت‌های مأموران بر چراغ و تابلو مقدم است.",
+   "en": "Officers' signals prevail over lights and road signs.",
+   "why": {
+    "it": "Poi vengono i semafori.",
+    "fa": "بعد چراغ‌ها.",
+    "en": "Then come the lights."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s13-055",
+   "topic": 13,
+   "season": 13,
+   "lesson": "s13-l10",
+   "answer": false,
+   "it": "Le regole generali di precedenza prevalgono sui segnali stradali.",
+   "fa": "قانون‌های عمومی حق تقدم بر تابلوها مقدم‌اند.",
+   "en": "The general right-of-way rules prevail over road signs.",
+   "why": {
+    "it": "I segnali prevalgono sulle regole generali.",
+    "fa": "تابلوها بر قانون‌های عمومی مقدم‌اند.",
+    "en": "Signs prevail over the general rules."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s13-056",
+   "topic": 13,
+   "season": 13,
+   "lesson": "s13-l10",
+   "answer": true,
+   "it": "Il tram, salvo diversa segnalazione, va lasciato passare.",
+   "fa": "به تراموا، مگر تابلو چیز دیگری بگوید، باید راه داد.",
+   "en": "A tram must be let through, unless signs say otherwise.",
+   "why": {
+    "it": "È un veicolo su rotaia.",
+    "fa": "وسیله ریلی است.",
+    "en": "It is a rail vehicle."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s13-057",
+   "topic": 13,
+   "season": 13,
+   "lesson": "s13-l11",
+   "answer": true,
+   "it": "Gli specchi retrovisori vanno regolati prima di partire.",
+   "fa": "آینه‌های عقب‌نما باید قبل از حرکت تنظیم شوند.",
+   "en": "Rear-view mirrors must be adjusted before setting off.",
+   "why": {
+    "it": "Non durante la marcia.",
+    "fa": "نه هنگام حرکت.",
+    "en": "Not while driving."
+   },
+   "fig": "fig-angolo-cieco",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s13-058",
+   "topic": 13,
+   "season": 13,
+   "lesson": "s13-l11",
+   "answer": true,
+   "it": "L'angolo cieco è una zona che gli specchi non mostrano.",
+   "fa": "نقطه کور منطقه‌ای است که آینه‌ها نشان نمی‌دهند.",
+   "en": "The blind spot is an area the mirrors do not show.",
+   "why": {
+    "it": "Si controlla girando la testa.",
+    "fa": "با چرخاندن سر بررسی می‌شود.",
+    "en": "It is checked by turning your head."
+   },
+   "fig": "fig-angolo-cieco",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s13-059",
+   "topic": 13,
+   "season": 13,
+   "lesson": "s13-l11",
+   "answer": false,
+   "it": "Se gli specchi sono ben regolati non esiste l'angolo cieco.",
+   "fa": "اگر آینه‌ها خوب تنظیم شده باشند نقطه کور وجود ندارد.",
+   "en": "If the mirrors are well adjusted there is no blind spot.",
+   "why": {
+    "it": "Resta sempre una zona non visibile.",
+    "fa": "همیشه منطقه‌ای دیده‌نشده می‌ماند.",
+    "en": "An unseen area always remains."
+   },
+   "fig": "fig-angolo-cieco",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s13-060",
+   "topic": 13,
+   "season": 13,
+   "lesson": "s13-l11",
+   "answer": true,
+   "it": "In retromarcia bisogna dare la precedenza a tutti gli altri utenti.",
+   "fa": "با دنده عقب باید به همه کاربران دیگر حق تقدم داد.",
+   "en": "When reversing you must give way to all other road users.",
+   "why": {
+    "it": "Procedendo lentamente.",
+    "fa": "با حرکت آهسته.",
+    "en": "Going slowly."
+   },
+   "fig": "fig-retromarcia",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s13-061",
+   "topic": 13,
+   "season": 13,
+   "lesson": "s13-l11",
+   "answer": false,
+   "it": "In autostrada si può fare retromarcia se si è sbagliata l'uscita.",
+   "fa": "در آزادراه اگر خروجی را اشتباه رفته باشید می‌توانید دنده عقب بروید.",
+   "en": "On a motorway you may reverse if you missed your exit.",
+   "why": {
+    "it": "È vietata: si prosegue fino all'uscita successiva.",
+    "fa": "ممنوع است: تا خروجی بعدی ادامه می‌دهید.",
+    "en": "It is forbidden: carry on to the next exit."
+   },
+   "fig": "fig-retromarcia",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s13-062",
+   "topic": 13,
+   "season": 13,
+   "lesson": "s13-l11",
+   "answer": false,
+   "it": "In galleria la retromarcia è consentita per brevi tratti.",
+   "fa": "در تونل دنده عقب برای مسافت کوتاه مجاز است.",
+   "en": "In a tunnel reversing is allowed for short distances.",
+   "why": {
+    "it": "È vietata.",
+    "fa": "ممنوع است.",
+    "en": "It is forbidden."
+   },
+   "source": "original",
+   "status": "active"
+  }
+ ]
+}

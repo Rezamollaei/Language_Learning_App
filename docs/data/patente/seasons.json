@@ -151,7 +151,14 @@
     "fa": "خط‌کشی سطح جاده و علائم روی موانع",
     "en": "Road markings and markings on obstacles"
    },
-   "lessons": [],
+   "lessons": [
+    "s06-l01",
+    "s06-l02",
+    "s06-l03",
+    "s06-l04",
+    "s06-l05",
+    "s06-l06"
+   ],
    "test": {
     "questions": 20,
     "seconds": 900,
@@ -169,7 +176,12 @@
     "fa": "چراغ راهنمایی و علائم مأموران راهنمایی",
     "en": "Traffic lights and signals from traffic officers"
    },
-   "lessons": [],
+   "lessons": [
+    "s07-l01",
+    "s07-l02",
+    "s07-l03",
+    "s07-l04"
+   ],
    "test": {
     "questions": 20,
     "seconds": 900,
@@ -187,7 +199,17 @@
     "fa": "تابلوهای راهنما و اطلاعاتی",
     "en": "Information signs"
    },
-   "lessons": [],
+   "lessons": [
+    "s08-l01",
+    "s08-l02",
+    "s08-l03",
+    "s08-l04",
+    "s08-l05",
+    "s08-l06",
+    "s08-l07",
+    "s08-l08",
+    "s08-l09"
+   ],
    "test": {
     "questions": 20,
     "seconds": 900,
@@ -205,7 +227,11 @@
     "fa": "پلاک‌های تکمیلی تابلوها",
     "en": "Supplementary panels for signs"
    },
-   "lessons": [],
+   "lessons": [
+    "s09-l01",
+    "s09-l02",
+    "s09-l03"
+   ],
    "test": {
     "questions": 20,
     "seconds": 900,
@@ -223,7 +249,11 @@
     "fa": "علائم تکمیلی، موقت و کارگاهی",
     "en": "Additional, temporary and roadworks signs"
    },
-   "lessons": [],
+   "lessons": [
+    "s10-l01",
+    "s10-l02",
+    "s10-l03"
+   ],
    "test": {
     "questions": 20,
     "seconds": 900,
@@ -241,7 +271,11 @@
     "fa": "محدودیت سرعت، خطر و ایجاد مانع در تردد",
     "en": "Speed limits, danger and obstructing traffic"
    },
-   "lessons": [],
+   "lessons": [
+    "s11-l01",
+    "s11-l02",
+    "s11-l03"
+   ],
    "test": {
     "questions": 20,
     "seconds": 900,
@@ -259,7 +293,10 @@
     "fa": "فاصله ایمنی",
     "en": "Safe distance"
    },
-   "lessons": [],
+   "lessons": [
+    "s12-l01",
+    "s12-l02"
+   ],
    "test": {
     "questions": 20,
     "seconds": 900,
@@ -277,7 +314,19 @@
     "fa": "قوانین تردد وسایل نقلیه",
     "en": "Rules for vehicle traffic"
    },
-   "lessons": [],
+   "lessons": [
+    "s13-l01",
+    "s13-l02",
+    "s13-l03",
+    "s13-l04",
+    "s13-l05",
+    "s13-l06",
+    "s13-l07",
+    "s13-l08",
+    "s13-l09",
+    "s13-l10",
+    "s13-l11"
+   ],
    "test": {
     "questions": 20,
     "seconds": 900,
@@ -295,7 +344,16 @@
     "fa": "نمونه‌های حق تقدم در تقاطع‌ها",
     "en": "Right-of-way examples at junctions"
    },
-   "lessons": [],
+   "lessons": [
+    "s14-l01",
+    "s14-l02",
+    "s14-l03",
+    "s14-l04",
+    "s14-l05",
+    "s14-l06",
+    "s14-l07",
+    "s14-l08"
+   ],
    "test": {
     "questions": 20,
     "seconds": 900,
@@ -313,7 +371,11 @@
     "fa": "قوانین سبقت",
     "en": "Overtaking rules"
    },
-   "lessons": [],
+   "lessons": [
+    "s15-l01",
+    "s15-l02",
+    "s15-l03"
+   ],
    "test": {
     "questions": 20,
     "seconds": 900,
@@ -331,7 +393,12 @@
     "fa": "توقف کوتاه، پارک، ایست و حرکت",
     "en": "Stopping, parking, halting and moving off"
    },
-   "lessons": [],
+   "lessons": [
+    "s16-l01",
+    "s16-l02",
+    "s16-l03",
+    "s16-l04"
+   ],
    "test": {
     "questions": 20,
     "seconds": 900,
@@ -349,7 +416,19 @@
     "fa": "قوانین متفرقه: آزادراه، بار، یدک‌کشی",
     "en": "Other rules: motorways, loads, towing"
    },
-   "lessons": [],
+   "lessons": [
+    "s17-l01",
+    "s17-l02",
+    "s17-l03",
+    "s17-l04",
+    "s17-l05",
+    "s17-l06",
+    "s17-l07",
+    "s17-l08",
+    "s17-l09",
+    "s17-l10",
+    "s17-l11"
+   ],
    "test": {
     "questions": 20,
     "seconds": 900,
@@ -367,7 +446,13 @@
     "fa": "چراغ‌ها، بوق، چراغ‌های هشدار و نمادها",
     "en": "Lights, horns, warning lights and symbols"
    },
-   "lessons": [],
+   "lessons": [
+    "s18-l01",
+    "s18-l02",
+    "s18-l03",
+    "s18-l04",
+    "s18-l05"
+   ],
    "test": {
     "questions": 20,
     "seconds": 900,
@@ -385,7 +470,12 @@
     "fa": "کمربند، صندلی کودک و کلاه ایمنی",
     "en": "Seat belts, child restraints and helmets"
    },
-   "lessons": [],
+   "lessons": [
+    "s19-l01",
+    "s19-l02",
+    "s19-l03",
+    "s19-l04"
+   ],
    "test": {
     "questions": 20,
     "seconds": 900,
@@ -403,7 +493,16 @@
     "fa": "گواهینامه، امتیاز منفی، جریمه‌ها و مدارک",
     "en": "Licences, points, penalties and documents"
    },
-   "lessons": [],
+   "lessons": [
+    "s20-l01",
+    "s20-l02",
+    "s20-l03",
+    "s20-l04",
+    "s20-l05",
+    "s20-l06",
+    "s20-l07",
+    "s20-l08"
+   ],
    "test": {
     "questions": 20,
     "seconds": 900,
@@ -421,7 +520,12 @@
     "fa": "تصادفات و کارهایی که باید کرد",
     "en": "Road accidents and what to do"
    },
-   "lessons": [],
+   "lessons": [
+    "s21-l01",
+    "s21-l02",
+    "s21-l03",
+    "s21-l04"
+   ],
    "test": {
     "questions": 20,
     "seconds": 900,
@@ -439,7 +543,11 @@
     "fa": "شرایط جسمی، الکل، مواد مخدر و کمک‌های اولیه",
     "en": "Physical fitness, alcohol, drugs and first aid"
    },
-   "lessons": [],
+   "lessons": [
+    "s22-l01",
+    "s22-l02",
+    "s22-l03"
+   ],
    "test": {
     "questions": 20,
     "seconds": 900,
@@ -457,7 +565,11 @@
     "fa": "مسئولیت قانونی و بیمه",
     "en": "Liability and insurance"
    },
-   "lessons": [],
+   "lessons": [
+    "s23-l01",
+    "s23-l02",
+    "s23-l03"
+   ],
    "test": {
     "questions": 20,
     "seconds": 900,
@@ -475,7 +587,11 @@
     "fa": "مصرف سوخت، محیط زیست و آلودگی",
     "en": "Fuel consumption, environment and pollution"
    },
-   "lessons": [],
+   "lessons": [
+    "s24-l01",
+    "s24-l02",
+    "s24-l03"
+   ],
    "test": {
     "questions": 20,
     "seconds": 900,
@@ -493,7 +609,14 @@
     "fa": "خودرو: نگهداری، پایداری و چسبندگی به جاده",
     "en": "The vehicle: maintenance, stability and road holding"
    },
-   "lessons": [],
+   "lessons": [
+    "s25-l01",
+    "s25-l02",
+    "s25-l03",
+    "s25-l04",
+    "s25-l05",
+    "s25-l06"
+   ],
    "test": {
     "questions": 20,
     "seconds": 900,

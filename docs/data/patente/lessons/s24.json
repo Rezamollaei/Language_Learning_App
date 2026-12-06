@@ -1,0 +1,60 @@
+{
+  "season": 24,
+  "lessons": [
+    {
+      "id": "s24-l01",
+      "sections": ["24.1", "24.2"],
+      "minutes": 9,
+      "title": { "it": "Consumi e rumore", "fa": "مصرف سوخت و سروصدا", "en": "Fuel use and noise" },
+      "blocks": [
+        { "type": "text", "it": "I consumi dipendono molto dallo stile di guida. Si risparmia guidando in modo fluido, cambiando presto alla marcia superiore, evitando accelerazioni brusche e mantenendo una velocità moderata.", "fa": "مصرف سوخت خیلی به سبک رانندگی بستگی دارد. با رانندگی روان، زود عوض کردن به دنده بالاتر، پرهیز از گاز ناگهانی و سرعت معتدل صرفه‌جویی می‌شود.", "en": "Fuel use depends heavily on driving style. You save by driving smoothly, changing up early, avoiding harsh acceleration and keeping a moderate speed." },
+        { "type": "figure", "sign": "fig-guida-economica" },
+        { "type": "list", "it": "Aumentano i consumi:", "fa": "مصرف را بیشتر می‌کنند:", "en": "These increase consumption:", "items": [
+          { "it": "pneumatici sgonfi;", "fa": "لاستیک کم‌باد؛", "en": "under-inflated tyres;" },
+          { "it": "carichi inutili e portapacchi vuoti;", "fa": "بار اضافی و باربند خالی؛", "en": "unnecessary loads and empty roof racks;" },
+          { "it": "finestrini aperti ad alta velocità e uso continuo del climatizzatore;", "fa": "شیشه باز در سرعت بالا و استفاده دائم از کولر؛", "en": "open windows at high speed and constant air conditioning;" },
+          { "it": "motore acceso da fermi a lungo e manutenzione trascurata.", "fa": "موتور روشن در توقف طولانی و نگهداری ناقص.", "en": "idling for long periods and neglected maintenance." }
+        ] },
+        { "type": "text", "it": "Anche l'inquinamento acustico dipende dal conducente: non si accelera a vuoto, si usa il clacson solo se serve e il silenziatore deve funzionare ed essere omologato.", "fa": "آلودگی صوتی هم به راننده بستگی دارد: گاز بیهوده نمی‌دهید، فقط در صورت نیاز بوق می‌زنید و صداخفه‌کن باید سالم و استاندارد باشد.", "en": "Noise pollution also depends on the driver: do not rev the engine needlessly, use the horn only when needed, and the silencer must work and be approved." }
+      ],
+      "keyPoints": [
+        { "it": "Guida fluida e marce alte: meno consumi.", "fa": "رانندگی روان و دنده بالا: مصرف کمتر.", "en": "Smooth driving and high gears: less fuel." },
+        { "it": "Gomme sgonfie e carichi inutili: più consumi.", "fa": "لاستیک کم‌باد و بار اضافی: مصرف بیشتر.", "en": "Soft tyres and extra loads: more fuel." },
+        { "it": "Niente accelerate a vuoto.", "fa": "گاز بیهوده نه.", "en": "No needless revving." }
+      ]
+    },
+    {
+      "id": "s24-l02",
+      "sections": ["24.3"],
+      "minutes": 12,
+      "title": { "it": "Inquinamento dell'aria", "fa": "آلودگی هوا", "en": "Air pollution" },
+      "blocks": [
+        { "type": "text", "it": "I gas di scarico contengono sostanze nocive come monossido di carbonio, ossidi di azoto, idrocarburi incombusti e polveri sottili. L'anidride carbonica contribuisce all'effetto serra.", "fa": "گازهای اگزوز مواد زیان‌آور مثل مونوکسید کربن، اکسیدهای نیتروژن، هیدروکربن نسوخته و ذرات ریز دارند. دی‌اکسید کربن در اثر گلخانه‌ای نقش دارد.", "en": "Exhaust gases contain harmful substances such as carbon monoxide, nitrogen oxides, unburnt hydrocarbons and fine particulates. Carbon dioxide contributes to the greenhouse effect." },
+        { "type": "text", "it": "La marmitta catalitica riduce le sostanze nocive, ma funziona bene solo quando è calda; per questo i tragitti brevi a motore freddo inquinano di più. I diesel hanno il filtro antiparticolato.", "fa": "اگزوز کاتالیزوری مواد زیان‌آور را کم می‌کند، اما فقط وقتی گرم است خوب کار می‌کند؛ برای همین مسیرهای کوتاه با موتور سرد آلودگی بیشتری دارند. دیزل‌ها فیلتر ذرات دارند.", "en": "The catalytic converter reduces harmful substances, but works well only when hot; this is why short trips with a cold engine pollute more. Diesels have a particulate filter." },
+        { "type": "figure", "sign": "fig-marmitta-catalitica" },
+        { "type": "text", "it": "Le emissioni si controllano con la revisione periodica. Nelle città possono esserci limitazioni al traffico per i veicoli più inquinanti.", "fa": "آلایندگی با معاینه فنی دوره‌ای بررسی می‌شود. در شهرها ممکن است برای وسایل آلاینده‌تر محدودیت تردد باشد.", "en": "Emissions are checked at the periodic inspection. Cities may restrict traffic for the most polluting vehicles." },
+        { "type": "note", "kind": "trap", "it": "Il monossido di carbonio è inodore e molto tossico: non si tiene il motore acceso in un garage chiuso.", "fa": "مونوکسید کربن بی‌بو و بسیار سمی است: موتور را در پارکینگ بسته روشن نگه نمی‌دارید.", "en": "Carbon monoxide is odourless and very toxic: never run the engine in a closed garage." }
+      ],
+      "keyPoints": [
+        { "it": "Catalizzatore efficace solo a caldo.", "fa": "کاتالیزور فقط گرم مؤثر است.", "en": "Catalyst effective only when hot." },
+        { "it": "Diesel: filtro antiparticolato.", "fa": "دیزل: فیلتر ذرات.", "en": "Diesel: particulate filter." },
+        { "it": "Mai motore acceso in garage chiuso.", "fa": "هرگز موتور روشن در پارکینگ بسته.", "en": "Never run the engine in a closed garage." }
+      ]
+    },
+    {
+      "id": "s24-l03",
+      "sections": ["24.4"],
+      "minutes": 6,
+      "title": { "it": "Rispetto dell'ambiente", "fa": "احترام به محیط زیست", "en": "Respecting the environment" },
+      "blocks": [
+        { "type": "text", "it": "Olio usato, batterie, pneumatici e liquidi del veicolo sono rifiuti pericolosi: si portano ai centri di raccolta autorizzati o li smaltisce l'officina.", "fa": "روغن کارکرده، باتری، لاستیک و مایعات خودرو زباله خطرناک‌اند: به مراکز جمع‌آوری مجاز برده می‌شوند یا تعمیرگاه دفعشان می‌کند.", "en": "Used oil, batteries, tyres and vehicle fluids are hazardous waste: take them to authorised collection centres or let the garage dispose of them." },
+        { "type": "figure", "sign": "fig-rifiuti-auto" },
+        { "type": "text", "it": "Non si getta nulla dal finestrino. Un veicolo da rottamare si consegna a un centro di demolizione autorizzato.", "fa": "هیچ چیزی از پنجره بیرون انداخته نمی‌شود. وسیله اسقاطی به مرکز اسقاط مجاز تحویل داده می‌شود.", "en": "Throw nothing out of the window. A vehicle to be scrapped goes to an authorised breaker's yard." }
+      ],
+      "keyPoints": [
+        { "it": "Olio, batterie, gomme: centri autorizzati.", "fa": "روغن، باتری، لاستیک: مراکز مجاز.", "en": "Oil, batteries, tyres: authorised centres." },
+        { "it": "Niente rifiuti dal finestrino.", "fa": "هیچ زباله‌ای از پنجره نه.", "en": "No litter out of the window." }
+      ]
+    }
+  ]
+}

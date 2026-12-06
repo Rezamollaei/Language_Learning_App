@@ -1,0 +1,54 @@
+{
+  "season": 12,
+  "lessons": [
+    {
+      "id": "s12-l01",
+      "sections": ["12.1", "12.2", "12.3"],
+      "minutes": 10,
+      "title": { "it": "Tempo di reazione, frenata e arresto", "fa": "زمان واکنش، ترمز و توقف", "en": "Reaction time, braking and stopping" },
+      "blocks": [
+        { "type": "text", "it": "Il tempo di reazione è il tempo che passa da quando si vede un pericolo a quando si comincia a frenare. Di solito è circa un secondo, ma aumenta con la stanchezza, l'alcol, le droghe, alcuni farmaci e la distrazione.", "fa": "زمان واکنش مدتی است که از دیدن خطر تا شروع ترمز می‌گذرد. معمولاً حدود یک ثانیه است، اما با خستگی، الکل، مواد مخدر، برخی داروها و حواس‌پرتی بیشتر می‌شود.", "en": "Reaction time is the time from seeing a danger to starting to brake. It is usually about one second, but it grows with tiredness, alcohol, drugs, some medicines and distraction." },
+        { "type": "text", "it": "Durante il tempo di reazione il veicolo continua alla stessa velocità: la strada percorsa si chiama spazio di reazione. Più si va veloci, più è lungo. A 50 km/h in un secondo si percorrono circa 14 metri; a 100 km/h circa 28.", "fa": "در زمان واکنش خودرو با همان سرعت ادامه می‌دهد: مسافتی که طی می‌شود مسافت واکنش نام دارد. هرچه سریع‌تر بروید، طولانی‌تر است. با ۵۰ کیلومتر در یک ثانیه حدود ۱۴ متر و با ۱۰۰ کیلومتر حدود ۲۸ متر طی می‌شود.", "en": "During reaction time the vehicle keeps the same speed: the distance covered is the reaction distance. The faster you go, the longer it is. At 50 km/h you cover about 14 metres in one second; at 100 km/h about 28." },
+        { "type": "figure", "sign": "fig-frenata-velocita" },
+        { "type": "text", "it": "Lo spazio di frenata è la strada che si percorre da quando si frena a quando ci si ferma. Cresce con il quadrato della velocità: se la velocità raddoppia, diventa circa quattro volte più lungo. Si allunga anche con strada bagnata, ghiaccio, pneumatici consumati, freni inefficienti, discesa e veicolo carico.", "fa": "مسافت ترمز مسافتی است که از شروع ترمز تا توقف طی می‌شود. با مجذور سرعت زیاد می‌شود: اگر سرعت دو برابر شود، حدود چهار برابر می‌شود. با جاده خیس، یخ، لاستیک ساییده، ترمز ضعیف، سرازیری و خودروی پربار هم طولانی‌تر می‌شود.", "en": "Braking distance is the distance from starting to brake to stopping. It grows with the square of speed: if speed doubles, it becomes about four times longer. It also grows with a wet road, ice, worn tyres, poor brakes, downhill and a loaded vehicle." },
+        { "type": "figure", "sign": "fig-spazio-arresto" },
+        { "type": "text", "it": "Lo spazio totale di arresto è la somma dello spazio di reazione e dello spazio di frenata.", "fa": "مسافت کل توقف مجموع مسافت واکنش و مسافت ترمز است.", "en": "The total stopping distance is reaction distance plus braking distance." },
+        { "type": "note", "kind": "trap", "it": "L'ABS non accorcia sempre lo spazio di frenata: serve soprattutto a non bloccare le ruote e a poter sterzare frenando.", "fa": "ABS همیشه مسافت ترمز را کوتاه نمی‌کند: بیشتر برای قفل نشدن چرخ‌ها و امکان فرمان دادن هنگام ترمز است.", "en": "ABS does not always shorten braking distance: it mainly stops the wheels locking so you can steer while braking." }
+      ],
+      "keyPoints": [
+        { "it": "Tempo di reazione: circa 1 s, più lungo se stanchi o distratti.", "fa": "زمان واکنش: حدود ۱ ثانیه، اگر خسته یا حواس‌پرت باشید بیشتر.", "en": "Reaction time: about 1 s, longer if tired or distracted." },
+        { "it": "Spazio di reazione: cresce con la velocità.", "fa": "مسافت واکنش: با سرعت زیاد می‌شود.", "en": "Reaction distance: grows with speed." },
+        { "it": "Spazio di frenata: velocità doppia = circa quattro volte.", "fa": "مسافت ترمز: سرعت دو برابر = حدود چهار برابر.", "en": "Braking distance: double speed = about four times." },
+        { "it": "Arresto = reazione + frenata.", "fa": "توقف = واکنش + ترمز.", "en": "Stopping = reaction + braking." }
+      ]
+    },
+    {
+      "id": "s12-l02",
+      "sections": ["12.4", "12.5"],
+      "minutes": 11,
+      "title": { "it": "Distanza di sicurezza e distrazione", "fa": "فاصله ایمنی و حواس‌پرتی", "en": "Safe distance and distraction" },
+      "blocks": [
+        { "type": "figure", "sign": "fig-distanza-sicurezza" },
+        { "type": "text", "it": "La distanza di sicurezza è lo spazio da lasciare davanti per potersi fermare senza tamponare il veicolo che precede, se questo frena all'improvviso. Deve essere almeno pari allo spazio di reazione e va aumentata con l'aumentare della velocità.", "fa": "فاصله ایمنی فضایی است که باید جلو گذاشت تا اگر وسیله جلویی ناگهان ترمز کرد بتوان بدون تصادف از پشت ایستاد. باید دست کم برابر مسافت واکنش باشد و با افزایش سرعت بیشتر شود.", "en": "The safe distance is the space to leave in front so you can stop without a rear-end collision if the vehicle ahead brakes suddenly. It must be at least equal to the reaction distance and increase as speed increases." },
+        { "type": "list", "it": "La distanza va aumentata:", "fa": "فاصله را باید بیشتر کرد:", "en": "Increase the distance:", "items": [
+          { "it": "con pioggia, neve, ghiaccio o nebbia;", "fa": "با باران، برف، یخ یا مه؛", "en": "in rain, snow, ice or fog;" },
+          { "it": "di notte o con poca visibilità;", "fa": "در شب یا با دید کم؛", "en": "at night or in poor visibility;" },
+          { "it": "quando si è stanchi;", "fa": "وقتی خسته هستید؛", "en": "when you are tired;" },
+          { "it": "se il veicolo è carico o i freni e le gomme non sono in perfetto stato;", "fa": "اگر خودرو پربار است یا ترمز و لاستیک‌ها کاملاً سالم نیستند؛", "en": "if the vehicle is loaded or the brakes and tyres are not in perfect condition;" },
+          { "it": "dietro a motocicli e veicoli pesanti che coprono la visuale.", "fa": "پشت موتورسیکلت و وسایل سنگین که جلوی دید را می‌گیرند.", "en": "behind motorcycles and heavy vehicles that block the view." }
+        ] },
+        { "type": "note", "kind": "tip", "it": "Regola dei due secondi: quando il veicolo davanti passa un punto fisso, conta due secondi prima di passarlo tu; con la pioggia almeno il doppio.", "fa": "قاعده دو ثانیه: وقتی وسیله جلویی از یک نقطه ثابت می‌گذرد، دو ثانیه بشمارید تا خودتان از آن بگذرید؛ با باران دست کم دو برابر.", "en": "Two-second rule: when the vehicle in front passes a fixed point, count two seconds before you pass it; in rain at least double." },
+        { "type": "figure", "sign": "fig-distrazione" },
+        { "type": "text", "it": "La distrazione allunga il tempo di reazione. Guardare il telefono, regolare il navigatore o parlare in modo concitato con i passeggeri fa perdere di vista la strada: a 50 km/h in due secondi si percorrono quasi 30 metri.", "fa": "حواس‌پرتی زمان واکنش را طولانی می‌کند. نگاه کردن به تلفن، تنظیم مسیریاب یا صحبت پرهیجان با سرنشینان باعث می‌شود جاده را نبینید: با ۵۰ کیلومتر در دو ثانیه نزدیک ۳۰ متر طی می‌شود.", "en": "Distraction lengthens reaction time. Looking at the phone, setting the satnav or heated talk with passengers takes your eyes off the road: at 50 km/h you cover almost 30 metres in two seconds." },
+        { "type": "text", "it": "È vietato usare il telefono tenendolo in mano durante la guida. È consentito solo con il vivavoce o l'auricolare, purché non richieda di usare le mani.", "fa": "استفاده از تلفن در دست هنگام رانندگی ممنوع است. فقط با بلندگو یا هدفون مجاز است، به شرطی که نیاز به استفاده از دست نداشته باشد.", "en": "Using a phone held in the hand while driving is forbidden. It is allowed only with hands-free or an earpiece, as long as it does not require using your hands." },
+        { "type": "note", "kind": "updated", "it": "Dal 14 dicembre 2024 le multe per l'uso del telefono alla guida sono più alte e può scattare subito la sospensione della patente.", "fa": "از ۱۴ دسامبر ۲۰۲۴ جریمه استفاده از تلفن هنگام رانندگی بیشتر شده و ممکن است بلافاصله گواهینامه تعلیق شود.", "en": "Since 14 December 2024 fines for using the phone while driving are higher and the licence may be suspended straight away." }
+      ],
+      "keyPoints": [
+        { "it": "Distanza di sicurezza: almeno lo spazio di reazione, di più con velocità alta.", "fa": "فاصله ایمنی: دست کم مسافت واکنش، با سرعت بالا بیشتر.", "en": "Safe distance: at least the reaction distance, more at high speed." },
+        { "it": "Aumentarla con pioggia, nebbia, notte, stanchezza.", "fa": "با باران، مه، شب و خستگی بیشترش کنید.", "en": "Increase it in rain, fog, at night and when tired." },
+        { "it": "Regola pratica: almeno due secondi.", "fa": "قاعده عملی: دست کم دو ثانیه.", "en": "Practical rule: at least two seconds." },
+        { "it": "Telefono in mano vietato: solo vivavoce o auricolare.", "fa": "تلفن در دست ممنوع: فقط بلندگو یا هدفون.", "en": "Hand-held phone forbidden: only hands-free or earpiece." }
+      ]
+    }
+  ]
+}

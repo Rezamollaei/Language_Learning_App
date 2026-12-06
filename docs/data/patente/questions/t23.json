@@ -1,0 +1,368 @@
+{
+ "topic": 23,
+ "questions": [
+  {
+   "id": "s23-001",
+   "topic": 23,
+   "season": 23,
+   "lesson": "s23-l01",
+   "answer": true,
+   "it": "La responsabilità civile obbliga a risarcire i danni causati.",
+   "fa": "مسئولیت مدنی الزام به جبران خسارت است.",
+   "en": "Civil liability requires paying for damage caused.",
+   "why": {
+    "it": "Con denaro.",
+    "fa": "با پول.",
+    "en": "With money."
+   },
+   "fig": "fig-tre-responsabilita",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s23-002",
+   "topic": 23,
+   "season": 23,
+   "lesson": "s23-l01",
+   "answer": true,
+   "it": "Del danno causato da un veicolo rispondono insieme conducente e proprietario.",
+   "fa": "برای خسارت وسیله راننده و مالک با هم مسئول‌اند.",
+   "en": "Driver and owner are jointly liable for damage caused by a vehicle.",
+   "why": {
+    "it": "Salvo uso contro la volontà del proprietario.",
+    "fa": "مگر استفاده بدون رضایت مالک.",
+    "en": "Unless used against the owner's will."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s23-003",
+   "topic": 23,
+   "season": 23,
+   "lesson": "s23-l01",
+   "answer": false,
+   "it": "Il proprietario risponde dei danni anche se il veicolo gli è stato rubato.",
+   "fa": "مالک حتی اگر وسیله‌اش دزدیده شده باشد مسئول خسارت است.",
+   "en": "The owner is liable for damage even if the vehicle was stolen from him.",
+   "why": {
+    "it": "In quel caso non risponde.",
+    "fa": "در آن صورت مسئول نیست.",
+    "en": "In that case he is not liable."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s23-004",
+   "topic": 23,
+   "season": 23,
+   "lesson": "s23-l01",
+   "answer": true,
+   "it": "La responsabilità penale è personale.",
+   "fa": "مسئولیت کیفری شخصی است.",
+   "en": "Criminal liability is personal.",
+   "why": {
+    "it": "Non si trasferisce ad altri.",
+    "fa": "به دیگری منتقل نمی‌شود.",
+    "en": "It cannot pass to others."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s23-005",
+   "topic": 23,
+   "season": 23,
+   "lesson": "s23-l01",
+   "answer": false,
+   "it": "La responsabilità penale si può coprire con l'assicurazione.",
+   "fa": "مسئولیت کیفری را می‌توان با بیمه پوشش داد.",
+   "en": "Criminal liability can be covered by insurance.",
+   "why": {
+    "it": "Non è assicurabile.",
+    "fa": "بیمه‌پذیر نیست.",
+    "en": "It cannot be insured."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s23-006",
+   "topic": 23,
+   "season": 23,
+   "lesson": "s23-l01",
+   "answer": true,
+   "it": "L'omicidio stradale è un reato.",
+   "fa": "قتل در جاده جرم است.",
+   "en": "Road homicide is a crime.",
+   "why": {
+    "it": "Responsabilità penale.",
+    "fa": "مسئولیت کیفری.",
+    "en": "Criminal liability."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s23-007",
+   "topic": 23,
+   "season": 23,
+   "lesson": "s23-l01",
+   "answer": false,
+   "it": "Uno stesso incidente può comportare un solo tipo di responsabilità.",
+   "fa": "یک تصادف فقط یک نوع مسئولیت دارد.",
+   "en": "A single accident can involve only one kind of liability.",
+   "why": {
+    "it": "Possono esserci tutte e tre.",
+    "fa": "ممکن است هر سه باشد.",
+    "en": "All three are possible."
+   },
+   "fig": "fig-tre-responsabilita",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s23-008",
+   "topic": 23,
+   "season": 23,
+   "lesson": "s23-l02",
+   "answer": true,
+   "it": "Le infrazioni al Codice della strada comportano una responsabilità amministrativa.",
+   "fa": "تخلف از قانون راهنمایی مسئولیت اداری دارد.",
+   "en": "Highway Code offences involve administrative liability.",
+   "why": {
+    "it": "Si paga una sanzione.",
+    "fa": "جریمه پرداخت می‌شود.",
+    "en": "A fine is paid."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s23-009",
+   "topic": 23,
+   "season": 23,
+   "lesson": "s23-l02",
+   "answer": true,
+   "it": "Pagando la multa entro 5 giorni si ha di solito uno sconto.",
+   "fa": "با پرداخت جریمه در ۵ روز معمولاً تخفیف دارید.",
+   "en": "Paying the fine within 5 days usually gives a discount.",
+   "why": {
+    "it": "Del 30%.",
+    "fa": "۳۰٪.",
+    "en": "Of 30%."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s23-010",
+   "topic": 23,
+   "season": 23,
+   "lesson": "s23-l02",
+   "answer": true,
+   "it": "Con il risarcimento diretto ci si rivolge alla propria assicurazione.",
+   "fa": "در جبران مستقیم به بیمه خودتان مراجعه می‌کنید.",
+   "en": "With direct compensation you go to your own insurer.",
+   "why": {
+    "it": "Tra veicoli assicurati in Italia.",
+    "fa": "بین وسایل بیمه‌شده در ایتالیا.",
+    "en": "Between vehicles insured in Italy."
+   },
+   "fig": "fig-risarcimento-diretto",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s23-011",
+   "topic": 23,
+   "season": 23,
+   "lesson": "s23-l02",
+   "answer": false,
+   "it": "Con il risarcimento diretto si deve sempre fare causa all'altro conducente.",
+   "fa": "در جبران مستقیم همیشه باید از راننده دیگر شکایت کرد.",
+   "en": "With direct compensation you must always sue the other driver.",
+   "why": {
+    "it": "Si chiede alla propria compagnia.",
+    "fa": "از شرکت خودتان می‌خواهید.",
+    "en": "You claim from your own company."
+   },
+   "fig": "fig-risarcimento-diretto",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s23-012",
+   "topic": 23,
+   "season": 23,
+   "lesson": "s23-l02",
+   "answer": true,
+   "it": "L'assicurazione RCA è obbligatoria anche per un veicolo fermo su strada pubblica.",
+   "fa": "بیمه RCA حتی برای وسیله پارک‌شده در خیابان عمومی اجباری است.",
+   "en": "RCA insurance is compulsory even for a vehicle parked on a public road.",
+   "why": {
+    "it": "Può comunque causare danni.",
+    "fa": "باز هم ممکن است خسارت بزند.",
+    "en": "It can still cause damage."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s23-013",
+   "topic": 23,
+   "season": 23,
+   "lesson": "s23-l02",
+   "answer": true,
+   "it": "L'RCA copre i danni ai passeggeri del veicolo assicurato.",
+   "fa": "RCA خسارت مسافران وسیله بیمه‌شده را پوشش می‌دهد.",
+   "en": "RCA covers injuries to passengers of the insured vehicle.",
+   "why": {
+    "it": "Sono terzi.",
+    "fa": "شخص ثالث‌اند.",
+    "en": "They are third parties."
+   },
+   "fig": "fig-rca-copertura",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s23-014",
+   "topic": 23,
+   "season": 23,
+   "lesson": "s23-l02",
+   "answer": false,
+   "it": "L'RCA paga i danni al proprio veicolo in caso di incidente con colpa.",
+   "fa": "RCA خسارت خودروی خودتان را در تصادف با تقصیر می‌پردازد.",
+   "en": "RCA pays for damage to your own vehicle in an accident you caused.",
+   "why": {
+    "it": "Copre solo i danni agli altri.",
+    "fa": "فقط خسارت دیگران را پوشش می‌دهد.",
+    "en": "It covers only damage to others."
+   },
+   "fig": "fig-rca-copertura",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s23-015",
+   "topic": 23,
+   "season": 23,
+   "lesson": "s23-l02",
+   "answer": false,
+   "it": "Con il bonus-malus il premio aumenta se non si fanno incidenti.",
+   "fa": "در سیستم پاداش و جریمه اگر تصادف نکنید حق بیمه زیاد می‌شود.",
+   "en": "With bonus-malus the premium rises if you have no accidents.",
+   "why": {
+    "it": "Diminuisce.",
+    "fa": "کم می‌شود.",
+    "en": "It falls."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s23-016",
+   "topic": 23,
+   "season": 23,
+   "lesson": "s23-l02",
+   "answer": true,
+   "it": "Circolare senza assicurazione comporta il sequestro del veicolo.",
+   "fa": "رانندگی بدون بیمه توقیف وسیله را در پی دارد.",
+   "en": "Driving without insurance leads to seizure of the vehicle.",
+   "why": {
+    "it": "E una multa elevata.",
+    "fa": "و جریمه سنگین.",
+    "en": "And a heavy fine."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s23-017",
+   "topic": 23,
+   "season": 23,
+   "lesson": "s23-l03",
+   "answer": true,
+   "it": "Il Fondo di garanzia risarcisce chi è danneggiato da un veicolo non assicurato.",
+   "fa": "صندوق ضمانت به آسیب‌دیده از وسیله بدون بیمه خسارت می‌دهد.",
+   "en": "The guarantee fund compensates people harmed by an uninsured vehicle.",
+   "why": {
+    "it": "Anche se non identificato.",
+    "fa": "حتی اگر ناشناس باشد.",
+    "en": "Even if unidentified."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s23-018",
+   "topic": 23,
+   "season": 23,
+   "lesson": "s23-l03",
+   "answer": false,
+   "it": "Il Fondo di garanzia paga i danni al veicolo del responsabile.",
+   "fa": "صندوق ضمانت خسارت خودروی مقصر را می‌پردازد.",
+   "en": "The guarantee fund pays for damage to the at-fault driver's vehicle.",
+   "why": {
+    "it": "Tutela le vittime.",
+    "fa": "از قربانیان حمایت می‌کند.",
+    "en": "It protects the victims."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s23-019",
+   "topic": 23,
+   "season": 23,
+   "lesson": "s23-l03",
+   "answer": true,
+   "it": "La polizza furto e incendio è facoltativa.",
+   "fa": "بیمه دزدی و آتش‌سوزی اختیاری است.",
+   "en": "Theft and fire cover is optional.",
+   "why": {
+    "it": "Non è obbligatoria come l'RCA.",
+    "fa": "مثل RCA اجباری نیست.",
+    "en": "It is not compulsory like RCA."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s23-020",
+   "topic": 23,
+   "season": 23,
+   "lesson": "s23-l03",
+   "answer": true,
+   "it": "La kasko copre anche i danni al proprio veicolo.",
+   "fa": "بیمه بدنه خسارت خودروی خودتان را هم پوشش می‌دهد.",
+   "en": "Comprehensive cover also pays for damage to your own vehicle.",
+   "why": {
+    "it": "Anche se si ha colpa.",
+    "fa": "حتی اگر مقصر باشید.",
+    "en": "Even if at fault."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s23-021",
+   "topic": 23,
+   "season": 23,
+   "lesson": "s23-l03",
+   "answer": false,
+   "it": "I danni da grandine sono sempre coperti dall'RCA.",
+   "fa": "خسارت تگرگ همیشه با RCA پوشش داده می‌شود.",
+   "en": "Hail damage is always covered by RCA.",
+   "why": {
+    "it": "Serve una polizza per eventi naturali.",
+    "fa": "بیمه رویدادهای طبیعی لازم است.",
+    "en": "A natural-events policy is needed."
+   },
+   "source": "original",
+   "status": "active"
+  }
+ ]
+}

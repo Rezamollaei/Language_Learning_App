@@ -1,0 +1,517 @@
+{
+ "topic": 16,
+ "questions": [
+  {
+   "id": "s16-001",
+   "topic": 16,
+   "season": 16,
+   "lesson": "s16-l01",
+   "answer": true,
+   "it": "Fermarsi al semaforo rosso è un arresto.",
+   "fa": "ایستادن پشت چراغ قرمز arresto است.",
+   "en": "Stopping at a red light is a halt (arresto).",
+   "why": {
+    "it": "Dovuto al traffico.",
+    "fa": "به خاطر ترافیک است.",
+    "en": "It is caused by traffic."
+   },
+   "fig": "fig-arresto-fermata-sosta",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s16-002",
+   "topic": 16,
+   "season": 16,
+   "lesson": "s16-l01",
+   "answer": false,
+   "it": "Fermarsi in coda per traffico intenso è una sosta.",
+   "fa": "ایستادن در صف به خاطر ترافیک سنگین sosta است.",
+   "en": "Stopping in a queue in heavy traffic is parking (sosta).",
+   "why": {
+    "it": "È un arresto.",
+    "fa": "arresto است.",
+    "en": "It is a halt."
+   },
+   "fig": "fig-arresto-fermata-sosta",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s16-003",
+   "topic": 16,
+   "season": 16,
+   "lesson": "s16-l01",
+   "answer": true,
+   "it": "L'arresto è un'interruzione della marcia dovuta alle esigenze della circolazione.",
+   "fa": "arresto قطع حرکت به خاطر نیازهای ترافیک است.",
+   "en": "A halt is an interruption of travel due to traffic needs.",
+   "why": {
+    "it": "Il conducente resta alla guida.",
+    "fa": "راننده پشت فرمان می‌ماند.",
+    "en": "The driver stays at the wheel."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s16-004",
+   "topic": 16,
+   "season": 16,
+   "lesson": "s16-l01",
+   "answer": false,
+   "it": "Durante l'arresto il conducente può allontanarsi dal veicolo.",
+   "fa": "در هنگام arresto راننده می‌تواند از وسیله دور شود.",
+   "en": "During a halt the driver may walk away from the vehicle.",
+   "why": {
+    "it": "Resta alla guida e riparte appena possibile.",
+    "fa": "پشت فرمان می‌ماند و زود حرکت می‌کند.",
+    "en": "He stays at the wheel and moves off as soon as possible."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s16-005",
+   "topic": 16,
+   "season": 16,
+   "lesson": "s16-l01",
+   "answer": true,
+   "it": "Fermarsi per dare la precedenza ai pedoni sulle strisce è un arresto.",
+   "fa": "ایستادن برای حق تقدم به عابران روی خط arresto است.",
+   "en": "Stopping to give way to pedestrians on the crossing is a halt.",
+   "why": {
+    "it": "Esigenza del traffico.",
+    "fa": "نیاز ترافیک.",
+    "en": "A traffic need."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s16-006",
+   "topic": 16,
+   "season": 16,
+   "lesson": "s16-l02",
+   "answer": true,
+   "it": "Durante la fermata il conducente deve restare vicino al veicolo, pronto a ripartire.",
+   "fa": "در fermata راننده باید نزدیک وسیله و آماده حرکت بماند.",
+   "en": "During a stop the driver must stay near the vehicle, ready to move off.",
+   "why": {
+    "it": "È breve.",
+    "fa": "کوتاه است.",
+    "en": "It is brief."
+   },
+   "fig": "fig-arresto-fermata-sosta",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s16-007",
+   "topic": 16,
+   "season": 16,
+   "lesson": "s16-l02",
+   "answer": true,
+   "it": "La fermata è consentita dove c'è il divieto di sosta.",
+   "fa": "fermata جایی که پارک ممنوع است مجاز است.",
+   "en": "Stopping is allowed where parking is forbidden.",
+   "why": {
+    "it": "Ma non dove c'è il divieto di fermata.",
+    "fa": "اما نه جایی که ایست ممنوع است.",
+    "en": "But not where stopping is forbidden."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s16-008",
+   "topic": 16,
+   "season": 16,
+   "lesson": "s16-l02",
+   "answer": false,
+   "it": "La fermata è consentita sulle strisce pedonali se dura meno di un minuto.",
+   "fa": "ایست کوتاه روی خط عابر اگر کمتر از یک دقیقه باشد مجاز است.",
+   "en": "Stopping on a zebra crossing is allowed if it lasts less than a minute.",
+   "why": {
+    "it": "È sempre vietata.",
+    "fa": "همیشه ممنوع است.",
+    "en": "It is always forbidden."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s16-009",
+   "topic": 16,
+   "season": 16,
+   "lesson": "s16-l02",
+   "answer": false,
+   "it": "In galleria ci si può fermare per far scendere un passeggero.",
+   "fa": "در تونل می‌توان برای پیاده کردن مسافر ایستاد.",
+   "en": "In a tunnel you may stop to let a passenger out.",
+   "why": {
+    "it": "La fermata in galleria è vietata.",
+    "fa": "ایست در تونل ممنوع است.",
+    "en": "Stopping in tunnels is forbidden."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s16-010",
+   "topic": 16,
+   "season": 16,
+   "lesson": "s16-l02",
+   "answer": true,
+   "it": "Lasciare l'auto per andare in un negozio è una sosta, non una fermata.",
+   "fa": "رها کردن خودرو برای رفتن به مغازه sosta است، نه fermata.",
+   "en": "Leaving the car to go into a shop is parking, not a stop.",
+   "why": {
+    "it": "Il conducente si allontana.",
+    "fa": "راننده دور می‌شود.",
+    "en": "The driver walks away."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s16-011",
+   "topic": 16,
+   "season": 16,
+   "lesson": "s16-l02",
+   "answer": false,
+   "it": "Ci si può fermare sui binari del tram per far salire un passeggero.",
+   "fa": "می‌توان روی ریل تراموا برای سوار کردن مسافر ایستاد.",
+   "en": "You may stop on tram tracks to pick up a passenger.",
+   "why": {
+    "it": "Vietato.",
+    "fa": "ممنوع.",
+    "en": "Forbidden."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s16-012",
+   "topic": 16,
+   "season": 16,
+   "lesson": "s16-l03",
+   "answer": true,
+   "it": "Di regola si sosta sul lato destro della strada, parallelamente al bordo.",
+   "fa": "معمولاً در سمت راست جاده و موازی لبه پارک می‌کنید.",
+   "en": "As a rule you park on the right of the road, parallel to the edge.",
+   "why": {
+    "it": "Nel senso di marcia.",
+    "fa": "در جهت حرکت.",
+    "en": "Facing the direction of travel."
+   },
+   "fig": "fig-sosta-senso-unico",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s16-013",
+   "topic": 16,
+   "season": 16,
+   "lesson": "s16-l03",
+   "answer": true,
+   "it": "Nelle vie a senso unico si può sostare anche a sinistra, se restano almeno 3 metri liberi.",
+   "fa": "در خیابان یک‌طرفه اگر دست‌کم ۳ متر خالی بماند می‌توان در چپ هم پارک کرد.",
+   "en": "In one-way streets you may also park on the left if at least 3 metres remain free.",
+   "why": {
+    "it": "Per il passaggio dei veicoli.",
+    "fa": "برای عبور وسایل.",
+    "en": "For traffic to pass."
+   },
+   "fig": "fig-sosta-senso-unico",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s16-014",
+   "topic": 16,
+   "season": 16,
+   "lesson": "s16-l03",
+   "answer": false,
+   "it": "La sosta in doppia fila è consentita per pochi minuti con le luci di emergenza accese.",
+   "fa": "پارک دوبل با چراغ اضطراری روشن برای چند دقیقه مجاز است.",
+   "en": "Double parking is allowed for a few minutes with the hazard lights on.",
+   "why": {
+    "it": "È vietata.",
+    "fa": "ممنوع است.",
+    "en": "It is forbidden."
+   },
+   "fig": "fig-sosta-vietata-casi",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s16-015",
+   "topic": 16,
+   "season": 16,
+   "lesson": "s16-l03",
+   "answer": true,
+   "it": "È vietato sostare a meno di 5 metri da un incrocio.",
+   "fa": "پارک کمتر از ۵ متر از تقاطع ممنوع است.",
+   "en": "Parking within 5 metres of a junction is forbidden.",
+   "why": {
+    "it": "Le auto nasconderebbero chi arriva.",
+    "fa": "خودروها دید را می‌گیرند.",
+    "en": "Cars would hide approaching traffic."
+   },
+   "fig": "fig-sosta-incrocio",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s16-016",
+   "topic": 16,
+   "season": 16,
+   "lesson": "s16-l03",
+   "answer": false,
+   "it": "Si può sostare davanti a un passo carrabile se si resta in macchina.",
+   "fa": "اگر در خودرو بمانید می‌توان جلوی ورودی پارکینگ پارک کرد.",
+   "en": "You may park in front of a driveway if you stay in the car.",
+   "why": {
+    "it": "La sosta lì è vietata.",
+    "fa": "پارک آن‌جا ممنوع است.",
+    "en": "Parking there is forbidden."
+   },
+   "fig": "fig-sosta-vietata-casi",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s16-017",
+   "topic": 16,
+   "season": 16,
+   "lesson": "s16-l03",
+   "answer": true,
+   "it": "Senza segnaletica diversa, la sosta è vietata anche 15 metri prima e dopo la fermata dell'autobus.",
+   "fa": "بدون علامت دیگر، پارک تا ۱۵ متر قبل و بعد از ایستگاه اتوبوس هم ممنوع است.",
+   "en": "Unless marked otherwise, parking is also forbidden 15 metres before and after a bus stop.",
+   "why": {
+    "it": "Il bus deve accostare.",
+    "fa": "اتوبوس باید کنار بکشد.",
+    "en": "The bus must pull in."
+   },
+   "fig": "fig-sosta-bus",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s16-018",
+   "topic": 16,
+   "season": 16,
+   "lesson": "s16-l03",
+   "answer": false,
+   "it": "Le strisce blu indicano posti riservati alle persone con disabilità.",
+   "fa": "خط‌های آبی جاهای ویژه افراد دارای معلولیت را نشان می‌دهند.",
+   "en": "Blue lines show spaces reserved for people with disabilities.",
+   "why": {
+    "it": "Indicano la sosta a pagamento.",
+    "fa": "پارک پولی را نشان می‌دهند.",
+    "en": "They show paid parking."
+   },
+   "fig": "fig-strisce-parcheggio",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s16-019",
+   "topic": 16,
+   "season": 16,
+   "lesson": "s16-l03",
+   "answer": true,
+   "it": "Sul disco orario si indica l'ora di arrivo.",
+   "fa": "روی دیسک زمان ساعت رسیدن نوشته می‌شود.",
+   "en": "On the parking disc you show your arrival time.",
+   "why": {
+    "it": "E lo si espone bene in vista.",
+    "fa": "و آن را در معرض دید می‌گذارید.",
+    "en": "And display it clearly."
+   },
+   "fig": "fig-disco-orario",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s16-020",
+   "topic": 16,
+   "season": 16,
+   "lesson": "s16-l04",
+   "answer": true,
+   "it": "Prima di aprire la portiera bisogna controllare che non arrivino veicoli, in particolare biciclette.",
+   "fa": "پیش از باز کردن در باید مطمئن شد وسیله‌ای، به‌ویژه دوچرخه، نمی‌آید.",
+   "en": "Before opening the door check that no vehicles, especially bicycles, are coming.",
+   "why": {
+    "it": "Una portiera aperta è un ostacolo improvviso.",
+    "fa": "در باز مانعی ناگهانی است.",
+    "en": "An open door is a sudden obstacle."
+   },
+   "fig": "fig-portiera",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s16-021",
+   "topic": 16,
+   "season": 16,
+   "lesson": "s16-l04",
+   "answer": false,
+   "it": "La portiera si può aprire senza guardare se la strada è a senso unico.",
+   "fa": "در خیابان یک‌طرفه می‌توان بدون نگاه کردن در را باز کرد.",
+   "en": "You may open the door without looking if the street is one-way.",
+   "why": {
+    "it": "Si guarda sempre.",
+    "fa": "همیشه نگاه می‌کنید.",
+    "en": "Always look."
+   },
+   "fig": "fig-portiera",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s16-022",
+   "topic": 16,
+   "season": 16,
+   "lesson": "s16-l04",
+   "answer": true,
+   "it": "Fuori dai centri abitati il triangolo va posto ad almeno 50 metri dal veicolo fermo.",
+   "fa": "بیرون از شهر مثلث باید دست‌کم ۵۰ متر عقب‌تر از وسیله گذاشته شود.",
+   "en": "Outside built-up areas the triangle must be placed at least 50 metres from the stopped vehicle.",
+   "why": {
+    "it": "E visibile da almeno 100 metri.",
+    "fa": "و از دست‌کم ۱۰۰ متر دیده شود.",
+    "en": "And visible from at least 100 metres."
+   },
+   "fig": "fig-sosta-emergenza",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s16-023",
+   "topic": 16,
+   "season": 16,
+   "lesson": "s16-l04",
+   "answer": false,
+   "it": "In caso di guasto basta accendere i fari abbaglianti al posto del triangolo.",
+   "fa": "در صورت خرابی روشن کردن نور بالا به‌جای مثلث کافی است.",
+   "en": "In a breakdown, switching on the main beam instead of the triangle is enough.",
+   "why": {
+    "it": "Servono luci di emergenza e triangolo.",
+    "fa": "چراغ اضطراری و مثلث لازم است.",
+    "en": "Hazard lights and the triangle are needed."
+   },
+   "fig": "fig-sosta-emergenza",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s16-024",
+   "topic": 16,
+   "season": 16,
+   "lesson": "s16-l04",
+   "answer": true,
+   "it": "Fuori dai centri abitati, di notte, chi scende dal veicolo in panne deve indossare il giubbotto ad alta visibilità.",
+   "fa": "بیرون از شهر، در شب، کسی که از وسیله خراب پیاده می‌شود باید جلیقه شب‌رنگ بپوشد.",
+   "en": "Outside built-up areas at night, whoever gets out of a broken-down vehicle must wear the high-visibility vest.",
+   "why": {
+    "it": "Per essere visto.",
+    "fa": "تا دیده شود.",
+    "en": "To be seen."
+   },
+   "fig": "fig-sosta-emergenza",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s16-025",
+   "topic": 16,
+   "season": 16,
+   "lesson": "s16-l04",
+   "answer": true,
+   "it": "Parcheggiando in discesa conviene girare le ruote verso il marciapiede.",
+   "fa": "هنگام پارک در سرازیری بهتر است چرخ‌ها را به سمت جدول بچرخانید.",
+   "en": "When parking downhill it is wise to turn the wheels towards the kerb.",
+   "why": {
+    "it": "Il marciapiede trattiene l'auto.",
+    "fa": "جدول خودرو را نگه می‌دارد.",
+    "en": "The kerb holds the car."
+   },
+   "fig": "fig-ruote-discesa",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s16-026",
+   "topic": 16,
+   "season": 16,
+   "lesson": "s16-l04",
+   "answer": false,
+   "it": "Per fermarsi nel minor spazio possibile si devono bloccare le ruote.",
+   "fa": "برای ایستادن در کمترین فاصله باید چرخ‌ها را قفل کرد.",
+   "en": "To stop in the shortest distance you must lock the wheels.",
+   "why": {
+    "it": "Le ruote bloccate allungano la frenata e non sterzano.",
+    "fa": "چرخ قفل‌شده ترمز را طولانی می‌کند و فرمان نمی‌گیرد.",
+    "en": "Locked wheels lengthen braking and do not steer."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s16-027",
+   "topic": 16,
+   "season": 16,
+   "lesson": "s16-l04",
+   "answer": true,
+   "it": "Lo spazio di arresto è la somma dello spazio di reazione e dello spazio di frenatura.",
+   "fa": "فاصله توقف مجموع مسافت واکنش و مسافت ترمز است.",
+   "en": "Stopping distance is the reaction distance plus the braking distance.",
+   "why": {
+    "it": "Come visto nella stagione sulla distanza.",
+    "fa": "همان‌طور که در فصل فاصله دیدیم.",
+    "en": "As seen in the distance season."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s16-028",
+   "topic": 16,
+   "season": 16,
+   "lesson": "s16-l04",
+   "answer": false,
+   "it": "Per partire dal margine basta accendere l'indicatore: gli altri devono lasciarci passare.",
+   "fa": "برای حرکت از کنار جاده روشن کردن راهنما کافی است: دیگران باید راه بدهند.",
+   "en": "To pull away from the kerb it is enough to switch on the indicator: others must let you in.",
+   "why": {
+    "it": "Chi parte dà la precedenza.",
+    "fa": "کسی که حرکت می‌کند حق تقدم می‌دهد.",
+    "en": "The one pulling away gives way."
+   },
+   "fig": "fig-partenza-margine",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s16-029",
+   "topic": 16,
+   "season": 16,
+   "lesson": "s16-l04",
+   "answer": true,
+   "it": "Prima di partire dal margine si controlla anche l'angolo cieco girando la testa.",
+   "fa": "پیش از حرکت از کنار جاده نقطه کور را هم با چرخاندن سر بررسی می‌کنید.",
+   "en": "Before pulling away you also check the blind spot by turning your head.",
+   "why": {
+    "it": "Lo specchietto non mostra tutto.",
+    "fa": "آینه همه چیز را نشان نمی‌دهد.",
+    "en": "The mirror does not show everything."
+   },
+   "fig": "fig-partenza-margine",
+   "source": "original",
+   "status": "active"
+  }
+ ]
+}
