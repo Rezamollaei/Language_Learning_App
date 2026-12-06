@@ -1,15 +1,15 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { GRAMMAR } from "../docs/js/placement-bank.js";
+import { GRAMMAR, VOCAB } from "../docs/js/placement-bank.js";
 import { createPlacement, parseQuestion, LEVELS, TEST_LENGTH } from "../docs/js/placement.js";
 import { LANGUAGE_CODES } from "../docs/js/languages.js";
 
-test("grammar bank: every language has at least 8 well-formed questions per level", () => {
+for (const [name, BANK, min] of [["grammar", GRAMMAR, 8], ["vocabulary", VOCAB, 5]]) test(`${name} bank: every language has at least ${min} well-formed questions per level`, () => {
   for (const code of LANGUAGE_CODES) {
-    assert.ok(GRAMMAR[code], `missing language ${code}`);
+    assert.ok(BANK[code], `missing language ${code}`);
     for (const lv of LEVELS) {
-      const list = GRAMMAR[code][lv];
-      assert.ok(list?.length >= 8, `${code} ${lv} has ${list?.length} questions`);
+      const list = BANK[code][lv];
+      assert.ok(list?.length >= min, `${code} ${lv} has ${list?.length} questions`);
       assert.equal(new Set(list.map((l) => parseQuestion(l).q)).size, list.length, `${code} ${lv} repeats a sentence`);
       for (const line of list) {
         const { q, answer, wrong } = parseQuestion(line);
@@ -71,4 +71,12 @@ test("placement: no question repeats within one test", () => {
       q = t.next({ ok: i++ % 3 !== 2 });
     }
   }
+});
+
+test("placement: every third question is a vocabulary question", () => {
+  const t = createPlacement("de", 1);
+  const kinds = [];
+  let q = t.first(), i = 0;
+  while (q) { kinds.push(q.kind); q = t.next({ ok: i++ % 2 === 0 }); }
+  kinds.forEach((k, i) => assert.equal(k, i % 3 === 2 ? "vocab" : "grammar"));
 });

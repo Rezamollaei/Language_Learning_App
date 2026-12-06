@@ -531,3 +531,360 @@ const FA = {
 };
 
 export const GRAMMAR = { en: EN, it: IT, de: DE, fr: FR, es: ES, tr: TR, ru: RU, fa: FA };
+
+// Vocabulary questions: every option fits the grammar of the sentence, only one fits its meaning.
+// About every third question of the test is one of these. At least 5 per level.
+export const VOCAB = {
+  en: {
+    A1: [
+      "I drink ___ every morning.|coffee|bread|chair|shoe",
+      "It's cold. Put on your ___.|coat|spoon|window|table",
+      "My father's mother is my ___.|grandmother|aunt|sister|daughter",
+      "We sleep in the ___.|bedroom|kitchen|fridge|oven",
+      "There are seven days in a ___.|week|month|year|hour"
+    ],
+    A2: [
+      "I'm ___. Can I have a sandwich?|hungry|thirsty|cold|angry",
+      "It's dark in here. Please ___ the light.|turn on|turn off|turn down|turn over",
+      "She went to the ___ to buy some medicine.|chemist's|bakery|library|stadium",
+      "The train was ___, so we waited for an hour.|late|early|empty|cheap",
+      "Can you ___ me your pen? I'll give it back.|lend|borrow|steal|keep"
+    ],
+    B1: [
+      "He ___ his exam, so he has to take it again.|failed|passed|won|lost",
+      "I can't ___ my keys anywhere.|find|look|search|watch",
+      "The weather ___ says it will rain tomorrow.|forecast|forecaster|foresight|forehead",
+      "She's very ___; she always tells the truth.|honest|generous|lazy|shy",
+      "We need to ___ a decision soon.|make|do|get|put"
+    ],
+    B2: [
+      "Because of the crisis, the company had to ___ 200 workers.|lay off|lay down|lay out|lay in",
+      "His argument was so ___ that everyone agreed.|convincing|confusing|reluctant|careless",
+      "The price of petrol has ___ sharply this year.|risen|raised|arisen|aroused",
+      "I ___ with my colleague; we have very different views.|disagree|dislike|disapprove|discourage",
+      "She was ___ by the news and started crying.|devastated|bored|relieved|amused"
+    ],
+    C1: [
+      "The new law was introduced to ___ crime in the city.|curb|curve|curl|cure",
+      "He gave an ___ answer, avoiding the question completely.|evasive|concise|candid|exhaustive",
+      "The report ___ the importance of early education.|highlights|enlightens|outshines|brightens",
+      "After weeks of talks, the two sides finally reached a ___.|compromise|commitment|complement|compliment",
+      "Despite all the setbacks, she remained ___.|optimistic|opportune|obsolete|obscure"
+    ],
+    C2: [
+      "Her ___ remarks offended everyone at the dinner.|tactless|tactful|discreet|diplomatic",
+      "The evidence was ___; nobody could doubt it.|incontrovertible|inconclusive|tenuous|flimsy",
+      "He's a ___ liar; you can't believe a word he says.|compulsive|compelling|complacent|compliant",
+      "The minister tried to ___ the scandal, but the press found out.|hush up|hold up|shore up|bring up",
+      "His speech was pure ___: many words, very little meaning.|verbiage|vernacular|verisimilitude|veracity"
+    ]
+  },
+  it: {
+    A1: [
+      "Bevo un bicchiere di ___.|acqua|pane|sedia|scarpa",
+      "Fa freddo, metto il ___.|cappotto|cucchiaio|tavolo|letto",
+      "La madre di mio padre è mia ___.|nonna|zia|sorella|figlia",
+      "Dormo nella ___.|camera da letto|cucina|piscina|strada",
+      "Una settimana ha sette ___.|giorni|mesi|anni|ore"
+    ],
+    A2: [
+      "Ho ___, mangio un panino.|fame|sete|sonno|freddo",
+      "È buio, ___ la luce, per favore.|accendi|spegni|chiudi|apri",
+      "Compro le medicine in ___.|farmacia|panetteria|biblioteca|palestra",
+      "Il treno è in ___, aspettiamo un'ora.|ritardo|anticipo|orario|viaggio",
+      "Mi ___ la penna? Te la restituisco subito.|presti|regali|rubi|vendi"
+    ],
+    B1: [
+      "Non ha superato l'esame, quindi deve ___.|ripeterlo|vincerlo|perderlo|saltarlo",
+      "Non riesco a ___ le chiavi da nessuna parte.|trovare|cercare|guardare|perdere",
+      "Le ___ del tempo dicono che domani pioverà.|previsioni|prevenzioni|provviste|promesse",
+      "È una persona molto ___: dice sempre la verità.|sincera|generosa|pigra|timida",
+      "Dobbiamo ___ una decisione presto.|prendere|fare|dare|mettere"
+    ],
+    B2: [
+      "A causa della crisi, l'azienda ha dovuto ___ 200 dipendenti.|licenziare|assumere|promuovere|premiare",
+      "Il suo ragionamento era così ___ che tutti erano d'accordo.|convincente|confuso|riluttante|distratto",
+      "Il prezzo della benzina è ___ molto quest'anno.|aumentato|alzato|elevato|sollevato",
+      "Non sono d'___ con te su questo punto.|accordo|intesa|umore|affare",
+      "Era ___ dalla notizia e si è messo a piangere.|sconvolto|annoiato|sollevato|divertito"
+    ],
+    C1: [
+      "La nuova legge serve a ___ la criminalità.|contrastare|contraddire|contraccambiare|contrattare",
+      "Ha dato una risposta ___, evitando del tutto la domanda.|evasiva|concisa|sincera|esauriente",
+      "Le due parti hanno raggiunto un ___ dopo settimane di trattative.|compromesso|complimento|complemento|compenso",
+      "Il rapporto ___ l'importanza dell'istruzione.|sottolinea|sottintende|sottrae|sottomette",
+      "Nonostante le difficoltà, è rimasta ___.|ottimista|ottusa|ostile|oziosa"
+    ],
+    C2: [
+      "I suoi commenti ___ hanno offeso tutti gli ospiti.|indelicati|discreti|garbati|diplomatici",
+      "Le prove erano ___: nessuno poteva dubitarne.|inconfutabili|inconcludenti|labili|fragili",
+      "Il ministro ha cercato di ___ lo scandalo, ma la stampa l'ha scoperto.|insabbiare|insaporire|insediare|insinuare",
+      "È un bugiardo ___: non si può credere a nulla di ciò che dice.|incallito|incantato|incaricato|incastrato",
+      "Parla in modo ___, con parole difficili che dicono poco.|ampolloso|asciutto|schietto|conciso"
+    ]
+  },
+  de: {
+    A1: [
+      "Ich trinke jeden Morgen ___.|Kaffee|Brot|Stuhl|Schuh",
+      "Es ist kalt. Ich ziehe meinen ___ an.|Mantel|Löffel|Tisch|Teller",
+      "Die Mutter meines Vaters ist meine ___.|Großmutter|Tante|Schwester|Tochter",
+      "Ich schlafe im ___.|Schlafzimmer|Kühlschrank|Supermarkt|Ofen",
+      "Eine Woche hat sieben ___.|Tage|Monate|Jahre|Stunden"
+    ],
+    A2: [
+      "Ich habe ___. Ich esse ein Brötchen.|Hunger|Durst|Angst|Kopfschmerzen",
+      "Es ist dunkel. Mach bitte das Licht ___.|an|aus|zu|ab",
+      "Medikamente kauft man in der ___.|Apotheke|Bäckerei|Bibliothek|Tankstelle",
+      "Der Zug hat Verspätung, wir müssen eine Stunde ___.|warten|fahren|laufen|kochen",
+      "Kannst du mir deinen Stift ___? Ich gebe ihn dir gleich zurück.|leihen|schenken|verkaufen|stehlen"
+    ],
+    B1: [
+      "Er ist durch die Prüfung ___ und muss sie wiederholen.|gefallen|gegangen|gekommen|gelaufen",
+      "Ich kann meine Schlüssel nirgends ___.|finden|suchen|schauen|verlieren",
+      "Laut ___ regnet es morgen.|Wetterbericht|Fahrplan|Speisekarte|Stadtplan",
+      "Sie ist sehr ___: Sie sagt immer die Wahrheit.|ehrlich|großzügig|faul|schüchtern",
+      "Wir müssen bald eine Entscheidung ___.|treffen|machen|tun|stellen"
+    ],
+    B2: [
+      "Wegen der Krise musste die Firma 200 Mitarbeiter ___.|entlassen|einstellen|befördern|belohnen",
+      "Sein Argument war so ___, dass alle zustimmten.|überzeugend|verwirrend|widerwillig|nachlässig",
+      "Die Benzinpreise sind dieses Jahr stark ___.|gestiegen|gestellt|gesteigert|gehoben",
+      "Da bin ich ganz anderer ___.|Meinung|Stimmung|Ahnung|Absicht",
+      "Sie war von der Nachricht so ___, dass sie weinte.|erschüttert|gelangweilt|erleichtert|amüsiert"
+    ],
+    C1: [
+      "Das neue Gesetz soll die Kriminalität ___.|eindämmen|eindecken|einbüßen|einbürgern",
+      "Er gab eine ___ Antwort und wich der Frage aus.|ausweichende|knappe|offene|gründliche",
+      "Nach wochenlangen Verhandlungen einigten sich beide Seiten auf einen ___.|Kompromiss|Kompliment|Komplex|Kommentar",
+      "Der Bericht ___ die Bedeutung der Bildung.|unterstreicht|unterschreibt|unterbricht|unterdrückt",
+      "Trotz aller Rückschläge blieb sie ___.|zuversichtlich|zugänglich|zuständig|zufällig"
+    ],
+    C2: [
+      "Seine ___ Bemerkungen beleidigten alle Gäste.|taktlosen|taktvollen|diskreten|diplomatischen",
+      "Die Beweise waren ___; niemand konnte daran zweifeln.|unwiderlegbar|unschlüssig|dürftig|fragwürdig",
+      "Der Minister versuchte, den Skandal zu ___, doch die Presse erfuhr davon.|vertuschen|vertauschen|vertrösten|verteuern",
+      "Er ist ein ___ Lügner; man kann ihm kein Wort glauben.|notorischer|notdürftiger|nötiger|notarieller",
+      "Seine Rede bestand nur aus ___ Phrasen ohne Inhalt.|hohlen|hohen|holden|hellen"
+    ]
+  },
+  fr: {
+    A1: [
+      "Le matin, je bois du ___.|café|pain|stylo|lit",
+      "Il fait froid, je mets mon ___.|manteau|couteau|bureau|lit",
+      "La mère de mon père est ma ___.|grand-mère|tante|sœur|fille",
+      "Je dors dans la ___.|chambre|cuisine|piscine|rue",
+      "Une semaine a sept ___.|jours|mois|ans|heures"
+    ],
+    A2: [
+      "J'ai ___, je mange un sandwich.|faim|soif|sommeil|froid",
+      "Il fait noir, ___ la lumière, s'il te plaît.|allume|éteins|ferme|ouvre",
+      "On achète des médicaments à la ___.|pharmacie|boulangerie|bibliothèque|piscine",
+      "Le train est en ___, nous attendons une heure.|retard|avance|vacances|colère",
+      "Tu peux me ___ ton stylo ? Je te le rends tout de suite.|prêter|emprunter|voler|vendre"
+    ],
+    B1: [
+      "Il a ___ son examen, il doit le repasser.|raté|réussi|gagné|passé",
+      "Je n'arrive pas à ___ mes clés.|trouver|chercher|regarder|perdre",
+      "Selon les ___ météo, il pleuvra demain.|prévisions|promesses|provisions|préventions",
+      "Elle est très ___ : elle dit toujours la vérité.|honnête|généreuse|paresseuse|timide",
+      "Nous devons ___ une décision bientôt.|prendre|faire|donner|mettre"
+    ],
+    B2: [
+      "À cause de la crise, l'entreprise a dû ___ 200 salariés.|licencier|embaucher|promouvoir|récompenser",
+      "Son argument était si ___ que tout le monde était d'accord.|convaincant|confus|réticent|négligent",
+      "Le prix de l'essence a beaucoup ___ cette année.|augmenté|élevé|levé|soulevé",
+      "Je ne suis pas d'___ avec toi.|accord|entente|affaire|humeur",
+      "Elle était ___ par la nouvelle et s'est mise à pleurer.|bouleversée|ennuyée|soulagée|amusée"
+    ],
+    C1: [
+      "La nouvelle loi vise à ___ la criminalité.|endiguer|enduire|endosser|endormir",
+      "Il a donné une réponse ___, sans répondre à la question.|évasive|concise|franche|exhaustive",
+      "Les deux parties sont parvenues à un ___ après des semaines de négociations.|compromis|compliment|complément|comportement",
+      "Le rapport ___ l'importance de l'éducation.|souligne|soulage|soude|souhaite",
+      "Malgré les revers, elle est restée ___.|optimiste|opportune|obsolète|obscure"
+    ],
+    C2: [
+      "Ses remarques ___ ont vexé tous les invités.|indélicates|délicates|discrètes|diplomatiques",
+      "Les preuves étaient ___ : personne ne pouvait en douter.|irréfutables|peu concluantes|ténues|fragiles",
+      "Le ministre a tenté d'___ le scandale, mais la presse l'a découvert.|étouffer|étoffer|épauler|éponger",
+      "C'est un menteur ___ : on ne peut rien croire de ce qu'il dit.|invétéré|invertébré|inventé|invité",
+      "Son discours n'était que du ___ : beaucoup de mots, peu d'idées.|verbiage|vernissage|virage|voyage"
+    ]
+  },
+  es: {
+    A1: [
+      "Bebo un vaso de ___.|agua|pan|silla|zapato",
+      "Hace frío, me pongo el ___.|abrigo|cuchillo|plato|sofá",
+      "La madre de mi padre es mi ___.|abuela|tía|hermana|hija",
+      "Duermo en el ___.|dormitorio|frigorífico|supermercado|horno",
+      "Una semana tiene siete ___.|días|meses|años|horas"
+    ],
+    A2: [
+      "Tengo ___, voy a comer un bocadillo.|hambre|sed|sueño|frío",
+      "Está oscuro, ___ la luz, por favor.|enciende|apaga|cierra|abre",
+      "Las medicinas se compran en la ___.|farmacia|panadería|biblioteca|piscina",
+      "El tren llega con ___, esperamos una hora.|retraso|adelanto|prisa|equipaje",
+      "¿Me ___ tu bolígrafo? Te lo devuelvo enseguida.|prestas|pides|robas|vendes"
+    ],
+    B1: [
+      "___ el examen y tiene que repetirlo.|Suspendió|Aprobó|Ganó|Pasó",
+      "No consigo ___ mis llaves.|encontrar|buscar|mirar|perder",
+      "Según el ___ del tiempo, mañana lloverá.|pronóstico|presupuesto|propósito|pronombre",
+      "Es muy ___: siempre dice la verdad.|sincera|generosa|perezosa|tímida",
+      "Tenemos que ___ una decisión pronto.|tomar|hacer|dar|poner"
+    ],
+    B2: [
+      "Por la crisis, la empresa tuvo que ___ a 200 empleados.|despedir|contratar|ascender|premiar",
+      "Su argumento era tan ___ que todos estuvieron de acuerdo.|convincente|confuso|reacio|descuidado",
+      "El precio de la gasolina ha ___ mucho este año.|subido|levantado|alzado|elevado",
+      "No estoy de ___ contigo.|acuerdo|opinión|humor|parecer",
+      "Estaba ___ por la noticia y se puso a llorar.|destrozada|aburrida|aliviada|divertida"
+    ],
+    C1: [
+      "La nueva ley pretende ___ la delincuencia.|frenar|fregar|freír|fruncir",
+      "Dio una respuesta ___, sin contestar a la pregunta.|evasiva|concisa|franca|exhaustiva",
+      "Tras semanas de negociaciones, ambas partes llegaron a un ___.|acuerdo|recuerdo|acorde|cuerdo",
+      "El informe ___ la importancia de la educación.|subraya|subasta|sublima|subleva",
+      "A pesar de los reveses, siguió siendo ___.|optimista|oportuna|obsoleta|oscura"
+    ],
+    C2: [
+      "Sus comentarios ___ ofendieron a todos los invitados.|desatinados|atinados|discretos|diplomáticos",
+      "Las pruebas eran ___: nadie podía dudar de ellas.|irrefutables|endebles|dudosas|frágiles",
+      "El ministro intentó ___ el escándalo, pero la prensa se enteró.|encubrir|encumbrar|encallar|encuadernar",
+      "Es un mentiroso ___: no se le puede creer nada.|empedernido|empedrado|empeñado|empinado",
+      "Su discurso fue pura ___: muchas palabras y pocas ideas.|palabrería|palabrota|paletería|palmera"
+    ]
+  },
+  tr: {
+    A1: [
+      "Her sabah ___ içerim.|çay|ekmek|sandalye|ayakkabı",
+      "Hava soğuk, ___ giyiyorum.|mont|kaşık|masa|pencere",
+      "Babamın annesi benim ___.|babaannem|teyzem|kız kardeşim|kızım",
+      "Ben ___ uyurum.|yatak odasında|buzdolabında|fırında|çantada",
+      "Bir haftada yedi ___ var.|gün|ay|yıl|saat"
+    ],
+    A2: [
+      "Çok ___, bir sandviç yiyeceğim.|acıktım|susadım|yoruldum|üşüdüm",
+      "Karanlık, lütfen ışığı ___.|aç|kapat|kır|sat",
+      "İlaçları ___ alırız.|eczaneden|fırından|kütüphaneden|stadyumdan",
+      "Tren ___, bir saat bekledik.|gecikti|ucuzladı|boşaldı|temizlendi",
+      "Kalemini bana ___? Hemen geri vereceğim.|ödünç verir misin|satar mısın|hediye eder misin|atar mısın"
+    ],
+    B1: [
+      "Sınavdan ___, tekrar girmesi gerekiyor.|kaldı|geçti|kazandı|kaçtı",
+      "Anahtarlarımı hiçbir yerde ___.|bulamıyorum|arayamıyorum|bakamıyorum|kaybedemiyorum",
+      "Hava ___ göre yarın yağmur yağacak.|tahminine|haritasına|faturasına|menüsüne",
+      "Çok ___ biridir, her zaman doğruyu söyler.|dürüst|cömert|tembel|utangaç",
+      "Yakında bir karar ___ gerekiyor.|vermemiz|yapmamız|koymamız|etmemiz"
+    ],
+    B2: [
+      "Kriz yüzünden şirket 200 çalışanı ___.|işten çıkardı|işe aldı|terfi ettirdi|ödüllendirdi",
+      "Argümanı o kadar ___ ki herkes ikna oldu.|inandırıcıydı|kafa karıştırıcıydı|isteksizdi|dikkatsizdi",
+      "Benzin fiyatları bu yıl çok ___.|arttı|kaldırdı|yükseltti|büyüttü",
+      "Bu konuda seninle ___ değilim.|hemfikir|hemşehri|hemşire|hemzemin",
+      "Haberi duyunca ___ ve ağlamaya başladı.|yıkıldı|sıkıldı|rahatladı|eğlendi"
+    ],
+    C1: [
+      "Yeni yasa suçu ___ amacıyla çıkarıldı.|azaltmak|artırmak|övmek|ödüllendirmek",
+      "Soruya doğrudan cevap vermek yerine ___ bir yanıt verdi.|kaçamak|doğrudan|açık|net",
+      "Haftalarca süren görüşmelerin ardından taraflar ___ vardı.|uzlaşmaya|üzülmeye|uğraşmaya|uyanmaya",
+      "Rapor eğitimin önemini ___.|vurguluyor|vuruyor|vazgeçiyor|varsayıyor",
+      "Tüm aksiliklere rağmen ___ kaldı.|iyimser|işsiz|ıslak|ilkel"
+    ],
+    C2: [
+      "Onun ___ sözleri tüm misafirleri kırdı.|patavatsız|nazik|ölçülü|diplomatik",
+      "Kanıtlar ___; kimse şüphe edemezdi.|tartışılmazdı|yetersizdi|zayıftı|belirsizdi",
+      "Bakan skandalı ___ çalıştı ama basın öğrendi.|örtbas etmeye|ilan etmeye|yaymaya|kutlamaya",
+      "O, ___ katılmamış bir yalancı; hiçbir sözüne inanılmaz.|su|süt|tuz|yağ",
+      "Konuşması boş ___ doluydu; çok söz, az anlam.|laflarla|taşlarla|kaplarla|yollarla"
+    ]
+  },
+  ru: {
+    A1: [
+      "Утром я пью ___.|кофе|хлеб|стул|ботинок",
+      "Холодно, я надеваю ___.|пальто|ложку|стол|окно",
+      "Мама моего папы — моя ___.|бабушка|тётя|сестра|дочь",
+      "Я сплю в ___.|спальне|холодильнике|духовке|сумке",
+      "В неделе семь ___.|дней|месяцев|лет|часов"
+    ],
+    A2: [
+      "Я хочу пить, дай мне, пожалуйста, ___.|воды|хлеба|соли|мяса",
+      "Темно, ___ свет, пожалуйста.|включи|выключи|закрой|открой",
+      "Лекарства покупают в ___.|аптеке|булочной|библиотеке|бассейне",
+      "Поезд ___, и мы ждали час.|опоздал|подешевел|опустел|помылся",
+      "Можешь ___ мне ручку? Я сразу верну.|одолжить|продать|подарить|украсть"
+    ],
+    B1: [
+      "Он ___ экзамен и должен его пересдать.|провалил|сдал|выиграл|купил",
+      "Я нигде не могу ___ ключи.|найти|искать|смотреть|потерять",
+      "По прогнозу ___ завтра будет дождь.|погоды|цен|поезда|врача",
+      "Она очень ___: всегда говорит правду.|честная|щедрая|ленивая|застенчивая",
+      "Нам нужно скоро ___ решение.|принять|сделать|дать|поставить"
+    ],
+    B2: [
+      "Из-за кризиса компания ___ 200 сотрудников.|уволила|наняла|повысила|наградила",
+      "Его аргумент был настолько ___, что все согласились.|убедительным|запутанным|неохотным|небрежным",
+      "Цены на бензин в этом году сильно ___.|выросли|растили|вырастили|воспитали",
+      "В этом вопросе наши мнения ___.|расходятся|расходуются|расстаются|рассыпаются",
+      "Она была ___ новостью и заплакала.|потрясена|заинтересована|успокоена|рассмешена"
+    ],
+    C1: [
+      "Новый закон призван ___ преступность.|сократить|сочинить|сопровождать|сохранить",
+      "Он дал ___ ответ, так и не ответив на вопрос.|уклончивый|прямой|откровенный|исчерпывающий",
+      "После недель переговоров стороны пришли к ___.|компромиссу|комплименту|комплекту|компоненту",
+      "Доклад ___ важность образования.|подчёркивает|подчиняет|подписывает|подслушивает",
+      "Несмотря на неудачи, она сохраняла ___.|оптимизм|организм|ограничение|оборудование"
+    ],
+    C2: [
+      "Его ___ замечания обидели всех гостей.|бестактные|тактичные|сдержанные|дипломатичные",
+      "Доказательства были ___: никто не мог в них усомниться.|неопровержимыми|шаткими|сомнительными|скудными",
+      "Министр пытался ___ скандал, но пресса всё узнала.|замять|размять|помять|снять",
+      "Он ___ лжец: ему нельзя верить ни в чём.|отъявленный|объявленный|отправленный|отравленный",
+      "Его речь была сплошным ___: много слов, мало смысла.|пустословием|пустырём|простором|постом"
+    ]
+  },
+  fa: {
+    A1: [
+      "من هر صبح ___ می‌نوشم.|چای|نان|صندلی|کفش",
+      "هوا سرد است، ___ می‌پوشم.|کاپشن|قاشق|میز|پنجره",
+      "مادرِ پدرم، ___ من است.|مادربزرگ|خاله|خواهر|دختر",
+      "من در ___ می‌خوابم.|اتاق خواب|یخچال|فر|کیف",
+      "یک هفته هفت ___ دارد.|روز|ماه|سال|ساعت"
+    ],
+    A2: [
+      "خیلی ___، یک ساندویچ می‌خورم.|گرسنه‌ام|تشنه‌ام|خسته‌ام|سردم",
+      "تاریک است، لطفاً چراغ را ___.|روشن کن|خاموش کن|ببند|بشکن",
+      "دارو را از ___ می‌خریم.|داروخانه|نانوایی|کتابخانه|ورزشگاه",
+      "قطار ___ کرد و یک ساعت منتظر ماندیم.|تأخیر|عجله|سفر|خرید",
+      "می‌توانی خودکارت را به من ___؟ زود پس می‌دهم.|قرض بدهی|بفروشی|هدیه بدهی|بدزدی"
+    ],
+    B1: [
+      "در امتحان ___ و باید دوباره امتحان بدهد.|رد شد|قبول شد|برنده شد|خرید کرد",
+      "کلیدهایم را هیچ جا ___.|پیدا نمی‌کنم|نمی‌گردم|نگاه نمی‌کنم|گم نمی‌کنم",
+      "طبق ___ هوا، فردا باران می‌بارد.|پیش‌بینی|پیشنهاد|پیشرفت|پیشانی",
+      "او خیلی ___ است؛ همیشه راست می‌گوید.|صادق|سخاوتمند|تنبل|خجالتی",
+      "باید زود یک تصمیم ___.|بگیریم|بکنیم|بدهیم|بزنیم"
+    ],
+    B2: [
+      "به خاطر بحران، شرکت ۲۰۰ کارمند را ___.|اخراج کرد|استخدام کرد|ترفیع داد|تشویق کرد",
+      "استدلالش آن‌قدر ___ بود که همه قبول کردند.|قانع‌کننده|گیج‌کننده|بی‌میل|بی‌دقت",
+      "قیمت بنزین امسال خیلی ___.|بالا رفت|بالا برد|بلند کرد|برداشت",
+      "در این مورد با تو ___ نیستم.|موافق|مواظب|مناسب|معتاد",
+      "از شنیدن خبر ___ شد و گریه کرد.|شوکه|کسل|آسوده|سرگرم"
+    ],
+    C1: [
+      "قانون جدید برای ___ جرم و جنایت وضع شد.|کاهش|افزایش|تشویق|ستایش",
+      "به جای پاسخ مستقیم، جوابی ___ داد.|طفره‌آمیز|مستقیم|صریح|روشن",
+      "پس از هفته‌ها مذاکره، دو طرف به ___ رسیدند.|توافق|تعارف|تفاوت|تصادف",
+      "این گزارش بر اهمیت آموزش ___ می‌کند.|تأکید|تقلید|تحمیل|تعطیل",
+      "با وجود همهٔ شکست‌ها، ___ ماند.|امیدوار|اجاره‌دار|انباردار|عزادار"
+    ],
+    C2: [
+      "سخنان ___ او همهٔ مهمانان را رنجاند.|نسنجیده|سنجیده|مؤدبانه|محتاطانه",
+      "شواهد ___ بود؛ هیچ‌کس نمی‌توانست در آن شک کند.|انکارناپذیر|ناکافی|سست|مبهم",
+      "وزیر سعی کرد رسوایی را ___ کند، اما رسانه‌ها فهمیدند.|لاپوشانی|افشا|اعلام|جشن",
+      "او دروغگوی ___ است؛ هیچ حرفش را نمی‌شود باور کرد.|قهاری|قهوه‌ای|قانونی|قدیمی",
+      "سخنرانی‌اش پر از ___ بود: کلمات زیاد، معنای کم.|لفاظی|لطافت|لیاقت|لجاجت"
+    ]
+  }
+};
