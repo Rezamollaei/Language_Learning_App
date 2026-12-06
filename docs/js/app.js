@@ -106,7 +106,7 @@ function addXp(amount) {
   save();
 }
 
-const logo = () => h("div", { class: "logo" }, h("span", { class: "logo-mark" }, "💬"), h("span", {}, APP_NAME));
+const logo = () => h("div", { class: "logo" }, h("span", { class: "logo-mark" }, h("img", { src: "img/brand/lingora-mark.png", alt: "", width: "40", height: "40" })), h("span", {}, APP_NAME));
 const btn = (label, onclick, cls = "btn primary", attrs = {}) => h("button", { class: cls, type: "button", onclick, ...attrs }, label);
 
 function guessUiLang() {
