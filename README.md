@@ -38,6 +38,7 @@ docs/                 ← the website (this folder is what Vercel serves)
   js/store.js         ← saving data (Supabase account or browser storage)
   js/config.js        ← your Supabase keys go here
 supabase/schema.sql   ← database table + security rules (run once in Supabase)
+supabase/activity.sql ← activity heartbeat for the admin dashboard (run once, after schema.sql)
 Language_Learning_App.py  ← the original command-line quiz
 ```
 
@@ -72,6 +73,16 @@ Until you do this, the app still works: progress is saved in each visitor's brow
    The links in sign-up and password-reset emails use this address.
 5. Optional: under **Authentication → Providers → Email**, you can turn off "Confirm email" so new users can start right away.
 6. Commit and push. Vercel redeploys, and the welcome screen shows "I already have an account".
+
+## Activity for the admin dashboard
+
+The admin dashboard (dashboard.lingora.club) lives in its own private repo. For its live users and activity numbers,
+run `supabase/activity.sql` once in the SQL Editor (after `schema.sql`; safe to re-run).
+
+While a tab is open and focused, `js/heartbeat.js` tells the database about once a minute: a random id for the tab,
+the screen's name (e.g. "Patente · practice"), the device type and the course track. Logged-in tabs are linked to the
+account; guests stay anonymous. Guest rows are deleted after 2 days, the rest after 90 days, and everything of an
+account when the account is deleted. Until the SQL is run, the website simply stops sending after the first try.
 
 You can see every user and their saved data in Supabase under **Authentication → Users** and **Table Editor → profiles**.
 

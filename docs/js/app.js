@@ -4,6 +4,7 @@ import { LANGUAGE_LIST, isLanguage } from "./languages.js";
 import { h, flag, today, speak, langAttrs } from "./util.js";
 import { buildLesson, buildPractice, renderExercise } from "./exercises.js";
 import { createPlacement } from "./placement.js";
+import { startHeartbeat, setPage } from "./heartbeat.js";
 import { T, setUiLang, langName, praise, addStrings } from "./i18n.js";
 import * as store from "./store.js";
 import { initPatente, showPatente, startPatenteOnboarding } from "./patente/views.js";
@@ -139,6 +140,7 @@ function guessUiLang() {
 
 // ---------- Welcome ----------
 function showWelcome() {
+  setPage("Welcome");
   setUiLang(data?.profile?.native || guessUiLang());
   mount(h("div", { class: "welcome" },
     h("header", { class: "welcome-top" }, logo()),
@@ -189,6 +191,7 @@ function switchTrack(track) {
 }
 
 function showTrackChoice() {
+  setPage("Choose course");
   if (!data) data = store.emptyData();
   setUiLang(data.profile.native || guessUiLang());
   const prev = langReady() ? "lang" : patenteReady() ? "patente" : null;
@@ -211,6 +214,7 @@ const QUESTION_START = 3;
 const TOTAL_STEPS = QUESTION_START + ONBOARDING.length + 1;
 
 function startOnboarding(fromStep = 0) {
+  setPage("Language · set-up");
   if (!data) data = store.emptyData();
   if (!data.profile.native) data.profile.native = guessUiLang();
   const u = store.currentUser();
@@ -312,6 +316,7 @@ function ensureCourse(code) {
 
 // ---------- Placement test ----------
 function startPlacement() {
+  setPage("Language · placement test");
   ensureCourse(lang());
   const placement = createPlacement(lang(), START_LEVEL[data.profile.answers.experience] ?? 0);
   runSession({
@@ -355,6 +360,7 @@ function afterPlacement() {
 // showAuth("signup") opens the account step instead (showSignup).
 function showAuth(mode = "login") {
   if (mode === "signup") return showSignup();
+  setPage("Log in");
   const msg = h("p", { class: "form-msg", role: "status" });
   const email = h("input", { type: "email", required: true, placeholder: T("email"), autocomplete: "email", dir: "ltr" });
   const pass = withEye(h("input", { type: "password", required: true, placeholder: T("ob_password"), autocomplete: "current-password", dir: "ltr" }));
@@ -399,6 +405,7 @@ function showAuth(mode = "login") {
 // ---------- Support form outside the courses ----------
 // From "Need help?" on the log-in, sign-up and code pages, for people who can't get into the app.
 function showSupportPage() {
+  setPage("Support");
   const back = app.firstElementChild; // the page we came from, shown again by ←
   mount(h("div", { class: "auth support-page" },
     h("header", { class: "welcome-top" }, btn("←", () => (back ? mount(back) : showWelcome()), "icon-btn back-btn", { "aria-label": T("back") }), logo()),
@@ -410,6 +417,7 @@ function showSupportPage() {
 // A code, not a link: it works the same in the website and in a future phone app, and on any device.
 const CODE_WAIT = 60; // seconds before another code can be sent (Supabase allows one a minute)
 function showVerify(email, { sendNow = false } = {}) {
+  setPage("Verify email");
   const msg = h("p", { class: "form-msg", role: "status" });
   const setMsg = (text, cls = "") => { msg.className = "form-msg " + cls; msg.textContent = text; };
   const code = h("input", {
@@ -481,6 +489,7 @@ function showVerify(email, { sendNow = false } = {}) {
 // New learners start here (then step 2: what to study, step 3: that course's questions).
 // Guests who already study in this browser also come here to save their progress; their data is kept.
 function showSignup() {
+  setPage("Sign up");
   if (!data) data = store.emptyData();
   setUiLang(data.profile.native || guessUiLang());
   const u = store.currentUser();
@@ -599,6 +608,7 @@ function showHome(newTab) {
   if (newTab) tab = newTab;
   if (!data?.profile?.target || !course()?.placementDone) return startOnboarding(data?.profile?.name ? 2 : 0);
   if (data.track !== "lang") { data.track = "lang"; save(); }
+  setPage(`Language · ${tab}`);
   setUiLang(native());
   refreshDay();
   const main = tab === "learn" ? journeyView() : tab === "practice" ? practiceView() : tab === "support" ? supportView({ name: data.profile.name, course: lang(), onDone: () => showHome("learn") }) : profileView();
@@ -929,6 +939,7 @@ function sideCards() {
 // ---------- Lessons ----------
 function startLesson(ui, li) {
   const id = `${UNITS[ui].id}-${li}`;
+  setPage(`Language · lesson ${id}`);
   const replay = Boolean(course().completed[id]);
   runSession({
     mode: "lesson",
@@ -945,6 +956,7 @@ function startLesson(ui, li) {
 }
 
 function startPractice() {
+  setPage("Language · practice session");
   runSession({
     mode: "practice",
     title: T("nav_practice"),
@@ -1103,5 +1115,6 @@ initPatente({
       btn(T("logout"), async () => { await store.signOut().catch(() => {}); location.reload(); }, "btn secondary")));
   }
   if (data?.profile?.native) setUiLang(data.profile.native);
+  startHeartbeat({ track: () => data?.track });
   enterApp();
 })();
