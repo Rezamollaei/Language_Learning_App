@@ -29,6 +29,9 @@ const LESSON_ICONS = ["🔤", "🧩", "💬"];
 const OLD_START_LEVELS = ["A1", "A1", "A1", "A2", "A2", "A2", "B1", "B1", "B2", "B2", "C1", "C1", "C2", "C2"];
 
 document.addEventListener("keydown", (e) => { if (!dialogOpen()) keyHandler?.(e); });
+// Marks the page as scrolled, so the top bar shows a line under it (css: .scrolled .top-stats).
+const markScrolled = () => document.documentElement.classList.toggle("scrolled", window.scrollY > 4);
+window.addEventListener("scroll", markScrolled, { passive: true });
 document.addEventListener("click", (e) => {
   if (!e.target.closest(".course-switch")) document.querySelectorAll(".course-menu").forEach((m) => (m.hidden = true));
 });
