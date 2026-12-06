@@ -224,7 +224,7 @@ p { margin: 0; }
 .nav-icon { font-size: 1.5rem; }
 .bottomnav { display: none; direction: ltr; }
 [dir="rtl"] .bottomnav > * { direction: rtl; }
-.home-main { padding: 20px clamp(16px, 3vw, 40px) 100px; }
+.home-main { --main-pad: clamp(16px, 3vw, 40px); padding: 20px var(--main-pad) 100px; }
 .home-side { padding: 20px 0 40px 24px; display: grid; gap: 16px; align-content: start; position: sticky; top: 0; height: 100vh; overflow: auto; }
 .side-card { background: var(--surface); border: 2px solid var(--border); border-radius: var(--radius); padding: 18px; display: grid; gap: 12px; }
 .side-card h3 { font-size: 1.05rem; }
@@ -234,7 +234,15 @@ p { margin: 0; }
 .level-mini { font-weight: 900; color: #fff; background: var(--primary); border-radius: 12px; padding: 6px 10px; }
 
 /* Top bar: always laid out from the left (photo, XP, streak, course), also in Persian. */
-.top-stats { direction: ltr; display: flex; align-items: center; gap: 10px; justify-content: flex-start; margin-bottom: 18px; position: sticky; top: 0; z-index: 5; background: var(--bg); padding: 8px 0; }
+/* It stays at the top while the page scrolls. It covers the whole column, including the page's top padding,
+   so nothing shows above or beside it; a line appears under it once the page is scrolled. */
+.top-stats {
+  direction: ltr; display: flex; align-items: center; gap: 10px; justify-content: flex-start;
+  position: sticky; top: 0; z-index: 20; background: var(--bg);
+  margin: -20px calc(-1 * var(--main-pad)) 18px; padding: 14px var(--main-pad) 10px;
+  border-bottom: 2px solid transparent; transition: border-color 0.15s, box-shadow 0.15s;
+}
+.scrolled .top-stats { border-bottom-color: var(--border); box-shadow: 0 6px 14px -10px rgba(58, 42, 32, 0.25); }
 [dir="rtl"] .top-stats > * { direction: rtl; }
 .course-switch { position: static; } /* the menu opens from the left edge of the bar */
 .stat-chip {
@@ -248,7 +256,7 @@ button.stat-chip:hover { background: var(--surface-2); }
 .stat-chip.xp { color: var(--amber-dark); }
 .caret { color: var(--muted); font-size: 0.8rem; }
 .course-menu {
-  position: absolute; top: calc(100% + 2px); left: 0; min-width: 240px; max-width: calc(100vw - 32px); z-index: 20;
+  position: absolute; top: calc(100% + 2px); left: var(--main-pad, 0px); min-width: 240px; max-width: calc(100vw - 32px); z-index: 20;
   background: var(--surface); border: 2px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow); padding: 8px; display: grid; gap: 4px;
 }
 .course-item { font: inherit; font-weight: 800; display: flex; align-items: center; gap: 12px; padding: 10px; border-radius: 12px; background: none; border: 0; cursor: pointer; color: var(--text); text-align: start; }
