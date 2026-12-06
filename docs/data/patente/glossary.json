@@ -392,6 +392,15 @@
     { "id": "inquinamento-acustico", "it": "inquinamento acustico", "fa": "آلودگی صوتی", "en": "noise pollution", "lesson": "s24-l01" },
     { "id": "filtro-antiparticolato", "it": "filtro antiparticolato", "fa": "فیلتر ذرات (دیزل)", "en": "particulate filter", "lesson": "s24-l02" },
     { "id": "polveri-sottili", "it": "polveri sottili", "fa": "ذرات ریز معلق", "en": "fine particulates", "lesson": "s24-l02" },
-    { "id": "centro-raccolta", "it": "centri di raccolta", "fa": "مراکز جمع‌آوری زباله", "en": "collection centres", "lesson": "s24-l03" }
+    { "id": "centro-raccolta", "it": "centri di raccolta", "fa": "مراکز جمع‌آوری زباله", "en": "collection centres", "lesson": "s24-l03" },
+    { "id": "coefficiente-aderenza", "it": "coefficiente di aderenza", "fa": "ضریب چسبندگی", "en": "coefficient of grip", "lesson": "s25-l01" },
+    { "id": "forza-centrifuga", "it": "forza centrifuga", "fa": "نیروی گریز از مرکز", "en": "centrifugal force", "lesson": "s25-l01" },
+    { "id": "abs", "it": "ABS", "fa": "سیستم ضدقفل ترمز", "en": "anti-lock braking system", "lesson": "s25-l01" },
+    { "id": "battistrada", "it": "battistrada", "fa": "آج لاستیک", "en": "tread", "lesson": "s25-l02" },
+    { "id": "cric", "it": "cric", "fa": "جک", "en": "jack", "lesson": "s25-l02" },
+    { "id": "sospensioni-veicolo", "it": "sospensioni", "fa": "سیستم تعلیق", "en": "suspension (of a vehicle)", "lesson": "s25-l03" },
+    { "id": "ammortizzatori", "it": "ammortizzatori", "fa": "کمک‌فنرها", "en": "shock absorbers", "lesson": "s25-l04" },
+    { "id": "impianto-scarico", "it": "impianto di scarico", "fa": "سیستم اگزوز", "en": "exhaust system", "lesson": "s25-l05" },
+    { "id": "interruttore-emergenza", "it": "interruttore di emergenza", "fa": "کلید قطع اضطراری", "en": "engine kill switch", "lesson": "s25-l06" }
   ]
 }

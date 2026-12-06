@@ -1,0 +1,595 @@
+{
+ "topic": 25,
+ "questions": [
+  {
+   "id": "s25-001",
+   "topic": 25,
+   "season": 25,
+   "lesson": "s25-l01",
+   "answer": true,
+   "it": "Il coefficiente di aderenza è più basso sul ghiaccio che sull'asfalto asciutto.",
+   "fa": "ضریب چسبندگی روی یخ کمتر از آسفالت خشک است.",
+   "en": "The coefficient of grip is lower on ice than on dry asphalt.",
+   "why": {
+    "it": "Molto più basso.",
+    "fa": "خیلی کمتر.",
+    "en": "Much lower."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s25-002",
+   "topic": 25,
+   "season": 25,
+   "lesson": "s25-l01",
+   "answer": true,
+   "it": "Raddoppiando la velocità la forza centrifuga diventa quattro volte maggiore.",
+   "fa": "با دو برابر شدن سرعت نیروی گریز از مرکز چهار برابر می‌شود.",
+   "en": "Doubling the speed makes centrifugal force four times greater.",
+   "why": {
+    "it": "Cresce con il quadrato della velocità.",
+    "fa": "با مجذور سرعت زیاد می‌شود.",
+    "en": "It grows with the square of speed."
+   },
+   "fig": "fig-forza-centrifuga",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s25-003",
+   "topic": 25,
+   "season": 25,
+   "lesson": "s25-l01",
+   "answer": false,
+   "it": "La forza centrifuga è minore nelle curve strette.",
+   "fa": "نیروی گریز از مرکز در پیچ‌های تند کمتر است.",
+   "en": "Centrifugal force is smaller on tight bends.",
+   "why": {
+    "it": "È maggiore.",
+    "fa": "بیشتر است.",
+    "en": "It is greater."
+   },
+   "fig": "fig-forza-centrifuga",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s25-004",
+   "topic": 25,
+   "season": 25,
+   "lesson": "s25-l01",
+   "answer": true,
+   "it": "Un carico pesante sul tetto aumenta il rischio di ribaltamento in curva.",
+   "fa": "بار سنگین روی سقف خطر واژگونی در پیچ را زیاد می‌کند.",
+   "en": "A heavy roof load increases the risk of rolling over on a bend.",
+   "why": {
+    "it": "Alza il baricentro.",
+    "fa": "مرکز ثقل را بالا می‌برد.",
+    "en": "It raises the centre of gravity."
+   },
+   "fig": "fig-ribaltamento",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s25-005",
+   "topic": 25,
+   "season": 25,
+   "lesson": "s25-l01",
+   "answer": true,
+   "it": "L'ABS permette di sterzare durante una frenata di emergenza.",
+   "fa": "ABS اجازه می‌دهد هنگام ترمز اضطراری فرمان بدهید.",
+   "en": "ABS lets you steer during emergency braking.",
+   "why": {
+    "it": "Le ruote non si bloccano.",
+    "fa": "چرخ‌ها قفل نمی‌شوند.",
+    "en": "The wheels do not lock."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s25-006",
+   "topic": 25,
+   "season": 25,
+   "lesson": "s25-l01",
+   "answer": false,
+   "it": "Con l'ABS si deve pompare sul pedale del freno.",
+   "fa": "با ABS باید پدال ترمز را پمپ کرد.",
+   "en": "With ABS you must pump the brake pedal.",
+   "why": {
+    "it": "Si tiene premuto con decisione.",
+    "fa": "محکم فشرده نگه می‌دارید.",
+    "en": "Keep it pressed firmly."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s25-007",
+   "topic": 25,
+   "season": 25,
+   "lesson": "s25-l02",
+   "answer": true,
+   "it": "Il battistrada di un'auto deve essere profondo almeno 1,6 mm.",
+   "fa": "آج لاستیک خودرو باید دست‌کم ۱٫۶ میلی‌متر عمق داشته باشد.",
+   "en": "A car's tread must be at least 1.6 mm deep.",
+   "why": {
+    "it": "Limite di legge.",
+    "fa": "حد قانونی.",
+    "en": "The legal limit."
+   },
+   "fig": "fig-battistrada",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s25-008",
+   "topic": 25,
+   "season": 25,
+   "lesson": "s25-l02",
+   "answer": false,
+   "it": "Con il battistrada consumato l'aderenza sul bagnato aumenta.",
+   "fa": "با آج فرسوده چسبندگی روی خیس بیشتر می‌شود.",
+   "en": "With worn tread, grip on wet roads increases.",
+   "why": {
+    "it": "Diminuisce molto.",
+    "fa": "خیلی کم می‌شود.",
+    "en": "It drops sharply."
+   },
+   "fig": "fig-battistrada",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s25-009",
+   "topic": 25,
+   "season": 25,
+   "lesson": "s25-l02",
+   "answer": true,
+   "it": "La pressione delle gomme si controlla a pneumatici freddi.",
+   "fa": "فشار باد لاستیک با لاستیک سرد بررسی می‌شود.",
+   "en": "Tyre pressure is checked with the tyres cold.",
+   "why": {
+    "it": "Da caldi la lettura è falsata.",
+    "fa": "در حالت گرم عدد اشتباه است.",
+    "en": "Warm readings are misleading."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s25-010",
+   "topic": 25,
+   "season": 25,
+   "lesson": "s25-l02",
+   "answer": false,
+   "it": "Pneumatici sgonfi riducono i consumi.",
+   "fa": "لاستیک کم‌باد مصرف را کم می‌کند.",
+   "en": "Under-inflated tyres reduce fuel consumption.",
+   "why": {
+    "it": "Li aumentano.",
+    "fa": "زیادش می‌کنند.",
+    "en": "They increase it."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s25-011",
+   "topic": 25,
+   "season": 25,
+   "lesson": "s25-l02",
+   "answer": true,
+   "it": "Prima di sollevare l'auto con il cric si allentano i bulloni della ruota.",
+   "fa": "پیش از بالا بردن خودرو با جک پیچ‌های چرخ را شل می‌کنید.",
+   "en": "Before raising the car with the jack you loosen the wheel bolts.",
+   "why": {
+    "it": "La ruota a terra non gira.",
+    "fa": "چرخ روی زمین نمی‌چرخد.",
+    "en": "The wheel on the ground does not turn."
+   },
+   "fig": "fig-cambio-ruota",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s25-012",
+   "topic": 25,
+   "season": 25,
+   "lesson": "s25-l02",
+   "answer": false,
+   "it": "Il cric si può mettere in qualsiasi punto sotto l'auto.",
+   "fa": "جک را می‌توان هر جای زیر خودرو گذاشت.",
+   "en": "The jack may be placed anywhere under the car.",
+   "why": {
+    "it": "Solo nei punti indicati.",
+    "fa": "فقط در نقاط مشخص.",
+    "en": "Only at the indicated points."
+   },
+   "fig": "fig-cambio-ruota",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s25-013",
+   "topic": 25,
+   "season": 25,
+   "lesson": "s25-l02",
+   "answer": true,
+   "it": "Sullo stesso asse vanno montati pneumatici uguali.",
+   "fa": "روی یک محور باید لاستیک‌های یکسان نصب شود.",
+   "en": "Identical tyres must be fitted on the same axle.",
+   "why": {
+    "it": "Stesso tipo e misura.",
+    "fa": "یک نوع و اندازه.",
+    "en": "Same type and size."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s25-014",
+   "topic": 25,
+   "season": 25,
+   "lesson": "s25-l03",
+   "answer": true,
+   "it": "Il freno di servizio agisce su tutte le ruote.",
+   "fa": "ترمز اصلی روی همه چرخ‌ها عمل می‌کند.",
+   "en": "The service brake acts on all wheels.",
+   "why": {
+    "it": "Si aziona con il pedale.",
+    "fa": "با پدال کار می‌کند.",
+    "en": "Operated by the pedal."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s25-015",
+   "topic": 25,
+   "season": 25,
+   "lesson": "s25-l03",
+   "answer": true,
+   "it": "Nelle lunghe discese conviene usare il freno motore.",
+   "fa": "در سرازیری طولانی بهتر است از ترمز موتور استفاده کنید.",
+   "en": "On long descents it is best to use engine braking.",
+   "why": {
+    "it": "Per non surriscaldare i freni.",
+    "fa": "تا ترمزها داغ نشوند.",
+    "en": "So the brakes do not overheat."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s25-016",
+   "topic": 25,
+   "season": 25,
+   "lesson": "s25-l03",
+   "answer": false,
+   "it": "Frenare di continuo in discesa rende i freni più efficaci.",
+   "fa": "ترمز پیوسته در سرازیری ترمزها را مؤثرتر می‌کند.",
+   "en": "Braking continuously downhill makes the brakes more effective.",
+   "why": {
+    "it": "Si surriscaldano e perdono efficacia.",
+    "fa": "داغ می‌شوند و کارایی کم می‌شود.",
+    "en": "They overheat and lose effectiveness."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s25-017",
+   "topic": 25,
+   "season": 25,
+   "lesson": "s25-l03",
+   "answer": true,
+   "it": "Le sospensioni aiutano a mantenere le ruote a contatto con la strada.",
+   "fa": "سیستم تعلیق به تماس چرخ‌ها با جاده کمک می‌کند.",
+   "en": "The suspension helps keep the wheels in contact with the road.",
+   "why": {
+    "it": "Per la stabilità.",
+    "fa": "برای پایداری.",
+    "en": "For stability."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s25-018",
+   "topic": 25,
+   "season": 25,
+   "lesson": "s25-l03",
+   "answer": false,
+   "it": "Il livello del liquido dei freni non va mai controllato.",
+   "fa": "سطح روغن ترمز هرگز بررسی نمی‌شود.",
+   "en": "The brake fluid level never needs checking.",
+   "why": {
+    "it": "Va controllato regolarmente.",
+    "fa": "باید مرتب بررسی شود.",
+    "en": "It must be checked regularly."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s25-019",
+   "topic": 25,
+   "season": 25,
+   "lesson": "s25-l04",
+   "answer": true,
+   "it": "Ammortizzatori consumati allungano lo spazio di frenata.",
+   "fa": "کمک‌فنر فرسوده مسافت ترمز را بیشتر می‌کند.",
+   "en": "Worn shock absorbers lengthen the braking distance.",
+   "why": {
+    "it": "Le ruote rimbalzano.",
+    "fa": "چرخ‌ها می‌جهند.",
+    "en": "The wheels bounce."
+   },
+   "fig": "fig-ammortizzatori",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s25-020",
+   "topic": 25,
+   "season": 25,
+   "lesson": "s25-l04",
+   "answer": false,
+   "it": "Ammortizzatori consumati migliorano la tenuta di strada.",
+   "fa": "کمک‌فنر فرسوده جاده‌گیری را بهتر می‌کند.",
+   "en": "Worn shock absorbers improve road holding.",
+   "why": {
+    "it": "La peggiorano.",
+    "fa": "بدترش می‌کنند.",
+    "en": "They make it worse."
+   },
+   "fig": "fig-ammortizzatori",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s25-021",
+   "topic": 25,
+   "season": 25,
+   "lesson": "s25-l04",
+   "answer": true,
+   "it": "Vibrazioni al volante possono indicare ruote non equilibrate.",
+   "fa": "لرزش فرمان ممکن است نشانه بالانس نبودن چرخ‌ها باشد.",
+   "en": "Vibration at the steering wheel may mean unbalanced wheels.",
+   "why": {
+    "it": "Serve l'equilibratura.",
+    "fa": "بالانس لازم است.",
+    "en": "They need balancing."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s25-022",
+   "topic": 25,
+   "season": 25,
+   "lesson": "s25-l04",
+   "answer": true,
+   "it": "Se l'auto tira da un lato, le gomme possono avere pressioni diverse.",
+   "fa": "اگر خودرو به یک طرف بکشد ممکن است فشار لاستیک‌ها متفاوت باشد.",
+   "en": "If the car pulls to one side, the tyres may have different pressures.",
+   "why": {
+    "it": "O la convergenza è sbagliata.",
+    "fa": "یا تنظیم فرمان اشتباه است.",
+    "en": "Or the alignment is wrong."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s25-023",
+   "topic": 25,
+   "season": 25,
+   "lesson": "s25-l04",
+   "answer": false,
+   "it": "Dopo un incidente lieve non serve controllare il veicolo.",
+   "fa": "پس از تصادف جزئی بررسی وسیله لازم نیست.",
+   "en": "After a minor accident the vehicle need not be checked.",
+   "why": {
+    "it": "Si controllano sterzo, freni e sospensioni.",
+    "fa": "فرمان، ترمز و تعلیق بررسی می‌شوند.",
+    "en": "Check steering, brakes and suspension."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s25-024",
+   "topic": 25,
+   "season": 25,
+   "lesson": "s25-l05",
+   "answer": true,
+   "it": "Il livello dell'olio motore si controlla a motore freddo e in piano.",
+   "fa": "سطح روغن موتور با موتور سرد و روی سطح صاف بررسی می‌شود.",
+   "en": "The engine oil level is checked with the engine cold and on level ground.",
+   "why": {
+    "it": "Per una misura corretta.",
+    "fa": "برای اندازه درست.",
+    "en": "For a correct reading."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s25-025",
+   "topic": 25,
+   "season": 25,
+   "lesson": "s25-l05",
+   "answer": true,
+   "it": "Un impianto di scarico bucato può far entrare gas nell'abitacolo.",
+   "fa": "اگزوز سوراخ ممکن است گاز را وارد اتاق کند.",
+   "en": "A holed exhaust system may let fumes into the cabin.",
+   "why": {
+    "it": "Anche monossido di carbonio.",
+    "fa": "حتی مونوکسید کربن.",
+    "en": "Including carbon monoxide."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s25-026",
+   "topic": 25,
+   "season": 25,
+   "lesson": "s25-l05",
+   "answer": false,
+   "it": "Un impianto di scarico bucato riduce il rumore.",
+   "fa": "اگزوز سوراخ سروصدا را کم می‌کند.",
+   "en": "A holed exhaust system reduces noise.",
+   "why": {
+    "it": "Lo aumenta.",
+    "fa": "زیادش می‌کند.",
+    "en": "It increases it."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s25-027",
+   "topic": 25,
+   "season": 25,
+   "lesson": "s25-l05",
+   "answer": false,
+   "it": "Il liquido di raffreddamento si controlla aprendo il tappo a motore caldo.",
+   "fa": "مایع خنک‌کننده با باز کردن در در حالت موتور داغ بررسی می‌شود.",
+   "en": "Coolant is checked by opening the cap with the engine hot.",
+   "why": {
+    "it": "A motore freddo.",
+    "fa": "با موتور سرد.",
+    "en": "With the engine cold."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s25-028",
+   "topic": 25,
+   "season": 25,
+   "lesson": "s25-l05",
+   "answer": true,
+   "it": "Le spazzole del tergicristallo consumate vanno sostituite.",
+   "fa": "تیغه‌های فرسوده برف‌پاک‌کن باید عوض شوند.",
+   "en": "Worn wiper blades must be replaced.",
+   "why": {
+    "it": "Lasciano righe sul vetro.",
+    "fa": "روی شیشه خط می‌اندازند.",
+    "en": "They leave streaks."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s25-029",
+   "topic": 25,
+   "season": 25,
+   "lesson": "s25-l06",
+   "answer": true,
+   "it": "L'interruttore di emergenza della moto spegne subito il motore.",
+   "fa": "کلید قطع اضطراری موتور فوراً موتور را خاموش می‌کند.",
+   "en": "The motorcycle kill switch stops the engine at once.",
+   "why": {
+    "it": "È sul manubrio.",
+    "fa": "روی فرمان است.",
+    "en": "It is on the handlebar."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s25-030",
+   "topic": 25,
+   "season": 25,
+   "lesson": "s25-l06",
+   "answer": false,
+   "it": "L'interruttore di emergenza serve ad accendere le luci di emergenza.",
+   "fa": "کلید قطع اضطراری برای روشن کردن چراغ اضطراری است.",
+   "en": "The kill switch is for switching on the hazard lights.",
+   "why": {
+    "it": "Spegne il motore.",
+    "fa": "موتور را خاموش می‌کند.",
+    "en": "It stops the engine."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s25-031",
+   "topic": 25,
+   "season": 25,
+   "lesson": "s25-l06",
+   "answer": true,
+   "it": "La catena della moto deve essere lubrificata.",
+   "fa": "زنجیر موتور باید روغن‌کاری شود.",
+   "en": "The motorcycle chain must be lubricated.",
+   "why": {
+    "it": "E pulita.",
+    "fa": "و تمیز.",
+    "en": "And clean."
+   },
+   "fig": "fig-catena-moto",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s25-032",
+   "topic": 25,
+   "season": 25,
+   "lesson": "s25-l06",
+   "answer": false,
+   "it": "Una catena molto lenta è più sicura di una con il giusto gioco.",
+   "fa": "زنجیر خیلی شل از زنجیر با لقی درست ایمن‌تر است.",
+   "en": "A very loose chain is safer than a correctly adjusted one.",
+   "why": {
+    "it": "Può uscire dalla corona.",
+    "fa": "ممکن است از چرخ‌دنده دربیاید.",
+    "en": "It can come off the sprocket."
+   },
+   "fig": "fig-catena-moto",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s25-033",
+   "topic": 25,
+   "season": 25,
+   "lesson": "s25-l06",
+   "answer": true,
+   "it": "Sulla moto un guasto ai freni o alle gomme è particolarmente pericoloso.",
+   "fa": "در موتور خرابی ترمز یا لاستیک به‌ویژه خطرناک است.",
+   "en": "On a motorcycle a brake or tyre fault is particularly dangerous.",
+   "why": {
+    "it": "Si controllano spesso.",
+    "fa": "مرتب بررسی می‌شوند.",
+    "en": "Check them often."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s25-034",
+   "topic": 25,
+   "season": 25,
+   "lesson": "s25-l06",
+   "answer": false,
+   "it": "Una catena troppo tesa dura di più.",
+   "fa": "زنجیر خیلی سفت بیشتر عمر می‌کند.",
+   "en": "A chain that is too tight lasts longer.",
+   "why": {
+    "it": "Si consuma in fretta.",
+    "fa": "زود می‌ساید.",
+    "en": "It wears quickly."
+   },
+   "fig": "fig-catena-moto",
+   "source": "original",
+   "status": "active"
+  }
+ ]
+}

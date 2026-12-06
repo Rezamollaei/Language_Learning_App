@@ -609,7 +609,14 @@
     "fa": "خودرو: نگهداری، پایداری و چسبندگی به جاده",
     "en": "The vehicle: maintenance, stability and road holding"
    },
-   "lessons": [],
+   "lessons": [
+    "s25-l01",
+    "s25-l02",
+    "s25-l03",
+    "s25-l04",
+    "s25-l05",
+    "s25-l06"
+   ],
    "test": {
     "questions": 20,
     "seconds": 900,

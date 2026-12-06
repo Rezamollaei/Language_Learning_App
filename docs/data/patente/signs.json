@@ -2779,6 +2779,48 @@
       "meaning": { "it": "Olio usato, batterie, pneumatici e liquidi vanno consegnati ai centri di raccolta autorizzati o all'officina, mai gettati nell'ambiente.", "fa": "روغن کارکرده، باتری، لاستیک و مایعات باید به مراکز جمع‌آوری مجاز یا تعمیرگاه تحویل شوند، هرگز در طبیعت رها نشوند.", "en": "Used oil, batteries, tyres and fluids must be taken to authorised collection centres or the garage, never dumped in the environment." },
       "applies": { "it": "Un veicolo da rottamare si porta a un centro di demolizione autorizzato.", "fa": "وسیله اسقاطی به مرکز اسقاط مجاز برده می‌شود.", "en": "A vehicle to be scrapped goes to an authorised breaker's yard." },
       "alt": { "it": "Una tanica d'olio, una batteria e uno pneumatico con frecce verso un cassonetto con il simbolo del riciclo; un tombino con una X rossa.", "fa": "یک گالن روغن، یک باتری و یک لاستیک با فلش به سمت سطل با نماد بازیافت؛ یک دریچه فاضلاب با ضربدر قرمز.", "en": "An oil can, a battery and a tyre with arrows towards a bin with the recycling symbol; a drain with a red X." }
+    },
+    {
+      "id": "fig-forza-centrifuga", "img": "img/patente/fig-forza-centrifuga.svg", "category": "figura", "season": 25,
+      "name": { "it": "Forza centrifuga in curva", "fa": "نیروی گریز از مرکز در پیچ", "en": "Centrifugal force on a bend" },
+      "meaning": { "it": "In curva una forza spinge il veicolo verso l'esterno. Cresce molto con la velocità: a velocità doppia diventa quattro volte più grande. È maggiore nelle curve strette.", "fa": "در پیچ نیرویی وسیله را به بیرون هل می‌دهد. با سرعت خیلی زیاد می‌شود: با دو برابر سرعت چهار برابر می‌شود. در پیچ‌های تند بیشتر است.", "en": "On a bend a force pushes the vehicle outwards. It grows sharply with speed: at double the speed it becomes four times greater. It is greater on tight bends." },
+      "applies": { "it": "Se supera l'aderenza, il veicolo sbanda verso l'esterno della curva.", "fa": "اگر از چسبندگی بیشتر شود، وسیله به بیرون پیچ سر می‌خورد.", "en": "If it exceeds the grip, the vehicle skids towards the outside of the bend." },
+      "alt": { "it": "Curva vista dall'alto con un'auto; una freccia rossa dall'auto verso l'esterno della curva; accanto le scritte v e 2v con frecce lunga quattro volte.", "fa": "پیچ از بالا با یک خودرو؛ فلش قرمزی از خودرو به بیرون پیچ؛ کنارش v و 2v با فلشی چهار برابر بلندتر.", "en": "Bend seen from above with a car; a red arrow from the car towards the outside of the bend; beside it v and 2v with an arrow four times as long." }
+    },
+    {
+      "id": "fig-ribaltamento", "img": "img/patente/fig-ribaltamento.svg", "category": "figura", "season": 25,
+      "name": { "it": "Rischio di ribaltamento", "fa": "خطر واژگونی", "en": "Risk of rolling over" },
+      "meaning": { "it": "I veicoli con il baricentro alto, come furgoni carichi in alto o con carico sul tetto, si ribaltano più facilmente in curva.", "fa": "وسایلی که مرکز ثقلشان بالاست، مثل ون با بار بالا یا بار روی سقف، در پیچ راحت‌تر واژگون می‌شوند.", "en": "Vehicles with a high centre of gravity, such as vans loaded high or with a roof load, roll over more easily on bends." },
+      "applies": { "it": "Si mettono i pesi in basso e si affrontano le curve più piano.", "fa": "وزن را پایین می‌گذارید و پیچ‌ها را آهسته‌تر می‌گیرید.", "en": "Put weight low down and take bends more slowly." },
+      "alt": { "it": "Due furgoni visti da dietro su una curva: quello con carico basso resta dritto con spunta verde, quello con carico alto sul tetto si inclina con X rossa.", "fa": "دو ون از پشت در پیچ: آنکه بار پایین دارد صاف می‌ماند با تیک سبز، آنکه بار بالای سقف دارد کج می‌شود با ضربدر قرمز.", "en": "Two vans seen from behind on a bend: the one with a low load stays upright with a green tick, the one with a high roof load tilts with a red X." }
+    },
+    {
+      "id": "fig-battistrada", "img": "img/patente/fig-battistrada.svg", "category": "figura", "season": 25,
+      "name": { "it": "Spessore minimo del battistrada", "fa": "حداقل عمق آج لاستیک", "en": "Minimum tread depth" },
+      "meaning": { "it": "Per le auto il battistrada deve avere almeno 1,6 mm di profondità. Con un battistrada consumato l'aderenza sul bagnato si riduce molto.", "fa": "برای خودرو عمق آج دست‌کم ۱٫۶ میلی‌متر است. با آج فرسوده چسبندگی روی جاده خیس خیلی کم می‌شود.", "en": "For cars the tread must be at least 1.6 mm deep. With worn tread, grip on wet roads drops sharply." },
+      "applies": { "it": "Gli indicatori di usura nei canali mostrano quando cambiare le gomme.", "fa": "نشانگرهای سایش در شیارها نشان می‌دهند کی لاستیک را عوض کنید.", "en": "Wear indicators in the grooves show when to change the tyres." },
+      "alt": { "it": "Sezione di un pneumatico con i tasselli del battistrada; un calibro misura 1,6 mm nel canale.", "fa": "برش لاستیک با آج‌ها؛ یک کولیس عمق ۱٫۶ میلی‌متر را در شیار اندازه می‌گیرد.", "en": "Section of a tyre with tread blocks; a gauge measures 1.6 mm in the groove." }
+    },
+    {
+      "id": "fig-cambio-ruota", "img": "img/patente/fig-cambio-ruota.svg", "category": "figura", "season": 25,
+      "name": { "it": "Cambiare una ruota", "fa": "عوض کردن چرخ", "en": "Changing a wheel" },
+      "meaning": { "it": "Si ferma l'auto in un posto sicuro, si accendono le luci di emergenza, si mette il triangolo, si tira il freno a mano, si allentano i bulloni prima di sollevare l'auto e si stringono a croce alla fine.", "fa": "خودرو را در جای امن نگه می‌دارید، چراغ اضطراری روشن، مثلث، ترمز دستی، پیچ‌ها را پیش از بالا بردن خودرو شل و در پایان ضربدری سفت می‌کنید.", "en": "Stop the car in a safe place, switch on the hazard lights, place the triangle, apply the handbrake, loosen the bolts before raising the car and tighten them crosswise at the end." },
+      "applies": { "it": "Il cric si mette solo nei punti indicati dal costruttore.", "fa": "جک را فقط در نقاطی که سازنده مشخص کرده می‌گذارید.", "en": "Place the jack only at the points indicated by the manufacturer." },
+      "alt": { "it": "Ruota vista di fronte con cinque bulloni numerati in ordine a stella; accanto un cric sotto la carrozzeria.", "fa": "چرخ از روبه‌رو با پنج پیچ شماره‌دار به ترتیب ستاره‌ای؛ کنارش جک زیر بدنه.", "en": "Wheel seen from the front with five bolts numbered in star order; beside it a jack under the body." }
+    },
+    {
+      "id": "fig-ammortizzatori", "img": "img/patente/fig-ammortizzatori.svg", "category": "figura", "season": 25,
+      "name": { "it": "Ammortizzatori efficienti e consumati", "fa": "کمک‌فنر سالم و فرسوده", "en": "Good and worn shock absorbers" },
+      "meaning": { "it": "Gli ammortizzatori smorzano le oscillazioni delle molle e tengono le ruote a contatto con la strada. Se sono consumati il veicolo ondeggia, frena peggio e consuma le gomme.", "fa": "کمک‌فنرها نوسان فنرها را می‌گیرند و چرخ‌ها را روی جاده نگه می‌دارند. اگر فرسوده باشند وسیله تاب می‌خورد، بدتر ترمز می‌گیرد و لاستیک را می‌ساید.", "en": "Shock absorbers damp the springs' oscillations and keep the wheels in contact with the road. If worn, the vehicle bounces, brakes worse and wears its tyres." },
+      "applies": { "it": "Si controllano durante la manutenzione periodica.", "fa": "در سرویس دوره‌ای بررسی می‌شوند.", "en": "They are checked during routine servicing." },
+      "alt": { "it": "Due linee che rappresentano il movimento della carrozzeria dopo una buca: una si smorza subito (spunta verde), l'altra continua a oscillare (X rossa).", "fa": "دو خط که حرکت بدنه پس از چاله را نشان می‌دهند: یکی سریع آرام می‌شود (تیک سبز)، دیگری به نوسان ادامه می‌دهد (ضربدر قرمز).", "en": "Two lines showing the body's movement after a pothole: one settles at once (green tick), the other keeps bouncing (red X)." }
+    },
+    {
+      "id": "fig-catena-moto", "img": "img/patente/fig-catena-moto.svg", "category": "figura", "season": 25,
+      "name": { "it": "Tensione della catena della moto", "fa": "کشش زنجیر موتورسیکلت", "en": "Motorcycle chain tension" },
+      "meaning": { "it": "La catena deve avere il giusto gioco, né troppo tesa né troppo lenta, ed essere pulita e lubrificata.", "fa": "زنجیر باید لقی درست داشته باشد، نه خیلی سفت نه خیلی شل، و تمیز و روغن‌کاری‌شده باشد.", "en": "The chain must have the right amount of slack, neither too tight nor too loose, and be clean and lubricated." },
+      "applies": { "it": "Una catena troppo lenta può uscire dalla corona; una consumata può rompersi.", "fa": "زنجیر خیلی شل ممکن است از چرخ‌دنده دربیاید؛ زنجیر فرسوده ممکن است پاره شود.", "en": "A chain that is too loose can come off the sprocket; a worn one can break." },
+      "alt": { "it": "Pignone e corona collegati da una catena; una quota verticale indica il gioco al centro del tratto inferiore.", "fa": "چرخ‌دنده کوچک و بزرگ با زنجیر به هم وصل‌اند؛ اندازه عمودی لقی وسط بخش پایینی را نشان می‌دهد.", "en": "Front and rear sprockets joined by a chain; a vertical dimension shows the slack in the middle of the lower run." }
     }
   ]
 }
