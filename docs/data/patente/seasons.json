@@ -470,7 +470,12 @@
     "fa": "کمربند، صندلی کودک و کلاه ایمنی",
     "en": "Seat belts, child restraints and helmets"
    },
-   "lessons": [],
+   "lessons": [
+    "s19-l01",
+    "s19-l02",
+    "s19-l03",
+    "s19-l04"
+   ],
    "test": {
     "questions": 20,
     "seconds": 900,

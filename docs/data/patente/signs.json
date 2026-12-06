@@ -2604,6 +2604,48 @@
       "meaning": { "it": "Ciclomotori e motocicli circolano sempre con le luci anabbaglianti accese, anche di giorno.", "fa": "موتور گازی و موتورسیکلت همیشه با نور پایین روشن حرکت می‌کنند، حتی در روز.", "en": "Mopeds and motorcycles always ride with dipped beams on, even by day." },
       "applies": { "it": "Così sono più visibili agli altri utenti.", "fa": "این‌طور بهتر دیده می‌شوند.", "en": "This makes them more visible to others." },
       "alt": { "it": "Una moto di giorno con il faro anteriore acceso e una spunta verde.", "fa": "یک موتور در روز با چراغ جلو روشن و تیک سبز.", "en": "A motorcycle by day with its headlight on and a green tick." }
+    },
+    {
+      "id": "fig-cintura-corretta", "img": "img/patente/fig-cintura-corretta.svg", "category": "figura", "season": 19,
+      "name": { "it": "Come si indossa la cintura", "fa": "طرز درست بستن کمربند", "en": "How to wear the seat belt" },
+      "meaning": { "it": "La parte diagonale passa sulla spalla e sul petto, non sul collo; la parte addominale sta bassa, sul bacino, non sulla pancia.", "fa": "بخش مورب روی شانه و سینه است، نه روی گردن؛ بخش شکمی پایین، روی لگن، نه روی شکم.", "en": "The diagonal strap crosses the shoulder and chest, not the neck; the lap strap sits low on the hips, not on the stomach." },
+      "applies": { "it": "La cintura deve essere tesa, senza pieghe e senza giochi.", "fa": "کمربند باید کشیده، بدون پیچ و بدون شلی باشد.", "en": "The belt must be taut, untwisted and without slack." },
+      "alt": { "it": "Vista laterale di una persona seduta con la cintura: una fascia diagonale dalla spalla al fianco e una fascia bassa sul bacino; spunta verde.", "fa": "نمای کناری شخص نشسته با کمربند: نوار مورب از شانه تا پهلو و نوار پایین روی لگن؛ تیک سبز.", "en": "Side view of a seated person wearing the belt: a diagonal strap from shoulder to hip and a low strap across the pelvis; green tick." }
+    },
+    {
+      "id": "fig-seggiolino-airbag", "img": "img/patente/fig-seggiolino-airbag.svg", "category": "figura", "season": 19,
+      "name": { "it": "Seggiolino contromarcia e airbag", "fa": "صندلی کودک رو به عقب و کیسه هوا", "en": "Rear-facing child seat and airbag" },
+      "meaning": { "it": "Un seggiolino rivolto all'indietro non si monta sul sedile anteriore se l'airbag del passeggero è attivo.", "fa": "صندلی کودک رو به عقب را اگر کیسه هوای سرنشین جلو فعال باشد روی صندلی جلو نصب نمی‌کنند.", "en": "A rear-facing child seat must not be fitted on the front seat if the passenger airbag is active." },
+      "applies": { "it": "Aprendosi, l'airbag colpirebbe il seggiolino con molta forza.", "fa": "کیسه هوا هنگام باز شدن با نیروی زیاد به صندلی کودک می‌خورد.", "en": "When it opens, the airbag would strike the seat with great force." },
+      "alt": { "it": "Cruscotto con l'airbag che si apre davanti a un seggiolino rivolto all'indietro sul sedile anteriore; X rossa.", "fa": "داشبورد با کیسه هوایی که جلوی صندلی کودک رو به عقب روی صندلی جلو باز می‌شود؛ ضربدر قرمز.", "en": "Dashboard with the airbag opening in front of a rear-facing child seat on the front seat; red X." }
+    },
+    {
+      "id": "fig-gruppi-seggiolini", "img": "img/patente/fig-gruppi-seggiolini.svg", "category": "figura", "season": 19,
+      "name": { "it": "Gruppi di seggiolini per peso", "fa": "گروه‌های صندلی کودک بر اساس وزن", "en": "Child seat groups by weight" },
+      "meaning": { "it": "I seggiolini omologati sono divisi in gruppi secondo il peso del bambino, oppure secondo l'altezza nei modelli i-Size.", "fa": "صندلی‌های کودک تأییدشده بر اساس وزن کودک، یا در مدل‌های i-Size بر اساس قد، گروه‌بندی می‌شوند.", "en": "Approved child seats are divided into groups by the child's weight, or by height for i-Size models." },
+      "applies": { "it": "I più piccoli viaggiano rivolti all'indietro, che protegge meglio collo e testa.", "fa": "کوچک‌ترها رو به عقب سفر می‌کنند که از گردن و سر بهتر محافظت می‌کند.", "en": "The youngest travel rear-facing, which better protects the neck and head." },
+      "alt": { "it": "Tabella con cinque righe: gruppo 0 fino a 10 kg, 0+ fino a 13 kg, gruppo 1 da 9 a 18 kg, gruppo 2 da 15 a 25 kg, gruppo 3 da 22 a 36 kg.", "fa": "جدولی با پنج ردیف: گروه ۰ تا ۱۰ کیلو، ۰+ تا ۱۳ کیلو، گروه ۱ از ۹ تا ۱۸، گروه ۲ از ۱۵ تا ۲۵، گروه ۳ از ۲۲ تا ۳۶ کیلو.", "en": "Table with five rows: group 0 up to 10 kg, 0+ up to 13 kg, group 1 from 9 to 18 kg, group 2 from 15 to 25 kg, group 3 from 22 to 36 kg." }
+    },
+    {
+      "id": "fig-casco-allacciato", "img": "img/patente/fig-casco-allacciato.svg", "category": "figura", "season": 19,
+      "name": { "it": "Casco omologato e allacciato", "fa": "کلاه ایمنی تأییدشده و بسته", "en": "Approved, fastened helmet" },
+      "meaning": { "it": "Il casco deve essere omologato, della misura giusta e con il cinturino allacciato.", "fa": "کلاه ایمنی باید تأییدشده، اندازه مناسب و با بند بسته باشد.", "en": "The helmet must be approved, the right size and with the chin strap fastened." },
+      "applies": { "it": "Un casco slacciato può sfilarsi nell'urto; dopo un forte colpo va sostituito.", "fa": "کلاه باز ممکن است در تصادف بیفتد؛ پس از ضربه شدید باید عوض شود.", "en": "An unfastened helmet can come off in a crash; after a hard knock it must be replaced." },
+      "alt": { "it": "Due caschi: a sinistra con il cinturino aperto e una X rossa, a destra con il cinturino chiuso sotto il mento e una spunta verde.", "fa": "دو کلاه: چپ با بند باز و ضربدر قرمز، راست با بند بسته زیر چانه و تیک سبز.", "en": "Two helmets: on the left with the strap open and a red X, on the right with the strap closed under the chin and a green tick." }
+    },
+    {
+      "id": "fig-abbigliamento-moto", "img": "img/patente/fig-abbigliamento-moto.svg", "category": "figura", "season": 19,
+      "name": { "it": "Abbigliamento protettivo per la moto", "fa": "لباس محافظ موتورسواری", "en": "Protective motorcycle clothing" },
+      "meaning": { "it": "Giacca con protezioni, guanti e stivali proteggono da abrasioni e urti in caso di caduta.", "fa": "کاپشن با محافظ، دستکش و چکمه در صورت زمین خوردن از خراش و ضربه محافظت می‌کنند.", "en": "A jacket with protectors, gloves and boots protect against abrasions and impacts in a fall." },
+      "applies": { "it": "Colori chiari o inserti riflettenti rendono più visibili.", "fa": "رنگ روشن یا نوار شب‌رنگ دیده شدن را بیشتر می‌کند.", "en": "Light colours or reflective inserts make you more visible." },
+      "alt": { "it": "Un motociclista con casco, giacca con protezioni sulle spalle, guanti e stivali alti.", "fa": "موتورسواری با کلاه، کاپشن با محافظ شانه، دستکش و چکمه بلند.", "en": "A motorcyclist with helmet, jacket with shoulder protectors, gloves and tall boots." }
+    },
+    {
+      "id": "fig-poggiatesta", "img": "img/patente/fig-poggiatesta.svg", "category": "figura", "season": 19,
+      "name": { "it": "Regolare il poggiatesta", "fa": "تنظیم پشت‌سری", "en": "Adjusting the head restraint" },
+      "meaning": { "it": "Il bordo superiore del poggiatesta va all'altezza della sommità della testa, il più vicino possibile alla nuca.", "fa": "لبه بالای پشت‌سری باید هم‌سطح بالای سر و تا حد ممکن نزدیک پشت سر باشد.", "en": "The top of the head restraint should be level with the top of the head, as close as possible to the back of the head." },
+      "applies": { "it": "Così protegge dal colpo di frusta nei tamponamenti.", "fa": "این‌طور در تصادف از پشت از ضربه شلاقی گردن محافظت می‌کند.", "en": "This protects against whiplash in rear-end collisions." },
+      "alt": { "it": "Due sedili visti di lato: a sinistra il poggiatesta è troppo basso, all'altezza del collo, X rossa; a destra è all'altezza della testa, spunta verde.", "fa": "دو صندلی از کنار: چپ پشت‌سری خیلی پایین و هم‌سطح گردن، ضربدر قرمز؛ راست هم‌سطح سر، تیک سبز.", "en": "Two seats seen from the side: on the left the restraint is too low, at neck height, red X; on the right it is at head height, green tick." }
     }
   ]
 }

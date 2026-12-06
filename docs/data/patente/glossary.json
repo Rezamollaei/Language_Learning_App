@@ -353,6 +353,14 @@
     { "id": "indicatori-direzione", "it": "indicatori di direzione", "fa": "راهنماها", "en": "direction indicators", "lesson": "s18-l02" },
     { "id": "catadiottri", "it": "catadiottri", "fa": "شب‌رنگ‌ها (بازتابنده)", "en": "reflectors", "lesson": "s18-l03" },
     { "id": "spia", "it": "spia", "alt": ["spie"], "fa": "چراغ هشدار داشبورد", "en": "warning light", "lesson": "s18-l03" },
-    { "id": "lunotto-termico", "it": "lunotto termico", "fa": "گرم‌کن شیشه عقب", "en": "heated rear window", "lesson": "s18-l05" }
+    { "id": "lunotto-termico", "it": "lunotto termico", "fa": "گرم‌کن شیشه عقب", "en": "heated rear window", "lesson": "s18-l05" },
+    { "id": "airbag", "it": "airbag", "fa": "کیسه هوا", "en": "airbag", "lesson": "s19-l01" },
+    { "id": "seggiolino", "it": "seggiolino", "alt": ["seggiolini"], "fa": "صندلی کودک", "en": "child seat", "lesson": "s19-l01" },
+    { "id": "dispositivo-antiabbandono", "it": "dispositivo antiabbandono", "fa": "دستگاه هشدار جاماندن کودک", "en": "anti-abandonment device", "lesson": "s19-l01" },
+    { "id": "cintura-sicurezza", "it": "cintura di sicurezza", "alt": ["cinture di sicurezza"], "fa": "کمربند ایمنی", "en": "seat belt", "lesson": "s19-l02" },
+    { "id": "casco", "it": "casco", "fa": "کلاه ایمنی", "en": "helmet", "lesson": "s19-l03" },
+    { "id": "omologato", "it": "omologato", "fa": "تأییدشده (استاندارد)", "en": "approved (type-approved)", "lesson": "s19-l03" },
+    { "id": "poggiatesta", "it": "poggiatesta", "fa": "پشت‌سری", "en": "head restraint", "lesson": "s19-l04" },
+    { "id": "colpo-di-frusta", "it": "colpo di frusta", "fa": "ضربه شلاقی گردن", "en": "whiplash", "lesson": "s19-l04" }
   ]
 }
