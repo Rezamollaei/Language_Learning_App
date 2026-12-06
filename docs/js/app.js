@@ -2,7 +2,8 @@ import { UNITS, LEVEL_IDS, ONBOARDING, LESSONS_PER_UNIT, START_LEVEL } from "./c
 import { APP_NAME } from "./config.js";
 import { LANGUAGE_LIST, isLanguage } from "./languages.js";
 import { h, flag, today, speak, langAttrs } from "./util.js";
-import { buildLesson, createPlacement, buildPractice, renderExercise } from "./exercises.js";
+import { buildLesson, buildPractice, renderExercise } from "./exercises.js";
+import { createPlacement } from "./placement.js";
 import { T, setUiLang, langName, praise, addStrings } from "./i18n.js";
 import * as store from "./store.js";
 import { initPatente, showPatente, startPatenteOnboarding } from "./patente/views.js";
