@@ -2667,6 +2667,48 @@
       "meaning": { "it": "Ogni categoria permette di guidare certi veicoli e ha un'età minima.", "fa": "هر رده اجازه راندن وسایل مشخصی را می‌دهد و حداقل سنی دارد.", "en": "Each category allows certain vehicles and has a minimum age." },
       "applies": { "it": "La categoria A senza limiti si prende a 24 anni, o a 20 dopo due anni di A2.", "fa": "رده A بدون محدودیت در ۲۴ سالگی، یا در ۲۰ سالگی پس از دو سال A2 گرفته می‌شود.", "en": "Category A without limits is obtained at 24, or at 20 after two years of A2." },
       "alt": { "it": "Tabella: AM 14 anni ciclomotori; A1 16 anni moto fino a 125 cc; B1 16 anni quadricicli; A2 18 anni moto fino a 35 kW; B 18 anni auto fino a 3,5 t; C 21 anni autocarri; A 24 anni moto senza limiti.", "fa": "جدول: AM ۱۴ سال موتور گازی؛ A1 ۱۶ سال موتور تا ۱۲۵ سی‌سی؛ B1 ۱۶ سال چهارچرخ سبک؛ A2 ۱۸ سال موتور تا ۳۵ کیلووات؛ B ۱۸ سال خودرو تا ۳٫۵ تن؛ C ۲۱ سال کامیون؛ A ۲۴ سال موتور بدون محدودیت.", "en": "Table: AM 14 years mopeds; A1 16 years motorcycles up to 125 cc; B1 16 years quadricycles; A2 18 years motorcycles up to 35 kW; B 18 years cars up to 3.5 t; C 21 years lorries; A 24 years unrestricted motorcycles." }
+    },
+    {
+      "id": "fig-aquaplaning", "img": "img/patente/fig-aquaplaning.svg", "category": "figura", "season": 21,
+      "name": { "it": "Aquaplaning", "fa": "آکواپلنینگ (سرخوردن روی آب)", "en": "Aquaplaning" },
+      "meaning": { "it": "Con molta acqua sulla strada, a velocità elevata o con gomme consumate, si forma un velo d'acqua tra pneumatico e asfalto: lo sterzo diventa leggero e si perde il controllo.", "fa": "با آب زیاد روی جاده، در سرعت بالا یا با لاستیک فرسوده، لایه‌ای آب بین لاستیک و آسفالت ایجاد می‌شود: فرمان سبک می‌شود و کنترل از دست می‌رود.", "en": "With a lot of water on the road, at high speed or with worn tyres, a film of water forms between tyre and asphalt: the steering goes light and control is lost." },
+      "applies": { "it": "Si toglie il piede dall'acceleratore, si tiene lo sterzo diritto e non si frena di colpo.", "fa": "پا را از گاز برمی‌دارید، فرمان را صاف نگه می‌دارید و ناگهان ترمز نمی‌گیرید.", "en": "Ease off the accelerator, hold the steering straight and do not brake suddenly." },
+      "alt": { "it": "Sezione di un pneumatico sollevato da un velo d'acqua blu sopra l'asfalto; frecce mostrano l'acqua che non riesce a uscire dai canali.", "fa": "برش یک لاستیک که با لایه آب آبی از روی آسفالت بلند شده؛ فلش‌ها آبی را نشان می‌دهند که از شیارها بیرون نمی‌رود.", "en": "Cross-section of a tyre lifted by a blue film of water above the asphalt; arrows show water that cannot escape through the grooves." }
+    },
+    {
+      "id": "fig-ghiaccio-ponte", "img": "img/patente/fig-ghiaccio-ponte.svg", "category": "figura", "season": 21,
+      "name": { "it": "Ghiaccio su ponti e zone d'ombra", "fa": "یخ روی پل و نقاط سایه", "en": "Ice on bridges and in shade" },
+      "meaning": { "it": "Il ghiaccio si forma prima e resta più a lungo sui ponti, nei viadotti e nelle zone d'ombra.", "fa": "یخ روی پل‌ها، روگذرها و نقاط سایه زودتر تشکیل می‌شود و بیشتر می‌ماند.", "en": "Ice forms earlier and lasts longer on bridges, viaducts and in shaded areas." },
+      "applies": { "it": "Su strada ghiacciata si guida piano, con marce alte e senza manovre brusche.", "fa": "در جاده یخ‌زده آهسته، با دنده بالا و بدون حرکت ناگهانی می‌رانید.", "en": "On icy roads drive slowly, in high gears and without sudden manoeuvres." },
+      "alt": { "it": "Strada vista dall'alto che attraversa un ponte su un fiume e passa all'ombra di alberi; i tratti sul ponte e all'ombra sono azzurri con cristalli di ghiaccio.", "fa": "جاده از بالا که از روی پل رودخانه و از سایه درختان می‌گذرد؛ بخش‌های روی پل و در سایه آبی روشن با بلور یخ‌اند.", "en": "Road seen from above crossing a bridge over a river and passing in the shade of trees; the stretches on the bridge and in the shade are light blue with ice crystals." }
+    },
+    {
+      "id": "fig-dopo-incidente", "img": "img/patente/fig-dopo-incidente.svg", "category": "figura", "season": 21,
+      "name": { "it": "Cosa fare dopo un incidente", "fa": "پس از تصادف چه باید کرد", "en": "What to do after an accident" },
+      "meaning": { "it": "Ci si ferma, si accendono le luci di emergenza, si indossa il giubbotto, si mette il triangolo, si chiama il 112 se ci sono feriti e si presta assistenza.", "fa": "می‌ایستید، چراغ اضطراری را روشن می‌کنید، جلیقه می‌پوشید، مثلث می‌گذارید، اگر زخمی هست با ۱۱۲ تماس می‌گیرید و کمک می‌کنید.", "en": "Stop, switch on the hazard lights, put on the vest, place the triangle, call 112 if anyone is hurt and give assistance." },
+      "applies": { "it": "I feriti non si spostano, salvo pericolo immediato come un incendio.", "fa": "زخمی‌ها را جابه‌جا نمی‌کنید، مگر خطر فوری مثل آتش‌سوزی.", "en": "Do not move the injured unless there is immediate danger such as fire." },
+      "alt": { "it": "Quattro riquadri numerati: luci di emergenza, triangolo, telefono con 112, mano che aiuta una persona.", "fa": "چهار کادر شماره‌دار: چراغ اضطراری، مثلث، تلفن با ۱۱۲، دستی که به شخصی کمک می‌کند.", "en": "Four numbered panels: hazard lights, triangle, phone with 112, a hand helping a person." }
+    },
+    {
+      "id": "fig-galleria-uscita", "img": "img/patente/fig-galleria-uscita.svg", "category": "figura", "season": 21,
+      "name": { "it": "Uscita di emergenza in galleria", "fa": "خروج اضطراری در تونل", "en": "Tunnel emergency exit" },
+      "meaning": { "it": "Il segnale verde con la persona che corre indica la via di fuga o l'uscita di emergenza; frecce e distanze dicono dov'è la più vicina.", "fa": "تابلوی سبز با شخص در حال دویدن راه فرار یا خروج اضطراری را نشان می‌دهد؛ فلش‌ها و فاصله‌ها نزدیک‌ترین را می‌گویند.", "en": "The green sign with a running person shows the escape route or emergency exit; arrows and distances tell you where the nearest is." },
+      "applies": { "it": "In caso di incendio si lascia il veicolo con le chiavi inserite e si raggiunge a piedi l'uscita.", "fa": "در آتش‌سوزی وسیله را با سوییچ رها می‌کنید و پیاده به خروجی می‌روید.", "en": "In a fire leave the vehicle with the keys in and walk to the exit." },
+      "alt": { "it": "Pannello verde con una persona bianca che corre verso una porta e la scritta 150 m con una freccia.", "fa": "تابلوی سبز با شخص سفید در حال دویدن به سمت در و نوشته ۱۵۰ متر با فلش.", "en": "Green panel with a white person running towards a door and the text 150 m with an arrow." }
+    },
+    {
+      "id": "fig-galleria-comportamento", "img": "img/patente/fig-galleria-comportamento.svg", "category": "figura", "season": 21,
+      "name": { "it": "Guidare in galleria", "fa": "رانندگی در تونل", "en": "Driving in a tunnel" },
+      "meaning": { "it": "In galleria si accendono gli anabbaglianti, si mantiene la distanza, non si sorpassa dove è vietato e non ci si ferma, salvo emergenza nelle piazzole.", "fa": "در تونل نور پایین روشن، فاصله حفظ، در جای ممنوع سبقت نمی‌گیرید و نمی‌ایستید، مگر اضطرار در پارکینگ‌های کنار.", "en": "In a tunnel switch on dipped beams, keep your distance, do not overtake where forbidden and do not stop, except in an emergency in the lay-bys." },
+      "applies": { "it": "Inversione di marcia e retromarcia in galleria sono vietate.", "fa": "دور زدن و دنده عقب در تونل ممنوع است.", "en": "U-turns and reversing in a tunnel are forbidden." },
+      "alt": { "it": "Imbocco di una galleria con un'auto con i fari accesi e una distanza ampia dall'auto davanti; una freccia a U barrata.", "fa": "ورودی تونل با خودرویی با چراغ روشن و فاصله زیاد از خودروی جلو؛ فلش U شکل خط خورده.", "en": "Tunnel entrance with a car with its lights on and a wide gap to the car ahead; a crossed-out U-turn arrow." }
+    },
+    {
+      "id": "fig-tombino-bagnato", "img": "img/patente/fig-tombino-bagnato.svg", "category": "figura", "season": 21,
+      "name": { "it": "Insidie per i veicoli a due ruote", "fa": "خطرهای وسایل دوچرخ", "en": "Hazards for two-wheelers" },
+      "meaning": { "it": "Tombini, strisce dipinte, binari e foglie bagnate sono molto scivolosi per moto e biciclette.", "fa": "دریچه فاضلاب، خط‌های رنگی، ریل و برگ خیس برای موتور و دوچرخه خیلی لغزنده‌اند.", "en": "Manhole covers, painted lines, rails and wet leaves are very slippery for motorcycles and bicycles." },
+      "applies": { "it": "Si attraversano diritti, senza frenare né piegare.", "fa": "از روی آن‌ها صاف، بدون ترمز و بدون کج شدن رد می‌شوید.", "en": "Cross them upright, without braking or leaning." },
+      "alt": { "it": "Strada bagnata vista dall'alto con un tombino, una striscia pedonale e i binari del tram; una moto li attraversa in linea retta.", "fa": "جاده خیس از بالا با دریچه فاضلاب، خط عابر و ریل تراموا؛ موتوری به‌صورت مستقیم از روی آن‌ها رد می‌شود.", "en": "Wet road seen from above with a manhole cover, a zebra crossing and tram rails; a motorcycle crosses them in a straight line." }
     }
   ]
 }

@@ -1,0 +1,77 @@
+{
+  "season": 21,
+  "lessons": [
+    {
+      "id": "s21-l01",
+      "sections": ["21.1", "21.2", "21.3", "21.4", "21.5", "21.6", "21.7"],
+      "minutes": 11,
+      "title": { "it": "Strada, pioggia, neve, ghiaccio e nebbia", "fa": "جاده، باران، برف، یخ و مه", "en": "Road surface, rain, snow, ice and fog" },
+      "blocks": [
+        { "type": "text", "it": "L'aderenza dipende dal fondo stradale: è minore su asfalto liscio o sporco, su ghiaia, foglie, fango e quando la strada è bagnata.", "fa": "چسبندگی به سطح جاده بستگی دارد: روی آسفالت صاف یا کثیف، شن، برگ، گل و جاده خیس کمتر است.", "en": "Grip depends on the road surface: it is lower on smooth or dirty asphalt, gravel, leaves, mud and when the road is wet." },
+        { "type": "text", "it": "Con la pioggia si riduce la velocità e si aumenta la distanza. Le prime gocce sono le più pericolose: l'acqua si mescola a polvere e olio e forma una patina scivolosa.", "fa": "در باران سرعت را کم و فاصله را زیاد می‌کنید. قطره‌های اول خطرناک‌ترند: آب با گرد و روغن مخلوط می‌شود و لایه لغزنده می‌سازد.", "en": "In rain reduce speed and increase distance. The first drops are the most dangerous: water mixes with dust and oil to form a slippery film." },
+        { "type": "text", "it": "Con forte pioggia può verificarsi l'aquaplaning: si toglie il piede dall'acceleratore e si tiene lo sterzo diritto, senza frenare di colpo.", "fa": "در باران شدید ممکن است آکواپلنینگ رخ دهد: پا را از گاز برمی‌دارید و فرمان را صاف نگه می‌دارید، بدون ترمز ناگهانی.", "en": "In heavy rain aquaplaning may occur: ease off the accelerator and hold the steering straight, without braking suddenly." },
+        { "type": "figure", "sign": "fig-aquaplaning" },
+        { "type": "text", "it": "Sulla neve servono catene o pneumatici invernali dove sono richiesti. Si parte con una marcia alta, si usano dolcemente pedali e sterzo e si tiene molta distanza.", "fa": "روی برف جایی که لازم باشد زنجیر چرخ یا لاستیک زمستانی لازم است. با دنده بالا حرکت می‌کنید، پدال و فرمان را نرم به کار می‌برید و فاصله زیادی نگه می‌دارید.", "en": "On snow, chains or winter tyres are needed where required. Move off in a high gear, use pedals and steering gently and keep a long distance." },
+        { "type": "text", "it": "Il ghiaccio si forma soprattutto su ponti e zone d'ombra. Con nebbia fitta si rallenta, si accendono i fendinebbia e ci si orienta con la striscia di margine.", "fa": "یخ بیشتر روی پل‌ها و نقاط سایه تشکیل می‌شود. در مه غلیظ سرعت را کم، مه‌شکن را روشن و با خط کناره جهت‌یابی می‌کنید.", "en": "Ice forms mainly on bridges and in shaded areas. In thick fog slow down, switch on fog lights and follow the edge line." },
+        { "type": "figure", "sign": "fig-ghiaccio-ponte" },
+        { "type": "note", "kind": "tip", "it": "Se le ruote slittano nella neve o nella sabbia, non si accelera a fondo: si procede piano avanti e indietro e si mette sotto le ruote materiale che dia presa.", "fa": "اگر چرخ‌ها در برف یا شن بچرخند، گاز کامل نمی‌دهید: آرام جلو و عقب می‌روید و زیر چرخ‌ها چیزی می‌گذارید که چسبندگی بدهد.", "en": "If the wheels spin in snow or sand, do not floor the accelerator: rock gently forwards and backwards and put something under the wheels to give grip." }
+      ],
+      "keyPoints": [
+        { "it": "Pioggia: più piano, più distanza.", "fa": "باران: آهسته‌تر، فاصله بیشتر.", "en": "Rain: slower, more distance." },
+        { "it": "Aquaplaning: piede via, sterzo diritto.", "fa": "آکواپلنینگ: پا از گاز، فرمان صاف.", "en": "Aquaplaning: ease off, steer straight." },
+        { "it": "Ghiaccio su ponti e all'ombra.", "fa": "یخ روی پل و در سایه.", "en": "Ice on bridges and in shade." }
+      ]
+    },
+    {
+      "id": "s21-l02",
+      "sections": ["21.8", "21.9", "21.10", "21.11", "21.12", "21.13"],
+      "minutes": 10,
+      "title": { "it": "Incidenti, passeggeri, tamponamenti e gallerie", "fa": "تصادف، مسافران، تصادف از پشت و تونل", "en": "Accidents, passengers, rear-end collisions and tunnels" },
+      "blocks": [
+        { "type": "text", "it": "Chi è coinvolto in un incidente deve fermarsi, mettere in sicurezza il luogo e prestare assistenza ai feriti. Se ci sono feriti si chiama il 112.", "fa": "کسی که در تصادف درگیر است باید بایستد، محل را ایمن کند و به زخمی‌ها کمک کند. اگر زخمی هست با ۱۱۲ تماس می‌گیرد.", "en": "Anyone involved in an accident must stop, make the scene safe and help the injured. If anyone is hurt call 112." },
+        { "type": "figure", "sign": "fig-dopo-incidente" },
+        { "type": "text", "it": "Se ci sono solo danni ai veicoli, si spostano per non intralciare il traffico e si compila la constatazione amichevole con l'altro conducente.", "fa": "اگر فقط خسارت به وسایل باشد، آن‌ها را جابه‌جا می‌کنید تا مانع ترافیک نشوند و با راننده دیگر فرم توافقی تصادف را پر می‌کنید.", "en": "If there is only damage to the vehicles, move them out of the way of traffic and fill in the joint accident report with the other driver." },
+        { "type": "text", "it": "I passeggeri salgono e scendono dal lato del marciapiede, quando il veicolo è fermo e senza creare pericolo. I tamponamenti avvengono soprattutto per distanza insufficiente e distrazione.", "fa": "مسافران وقتی وسیله ایستاده از سمت پیاده‌رو و بدون ایجاد خطر سوار و پیاده می‌شوند. تصادف از پشت بیشتر به خاطر فاصله کم و حواس‌پرتی است.", "en": "Passengers get on and off on the pavement side, when the vehicle is stopped and without creating danger. Rear-end collisions happen mostly through insufficient distance and distraction." },
+        { "type": "text", "it": "In galleria si tengono gli anabbaglianti accesi e una distanza adeguata; non si fa inversione né retromarcia. In caso di incendio si spegne il motore, si lasciano le chiavi e si raggiunge a piedi l'uscita di emergenza.", "fa": "در تونل نور پایین روشن و فاصله مناسب؛ دور زدن و دنده عقب ممنوع. در آتش‌سوزی موتور را خاموش، سوییچ را رها و پیاده به خروج اضطراری می‌روید.", "en": "In a tunnel keep dipped beams on and a proper distance; no U-turns or reversing. In a fire switch off the engine, leave the keys and walk to the emergency exit." },
+        { "type": "figure", "sign": "fig-galleria-comportamento" },
+        { "type": "figure", "sign": "fig-galleria-uscita" }
+      ],
+      "keyPoints": [
+        { "it": "Incidente: fermarsi, segnalare, soccorrere, chiamare il 112.", "fa": "تصادف: ایستادن، علامت دادن، کمک، تماس با ۱۱۲.", "en": "Accident: stop, warn, help, call 112." },
+        { "it": "Galleria: anabbaglianti, distanza, niente inversione.", "fa": "تونل: نور پایین، فاصله، بدون دور زدن.", "en": "Tunnel: dipped beams, distance, no U-turns." }
+      ]
+    },
+    {
+      "id": "s21-l03",
+      "sections": ["21.14", "21.15"],
+      "minutes": 6,
+      "title": { "it": "Pannelli di emergenza e consigli di sicurezza", "fa": "تابلوهای اضطراری و توصیه‌های ایمنی", "en": "Emergency signs and safety advice" },
+      "blocks": [
+        { "type": "text", "it": "Nelle gallerie e lungo le autostrade si trovano colonnine SOS, estintori e uscite di emergenza, indicati da pannelli appositi.", "fa": "در تونل‌ها و کنار آزادراه‌ها ستون‌های SOS، کپسول آتش‌نشانی و خروج اضطراری هست که با تابلوهای مخصوص نشان داده می‌شوند.", "en": "In tunnels and along motorways there are SOS points, fire extinguishers and emergency exits, shown by dedicated signs." },
+        { "type": "figure", "sign": "ind-sos" },
+        { "type": "text", "it": "Prima di un viaggio si controllano gomme, luci e livelli. Durante i viaggi lunghi ci si ferma ogni due ore circa: la stanchezza può causare un colpo di sonno.", "fa": "پیش از سفر لاستیک‌ها، چراغ‌ها و سطح مایعات را بررسی می‌کنید. در سفر طولانی تقریباً هر دو ساعت توقف می‌کنید: خستگی می‌تواند باعث خواب ناگهانی شود.", "en": "Before a trip check tyres, lights and fluid levels. On long trips stop roughly every two hours: tiredness can make you doze off." },
+        { "type": "note", "kind": "trap", "it": "Alcuni farmaci causano sonnolenza: si legge il foglietto illustrativo prima di guidare.", "fa": "برخی داروها خواب‌آلودگی می‌آورند: پیش از رانندگی بروشور دارو را بخوانید.", "en": "Some medicines cause drowsiness: read the leaflet before driving." }
+      ],
+      "keyPoints": [
+        { "it": "SOS, estintori e uscite indicati da pannelli.", "fa": "SOS، کپسول و خروجی با تابلو نشان داده می‌شوند.", "en": "SOS points, extinguishers and exits are signposted." },
+        { "it": "Pausa ogni due ore.", "fa": "استراحت هر دو ساعت.", "en": "A break every two hours." }
+      ]
+    },
+    {
+      "id": "s21-l04",
+      "sections": ["21.16"],
+      "minutes": 8,
+      "title": { "it": "Sicurezza sui veicoli a due ruote", "fa": "ایمنی در وسایل دوچرخ", "en": "Safety on two-wheelers" },
+      "blocks": [
+        { "type": "text", "it": "Chi guida un veicolo a due ruote è meno protetto e meno visibile: casco allacciato, luci accese e abbigliamento adatto sono indispensabili.", "fa": "کسی که وسیله دوچرخ می‌راند کمتر محافظت دارد و کمتر دیده می‌شود: کلاه بسته، چراغ روشن و لباس مناسب ضروری است.", "en": "Riders of two-wheelers are less protected and less visible: a fastened helmet, lights on and suitable clothing are essential." },
+        { "type": "text", "it": "Si frena usando entrambi i freni, in modo progressivo. Tombini, strisce dipinte, binari e foglie bagnate sono scivolosi.", "fa": "با هر دو ترمز و به‌تدریج ترمز می‌گیرید. دریچه فاضلاب، خط رنگی، ریل و برگ خیس لغزنده‌اند.", "en": "Brake using both brakes, progressively. Manhole covers, painted lines, rails and wet leaves are slippery." },
+        { "type": "figure", "sign": "fig-tombino-bagnato" },
+        { "type": "note", "kind": "trap", "it": "Non si zigzaga tra le auto in coda: chi cambia corsia può non vedere la moto.", "fa": "بین خودروهای در صف زیگزاگ نروید: کسی که خط عوض می‌کند ممکن است موتور را نبیند.", "en": "Do not weave between queuing cars: someone changing lane may not see the motorcycle." }
+      ],
+      "keyPoints": [
+        { "it": "Due ruote: casco, luci, abbigliamento.", "fa": "دوچرخ: کلاه، چراغ، لباس.", "en": "Two-wheelers: helmet, lights, clothing." },
+        { "it": "Entrambi i freni, con dolcezza.", "fa": "هر دو ترمز، نرم.", "en": "Both brakes, gently." }
+      ]
+    }
+  ]
+}

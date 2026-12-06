@@ -367,6 +367,11 @@
     { "id": "revisione-patente", "it": "revisione della patente", "fa": "بازآزمایی گواهینامه", "en": "licence re-examination", "lesson": "s20-l03" },
     { "id": "revoca", "it": "revoca", "fa": "ابطال", "en": "revocation", "lesson": "s20-l04" },
     { "id": "patente-a-punti", "it": "patente a punti", "fa": "گواهینامه امتیازی", "en": "points licence", "lesson": "s20-l05" },
-    { "id": "codice-96", "it": "codice 96", "fa": "کد ۹۶", "en": "code 96", "lesson": "s20-l07" }
+    { "id": "codice-96", "it": "codice 96", "fa": "کد ۹۶", "en": "code 96", "lesson": "s20-l07" },
+    { "id": "aquaplaning", "it": "aquaplaning", "fa": "آکواپلنینگ", "en": "aquaplaning", "lesson": "s21-l01" },
+    { "id": "constatazione-amichevole", "it": "constatazione amichevole", "fa": "فرم توافقی تصادف", "en": "joint accident report", "lesson": "s21-l02" },
+    { "id": "uscita-emergenza", "it": "uscita di emergenza", "fa": "خروج اضطراری", "en": "emergency exit", "lesson": "s21-l02" },
+    { "id": "colpo-di-sonno", "it": "colpo di sonno", "fa": "خواب‌آلودگی ناگهانی پشت فرمان", "en": "dozing off at the wheel", "lesson": "s21-l03" },
+    { "id": "tombino", "it": "tombini", "alt": ["tombino"], "fa": "دریچه فاضلاب", "en": "manhole cover", "lesson": "s21-l04" }
   ]
 }

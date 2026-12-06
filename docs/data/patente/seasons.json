@@ -520,7 +520,12 @@
     "fa": "تصادفات و کارهایی که باید کرد",
     "en": "Road accidents and what to do"
    },
-   "lessons": [],
+   "lessons": [
+    "s21-l01",
+    "s21-l02",
+    "s21-l03",
+    "s21-l04"
+   ],
    "test": {
     "questions": 20,
     "seconds": 900,
