@@ -493,7 +493,16 @@
     "fa": "گواهینامه، امتیاز منفی، جریمه‌ها و مدارک",
     "en": "Licences, points, penalties and documents"
    },
-   "lessons": [],
+   "lessons": [
+    "s20-l01",
+    "s20-l02",
+    "s20-l03",
+    "s20-l04",
+    "s20-l05",
+    "s20-l06",
+    "s20-l07",
+    "s20-l08"
+   ],
    "test": {
     "questions": 20,
     "seconds": 900,

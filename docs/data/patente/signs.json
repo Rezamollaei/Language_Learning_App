@@ -2646,6 +2646,27 @@
       "meaning": { "it": "Il bordo superiore del poggiatesta va all'altezza della sommità della testa, il più vicino possibile alla nuca.", "fa": "لبه بالای پشت‌سری باید هم‌سطح بالای سر و تا حد ممکن نزدیک پشت سر باشد.", "en": "The top of the head restraint should be level with the top of the head, as close as possible to the back of the head." },
       "applies": { "it": "Così protegge dal colpo di frusta nei tamponamenti.", "fa": "این‌طور در تصادف از پشت از ضربه شلاقی گردن محافظت می‌کند.", "en": "This protects against whiplash in rear-end collisions." },
       "alt": { "it": "Due sedili visti di lato: a sinistra il poggiatesta è troppo basso, all'altezza del collo, X rossa; a destra è all'altezza della testa, spunta verde.", "fa": "دو صندلی از کنار: چپ پشت‌سری خیلی پایین و هم‌سطح گردن، ضربدر قرمز؛ راست هم‌سطح سر، تیک سبز.", "en": "Two seats seen from the side: on the left the restraint is too low, at neck height, red X; on the right it is at head height, green tick." }
+    },
+    {
+      "id": "fig-validita-patente", "img": "img/patente/fig-validita-patente.svg", "category": "figura", "season": 20,
+      "name": { "it": "Durata della patente B", "fa": "اعتبار گواهینامه B", "en": "How long a B licence lasts" },
+      "meaning": { "it": "La patente B vale 10 anni fino a 50 anni di età, poi 5 anni fino a 70, 3 anni fino a 80 e 2 anni oltre gli 80.", "fa": "گواهینامه B تا ۵۰ سالگی ۱۰ سال، سپس تا ۷۰ سالگی ۵ سال، تا ۸۰ سالگی ۳ سال و بعد از ۸۰ سالگی ۲ سال اعتبار دارد.", "en": "A B licence lasts 10 years up to age 50, then 5 years up to 70, 3 years up to 80 and 2 years over 80." },
+      "applies": { "it": "Si rinnova con una visita medica.", "fa": "با معاینه پزشکی تمدید می‌شود.", "en": "It is renewed after a medical check." },
+      "alt": { "it": "Tabella: fino a 50 anni 10 anni; da 50 a 70 anni 5 anni; da 70 a 80 anni 3 anni; oltre 80 anni 2 anni.", "fa": "جدول: تا ۵۰ سالگی ۱۰ سال؛ ۵۰ تا ۷۰ سالگی ۵ سال؛ ۷۰ تا ۸۰ سالگی ۳ سال؛ بالای ۸۰ سالگی ۲ سال.", "en": "Table: up to 50, 10 years; 50 to 70, 5 years; 70 to 80, 3 years; over 80, 2 years." }
+    },
+    {
+      "id": "fig-patente-punti", "img": "img/patente/fig-patente-punti.svg", "category": "figura", "season": 20,
+      "name": { "it": "La patente a punti", "fa": "گواهینامه امتیازی", "en": "The points licence" },
+      "meaning": { "it": "Si parte con 20 punti. Le infrazioni tolgono punti; due anni senza infrazioni ne aggiungono 2, fino a 30. A zero punti si deve rifare l'esame.", "fa": "با ۲۰ امتیاز شروع می‌شود. تخلف‌ها امتیاز کم می‌کنند؛ دو سال بدون تخلف ۲ امتیاز اضافه می‌کند، تا ۳۰. با صفر امتیاز باید دوباره امتحان داد.", "en": "You start with 20 points. Offences take points away; two years without offences add 2, up to 30. At zero points you must retake the test." },
+      "applies": { "it": "Con i corsi di aggiornamento si recuperano alcuni punti.", "fa": "با دوره‌های بازآموزی چند امتیاز برمی‌گردد.", "en": "Refresher courses give back some points." },
+      "alt": { "it": "Barra dei punti da 0 a 30: a 20 la partenza, verso 30 il bonus di 2 punti ogni due anni, a 0 la scritta revisione.", "fa": "نوار امتیاز از ۰ تا ۳۰: در ۲۰ شروع، به سمت ۳۰ پاداش ۲ امتیاز هر دو سال، در ۰ عبارت بازآزمایی.", "en": "Points bar from 0 to 30: 20 is the start, towards 30 the bonus of 2 points every two years, at 0 the word re-examination." }
+    },
+    {
+      "id": "fig-categorie-patente", "img": "img/patente/fig-categorie-patente.svg", "category": "figura", "season": 20,
+      "name": { "it": "Categorie di patente ed età minima", "fa": "رده‌های گواهینامه و حداقل سن", "en": "Licence categories and minimum age" },
+      "meaning": { "it": "Ogni categoria permette di guidare certi veicoli e ha un'età minima.", "fa": "هر رده اجازه راندن وسایل مشخصی را می‌دهد و حداقل سنی دارد.", "en": "Each category allows certain vehicles and has a minimum age." },
+      "applies": { "it": "La categoria A senza limiti si prende a 24 anni, o a 20 dopo due anni di A2.", "fa": "رده A بدون محدودیت در ۲۴ سالگی، یا در ۲۰ سالگی پس از دو سال A2 گرفته می‌شود.", "en": "Category A without limits is obtained at 24, or at 20 after two years of A2." },
+      "alt": { "it": "Tabella: AM 14 anni ciclomotori; A1 16 anni moto fino a 125 cc; B1 16 anni quadricicli; A2 18 anni moto fino a 35 kW; B 18 anni auto fino a 3,5 t; C 21 anni autocarri; A 24 anni moto senza limiti.", "fa": "جدول: AM ۱۴ سال موتور گازی؛ A1 ۱۶ سال موتور تا ۱۲۵ سی‌سی؛ B1 ۱۶ سال چهارچرخ سبک؛ A2 ۱۸ سال موتور تا ۳۵ کیلووات؛ B ۱۸ سال خودرو تا ۳٫۵ تن؛ C ۲۱ سال کامیون؛ A ۲۴ سال موتور بدون محدودیت.", "en": "Table: AM 14 years mopeds; A1 16 years motorcycles up to 125 cc; B1 16 years quadricycles; A2 18 years motorcycles up to 35 kW; B 18 years cars up to 3.5 t; C 21 years lorries; A 24 years unrestricted motorcycles." }
     }
   ]
 }

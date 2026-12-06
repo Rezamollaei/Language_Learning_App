@@ -361,6 +361,12 @@
     { "id": "casco", "it": "casco", "fa": "کلاه ایمنی", "en": "helmet", "lesson": "s19-l03" },
     { "id": "omologato", "it": "omologato", "fa": "تأییدشده (استاندارد)", "en": "approved (type-approved)", "lesson": "s19-l03" },
     { "id": "poggiatesta", "it": "poggiatesta", "fa": "پشت‌سری", "en": "head restraint", "lesson": "s19-l04" },
-    { "id": "colpo-di-frusta", "it": "colpo di frusta", "fa": "ضربه شلاقی گردن", "en": "whiplash", "lesson": "s19-l04" }
+    { "id": "colpo-di-frusta", "it": "colpo di frusta", "fa": "ضربه شلاقی گردن", "en": "whiplash", "lesson": "s19-l04" },
+    { "id": "ritiro", "it": "ritiro", "fa": "توقیف موقت (گواهینامه یا کارت)", "en": "withdrawal (temporary seizure)", "lesson": "s20-l02" },
+    { "id": "sospensione", "it": "sospensione", "fa": "تعلیق", "en": "suspension", "lesson": "s20-l03" },
+    { "id": "revisione-patente", "it": "revisione della patente", "fa": "بازآزمایی گواهینامه", "en": "licence re-examination", "lesson": "s20-l03" },
+    { "id": "revoca", "it": "revoca", "fa": "ابطال", "en": "revocation", "lesson": "s20-l04" },
+    { "id": "patente-a-punti", "it": "patente a punti", "fa": "گواهینامه امتیازی", "en": "points licence", "lesson": "s20-l05" },
+    { "id": "codice-96", "it": "codice 96", "fa": "کد ۹۶", "en": "code 96", "lesson": "s20-l07" }
   ]
 }
