@@ -15,7 +15,7 @@ addStrings({
     sup_messagePh: "Tell us what happened, or what you'd like…", sup_attach: "Attach files",
     sup_attachHint: "Up to 3 files (pictures, PDF or text), 3 MB in total.", sup_remove: "Remove {name}", sup_send: "Send message",
     sup_sending: "Sending…", sup_sentTitle: "Message sent!", sup_sentSub: "Thanks for writing. We'll answer at {email}.",
-    sup_another: "Send another message", sup_needSubject: "Please write a subject.", sup_needMessage: "Please write your message.",
+    sup_done: "Done", sup_needSubject: "Please write a subject.", sup_needMessage: "Please write your message.",
     sup_tooMany: "You can attach up to 3 files.", sup_tooBig: "The files are too big together. The limit is 3 MB.",
     sup_badType: "This file type can't be attached. Use a picture, a PDF or a text file.",
     sup_failed: "Your message couldn't be sent. Please try again in a moment.",
@@ -30,7 +30,7 @@ addStrings({
     sup_messageLbl: "Messaggio", sup_messagePh: "Raccontaci cosa è successo o cosa vorresti…", sup_attach: "Allega file",
     sup_attachHint: "Fino a 3 file (immagini, PDF o testo), 3 MB in totale.", sup_remove: "Rimuovi {name}", sup_send: "Invia messaggio",
     sup_sending: "Invio in corso…", sup_sentTitle: "Messaggio inviato!", sup_sentSub: "Grazie per averci scritto. Ti risponderemo a {email}.",
-    sup_another: "Invia un altro messaggio", sup_needSubject: "Scrivi un oggetto.", sup_needMessage: "Scrivi il tuo messaggio.",
+    sup_done: "Fatto", sup_needSubject: "Scrivi un oggetto.", sup_needMessage: "Scrivi il tuo messaggio.",
     sup_tooMany: "Puoi allegare al massimo 3 file.", sup_tooBig: "I file insieme sono troppo grandi. Il limite è 3 MB.",
     sup_badType: "Questo tipo di file non si può allegare. Usa un'immagine, un PDF o un file di testo.",
     sup_failed: "Non è stato possibile inviare il messaggio. Riprova tra poco.",
@@ -45,7 +45,7 @@ addStrings({
     sup_messagePh: "بنویس چه اتفاقی افتاد یا چه چیزی می‌خواهی…", sup_attach: "پیوست فایل",
     sup_attachHint: "حداکثر ۳ فایل (تصویر، PDF یا متن)، روی هم ۳ مگابایت.", sup_remove: "حذف {name}", sup_send: "ارسال پیام",
     sup_sending: "در حال ارسال…", sup_sentTitle: "پیام فرستاده شد!", sup_sentSub: "ممنون که نوشتی. پاسخ را به {email} می‌فرستیم.",
-    sup_another: "ارسال پیام دیگر", sup_needSubject: "لطفاً موضوع را بنویس.", sup_needMessage: "لطفاً پیامت را بنویس.",
+    sup_done: "تمام", sup_needSubject: "لطفاً موضوع را بنویس.", sup_needMessage: "لطفاً پیامت را بنویس.",
     sup_tooMany: "حداکثر ۳ فایل می‌توانی پیوست کنی.", sup_tooBig: "فایل‌ها روی هم خیلی بزرگ‌اند. حداکثر ۳ مگابایت.",
     sup_badType: "این نوع فایل را نمی‌شود پیوست کرد. تصویر، PDF یا فایل متنی بفرست.",
     sup_failed: "پیامت فرستاده نشد. چند لحظه‌ی دیگر دوباره امتحان کن.", sup_slowDown: "همین حالا چند پیام فرستادی. لطفاً چند دقیقه صبر کن.",
@@ -60,7 +60,7 @@ addStrings({
     sup_messageLbl: "Nachricht", sup_messagePh: "Erzähl uns, was passiert ist oder was du dir wünschst…", sup_attach: "Dateien anhängen",
     sup_attachHint: "Bis zu 3 Dateien (Bilder, PDF oder Text), zusammen 3 MB.", sup_remove: "{name} entfernen", sup_send: "Nachricht senden",
     sup_sending: "Wird gesendet…", sup_sentTitle: "Nachricht gesendet!", sup_sentSub: "Danke für deine Nachricht. Wir antworten an {email}.",
-    sup_another: "Weitere Nachricht senden", sup_needSubject: "Bitte gib einen Betreff ein.", sup_needMessage: "Bitte schreib deine Nachricht.",
+    sup_done: "Fertig", sup_needSubject: "Bitte gib einen Betreff ein.", sup_needMessage: "Bitte schreib deine Nachricht.",
     sup_tooMany: "Du kannst bis zu 3 Dateien anhängen.", sup_tooBig: "Die Dateien sind zusammen zu groß. Die Grenze ist 3 MB.",
     sup_badType: "Dieser Dateityp kann nicht angehängt werden. Nimm ein Bild, ein PDF oder eine Textdatei.",
     sup_failed: "Deine Nachricht konnte nicht gesendet werden. Bitte versuch es gleich noch einmal.",
@@ -76,7 +76,7 @@ addStrings({
     sup_messageLbl: "Message", sup_messagePh: "Raconte-nous ce qui s'est passé ou ce que tu souhaites…", sup_attach: "Joindre des fichiers",
     sup_attachHint: "Jusqu'à 3 fichiers (images, PDF ou texte), 3 Mo au total.", sup_remove: "Retirer {name}", sup_send: "Envoyer le message",
     sup_sending: "Envoi…", sup_sentTitle: "Message envoyé !", sup_sentSub: "Merci de nous avoir écrit. Nous répondrons à {email}.",
-    sup_another: "Envoyer un autre message", sup_needSubject: "Écris un objet.", sup_needMessage: "Écris ton message.",
+    sup_done: "Terminé", sup_needSubject: "Écris un objet.", sup_needMessage: "Écris ton message.",
     sup_tooMany: "Tu peux joindre 3 fichiers au maximum.", sup_tooBig: "Les fichiers sont trop lourds ensemble. La limite est de 3 Mo.",
     sup_badType: "Ce type de fichier ne peut pas être joint. Utilise une image, un PDF ou un fichier texte.",
     sup_failed: "Ton message n'a pas pu être envoyé. Réessaie dans un instant.",
@@ -91,7 +91,7 @@ addStrings({
     sup_messageLbl: "Mesaj", sup_messagePh: "Ne olduğunu ya da ne istediğini anlat…", sup_attach: "Dosya ekle",
     sup_attachHint: "En fazla 3 dosya (resim, PDF veya metin), toplam 3 MB.", sup_remove: "{name} dosyasını kaldır", sup_send: "Mesajı gönder",
     sup_sending: "Gönderiliyor…", sup_sentTitle: "Mesaj gönderildi!", sup_sentSub: "Yazdığın için teşekkürler. {email} adresine yanıt vereceğiz.",
-    sup_another: "Başka bir mesaj gönder", sup_needSubject: "Lütfen bir konu yaz.", sup_needMessage: "Lütfen mesajını yaz.",
+    sup_done: "Tamam", sup_needSubject: "Lütfen bir konu yaz.", sup_needMessage: "Lütfen mesajını yaz.",
     sup_tooMany: "En fazla 3 dosya ekleyebilirsin.", sup_tooBig: "Dosyalar toplamda çok büyük. Sınır 3 MB.",
     sup_badType: "Bu dosya türü eklenemez. Resim, PDF veya metin dosyası kullan.", sup_failed: "Mesajın gönderilemedi. Lütfen biraz sonra tekrar dene.",
     sup_slowDown: "Az önce birkaç mesaj gönderdin. Lütfen birkaç dakika bekle.", sup_direct: "Bize doğrudan {email} adresinden de yazabilirsin",
@@ -105,7 +105,7 @@ addStrings({
     sup_messagePh: "Расскажите, что случилось или чего бы вам хотелось…", sup_attach: "Прикрепить файлы",
     sup_attachHint: "До 3 файлов (картинки, PDF или текст), всего до 3 МБ.", sup_remove: "Убрать {name}", sup_send: "Отправить",
     sup_sending: "Отправляем…", sup_sentTitle: "Сообщение отправлено!", sup_sentSub: "Спасибо, что написали. Мы ответим на {email}.",
-    sup_another: "Отправить ещё одно сообщение", sup_needSubject: "Укажите тему.", sup_needMessage: "Напишите сообщение.",
+    sup_done: "Готово", sup_needSubject: "Укажите тему.", sup_needMessage: "Напишите сообщение.",
     sup_tooMany: "Можно прикрепить не больше 3 файлов.", sup_tooBig: "Файлы вместе слишком большие. Предел — 3 МБ.",
     sup_badType: "Такой файл прикрепить нельзя. Используйте картинку, PDF или текстовый файл.",
     sup_failed: "Не удалось отправить сообщение. Попробуйте ещё раз чуть позже.",
@@ -120,7 +120,7 @@ addStrings({
     sup_messageLbl: "Mensaje", sup_messagePh: "Cuéntanos qué pasó o qué te gustaría…", sup_attach: "Adjuntar archivos",
     sup_attachHint: "Hasta 3 archivos (imágenes, PDF o texto), 3 MB en total.", sup_remove: "Quitar {name}", sup_send: "Enviar mensaje",
     sup_sending: "Enviando…", sup_sentTitle: "¡Mensaje enviado!", sup_sentSub: "Gracias por escribirnos. Te responderemos a {email}.",
-    sup_another: "Enviar otro mensaje", sup_needSubject: "Escribe un asunto.", sup_needMessage: "Escribe tu mensaje.",
+    sup_done: "Listo", sup_needSubject: "Escribe un asunto.", sup_needMessage: "Escribe tu mensaje.",
     sup_tooMany: "Puedes adjuntar hasta 3 archivos.", sup_tooBig: "Los archivos juntos son demasiado grandes. El límite es 3 MB.",
     sup_badType: "Este tipo de archivo no se puede adjuntar. Usa una imagen, un PDF o un archivo de texto.",
     sup_failed: "No se pudo enviar tu mensaje. Inténtalo de nuevo en un momento.",
@@ -152,7 +152,8 @@ const toBase64 = (file) => new Promise((resolve, reject) => {
 const sizeText = (n) => (n < 1024 * 1024 ? `${Math.max(1, Math.round(n / 1024))} KB` : `${(n / 1024 / 1024).toFixed(1)} MB`);
 
 // The Support page: a message form that is sent by our server (api/support.js) to the support mailbox.
-// info: { name, course } from the course that opened it, added to the message for context.
+// info: { name, course } from the course that opened it, added to the message for context;
+// onDone: where the Done button after sending leads (back into the course).
 export function supportView(info = {}) {
   const account = store.currentUser();
   const page = h("div", { class: "panel-page" });
@@ -246,7 +247,7 @@ export function supportView(info = {}) {
       h("div", { class: "support-icon", "aria-hidden": "true" }, "✅"),
       h("h1", {}, T("sup_sentTitle")),
       h("p", { class: "muted" }, before, h("strong", { dir: "ltr" }, replyTo), after),
-      h("button", { class: "btn secondary", type: "button", onclick: () => { subject.value = ""; message.value = ""; files = []; drawFiles(); submit.disabled = false; submit.textContent = T("sup_send"); setMsg(""); showForm(); } }, T("sup_another"))));
+      h("button", { class: "btn primary big", type: "button", onclick: () => (info.onDone ? info.onDone() : showForm()) }, T("sup_done"))));
   }
 
   showForm();

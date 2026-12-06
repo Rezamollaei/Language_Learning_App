@@ -399,7 +399,7 @@ function showSupportPage() {
   const back = app.firstElementChild; // the page we came from, shown again by ←
   mount(h("div", { class: "auth support-page" },
     h("header", { class: "welcome-top" }, btn("←", () => (back ? mount(back) : showWelcome()), "icon-btn back-btn", { "aria-label": T("back") }), logo()),
-    h("main", { class: "support-standalone" }, supportView({ name: data?.profile?.name || "", course: data?.track || "" }))));
+    h("main", { class: "support-standalone" }, supportView({ name: data?.profile?.name || "", course: data?.track || "", onDone: () => (back ? mount(back) : showWelcome()) }))));
 }
 
 // ---------- Confirm the email with a code ----------
@@ -598,7 +598,7 @@ function showHome(newTab) {
   if (data.track !== "lang") { data.track = "lang"; save(); }
   setUiLang(native());
   refreshDay();
-  const main = tab === "learn" ? journeyView() : tab === "practice" ? practiceView() : tab === "support" ? supportView({ name: data.profile.name, course: lang() }) : profileView();
+  const main = tab === "learn" ? journeyView() : tab === "practice" ? practiceView() : tab === "support" ? supportView({ name: data.profile.name, course: lang(), onDone: () => showHome("learn") }) : profileView();
   const navItem = (id, icon, key) => h("button", { class: "nav-item" + (tab === id ? " active" : ""), type: "button", onclick: () => showHome(id) }, h("span", { class: "nav-icon" }, icon), h("span", {}, T(key)));
   const nav = () => [navItem("learn", "🧭", "nav_learn"), navItem("practice", "🎯", "nav_practice"), navItem("profile", "👤", "nav_profile"), navItem("support", "💬", "nav_support")];
   mount(h("div", { class: "home" },
