@@ -299,7 +299,7 @@ const renderers = {
     };
   },
 
-  // Placement test: a grammar question in the learned language only, with no translation to lean on.
+  // Placement test: a grammar or vocabulary question in the learned language only, with no translation to lean on.
   grammar(ex, ctx) {
     const { lang } = ctx;
     const [before, after] = ex.q.split("___");

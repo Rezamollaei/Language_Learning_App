@@ -1,10 +1,10 @@
-// Adaptive grammar placement test.
+// Adaptive placement test: grammar questions, with a vocabulary question as every third question.
 // Every right answer moves the next question one level up, every wrong answer one level down,
 // so the test settles around the learner's real level. The result is the highest level where the
 // learner answered at least 2 questions and at least 60% of them right.
 // This file has no browser code, so the tests can run it in Node.
 
-import { GRAMMAR } from "./placement-bank.js";
+import { GRAMMAR, VOCAB } from "./placement-bank.js";
 
 export const LEVELS = ["A1", "A2", "B1", "B2", "C1", "C2"];
 export const TEST_LENGTH = 16; // most questions a test asks
@@ -24,20 +24,23 @@ export function parseQuestion(line) {
   return { q, answer, wrong };
 }
 
-export function createPlacement(lang, startLevel = 0, { bank = GRAMMAR, rand = Math.random } = {}) {
+export function createPlacement(lang, startLevel = 0, { grammar = GRAMMAR, vocab = VOCAB, rand = Math.random } = {}) {
   const top = LEVELS.length - 1;
-  const questions = bank[lang] || bank.en;
+  const banks = { grammar: grammar[lang] || grammar.en, vocab: vocab[lang] || vocab.en };
   let level = Math.max(0, Math.min(top, startLevel));
   let asked = 0, done = false;
   const seen = LEVELS.map(() => 0);
   const right = LEVELS.map(() => 0);
   const history = []; // [level, ok] per answer
-  const unused = LEVELS.map((id) => shuffled(questions[id], rand));
+  const unused = { grammar: [], vocab: [] };
+  let made = 0;
 
   function question(lv) {
-    if (!unused[lv].length) unused[lv] = shuffled(questions[LEVELS[lv]], rand);
-    const { q, answer, wrong } = parseQuestion(unused[lv].pop());
-    return { type: "grammar", q, answer, options: shuffled([answer, ...wrong], rand), level: LEVELS[lv] };
+    const kind = made++ % 3 === 2 ? "vocab" : "grammar";
+    const pool = unused[kind];
+    if (!pool[lv]?.length) pool[lv] = shuffled(banks[kind][LEVELS[lv]], rand);
+    const { q, answer, wrong } = parseQuestion(pool[lv].pop());
+    return { type: "grammar", kind, q, answer, options: shuffled([answer, ...wrong], rand), level: LEVELS[lv] };
   }
 
   function result() {
