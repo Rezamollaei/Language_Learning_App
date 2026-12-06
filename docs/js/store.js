@@ -119,6 +119,28 @@ export async function initStore() {
   document.addEventListener("visibilitychange", () => document.visibilityState === "hidden" && flush());
 }
 
+// An admin opened this account from the dashboard: the address carries a one-time sign-in token (#imp=...).
+// Use it to log in as this learner, then wipe it from the address bar. Returns true when it signed in this way.
+// The token is single-use; if anything is off we just ignore it and the normal login continues.
+export async function consumeImpersonation() {
+  const m = location.hash.match(/(?:^|[#&])imp=([^&]+)/);
+  if (!m) return false;
+  const token_hash = decodeURIComponent(m[1]);
+  // Remove it from the URL at once, before it can be bookmarked, logged or re-run.
+  history.replaceState(null, "", location.pathname + location.search);
+  const local = location.hostname === "localhost" || location.hostname === "127.0.0.1";
+  if (!supabase || (location.protocol !== "https:" && !local)) return false;
+  try {
+    const { data, error } = await supabase.auth.verifyOtp({ token_hash, type: "magiclink" });
+    if (error || !data?.session) { console.error("Admin sign-in link failed", error?.message); return false; }
+    user = data.session.user;
+    return true;
+  } catch (err) {
+    console.error("Admin sign-in link failed", err?.message);
+    return false;
+  }
+}
+
 async function readRemote() {
   const { data: row, error } = await supabase.from("profiles").select("data, updated_at").eq("id", user.id).maybeSingle();
   if (error) throw error;
