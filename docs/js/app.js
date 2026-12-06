@@ -1116,31 +1116,8 @@ initPatente({
       btn(T("logout"), async () => { await store.signOut().catch(() => {}); location.reload(); }, "btn secondary")));
   }
   if (data?.profile?.native) setUiLang(data.profile.native);
-  if (impersonating) showAdminBanner();
-  else startHeartbeat({ track: () => data?.track }); // don't count an admin's visit as the learner being active
+  // While an admin is viewing a learner's account (from the dashboard), don't count the visit
+  // as the learner being active — otherwise skip nothing and run the normal activity heartbeat.
+  if (!impersonating) startHeartbeat({ track: () => data?.track });
   enterApp();
 })();
-
-// A clear, always-visible bar while an admin is signed in as a learner (from the dashboard). Exit signs out.
-function showAdminBanner() {
-  const email = store.currentUser()?.email || "";
-  const bar = document.createElement("div");
-  Object.assign(bar.style, {
-    position: "fixed", left: "50%", bottom: "16px", transform: "translateX(-50%)", zIndex: "99999",
-    background: "#8A1A2B", color: "#fff", padding: "10px 16px", borderRadius: "999px",
-    boxShadow: "0 6px 24px rgba(0,0,0,.25)", display: "flex", gap: "12px", alignItems: "center",
-    font: "600 14px/1.2 system-ui, -apple-system, sans-serif", maxWidth: "92vw"
-  });
-  const text = document.createElement("span");
-  text.style.overflow = "hidden"; text.style.textOverflow = "ellipsis"; text.style.whiteSpace = "nowrap";
-  text.textContent = `Admin view — ${email}`;
-  const exit = document.createElement("button");
-  exit.type = "button"; exit.textContent = "Exit";
-  Object.assign(exit.style, {
-    background: "#fff", color: "#8A1A2B", border: "0", borderRadius: "999px",
-    padding: "6px 14px", font: "600 14px system-ui, sans-serif", cursor: "pointer", flex: "0 0 auto"
-  });
-  exit.onclick = async () => { exit.disabled = true; try { await store.signOut(); } catch {} location.replace(location.origin + location.pathname); };
-  bar.append(text, exit);
-  document.body.appendChild(bar);
-}
