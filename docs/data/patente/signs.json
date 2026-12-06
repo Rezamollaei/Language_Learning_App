@@ -2758,6 +2758,27 @@
       "meaning": { "it": "L'assicurazione RCA paga i danni causati agli altri: persone, compresi i passeggeri, e cose. Non paga i danni al proprio veicolo né quelli subiti dal conducente responsabile.", "fa": "بیمه RCA خسارت واردشده به دیگران را می‌پردازد: افراد، از جمله مسافران، و اشیا. خسارت خودروی خودتان و آسیب راننده مقصر را نمی‌پردازد.", "en": "RCA insurance pays for damage caused to others: people, including passengers, and property. It does not pay for damage to your own vehicle or injuries to the driver at fault." },
       "applies": { "it": "Per il proprio veicolo servono polizze facoltative come la kasko.", "fa": "برای خودروی خودتان بیمه‌های اختیاری مثل بدنه لازم است.", "en": "For your own vehicle you need optional policies such as comprehensive cover." },
       "alt": { "it": "Due colonne: a sinistra, con spunta verde, un'altra auto, un pedone e un passeggero; a destra, con X rossa, la propria auto e il conducente responsabile.", "fa": "دو ستون: چپ با تیک سبز، خودروی دیگر، عابر و مسافر؛ راست با ضربدر قرمز، خودروی خودتان و راننده مقصر.", "en": "Two columns: left, with a green tick, another car, a pedestrian and a passenger; right, with a red X, your own car and the driver at fault." }
+    },
+    {
+      "id": "fig-guida-economica", "img": "img/patente/fig-guida-economica.svg", "category": "figura", "season": 24,
+      "name": { "it": "Guida che consuma meno", "fa": "رانندگی کم‌مصرف", "en": "Fuel-saving driving" },
+      "meaning": { "it": "Si consuma meno guidando in modo regolare, cambiando presto alla marcia superiore, evitando accelerazioni e frenate brusche e tenendo le gomme alla pressione giusta.", "fa": "با رانندگی یکنواخت، زود عوض کردن به دنده بالاتر، پرهیز از گاز و ترمز ناگهانی و فشار باد درست لاستیک، مصرف کمتر می‌شود.", "en": "You use less fuel by driving smoothly, changing up early, avoiding harsh acceleration and braking and keeping tyres at the right pressure." },
+      "applies": { "it": "Portapacchi vuoti e carichi inutili aumentano i consumi.", "fa": "باربند خالی و بار اضافی مصرف را بیشتر می‌کنند.", "en": "Empty roof racks and unnecessary loads increase consumption." },
+      "alt": { "it": "Contagiri con la zona bassa verde e quella alta rossa; accanto, una freccia che indica di cambiare marcia verso l'alto.", "fa": "دورسنج با ناحیه پایین سبز و بالا قرمز؛ کنارش فلشی برای عوض کردن به دنده بالاتر.", "en": "Rev counter with the low zone green and the high zone red; next to it an arrow telling you to change up." }
+    },
+    {
+      "id": "fig-marmitta-catalitica", "img": "img/patente/fig-marmitta-catalitica.svg", "category": "figura", "season": 24,
+      "name": { "it": "Marmitta catalitica", "fa": "اگزوز کاتالیزوری", "en": "Catalytic converter" },
+      "meaning": { "it": "La marmitta catalitica trasforma gran parte dei gas nocivi dello scarico in sostanze meno dannose. Funziona bene solo quando è calda.", "fa": "اگزوز کاتالیزوری بیشتر گازهای سمی اگزوز را به مواد کم‌ضررتر تبدیل می‌کند. فقط وقتی گرم است خوب کار می‌کند.", "en": "The catalytic converter turns most of the harmful exhaust gases into less harmful substances. It works well only when hot." },
+      "applies": { "it": "I motori diesel hanno anche il filtro antiparticolato, che trattiene le polveri sottili.", "fa": "موتورهای دیزلی فیلتر ذرات هم دارند که ذرات ریز را نگه می‌دارد.", "en": "Diesel engines also have a particulate filter, which traps fine dust." },
+      "alt": { "it": "Schema: dal motore escono gas grigi, attraversano un blocco a nido d'ape e escono dal tubo di scarico più chiari.", "fa": "نمودار: از موتور گاز خاکستری بیرون می‌آید، از بلوک لانه‌زنبوری می‌گذرد و از لوله اگزوز روشن‌تر خارج می‌شود.", "en": "Diagram: grey gases leave the engine, pass through a honeycomb block and come out of the tailpipe lighter." }
+    },
+    {
+      "id": "fig-rifiuti-auto", "img": "img/patente/fig-rifiuti-auto.svg", "category": "figura", "season": 24,
+      "name": { "it": "Smaltire i rifiuti dell'auto", "fa": "دفع زباله‌های خودرو", "en": "Disposing of car waste" },
+      "meaning": { "it": "Olio usato, batterie, pneumatici e liquidi vanno consegnati ai centri di raccolta autorizzati o all'officina, mai gettati nell'ambiente.", "fa": "روغن کارکرده، باتری، لاستیک و مایعات باید به مراکز جمع‌آوری مجاز یا تعمیرگاه تحویل شوند، هرگز در طبیعت رها نشوند.", "en": "Used oil, batteries, tyres and fluids must be taken to authorised collection centres or the garage, never dumped in the environment." },
+      "applies": { "it": "Un veicolo da rottamare si porta a un centro di demolizione autorizzato.", "fa": "وسیله اسقاطی به مرکز اسقاط مجاز برده می‌شود.", "en": "A vehicle to be scrapped goes to an authorised breaker's yard." },
+      "alt": { "it": "Una tanica d'olio, una batteria e uno pneumatico con frecce verso un cassonetto con il simbolo del riciclo; un tombino con una X rossa.", "fa": "یک گالن روغن، یک باتری و یک لاستیک با فلش به سمت سطل با نماد بازیافت؛ یک دریچه فاضلاب با ضربدر قرمز.", "en": "An oil can, a battery and a tyre with arrows towards a bin with the recycling symbol; a drain with a red X." }
     }
   ]
 }

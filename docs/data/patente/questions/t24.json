@@ -1,0 +1,353 @@
+{
+ "topic": 24,
+ "questions": [
+  {
+   "id": "s24-001",
+   "topic": 24,
+   "season": 24,
+   "lesson": "s24-l01",
+   "answer": true,
+   "it": "Cambiare presto alla marcia superiore aiuta a consumare meno.",
+   "fa": "زود عوض کردن به دنده بالاتر به کم‌مصرفی کمک می‌کند.",
+   "en": "Changing up early helps you use less fuel.",
+   "why": {
+    "it": "Il motore gira a regimi bassi.",
+    "fa": "موتور در دور پایین کار می‌کند.",
+    "en": "The engine runs at low revs."
+   },
+   "fig": "fig-guida-economica",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s24-002",
+   "topic": 24,
+   "season": 24,
+   "lesson": "s24-l01",
+   "answer": false,
+   "it": "Accelerazioni e frenate brusche riducono i consumi.",
+   "fa": "گاز و ترمز ناگهانی مصرف را کم می‌کند.",
+   "en": "Harsh acceleration and braking reduce fuel consumption.",
+   "why": {
+    "it": "Li aumentano.",
+    "fa": "آن را زیاد می‌کنند.",
+    "en": "They increase it."
+   },
+   "fig": "fig-guida-economica",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s24-003",
+   "topic": 24,
+   "season": 24,
+   "lesson": "s24-l01",
+   "answer": true,
+   "it": "Pneumatici sgonfi aumentano i consumi.",
+   "fa": "لاستیک کم‌باد مصرف را زیاد می‌کند.",
+   "en": "Under-inflated tyres increase fuel consumption.",
+   "why": {
+    "it": "Maggiore resistenza al rotolamento.",
+    "fa": "مقاومت غلتشی بیشتر.",
+    "en": "More rolling resistance."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s24-004",
+   "topic": 24,
+   "season": 24,
+   "lesson": "s24-l01",
+   "answer": true,
+   "it": "Un portapacchi vuoto sul tetto aumenta i consumi.",
+   "fa": "باربند خالی روی سقف مصرف را بیشتر می‌کند.",
+   "en": "An empty roof rack increases fuel consumption.",
+   "why": {
+    "it": "Peggiora l'aerodinamica.",
+    "fa": "آیرودینامیک را بدتر می‌کند.",
+    "en": "It worsens aerodynamics."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s24-005",
+   "topic": 24,
+   "season": 24,
+   "lesson": "s24-l01",
+   "answer": false,
+   "it": "Tenere il motore acceso a lungo da fermi non consuma carburante.",
+   "fa": "روشن نگه داشتن طولانی موتور در توقف سوخت مصرف نمی‌کند.",
+   "en": "Idling for a long time uses no fuel.",
+   "why": {
+    "it": "Consuma e inquina.",
+    "fa": "مصرف و آلودگی دارد.",
+    "en": "It uses fuel and pollutes."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s24-006",
+   "topic": 24,
+   "season": 24,
+   "lesson": "s24-l01",
+   "answer": false,
+   "it": "Accelerare a vuoto da fermi non produce inquinamento acustico.",
+   "fa": "گاز بیهوده در توقف آلودگی صوتی ندارد.",
+   "en": "Revving while stationary causes no noise pollution.",
+   "why": {
+    "it": "Fa rumore inutile.",
+    "fa": "سروصدای بیهوده ایجاد می‌کند.",
+    "en": "It makes needless noise."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s24-007",
+   "topic": 24,
+   "season": 24,
+   "lesson": "s24-l01",
+   "answer": true,
+   "it": "Il silenziatore dello scarico deve essere efficiente e omologato.",
+   "fa": "صداخفه‌کن اگزوز باید سالم و استاندارد باشد.",
+   "en": "The exhaust silencer must be efficient and approved.",
+   "why": {
+    "it": "Per ridurre il rumore.",
+    "fa": "برای کم کردن سروصدا.",
+    "en": "To reduce noise."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s24-008",
+   "topic": 24,
+   "season": 24,
+   "lesson": "s24-l02",
+   "answer": true,
+   "it": "La marmitta catalitica funziona bene solo quando è calda.",
+   "fa": "اگزوز کاتالیزوری فقط وقتی گرم است خوب کار می‌کند.",
+   "en": "The catalytic converter works well only when hot.",
+   "why": {
+    "it": "A motore freddo inquina di più.",
+    "fa": "با موتور سرد آلودگی بیشتر است.",
+    "en": "With a cold engine pollution is higher."
+   },
+   "fig": "fig-marmitta-catalitica",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s24-009",
+   "topic": 24,
+   "season": 24,
+   "lesson": "s24-l02",
+   "answer": true,
+   "it": "Il filtro antiparticolato trattiene le polveri sottili dei motori diesel.",
+   "fa": "فیلتر ذرات ذرات ریز موتورهای دیزلی را نگه می‌دارد.",
+   "en": "The particulate filter traps fine particulates from diesel engines.",
+   "why": {
+    "it": "Riduce le emissioni.",
+    "fa": "آلایندگی را کم می‌کند.",
+    "en": "It reduces emissions."
+   },
+   "fig": "fig-marmitta-catalitica",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s24-010",
+   "topic": 24,
+   "season": 24,
+   "lesson": "s24-l02",
+   "answer": false,
+   "it": "La marmitta catalitica elimina completamente tutti i gas di scarico.",
+   "fa": "اگزوز کاتالیزوری همه گازهای اگزوز را کاملاً حذف می‌کند.",
+   "en": "The catalytic converter completely removes all exhaust gases.",
+   "why": {
+    "it": "Ne riduce le sostanze nocive.",
+    "fa": "مواد زیان‌آور را کم می‌کند.",
+    "en": "It reduces the harmful substances."
+   },
+   "fig": "fig-marmitta-catalitica",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s24-011",
+   "topic": 24,
+   "season": 24,
+   "lesson": "s24-l02",
+   "answer": true,
+   "it": "Il monossido di carbonio è un gas inodore e tossico.",
+   "fa": "مونوکسید کربن گازی بی‌بو و سمی است.",
+   "en": "Carbon monoxide is an odourless, toxic gas.",
+   "why": {
+    "it": "Pericoloso nei locali chiusi.",
+    "fa": "در فضای بسته خطرناک است.",
+    "en": "Dangerous in enclosed spaces."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s24-012",
+   "topic": 24,
+   "season": 24,
+   "lesson": "s24-l02",
+   "answer": false,
+   "it": "Si può tenere il motore acceso in un garage chiuso se si resta poco.",
+   "fa": "اگر کوتاه بمانید می‌توان موتور را در پارکینگ بسته روشن نگه داشت.",
+   "en": "You may run the engine in a closed garage if you stay only briefly.",
+   "why": {
+    "it": "Il monossido è letale.",
+    "fa": "مونوکسید کشنده است.",
+    "en": "Carbon monoxide is deadly."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s24-013",
+   "topic": 24,
+   "season": 24,
+   "lesson": "s24-l02",
+   "answer": true,
+   "it": "I tragitti brevi a motore freddo inquinano di più.",
+   "fa": "مسیرهای کوتاه با موتور سرد آلودگی بیشتری دارند.",
+   "en": "Short trips with a cold engine pollute more.",
+   "why": {
+    "it": "Il catalizzatore non è ancora caldo.",
+    "fa": "کاتالیزور هنوز گرم نیست.",
+    "en": "The catalyst is not yet hot."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s24-014",
+   "topic": 24,
+   "season": 24,
+   "lesson": "s24-l02",
+   "answer": false,
+   "it": "L'anidride carbonica non ha alcun effetto sull'ambiente.",
+   "fa": "دی‌اکسید کربن هیچ اثری بر محیط زیست ندارد.",
+   "en": "Carbon dioxide has no effect on the environment.",
+   "why": {
+    "it": "Contribuisce all'effetto serra.",
+    "fa": "در اثر گلخانه‌ای نقش دارد.",
+    "en": "It contributes to the greenhouse effect."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s24-015",
+   "topic": 24,
+   "season": 24,
+   "lesson": "s24-l03",
+   "answer": true,
+   "it": "L'olio usato va consegnato a un centro di raccolta autorizzato.",
+   "fa": "روغن کارکرده باید به مرکز جمع‌آوری مجاز تحویل شود.",
+   "en": "Used oil must be taken to an authorised collection centre.",
+   "why": {
+    "it": "È un rifiuto pericoloso.",
+    "fa": "زباله خطرناک است.",
+    "en": "It is hazardous waste."
+   },
+   "fig": "fig-rifiuti-auto",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s24-016",
+   "topic": 24,
+   "season": 24,
+   "lesson": "s24-l03",
+   "answer": false,
+   "it": "L'olio usato si può versare nel tombino.",
+   "fa": "روغن کارکرده را می‌توان در دریچه فاضلاب ریخت.",
+   "en": "Used oil may be poured down the drain.",
+   "why": {
+    "it": "Inquina l'acqua.",
+    "fa": "آب را آلوده می‌کند.",
+    "en": "It pollutes water."
+   },
+   "fig": "fig-rifiuti-auto",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s24-017",
+   "topic": 24,
+   "season": 24,
+   "lesson": "s24-l03",
+   "answer": true,
+   "it": "Le batterie esauste sono rifiuti pericolosi.",
+   "fa": "باتری‌های فرسوده زباله خطرناک‌اند.",
+   "en": "Spent batteries are hazardous waste.",
+   "why": {
+    "it": "Contengono piombo e acido.",
+    "fa": "سرب و اسید دارند.",
+    "en": "They contain lead and acid."
+   },
+   "fig": "fig-rifiuti-auto",
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s24-018",
+   "topic": 24,
+   "season": 24,
+   "lesson": "s24-l03",
+   "answer": false,
+   "it": "Un'auto vecchia si può lasciare in un campo.",
+   "fa": "خودروی قدیمی را می‌توان در زمینی رها کرد.",
+   "en": "An old car may be left in a field.",
+   "why": {
+    "it": "Va a un centro di demolizione autorizzato.",
+    "fa": "به مرکز اسقاط مجاز می‌رود.",
+    "en": "It goes to an authorised breaker's yard."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s24-019",
+   "topic": 24,
+   "season": 24,
+   "lesson": "s24-l03",
+   "answer": true,
+   "it": "È vietato gettare rifiuti dal finestrino.",
+   "fa": "انداختن زباله از پنجره ممنوع است.",
+   "en": "Throwing litter out of the window is forbidden.",
+   "why": {
+    "it": "Anche i mozziconi.",
+    "fa": "ته‌سیگار هم.",
+    "en": "Cigarette ends too."
+   },
+   "source": "original",
+   "status": "active"
+  },
+  {
+   "id": "s24-020",
+   "topic": 24,
+   "season": 24,
+   "lesson": "s24-l03",
+   "answer": false,
+   "it": "Gli pneumatici usati si possono bruciare per smaltirli.",
+   "fa": "لاستیک‌های کهنه را می‌توان برای دفع سوزاند.",
+   "en": "Used tyres may be burned to get rid of them.",
+   "why": {
+    "it": "Si consegnano ai centri autorizzati.",
+    "fa": "به مراکز مجاز تحویل می‌شوند.",
+    "en": "They go to authorised centres."
+   },
+   "source": "original",
+   "status": "active"
+  }
+ ]
+}

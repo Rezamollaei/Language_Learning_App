@@ -587,7 +587,11 @@
     "fa": "مصرف سوخت، محیط زیست و آلودگی",
     "en": "Fuel consumption, environment and pollution"
    },
-   "lessons": [],
+   "lessons": [
+    "s24-l01",
+    "s24-l02",
+    "s24-l03"
+   ],
    "test": {
     "questions": 20,
     "seconds": 900,

@@ -387,6 +387,11 @@
     { "id": "rca", "it": "RCA", "fa": "بیمه شخص ثالث خودرو", "en": "motor third-party insurance", "lesson": "s23-l02" },
     { "id": "bonus-malus", "it": "bonus-malus", "fa": "سیستم پاداش و جریمه بیمه", "en": "no-claims system", "lesson": "s23-l02" },
     { "id": "fondo-garanzia", "it": "Fondo di garanzia", "fa": "صندوق ضمانت قربانیان جاده", "en": "guarantee fund for road victims", "lesson": "s23-l03" },
-    { "id": "kasko", "it": "kasko", "fa": "بیمه بدنه", "en": "comprehensive cover", "lesson": "s23-l03" }
+    { "id": "kasko", "it": "kasko", "fa": "بیمه بدنه", "en": "comprehensive cover", "lesson": "s23-l03" },
+    { "id": "consumi", "it": "consumi", "alt": ["consumo"], "fa": "مصرف سوخت", "en": "fuel consumption", "lesson": "s24-l01" },
+    { "id": "inquinamento-acustico", "it": "inquinamento acustico", "fa": "آلودگی صوتی", "en": "noise pollution", "lesson": "s24-l01" },
+    { "id": "filtro-antiparticolato", "it": "filtro antiparticolato", "fa": "فیلتر ذرات (دیزل)", "en": "particulate filter", "lesson": "s24-l02" },
+    { "id": "polveri-sottili", "it": "polveri sottili", "fa": "ذرات ریز معلق", "en": "fine particulates", "lesson": "s24-l02" },
+    { "id": "centro-raccolta", "it": "centri di raccolta", "fa": "مراکز جمع‌آوری زباله", "en": "collection centres", "lesson": "s24-l03" }
   ]
 }
