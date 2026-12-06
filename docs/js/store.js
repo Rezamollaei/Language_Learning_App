@@ -270,8 +270,9 @@ export async function signOut() {
   localStorage.removeItem(LOCAL_KEY);
 }
 
-// Delete this user's account and saved progress for good (supabase/schema.sql: delete_my_account).
-// Pending saves are dropped first, so nothing is written back after the account is gone.
+// Close this user's account (supabase/schema.sql: delete_my_account): the server marks the row
+// deleted (keeping it for the admin) and blocks any further sign-in. Pending saves are dropped
+// first, so nothing is written back afterwards.
 export async function deleteAccount() {
   if (!supabase || !user) throw new Error("not logged in");
   clearTimeout(saveTimer);
@@ -279,7 +280,7 @@ export async function deleteAccount() {
   pending = null;
   const { error } = await supabase.rpc("delete_my_account");
   if (error) { pending = unsaved; throw error; }
-  // The login no longer exists, so asking the server to log it out would only fail (403).
+  // The account is now blocked, so refreshing it or signing out server-side would only fail.
   // Forget it in this browser instead: stop refreshing it and remove the saved login.
   supabase.auth.stopAutoRefresh?.();
   for (const k of Object.keys(localStorage)) if (/^sb-.*-auth-token/.test(k)) localStorage.removeItem(k);
