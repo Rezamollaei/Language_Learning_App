@@ -109,6 +109,24 @@ function addXp(amount) {
 const logo = () => h("div", { class: "logo" }, h("span", { class: "logo-mark" }, h("img", { src: "img/brand/lingora-mark.png", alt: "", width: "40", height: "40" })), h("span", {}, APP_NAME));
 const btn = (label, onclick, cls = "btn primary", attrs = {}) => h("button", { class: cls, type: "button", onclick, ...attrs }, label);
 
+// Password input with an eye button that shows or hides what was typed. Returns the input;
+// put input.passBox in the page instead of the input itself.
+const EYE = '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>';
+const EYE_OFF = '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.9 5.2A10.4 10.4 0 0 1 12 5c6.5 0 10 7 10 7a17.6 17.6 0 0 1-3.2 4.1M6.6 6.6C3.8 8.4 2 12 2 12s3.5 7 10 7a9.7 9.7 0 0 0 5.4-1.6"/><path d="M9.9 9.9a3 3 0 0 0 4.2 4.2"/><line x1="2" y1="2" x2="22" y2="22"/></svg>';
+const withEye = (input) => {
+  const eye = h("button", { type: "button", class: "pass-eye" });
+  const draw = () => {
+    const shown = input.type === "text";
+    eye.innerHTML = shown ? EYE_OFF : EYE;
+    eye.setAttribute("aria-label", T(shown ? "ob_hidePass" : "ob_showPass"));
+    eye.setAttribute("aria-pressed", String(shown));
+  };
+  eye.addEventListener("click", () => { input.type = input.type === "password" ? "text" : "password"; draw(); input.focus(); });
+  draw();
+  input.passBox = h("span", { class: "pass-box", dir: "ltr" }, input, eye);
+  return input;
+};
+
 function guessUiLang() {
   const nav = (navigator.language || "en").slice(0, 2).toLowerCase();
   return isLanguage(nav) ? nav : "en";
@@ -334,7 +352,7 @@ function showAuth(mode = "login") {
   if (mode === "signup") return showSignup();
   const msg = h("p", { class: "form-msg", role: "status" });
   const email = h("input", { type: "email", required: true, placeholder: T("email"), autocomplete: "email", dir: "ltr" });
-  const pass = h("input", { type: "password", required: true, placeholder: T("ob_password"), autocomplete: "current-password", dir: "ltr" });
+  const pass = withEye(h("input", { type: "password", required: true, placeholder: T("ob_password"), autocomplete: "current-password", dir: "ltr" }));
   const submit = h("button", { class: "btn primary big", type: "submit" }, T("login"));
   const setMsg = (text, cls = "") => { msg.className = "form-msg " + cls; msg.textContent = text; };
   const form = h("form", { class: "auth-form", onsubmit: async (e) => {
@@ -352,7 +370,7 @@ function showAuth(mode = "login") {
       setMsg(friendlyAuthError(err), "bad");
       submit.disabled = false;
     }
-  } }, email, pass, msg, submit);
+  } }, email, pass.passBox, msg, submit);
 
   mount(h("div", { class: "auth" },
     h("header", { class: "welcome-top" }, btn("←", () => (langReady() || patenteReady() ? enterApp() : showWelcome()), "icon-btn back-btn", { "aria-label": T("back") }), logo()),
@@ -403,13 +421,13 @@ function showSignup() {
 
   const field = (input, label, hint) => {
     const err = h("span", { class: "field-error", role: "alert" });
-    return { input, err, el: h("label", { class: "field-block" }, h("span", { class: "field-hint" }, label), input, hint ? h("span", { class: "field-hint" }, hint) : null, err) };
+    return { input, err, el: h("label", { class: "field-block" }, h("span", { class: "field-hint" }, label), input.passBox || input, hint ? h("span", { class: "field-hint" }, hint) : null, err) };
   };
   const f = {
     name: field(h("input", { type: "text", required: true, maxlength: "40", autocomplete: "given-name", value: data.profile.name || "" }), T("name")),
     email: field(h("input", { type: "email", required: true, autocomplete: "email", dir: "ltr" }), T("email")),
-    pass: field(h("input", { type: "password", required: true, minlength: String(MIN_PASSWORD), autocomplete: "new-password", dir: "ltr" }), T("ob_password"), T("ob_rule")),
-    confirm: field(h("input", { type: "password", required: true, autocomplete: "new-password", dir: "ltr" }), T("ob_confirm"))
+    pass: field(withEye(h("input", { type: "password", required: true, minlength: String(MIN_PASSWORD), autocomplete: "new-password", dir: "ltr" })), T("ob_password"), T("ob_rule")),
+    confirm: field(withEye(h("input", { type: "password", required: true, autocomplete: "new-password", dir: "ltr" })), T("ob_confirm"))
   };
   const problems = () => ({
     name: nameProblem(f.name.input.value),
@@ -670,7 +688,7 @@ function accountParts(refresh) {
     p.name = v; save(); refresh();
   };
   const emailInput = h("input", { class: "select", type: "email", autocomplete: "email", dir: "ltr", value: u?.email || "" });
-  const passInput = h("input", { class: "select", type: "password", minlength: "6", autocomplete: "new-password", dir: "ltr", placeholder: T("newPassword") });
+  const passInput = withEye(h("input", { class: "select", type: "password", minlength: "6", autocomplete: "new-password", dir: "ltr", placeholder: T("newPassword") }));
   const accountMsg = formMsg();
   const accountAction = (fn) => async (e) => {
     const b = e.currentTarget;
@@ -713,7 +731,7 @@ function accountParts(refresh) {
         h("label", { class: "field" }, h("span", {}, T("email")),
           h("div", { class: "field-row" }, emailInput, btn(T("changeEmail"), changeEmail, "btn secondary small"))),
         h("label", { class: "field" }, h("span", {}, T("changePassword")),
-          h("div", { class: "field-row" }, passInput, btn(T("saveChanges"), changePassword, "btn secondary small"))),
+          h("div", { class: "field-row" }, passInput.passBox, btn(T("saveChanges"), changePassword, "btn secondary small"))),
         accountMsg) : null
     ],
     buttons: [

@@ -5,7 +5,7 @@ export const ONBOARDING_STRINGS = {
   en: {
     ob_step: "Step {n} of {t}",
     ob_createTitle: "Create your account", ob_createSub: "First your account, then you choose what to study.",
-    ob_createAccount: "Create account", ob_password: "Password", ob_confirm: "Confirm password",
+    ob_createAccount: "Create account", ob_password: "Password", ob_showPass: "Show password", ob_hidePass: "Hide password", ob_confirm: "Confirm password",
     ob_rule: "At least 8 characters, with a letter and a number.",
     ob_badEmail: "Enter a valid email address.", ob_weakPassword: "Use at least 8 characters, with a letter and a number.",
     ob_mismatch: "The passwords don't match.", ob_needName: "Please enter your name.",
@@ -16,7 +16,7 @@ export const ONBOARDING_STRINGS = {
   it: {
     ob_step: "Passo {n} di {t}",
     ob_createTitle: "Crea il tuo account", ob_createSub: "Prima l'account, poi scegli cosa studiare.",
-    ob_createAccount: "Crea account", ob_password: "Password", ob_confirm: "Conferma password",
+    ob_createAccount: "Crea account", ob_password: "Password", ob_showPass: "Mostra password", ob_hidePass: "Nascondi password", ob_confirm: "Conferma password",
     ob_rule: "Almeno 8 caratteri, con una lettera e un numero.",
     ob_badEmail: "Inserisci un indirizzo email valido.", ob_weakPassword: "Usa almeno 8 caratteri, con una lettera e un numero.",
     ob_mismatch: "Le password non coincidono.", ob_needName: "Inserisci il tuo nome.",
@@ -27,7 +27,7 @@ export const ONBOARDING_STRINGS = {
   fa: {
     ob_step: "مرحله {n} از {t}",
     ob_createTitle: "حساب کاربری‌ات را بساز", ob_createSub: "اول حساب کاربری، بعد انتخاب می‌کنی چه چیزی بخوانی.",
-    ob_createAccount: "ساخت حساب", ob_password: "رمز عبور", ob_confirm: "تکرار رمز عبور",
+    ob_createAccount: "ساخت حساب", ob_password: "رمز عبور", ob_showPass: "نمایش رمز عبور", ob_hidePass: "پنهان کردن رمز عبور", ob_confirm: "تکرار رمز عبور",
     ob_rule: "دست‌کم ۸ نویسه، با یک حرف و یک عدد.",
     ob_badEmail: "یک نشانی ایمیل درست وارد کن.", ob_weakPassword: "دست‌کم ۸ نویسه، با یک حرف و یک عدد، به کار ببر.",
     ob_mismatch: "دو رمز عبور یکی نیستند.", ob_needName: "لطفاً نامت را وارد کن.",
@@ -38,7 +38,7 @@ export const ONBOARDING_STRINGS = {
   de: {
     ob_step: "Schritt {n} von {t}",
     ob_createTitle: "Erstelle dein Konto", ob_createSub: "Zuerst dein Konto, dann wählst du, was du lernen möchtest.",
-    ob_createAccount: "Konto erstellen", ob_password: "Passwort", ob_confirm: "Passwort bestätigen",
+    ob_createAccount: "Konto erstellen", ob_password: "Passwort", ob_showPass: "Passwort anzeigen", ob_hidePass: "Passwort verbergen", ob_confirm: "Passwort bestätigen",
     ob_rule: "Mindestens 8 Zeichen, mit einem Buchstaben und einer Zahl.",
     ob_badEmail: "Gib eine gültige E-Mail-Adresse ein.", ob_weakPassword: "Verwende mindestens 8 Zeichen, mit einem Buchstaben und einer Zahl.",
     ob_mismatch: "Die Passwörter stimmen nicht überein.", ob_needName: "Bitte gib deinen Namen ein.",
@@ -49,7 +49,7 @@ export const ONBOARDING_STRINGS = {
   fr: {
     ob_step: "Étape {n} sur {t}",
     ob_createTitle: "Crée ton compte", ob_createSub: "D'abord ton compte, ensuite tu choisis ce que tu veux étudier.",
-    ob_createAccount: "Créer le compte", ob_password: "Mot de passe", ob_confirm: "Confirmer le mot de passe",
+    ob_createAccount: "Créer le compte", ob_password: "Mot de passe", ob_showPass: "Afficher le mot de passe", ob_hidePass: "Masquer le mot de passe", ob_confirm: "Confirmer le mot de passe",
     ob_rule: "Au moins 8 caractères, avec une lettre et un chiffre.",
     ob_badEmail: "Saisis une adresse e-mail valide.", ob_weakPassword: "Utilise au moins 8 caractères, avec une lettre et un chiffre.",
     ob_mismatch: "Les mots de passe ne correspondent pas.", ob_needName: "Indique ton prénom.",
@@ -60,7 +60,7 @@ export const ONBOARDING_STRINGS = {
   tr: {
     ob_step: "Adım {n}/{t}",
     ob_createTitle: "Hesabını oluştur", ob_createSub: "Önce hesabın, sonra ne çalışacağını seçersin.",
-    ob_createAccount: "Hesap oluştur", ob_password: "Şifre", ob_confirm: "Şifreyi onayla",
+    ob_createAccount: "Hesap oluştur", ob_password: "Şifre", ob_showPass: "Şifreyi göster", ob_hidePass: "Şifreyi gizle", ob_confirm: "Şifreyi onayla",
     ob_rule: "En az 8 karakter; bir harf ve bir rakam içersin.",
     ob_badEmail: "Geçerli bir e-posta adresi gir.", ob_weakPassword: "En az 8 karakter kullan; bir harf ve bir rakam içersin.",
     ob_mismatch: "Şifreler aynı değil.", ob_needName: "Lütfen adını gir.",
@@ -71,7 +71,7 @@ export const ONBOARDING_STRINGS = {
   ru: {
     ob_step: "Шаг {n} из {t}",
     ob_createTitle: "Создай аккаунт", ob_createSub: "Сначала аккаунт, потом выберешь, что изучать.",
-    ob_createAccount: "Создать аккаунт", ob_password: "Пароль", ob_confirm: "Повтори пароль",
+    ob_createAccount: "Создать аккаунт", ob_password: "Пароль", ob_showPass: "Показать пароль", ob_hidePass: "Скрыть пароль", ob_confirm: "Повтори пароль",
     ob_rule: "Не меньше 8 символов, с буквой и цифрой.",
     ob_badEmail: "Введи правильный адрес электронной почты.", ob_weakPassword: "Используй не меньше 8 символов, с буквой и цифрой.",
     ob_mismatch: "Пароли не совпадают.", ob_needName: "Пожалуйста, введи имя.",
@@ -82,7 +82,7 @@ export const ONBOARDING_STRINGS = {
   es: {
     ob_step: "Paso {n} de {t}",
     ob_createTitle: "Crea tu cuenta", ob_createSub: "Primero tu cuenta, luego eliges qué estudiar.",
-    ob_createAccount: "Crear cuenta", ob_password: "Contraseña", ob_confirm: "Confirmar contraseña",
+    ob_createAccount: "Crear cuenta", ob_password: "Contraseña", ob_showPass: "Mostrar contraseña", ob_hidePass: "Ocultar contraseña", ob_confirm: "Confirmar contraseña",
     ob_rule: "Al menos 8 caracteres, con una letra y un número.",
     ob_badEmail: "Escribe un correo electrónico válido.", ob_weakPassword: "Usa al menos 8 caracteres, con una letra y un número.",
     ob_mismatch: "Las contraseñas no coinciden.", ob_needName: "Escribe tu nombre.",

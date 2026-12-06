@@ -191,6 +191,13 @@ p { margin: 0; }
 .auth-switch { color: var(--muted); }
 .field-block { display: grid; gap: 4px; text-align: start; }
 .auth-form input[aria-invalid="true"] { border-color: var(--bad); }
+.pass-box { position: relative; display: block; }
+.pass-box input { padding-right: 52px; }
+.pass-eye { position: absolute; right: 6px; top: 50%; transform: translateY(-50%); width: 40px; height: 40px; display: grid; place-items: center; border: 0; border-radius: 10px; background: transparent; color: var(--muted); cursor: pointer; }
+.pass-eye:hover, .pass-eye:focus-visible { color: var(--text); background: var(--primary-soft); outline: none; }
+.field-row .pass-box { flex: 1; min-width: 0; }
+.field-row .pass-box .select { padding-right: 46px; }
+.field-row .pass-eye { width: 34px; height: 34px; right: 4px; }
 .field-error { min-height: 1.1em; font-size: 0.85rem; font-weight: 700; color: var(--bad); }
 .field-hint { font-size: 0.85rem; color: var(--muted); }
 .signed-in { padding: 14px 16px; border-radius: 14px; background: var(--surface-2); font-weight: 700; overflow-wrap: anywhere; }
