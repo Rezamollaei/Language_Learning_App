@@ -31,7 +31,7 @@ export const PATENTE_STRINGS = {
     pt_history: "Your tests", pt_noHistory: "No tests yet.",
     pt_settings: "Patente settings", pt_uiLang: "App language", pt_mode: "Lessons shown in", pt_examDate: "Exam date",
     pt_daysLeft: "{n} days to your exam", pt_examToday: "Your exam is today. Good luck!", pt_examPast: "Exam date passed: update it in your profile.",
-    pt_switchToLang: "Go to the language course", pt_switchToPatente: "Go to the Italian driving licence course", pt_otherCourse: "Other course",
+    pt_switchToLang: "Go to the language course", pt_switchToPatente: "Patente B", pt_otherCourse: "Other course",
     pt_loadError: "Couldn't load the course. Check your connection and try again.", pt_continueAt: "Continue: {title}", pt_allDone: "You finished all available lessons.",
     pt_start: "Start", pt_again: "Again"
   },
@@ -66,7 +66,7 @@ export const PATENTE_STRINGS = {
     pt_history: "I tuoi test", pt_noHistory: "Ancora nessun test.",
     pt_settings: "Impostazioni patente", pt_uiLang: "Lingua dell'app", pt_mode: "Lezioni in", pt_examDate: "Data dell'esame",
     pt_daysLeft: "{n} giorni all'esame", pt_examToday: "L'esame è oggi. In bocca al lupo!", pt_examPast: "La data dell'esame è passata: aggiornala nel profilo.",
-    pt_switchToLang: "Vai al corso di lingue", pt_switchToPatente: "Vai al corso per la patente", pt_otherCourse: "Altro corso",
+    pt_switchToLang: "Vai al corso di lingue", pt_switchToPatente: "Patente B", pt_otherCourse: "Altro corso",
     pt_loadError: "Impossibile caricare il corso. Controlla la connessione e riprova.", pt_continueAt: "Continua: {title}", pt_allDone: "Hai finito tutte le lezioni disponibili.",
     pt_start: "Inizia", pt_again: "Ripeti"
   },
@@ -101,7 +101,7 @@ export const PATENTE_STRINGS = {
     pt_history: "آزمون‌های شما", pt_noHistory: "هنوز آزمونی نداده‌اید.",
     pt_settings: "تنظیمات پاتنته", pt_uiLang: "زبان برنامه", pt_mode: "نمایش درس‌ها", pt_examDate: "تاریخ آزمون",
     pt_daysLeft: "{n} روز تا آزمون", pt_examToday: "آزمون شما امروز است. موفق باشید!", pt_examPast: "تاریخ آزمون گذشته است: آن را در پروفایل به‌روز کنید.",
-    pt_switchToLang: "رفتن به دوره زبان", pt_switchToPatente: "رفتن به دوره گواهینامه ایتالیا", pt_otherCourse: "دوره دیگر",
+    pt_switchToLang: "رفتن به دوره زبان", pt_switchToPatente: "Patente B", pt_otherCourse: "دوره دیگر",
     pt_loadError: "دوره بارگذاری نشد. اتصال اینترنت را بررسی کنید و دوباره امتحان کنید.", pt_continueAt: "ادامه: {title}", pt_allDone: "همه درس‌های موجود را تمام کرده‌اید.",
     pt_start: "شروع", pt_again: "دوباره"
   },
@@ -136,7 +136,7 @@ export const PATENTE_STRINGS = {
     pt_history: "Tus tests", pt_noHistory: "Aún no hay tests.",
     pt_settings: "Ajustes de la patente", pt_uiLang: "Idioma de la app", pt_mode: "Lecciones en", pt_examDate: "Fecha del examen",
     pt_daysLeft: "{n} días para tu examen", pt_examToday: "Tu examen es hoy. ¡Suerte!", pt_examPast: "La fecha del examen ya pasó: actualízala en tu perfil.",
-    pt_switchToLang: "Ir al curso de idiomas", pt_switchToPatente: "Ir al curso del carné italiano", pt_otherCourse: "Otro curso",
+    pt_switchToLang: "Ir al curso de idiomas", pt_switchToPatente: "Patente B", pt_otherCourse: "Otro curso",
     pt_loadError: "No se pudo cargar el curso. Revisa tu conexión e inténtalo de nuevo.", pt_continueAt: "Continuar: {title}", pt_allDone: "Terminaste todas las lecciones disponibles.",
     pt_start: "Empezar", pt_again: "Repetir"
   },
@@ -171,7 +171,7 @@ export const PATENTE_STRINGS = {
     pt_history: "Tes tests", pt_noHistory: "Pas encore de test.",
     pt_settings: "Réglages patente", pt_uiLang: "Langue de l'app", pt_mode: "Leçons en", pt_examDate: "Date de l'examen",
     pt_daysLeft: "{n} jours avant l'examen", pt_examToday: "Ton examen, c'est aujourd'hui. Bonne chance !", pt_examPast: "La date de l'examen est passée : mets-la à jour dans ton profil.",
-    pt_switchToLang: "Aller au cours de langues", pt_switchToPatente: "Aller au cours du permis italien", pt_otherCourse: "Autre cours",
+    pt_switchToLang: "Aller au cours de langues", pt_switchToPatente: "Patente B", pt_otherCourse: "Autre cours",
     pt_loadError: "Impossible de charger le cours. Vérifie ta connexion et réessaie.", pt_continueAt: "Continuer : {title}", pt_allDone: "Tu as terminé toutes les leçons disponibles.",
     pt_start: "Commencer", pt_again: "Recommencer"
   },
@@ -206,7 +206,7 @@ export const PATENTE_STRINGS = {
     pt_history: "Deine Tests", pt_noHistory: "Noch keine Tests.",
     pt_settings: "Patente-Einstellungen", pt_uiLang: "App-Sprache", pt_mode: "Lektionen auf", pt_examDate: "Prüfungsdatum",
     pt_daysLeft: "Noch {n} Tage bis zur Prüfung", pt_examToday: "Deine Prüfung ist heute. Viel Glück!", pt_examPast: "Das Prüfungsdatum ist vorbei: Ändere es im Profil.",
-    pt_switchToLang: "Zum Sprachkurs", pt_switchToPatente: "Zum italienischen Führerscheinkurs", pt_otherCourse: "Anderer Kurs",
+    pt_switchToLang: "Zum Sprachkurs", pt_switchToPatente: "Patente B", pt_otherCourse: "Anderer Kurs",
     pt_loadError: "Der Kurs konnte nicht geladen werden. Prüfe deine Verbindung und versuche es erneut.", pt_continueAt: "Weiter: {title}", pt_allDone: "Du hast alle verfügbaren Lektionen abgeschlossen.",
     pt_start: "Starten", pt_again: "Wiederholen"
   },
@@ -241,7 +241,7 @@ export const PATENTE_STRINGS = {
     pt_history: "Testlerin", pt_noHistory: "Henüz test yok.",
     pt_settings: "Patente ayarları", pt_uiLang: "Uygulama dili", pt_mode: "Derslerin dili", pt_examDate: "Sınav tarihi",
     pt_daysLeft: "Sınavına {n} gün var", pt_examToday: "Sınavın bugün. Bol şans!", pt_examPast: "Sınav tarihi geçti: profilinden güncelle.",
-    pt_switchToLang: "Dil kursuna git", pt_switchToPatente: "İtalyan ehliyet kursuna git", pt_otherCourse: "Diğer kurs",
+    pt_switchToLang: "Dil kursuna git", pt_switchToPatente: "Patente B", pt_otherCourse: "Diğer kurs",
     pt_loadError: "Kurs yüklenemedi. Bağlantını kontrol edip tekrar dene.", pt_continueAt: "Devam et: {title}", pt_allDone: "Mevcut tüm dersleri bitirdin.",
     pt_start: "Başla", pt_again: "Tekrarla"
   },
@@ -276,7 +276,7 @@ export const PATENTE_STRINGS = {
     pt_history: "Твои тесты", pt_noHistory: "Тестов пока нет.",
     pt_settings: "Настройки patente", pt_uiLang: "Язык приложения", pt_mode: "Язык уроков", pt_examDate: "Дата экзамена",
     pt_daysLeft: "Дней до экзамена: {n}", pt_examToday: "Экзамен сегодня. Удачи!", pt_examPast: "Дата экзамена прошла: обнови её в профиле.",
-    pt_switchToLang: "Перейти к языковому курсу", pt_switchToPatente: "Перейти к курсу итальянских прав", pt_otherCourse: "Другой курс",
+    pt_switchToLang: "Перейти к языковому курсу", pt_switchToPatente: "Patente B", pt_otherCourse: "Другой курс",
     pt_loadError: "Не удалось загрузить курс. Проверь подключение и попробуй ещё раз.", pt_continueAt: "Продолжить: {title}", pt_allDone: "Ты прошёл все доступные уроки.",
     pt_start: "Начать", pt_again: "Ещё раз"
   }
